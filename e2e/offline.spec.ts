@@ -50,7 +50,7 @@ test("the app opens, reads and saves with no connection", async ({ page, context
   await page.reload();
   await expect(page.getByText(question)).toBeVisible();
   // Ticked, it has gone to what's done.
-  await open("/planner");
+  await open("/planner/todo");
   await page.getByRole("button", { name: /^Done/ }).click();
   await expect(tick).toBeChecked();
   expect(await waitingSaves(page)).toBe(2);
@@ -62,7 +62,7 @@ test("the app opens, reads and saves with no connection", async ({ page, context
   const other = await context.newPage();
   await other.goto("/planner/questions", { waitUntil: "networkidle" });
   await expect(other.getByText(question)).toBeVisible();
-  await other.goto("/planner", { waitUntil: "networkidle" });
+  await other.goto("/planner/todo", { waitUntil: "networkidle" });
   await other.getByRole("button", { name: /^Done/ }).click();
   await expect(other.getByRole("checkbox", { name })).toBeChecked();
 });

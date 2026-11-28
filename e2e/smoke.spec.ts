@@ -192,22 +192,22 @@ test("logging out ends the session", async ({ page, open }) => {
   await expect(page).toHaveURL(/\/login\?next=%2Fsettings$/);
 });
 
-test("on a desktop, a Why opens beside the list, in the side panel, and Back and Esc close it", async ({ page, open }, testInfo) => {
+test("on a desktop, a task opens its entry beside the list, in the side panel, and Back and Esc close it", async ({ page, open }, testInfo) => {
   test.skip(testInfo.project.name !== "desktop", "a phone opens the entry's page");
-  await open("/planner");
-  await page.getByRole("link", { name: "Why: Book the RSV vaccine" }).click();
-  await expect(page).toHaveURL(/\/planner\?panel=item(:|%3A)rsv-vaccine$/);
+  await open("/planner/todo");
+  await page.getByRole("link", { name: "Open: Book the RSV vaccine" }).click();
+  await expect(page).toHaveURL(/\/planner\/todo\?panel=item(:|%3A)rsv-vaccine$/);
   const panel = page.getByRole("complementary", { name: "The RSV vaccine" });
   await expect(panel.getByRole("heading", { level: 2, name: "The RSV vaccine" })).toBeVisible();
   // The list is still there, and still the page's.
-  await expect(page.getByRole("heading", { level: 1, name: "Planner" })).toBeVisible();
+  await expect(page.getByRole("heading", { level: 1, name: "To do" })).toBeVisible();
   await page.goBack();
   await expect(panel).toBeHidden();
   await page.goForward();
   await expect(panel).toBeVisible();
   await page.keyboard.press("Escape");
   await expect(panel).toBeHidden();
-  await expect(page).toHaveURL(/\/planner$/);
+  await expect(page).toHaveURL(/\/planner\/todo$/);
 });
 
 test("on a desktop, an entry opened in the Library reads beside the list, on through it, and Back is to the list alone", async ({ page, open }, testInfo) => {

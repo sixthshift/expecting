@@ -29,8 +29,6 @@ export type Plan = {
   ahead: Ahead[];
   earlier: Task[];
   done: Task[];
-  /** How many are ticked, of how many in all. */
-  progress: { done: number; total: number };
 };
 
 export function planTasks(tasks: readonly Task[], ticks: Record<string, string>, tickedHere: ReadonlySet<string>, now: Week | null): Plan {
@@ -38,12 +36,11 @@ export function planTasks(tasks: readonly Task[], ticks: Record<string, string>,
   const settled = Object.fromEntries(Object.entries(ticks).filter(([id]) => !tickedHere.has(id)));
   const sorted = [...tasks].sort((a, b) => a.due - b.due || a.title.localeCompare(b.title));
   const done = sorted.filter((t) => settled[t.id]);
-  const progress = { done: tasks.filter((t) => ticks[t.id]).length, total: tasks.length };
   const open = sorted.filter((t) => !settled[t.id]);
 
   // With no due date there's no now: everything open, by its best-by week.
   if (now === null) {
-    return { next: null, now: [], ahead: open.map((task) => ({ task, week: task.due, at: "due" })), earlier: [], done, progress };
+    return { next: null, now: [], ahead: open.map((task) => ({ task, week: task.due, at: "due" })), earlier: [], done };
   }
 
   const list = toDoNow(tasks, settled, now);
@@ -62,7 +59,7 @@ export function planTasks(tasks: readonly Task[], ticks: Record<string, string>,
   }
   ahead.sort((a, b) => a.week - b.week);
 
-  return { next, now: list.filter((_, i) => i !== first), ahead, earlier, done, progress };
+  return { next, now: list.filter((_, i) => i !== first), ahead, earlier, done };
 }
 
 /** Where the stages end: the weeks people mark, and one more where the admin crowds in. */

@@ -1,30 +1,21 @@
 import { Card } from "@sixthshift/design-system/card";
 import { Link } from "@tanstack/react-router";
-import { ChevronRight } from "lucide-react";
 import { inPlanner, leftSaying } from "../../../../lib/planner/lists/summaries";
 import { listIcon } from "../../features/lists/components/icons";
 import { useListSummaries } from "../../features/lists/hooks/useLines";
+import { Part } from "./Part";
 
 /**
- * What's still to get, beside Up next (or To do, before a due date) on a
- * desktop: the lists have no dates, so they aren't on it. Each list with what's left in its own words, got and
- * arranged as one bar, and the first few still to get; the way into it (for
- * a shop: Just what's left), and to a list of your own.
+ * What's still to get, in the Planner's overview: each list with what's left
+ * in its own words, got and arranged as one bar, and the first few still to
+ * get; the way into it (for a shop: Just what's left), and to a list of your
+ * own.
  */
 export function ToGet() {
   const all = useListSummaries().filter(inPlanner);
 
   return (
-    <section aria-labelledby="to-get" className="flex flex-col gap-3">
-      <div className="flex items-center justify-between gap-3">
-        <h2 id="to-get" className="text-lg font-display font-semibold text-fg-strong">
-          To get
-        </h2>
-        <Link to="/planner/lists" className="flex min-h-11 items-center gap-1 text-sm text-fg-subtle hover:text-fg-normal">
-          All lists
-          <ChevronRight aria-hidden size={16} />
-        </Link>
-      </div>
+    <Part id="to-get" title="To get" to="/planner/lists" more="All lists">
       <Card size="md" className="flex flex-col divide-y divide-border-subtle">
         {all.map((list) => {
           const Icon = listIcon(list.id);
@@ -51,7 +42,7 @@ export function ToGet() {
           {all.length === 0 ? "Start a list of your own" : "A list of your own"}
         </Link>
       </Card>
-    </section>
+    </Part>
   );
 }
 

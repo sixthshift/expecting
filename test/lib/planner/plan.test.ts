@@ -39,7 +39,6 @@ test("ticking next up brings up the next; a row ticked this visit stays where it
   expect(plan.next?.task.id).toBe("slipped");
   expect(ids(plan.now)).toEqual(["this-week"]);
   expect(plan.done.map((t) => t.id)).toEqual(["deadline"]);
-  expect(plan.progress).toEqual({ done: 2, total: 6 });
 });
 
 test("a task ticked this visit is never next up", () => {

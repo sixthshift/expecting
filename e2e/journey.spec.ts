@@ -137,8 +137,8 @@ test("the Planner draws what's to do across the weeks, in its stages, opened at 
   await expect(page.getByRole("region", { name: /^By full term/ })).toBeInViewport();
 });
 
-test("an own task is added in the Planner, and lands on its week", async ({ page, open }) => {
-  await open("/planner");
+test("an own task is added in To do, and lands on its week", async ({ page, open }) => {
+  await open("/planner/todo");
   await page.getByRole("textbox", { name: "New task for Week 28" }).fill("Pack the snacks for the hospital");
   await page.getByRole("button", { name: "Add task" }).click();
   const task = page.getByRole("checkbox", { name: "Pack the snacks for the hospital" });
@@ -158,9 +158,9 @@ test("an own task is added in the Planner, and lands on its week", async ({ page
   await expect(week(page, "28")).toContainText(/✓ \d+ done/);
 });
 
-test("Why goes from a task to the item that explains it, and on to its week", async ({ page, open }) => {
-  await open("/planner");
-  await page.getByRole("link", { name: "Why: Book the RSV vaccine" }).click();
+test("a task opens the item that explains it, and on to its week", async ({ page, open }) => {
+  await open("/planner/todo");
+  await page.getByRole("link", { name: "Open: Book the RSV vaccine" }).click();
   await expect(page).toHaveURL(/\/library\/rsv-vaccine$/);
   await expect(page.getByRole("heading", { level: 1, name: "The RSV vaccine" })).toBeAttached();
 
@@ -453,7 +453,7 @@ test("an answer in settings tailors an item, and clearing it puts it back", asyn
 
 test("Home asks what Expecting needs to know, and an answer changes the plan", async ({ page, open }) => {
   const childcareTask = page.getByRole("checkbox", { name: "Shortlist childcare centres and join their waiting lists" });
-  await open("/planner");
+  await open("/planner/todo?view=topic");
   await expect(childcareTask).toBeVisible();
 
   // At 28+0, onboarding's questions were skipped this week; the ones whose week has passed are asked now.
@@ -462,7 +462,7 @@ test("Home asks what Expecting needs to know, and an answer changes the plan", a
   const childcare = ask.getByRole("group", { name: "Will you want childcare in the baby's first two years?" });
   await childcare.getByRole("radio", { name: "No", exact: true }).click();
   await expect(childcare).toHaveCount(0);
-  await open("/planner");
+  await open("/planner/todo?view=topic");
   await expect(childcareTask).toHaveCount(0);
   // Its item says an answer hid it, and links to that answer.
   await open("/library/childcare-waitlists");
@@ -485,7 +485,7 @@ test("Home asks what Expecting needs to know, and an answer changes the plan", a
     page.getByRole("region", { name: "Will you want childcare in the baby's first two years?" }).getByRole("link", { name: /childcare/i })
   ).toBeVisible();
   await page.getByRole("button", { name: "Clear answer: Will you want childcare in the baby's first two years?" }).click();
-  await open("/planner");
+  await open("/planner/todo?view=topic");
   await expect(childcareTask).toBeVisible();
 });
 
@@ -508,59 +508,23 @@ test("Home opens with what to do now: a deadline coming up first, and why", asyn
   await expect(page.getByRole("heading", { level: 1, name: "Telling your employer about parental leave" })).toBeAttached();
 });
 
-test("the Planner starts with one thing to do next, and ticking it brings up the next", async ({ page, open }) => {
+test("the Planner's overview starts with one thing to do next, and ticking it brings up the next", async ({ page, open }) => {
   await open("/planner");
   const next = page.getByRole("region", { name: "Next up" });
   // The same order as Home: at 28+0, the glucose test's deadline leads.
   await expect(next.getByRole("checkbox")).toHaveAccessibleName("Book the glucose tolerance test");
-  await expect(page.getByText(/^\d+ of \d+ done · 2 deadlines close$/)).toBeVisible();
-  // What's ahead is in stages, each folded away until asked for.
-  const horizon = page.getByRole("region", { name: "On the horizon" });
-  const fullTerm = horizon.getByRole("button", { name: /^By full term/ });
-  await expect(fullTerm).toContainText(/\d of \d+ done/);
-  await expect(page.getByRole("checkbox", { name: "Pack the hospital bag" })).toHaveCount(0);
-  await fullTerm.click();
-  await expect(page.getByRole("checkbox", { name: "Pack the hospital bag" })).toBeVisible();
+  await expect(page.getByText(/^\d+ left · \d+ done/)).toBeVisible();
+  // The run-up as it stands, each stage to its place on the chart.
+  await expect(page.getByRole("region", { name: "The run-up" }).getByRole("link", { name: "By full term, on the chart" })).toBeVisible();
 
   await next.getByRole("checkbox").click();
   await expect(next.getByRole("checkbox")).toHaveAccessibleName("Give your employer written notice of parental leave");
   // Put it back for the journeys after this one.
+  await open("/planner/todo");
   await page.getByRole("button", { name: /^Done/ }).click();
   await page.getByRole("checkbox", { name: "Book the glucose tolerance test" }).click();
+  await open("/planner");
   await expect(next.getByRole("checkbox")).toHaveAccessibleName("Book the glucose tolerance test");
-});
-
-test("Home peeks ahead at the next week, and comes back", async ({ page, open }) => {
-  await open("/");
-  const weeks = page.getByRole("navigation", { name: "Weeks" });
-  await weeks.getByRole("link", { name: "Week 29" }).click();
-  await expect(page).toHaveURL(/\/\?at=29$/);
-  await expect(page.getByRole("heading", { level: 1, name: "Next week Week 29" })).toBeVisible();
-  await expect(page.getByRole("region", { name: "Best done that week" })).toBeVisible();
-  // What to do now stays with now.
-  await expect(page.getByRole("region", { name: "To do now" })).toHaveCount(0);
-
-  await weeks.getByRole("link", { name: "Week 30" }).click();
-  await expect(page.getByRole("heading", { level: 1, name: "In 2 weeks Week 30" })).toBeVisible();
-  await weeks.getByRole("link", { name: "Back to this week" }).click();
-  await expect(page).toHaveURL((url) => url.pathname === "/" && url.search === "");
-  await expect(page.getByRole("heading", { level: 1, name: "This week Week 28" })).toBeVisible();
-  await unfold(page, "To do");
-  await expect(page.getByRole("region", { name: "To do now" })).toBeVisible();
-});
-
-test("an item draws its window against today, and offers its questions", async ({ page, open }) => {
-  await open("/library/rsv-vaccine");
-  const rsv = page.locator("#item-rsv-vaccine");
-  await expect(rsv.getByRole("figure", { name: /Weeks 28 to 36/ })).toBeVisible();
-  await expect(rsv.getByText("Open now · 8 weeks left")).toBeVisible();
-
-  const text = "If the baby comes within 2 weeks of the vaccine, will they need the infant antibody?";
-  await rsv.getByRole("button", { name: `Add to your questions: ${text}` }).click();
-  await expect(rsv.getByText("On your list").first()).toBeVisible();
-
-  await open("/planner/questions");
-  await expect(page.getByText(text)).toBeVisible();
 });
 
 test("To do adds an entry from where it falls, says one task isn't for us and brings it back, and takes the entry off", async ({ page, open }) => {
@@ -633,7 +597,7 @@ test("an item draws its window against today, and offers its questions", async (
 
 test("an extra is off until one of you turns it on, then it's everywhere it belongs", async ({ page, open }) => {
   const hostTask = page.getByRole("checkbox", { name: "Decide who's hosting the shower, and pick a date" });
-  await open("/planner");
+  await open("/planner/todo?view=topic");
   await expect(page.getByRole("heading", { level: 1, name: "Planner" })).toBeVisible();
   await expect(hostTask).toHaveCount(0);
 
@@ -647,7 +611,7 @@ test("an extra is off until one of you turns it on, then it's everywhere it belo
   await expect(shower).toBeChecked();
   await expect(page.getByText(/^Jason turned it on,/)).toBeVisible();
 
-  await open("/planner");
+  await open("/planner/todo?view=topic");
   await expect(hostTask).toBeVisible();
   await open("/library/baby-shower");
   await expect(page.getByRole("heading", { level: 1, name: "The baby shower" })).toBeAttached();
@@ -656,7 +620,7 @@ test("an extra is off until one of you turns it on, then it's everywhere it belo
   await open("/settings/extras");
   await page.getByRole("switch", { name: "Baby shower" }).click();
   await expect(page.getByRole("switch", { name: "Baby shower" })).not.toBeChecked();
-  await open("/planner");
+  await open("/planner/todo?view=topic");
   await expect(page.getByRole("heading", { level: 1, name: "Planner" })).toBeVisible();
   await expect(hostTask).toHaveCount(0);
 });

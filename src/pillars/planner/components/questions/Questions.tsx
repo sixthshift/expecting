@@ -3,7 +3,7 @@ import { useAppointmentsQuery } from "../../../../api/rpc/appointments";
 import { useQuestionsQuery } from "../../../../api/rpc/questions";
 import { todayISO } from "../../../../lib/dates";
 import { appointmentName } from "../../../../lib/planner/appointments";
-import { openFor, type Question, questionsByAppointment } from "../../../../lib/planner/questions";
+import { type Question, questionsByAppointment } from "../../../../lib/planner/questions";
 import { AddQuestion } from "../../features/questions/components/AddQuestion";
 import { AskedQuestion } from "../../features/questions/components/AskedQuestion";
 import { NoneBooked } from "../../features/questions/components/NoneBooked";
@@ -69,17 +69,6 @@ export function QuestionsSection() {
         </Fold>
       ) : null}
     </section>
-  );
-}
-
-/** Under the next appointment, in a desktop's Up next: what's to ask there, and a way to add to it. */
-export function NextQuestions({ appointmentId }: { appointmentId: string }) {
-  const { data: open } = useQuestionsQuery({ select: (questions) => openFor(questions, appointmentId) });
-  return (
-    <>
-      <AddQuestion at={appointmentId} />
-      <ToAsk questions={open} />
-    </>
   );
 }
 

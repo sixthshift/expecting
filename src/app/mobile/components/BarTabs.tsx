@@ -8,7 +8,7 @@ export type BarTab = { to: AppPath; params?: LinkProps["params"]; label: string;
 
 /**
  * A pillar's places as tabs along the bottom of the bar at the top of a phone
- * (`MobileBar`): the Journal's story and collections, the Planner's up next,
+ * (`MobileBar`): the Journal's story and collections, the Planner's overview,
  * lists, appointments and questions. Links, so each is its own address, back
  * goes between them, and a desktop has the same places on the pillar's rail.
  * The one open is underlined and `aria-current`; they scroll sideways if

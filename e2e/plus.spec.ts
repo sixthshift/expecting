@@ -77,8 +77,8 @@ test("a note, a feeling, a question and a task each go to their pillar", async (
   await expect(page.getByRole("region", { name: "This week" }).getByText("Bought the cot")).toBeVisible();
   await open("/planner/questions");
   await expect(page.getByText("Do we need a car seat fitted?")).toBeVisible();
-  await open("/planner");
-  await expect(page.getByText("Pack the hospital bag")).toBeVisible();
+  await open("/planner/todo");
+  await expect(page.getByRole("checkbox", { name: "Pack the hospital bag" }).first()).toBeVisible();
 });
 
 test("an appointment is kept from the +, heads the Planner's questions, and is on Home once close", async ({ page, open }) => {
