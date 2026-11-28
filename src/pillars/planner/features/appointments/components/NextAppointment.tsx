@@ -23,11 +23,11 @@ export function NextAppointment() {
   if (!next || !soon) return null;
   return (
     <section aria-labelledby="next-appointment" className="flex flex-col gap-2">
-      <h2 id="next-appointment" className="text-lg font-display font-semibold text-fg-strong">
+      <h2 id="next-appointment" className="text-sm font-semibold text-fg-normal">
         {soon === "Today" ? "Appointment today" : "Next appointment"}
       </h2>
       <Card size="sm" className="flex flex-col gap-1">
-        <p className="flex items-center gap-2 font-medium text-fg-strong">
+        <p className="flex items-center gap-2 font-display text-lg font-semibold text-fg-strong">
           <CalendarClock aria-hidden size={18} className="shrink-0 text-fg-brand" />
           {next.title}
         </p>

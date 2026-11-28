@@ -9,7 +9,6 @@ import { toDoNow } from "../../../../../../lib/planner/todo";
 import { ItemLink } from "../../../../../library/components/itemLink/ItemLink";
 import { useTasks } from "../../hooks/useTasks";
 import { TaskRow } from "../TaskRow";
-import { SkipButton } from "../track/NotForUs";
 import { WhenToDo } from "../WhenToDo";
 import { Whose } from "../Whose";
 
@@ -21,7 +20,8 @@ const LEAVING_MS = 750;
 
 /**
  * What Home opens with: the few things to do now, most urgent first,
- * each with when, whose (when it's one of you), and a way to why. The rest
+ * each with when, whose (when it's one of you), and the way into its entry
+ * (why, and Not for us), as a row of To do's. The rest
  * is in the Planner. A ticked task leaves the list, after a beat to see it
  * ticked, and a toast offers it back.
  */
@@ -39,7 +39,7 @@ export function ToDoNow() {
 
   return (
     <section aria-labelledby="to-do-now" className="flex flex-col gap-2">
-      <h2 id="to-do-now" className="text-lg font-display font-semibold text-fg-strong">
+      <h2 id="to-do-now" className="text-sm font-semibold text-fg-normal">
         To do now
       </h2>
       {shown.length === 0 ? (
@@ -72,12 +72,13 @@ export function ToDoNow() {
               }
               action={
                 entry.task.itemId ? (
-                  <>
-                    <ItemLink itemId={entry.task.itemId} aria-label={`Why: ${entry.task.title}`} className="shrink-0 px-1 text-xs text-fg-subtle underline">
-                      Why
-                    </ItemLink>
-                    <SkipButton task={entry.task} />
-                  </>
+                  <ItemLink
+                    itemId={entry.task.itemId}
+                    aria-label={`Why: ${entry.task.title}`}
+                    className="flex min-h-11 min-w-8 shrink-0 items-center justify-center text-fg-subtle hover:text-fg-normal"
+                  >
+                    <ChevronRight aria-hidden size={16} />
+                  </ItemLink>
                 ) : null
               }
             />

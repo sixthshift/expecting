@@ -35,7 +35,7 @@ export function CheckIn() {
     <section aria-labelledby="check-in" className="flex flex-col gap-3 rounded-xl border border-border-subtle bg-bg-normal p-4">
       {today && !open ? (
         <div className="flex animate-fade flex-wrap items-center justify-between gap-2">
-          <h2 id="check-in" className="font-display font-semibold text-fg-strong">
+          <h2 id="check-in" className="font-display text-lg font-semibold text-fg-strong">
             {STEP_LABEL[today.step]} today
           </h2>
           <Button variant="ghost" size="sm" onClick={() => setOpen(true)}>
@@ -44,7 +44,7 @@ export function CheckIn() {
         </div>
       ) : (
         <>
-          <h2 id="check-in" className="font-display font-semibold text-fg-strong">
+          <h2 id="check-in" className="font-display text-lg font-semibold text-fg-strong">
             How are you today, {me.name}?
           </h2>
           <StepPicker label="How are you today?" value={today?.step ?? null} onChoose={choose} />

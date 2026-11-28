@@ -14,12 +14,12 @@ export function HeadsUp() {
   if (!card) return null;
   return (
     <section aria-labelledby="heads-up" className="flex flex-col gap-2">
-      <h2 id="heads-up" className="flex items-center gap-2 text-sm font-medium text-fg-subtle">
+      <h2 id="heads-up" className="flex items-center gap-2 text-sm font-semibold text-fg-normal">
         <Lightbulb aria-hidden size={16} className="text-fg-brand" />
         Nobody tells you
       </h2>
       <ItemLink itemId={card.id} className="flex flex-col gap-1 rounded-xl border border-border-subtle bg-bg-normal p-4 hover:border-border-normal">
-        <span className="font-medium text-fg-strong">{card.title}</span>
+        <span className="font-display text-lg font-semibold text-fg-strong">{card.title}</span>
         {card.summary ? <span className="text-sm text-fg-normal">{card.summary}</span> : null}
       </ItemLink>
     </section>

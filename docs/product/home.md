@@ -51,8 +51,8 @@ Week 30"), so a peek at another week says which.
   weeks, then what's best done in the next two. Older slips are left to the
   Planner, so home never becomes a list of failures. It's the same list
   the Planner leads with, and a tick is a tick everywhere. Only what you
-  track is on it; one that isn't for you is "Not for us" right there, and
-  the rest is in To do.
+  track is on it. A row is To do's: its tick, when and whose, and the way
+  into its entry, where it's said not for us; the rest is in To do.
 - **Asked, one thing at a time, when it's due.** Whoever is holding the
   phone is asked how they are today ([journal.md](journal.md#how-youre-feeling));
   what Expecting needs to know is asked in the week it starts to matter,
@@ -106,13 +106,13 @@ Week 30"), so a peek at another week says which.
   and that week's notes and movements, with a way back to this week.
 
 On a desktop it's The week on the left and Now on the right, Now the larger share,
-since it changes every day and the week once a week. Now is labelled by
-where it comes from: To do, from the Planner (the next appointment, to do
-now, what Expecting needs to know), and To keep, for the Journal (how you
-are, has it happened yet, the places ready, the week's question), what's
-coming after them; on a wide screen the two sit side by side. The week has
-where you are (the whole pregnancy in a line), then To read, from the
-Library: the day by day as tabs, each shown whole, the heads-up, what's
+since it changes every day and the week once a week. Each pillar's share
+is a card of its own, named for where it comes from, as the Planner's
+overview is: To do, from the Planner (the next appointment, to do now,
+what Expecting needs to know, what's coming), and To keep, for the Journal
+(how you are, has it happened yet, the places ready, the week's question);
+on a wide screen the two sit side by side. The week has where you are (the
+whole pregnancy in a line), then To read, from the Library, a card too: the day by day as tabs, each shown whole, the heads-up, what's
 worth knowing by title. The page grows to 1760px; the reading never gets
 wider lines.
 

@@ -1,3 +1,4 @@
+import { Card } from "@sixthshift/design-system/card";
 import { Link } from "@tanstack/react-router";
 import { ChevronRight } from "lucide-react";
 import type { ReactNode } from "react";
@@ -32,14 +33,14 @@ import { WeekHeader } from "./WeekHeader";
  *
  * - A call to make, when there is one, above everything (the Journal's
  *   `Calls`: a movement kept as different lately, or can't keep fluids down).
- * - Now, on the right: what's due, by where it comes from. To do, from the
- *   Planner (It's time's look through once near, the next appointment once
- *   close, to do now, what Expecting needs to know), and To keep, for the
- *   Journal: what's asked rather than looked for (how you are today, the
- *   firsts around now, the places ready, the week's question). What's coming
- *   follows. A peek has what was best done that week instead.
+ * - Now, on the right: what's due, by where it comes from, a card each. To
+ *   do, from the Planner (It's time's look through once near, the next
+ *   appointment once close, to do now, what Expecting needs to know, what's
+ *   coming), and To keep, for the Journal: what's asked rather than looked
+ *   for (how you are today, the firsts around now, the places ready, the
+ *   week's question). A peek has what was best done that week instead.
  * - The week, on the left: where you are (the week, its size, the whole
- *   pregnancy in a line), then To read, from the Library: the day by day as
+ *   pregnancy in a line), then To read, from the Library, a card too: the day by day as
  *   tabs, the heads-up, what's worth knowing (by title); and a peek's
  *   appointments and what was asked and kept.
  *
@@ -56,8 +57,8 @@ export function HomeDesktop() {
         <div className="pt-8 empty:hidden">
           <Calls />
         </div>
-        <div className="grid grid-cols-[minmax(0,2fr)_minmax(0,3fr)] items-start gap-10">
-          <div className="flex flex-col gap-8 border-r border-border-subtle pr-10">
+        <div className="grid grid-cols-[minmax(0,2fr)_minmax(0,3fr)] items-start gap-6">
+          <div className="flex flex-col gap-6">
             <WeekHeader />
             <Group label="To read" from="from the Library" to="/library">
               <Part>
@@ -92,7 +93,7 @@ export function HomeDesktop() {
                     {formatDate(today, { weekday: "long", day: "numeric", month: "long" })}
                   </span>
                 </p>
-                <div className="grid items-start gap-x-8 gap-y-8 [grid-template-areas:'do'_'keep'_'ahead'] @min-[56rem]:grid-cols-2 @min-[56rem]:[grid-template-areas:'do_keep'_'ahead_keep']">
+                <div className="grid items-start gap-6 [grid-template-areas:'do'_'keep'_'ahead'] @min-[56rem]:grid-cols-2 @min-[56rem]:[grid-template-areas:'do_keep'_'ahead_keep']">
                   <div className="[grid-area:do]">
                     <Group label="To do" from="from the Planner" to="/planner">
                       <Part>
@@ -106,6 +107,9 @@ export function HomeDesktop() {
                       </div>
                       <Part>
                         <AskNow />
+                      </Part>
+                      <Part>
+                        <ComingUp />
                       </Part>
                     </Group>
                   </div>
@@ -123,10 +127,7 @@ export function HomeDesktop() {
                       </Part>
                     </Group>
                   </div>
-                  <div className="flex flex-col gap-8 [grid-area:ahead]">
-                    <Part>
-                      <ComingUp />
-                    </Part>
+                  <div className="flex flex-col gap-6 [grid-area:ahead] empty:hidden">
                     <QuestionsWaitingNow />
                     <Part>
                       <OfferExtra />
@@ -142,20 +143,23 @@ export function HomeDesktop() {
   );
 }
 
-/** One pillar's share of the board: its label, where it comes from, and the way to the pillar; then its parts. */
+/** One pillar's share of the board, a card of its own: what it's for, where it comes from, and the way to the pillar; then its parts. */
 function Group({ label, from, to, children }: { label: string; from: string; to: "/planner" | "/journal" | "/library"; children: ReactNode }) {
   return (
-    <section aria-label={`${label}, ${from}`} className="flex flex-col gap-6">
-      <div className="flex items-baseline justify-between gap-4 border-b-2 border-border-brand pb-1.5">
-        <p className="text-xs font-semibold tracking-widest text-fg-strong uppercase">
-          {label} <span className="text-fg-subtle">· {from}</span>
-        </p>
-        <Link to={to} className="flex items-center gap-0.5 text-xs font-medium text-fg-brand hover:underline">
-          {to === "/planner" ? "Planner" : to === "/journal" ? "Journal" : "Library"}
-          <ChevronRight aria-hidden size={14} />
-        </Link>
-      </div>
-      {children}
+    <section aria-label={`${label}, ${from}`}>
+      <Card size="md" className="flex flex-col gap-4">
+        <div className="-mt-1 flex items-baseline justify-between gap-4">
+          <p className="flex items-baseline gap-2">
+            <span className="font-display text-lg font-semibold text-fg-strong">{label}</span>
+            <span className="text-sm text-fg-subtle">{from}</span>
+          </p>
+          <Link to={to} className="flex items-center gap-0.5 text-sm text-fg-subtle hover:text-fg-normal">
+            {to === "/planner" ? "Planner" : to === "/journal" ? "Journal" : "Library"}
+            <ChevronRight aria-hidden size={16} />
+          </Link>
+        </div>
+        {children}
+      </Card>
     </section>
   );
 }
