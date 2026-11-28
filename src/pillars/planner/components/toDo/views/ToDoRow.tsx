@@ -17,14 +17,26 @@ import { When } from "./When";
  * on your list and can be said not for us. Your own task's delete instead.
  * Ticked, it stays put until the next visit. As a `card` (a board's column),
  * boxed on its own with its when under its title (`narrow`: under it, unboxed, in a board's card), and with `topic`, its
- * topic's group as a tag.
+ * topic's group as a tag. `className` for where it sits (its inset in a box).
  */
-export function ToDoRow({ task, card = false, narrow = false, topic = false }: { task: Task; card?: boolean; narrow?: boolean; topic?: boolean }) {
+export function ToDoRow({
+  task,
+  card = false,
+  narrow = false,
+  topic = false,
+  className,
+}: {
+  task: Task;
+  card?: boolean;
+  narrow?: boolean;
+  topic?: boolean;
+  className?: string;
+}) {
   const { stay } = usePlannerPage();
   const { data: ticked } = useChecklistQuery({ select: (c) => Boolean(c.ticks[task.id]) });
   const item = useItems().find((i) => i.id === task.itemId);
   return (
-    <div className={cn("px-3", card && "rounded-lg border border-border-subtle bg-bg-normal")}>
+    <div className={cn("px-3", card && "rounded-lg border border-border-subtle bg-bg-normal", className)}>
       <TaskRow
         task={task}
         ticked={ticked}

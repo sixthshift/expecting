@@ -1,4 +1,3 @@
-import { Card } from "@sixthshift/design-system/card";
 import { Link } from "@tanstack/react-router";
 import { inPlanner, leftSaying } from "../../../../lib/planner/lists/summaries";
 import { listIcon } from "../../features/lists/components/icons";
@@ -16,7 +15,7 @@ export function ToGet() {
 
   return (
     <Part id="to-get" title="To get" to="/planner/lists" more="All lists">
-      <Card size="md" className="flex flex-col divide-y divide-border-subtle">
+      <div className="flex flex-col divide-y divide-border-subtle">
         {all.map((list) => {
           const Icon = listIcon(list.id);
           return (
@@ -41,7 +40,7 @@ export function ToGet() {
         <Link to="/planner/lists" className="flex min-h-11 items-center pt-3 text-sm text-fg-subtle underline hover:text-fg-normal">
           {all.length === 0 ? "Start a list of your own" : "A list of your own"}
         </Link>
-      </Card>
+      </div>
     </Part>
   );
 }

@@ -57,7 +57,8 @@ How it's built is [`architecture.md`](../architecture.md), Planner. Tasks themse
   - **The run-up:** each stage, how far off, how many are left and done
     as a bar, each to its place on the chart.
 
-  Two across on a desktop, one under another on a phone. It was Up next,
+  A card each, two across on a desktop, one under
+  another on a phone. It was Up next,
   appointments and tasks a week at a time; once To do went week by week
   that was To do's first weeks again, Home's coming up a third time, and
   the stages a fourth. A hub was chosen over making To do the front

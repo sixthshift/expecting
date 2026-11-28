@@ -30,3 +30,21 @@
     }
   }
 }
+
+/*
+ * A card inside a card (the Planner's overview, Home's cards) is part of the
+ * one around it, not raised off it: flat, the subtle border, and the same
+ * padding and corners whatever size it was drawn at, exactly as a plain box
+ * inside a card (`rounded-xl border border-border-subtle p-4`) is. One
+ * shadow and one strong edge a stack: the outer card's. Inside the outer
+ * card, a part's heading is a label (`text-sm font-semibold
+ * text-fg-normal`: Next up, Next appointment, To do now, Coming up) and a
+ * box's own title is the display face at `text-lg`, so neither competes
+ * with the card's title.
+ */
+.card .card {
+  box-shadow: none;
+  border-color: var(--border-subtle);
+  padding: 1rem;
+  border-radius: 1rem;
+}

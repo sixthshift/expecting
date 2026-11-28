@@ -41,14 +41,14 @@ export function OverviewToDo() {
       {now === null ? (
         <p className="text-fg-normal">There's no due date yet, so nothing's pressing. To do has all of it, by when each is best done.</p>
       ) : plan.next ? (
-        <NextUp entry={plan.next} />
+        <NextUp entry={plan.next} size="md" />
       ) : (
         <p className="text-fg-normal">Nothing needs doing right now.</p>
       )}
       {also.length > 0 ? (
         <div className="flex flex-col divide-y divide-border-subtle overflow-hidden rounded-xl border border-border-subtle bg-bg-normal">
           {also.map(({ task }) => (
-            <ToDoRow key={task.id} task={task} />
+            <ToDoRow key={task.id} task={task} className="px-4 py-1" />
           ))}
         </div>
       ) : null}

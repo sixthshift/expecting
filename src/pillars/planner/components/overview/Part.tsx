@@ -1,3 +1,4 @@
+import { Card } from "@sixthshift/design-system/card";
 import { Link } from "@tanstack/react-router";
 import { ChevronRight } from "lucide-react";
 import type { ReactNode } from "react";
@@ -6,9 +7,9 @@ import type { ReactNode } from "react";
 type Place = "/planner/todo" | "/planner/appointments" | "/planner/lists" | "/planner/weeks";
 
 /**
- * One part of the Planner's overview: its name, the way into its own place
- * (`more`, to `to`), anything to do from here (`action`), then how it
- * stands.
+ * One part of the Planner's overview, a card of its own: its name, the way
+ * into its own place (`more`, to `to`), anything to do from here
+ * (`action`), then how it stands.
  */
 export function Part({
   id,
@@ -26,20 +27,22 @@ export function Part({
   children: ReactNode;
 }) {
   return (
-    <section aria-labelledby={id} className="flex min-w-0 flex-col gap-3">
-      <div className="flex flex-wrap items-center justify-between gap-x-3">
-        <h2 id={id} className="text-lg font-display font-semibold text-fg-strong">
-          {title}
-        </h2>
-        <div className="flex items-center gap-3">
-          {action}
-          <Link to={to} className="flex min-h-11 items-center gap-1 text-sm text-fg-subtle hover:text-fg-normal">
-            {more}
-            <ChevronRight aria-hidden size={16} />
-          </Link>
+    <section aria-labelledby={id} className="min-w-0">
+      <Card size="md" className="flex flex-col gap-4">
+        <div className="-mt-2 flex flex-wrap items-center justify-between gap-x-3">
+          <h2 id={id} className="font-display text-lg font-semibold text-fg-strong">
+            {title}
+          </h2>
+          <div className="flex items-center gap-3">
+            {action}
+            <Link to={to} className="flex min-h-11 items-center gap-1 text-sm text-fg-subtle hover:text-fg-normal">
+              {more}
+              <ChevronRight aria-hidden size={16} />
+            </Link>
+          </div>
         </div>
-      </div>
-      {children}
+        {children}
+      </Card>
     </section>
   );
 }

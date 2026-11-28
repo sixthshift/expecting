@@ -1,4 +1,3 @@
-import { Card } from "@sixthshift/design-system/card";
 import { Link } from "@tanstack/react-router";
 import { inWeeks } from "../../../../lib/labels";
 import { weekLabel } from "../../../../lib/timeline";
@@ -16,7 +15,7 @@ export function RunUp() {
   if (stages.length === 0) return null;
   return (
     <Part id="overview-run-up" title="The run-up" to="/planner/weeks" more="Across the weeks">
-      <Card size="md" className="flex flex-col divide-y divide-border-subtle">
+      <div className="flex flex-col divide-y divide-border-subtle">
         {stages.map((stage) => {
           const total = stage.ahead.length + stage.done.length;
           return (
@@ -41,7 +40,7 @@ export function RunUp() {
             </Link>
           );
         })}
-      </Card>
+      </div>
     </Part>
   );
 }
