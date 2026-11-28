@@ -4,7 +4,19 @@ import { oneThingKey, oneThings } from "../../../src/lib/home/oneThing";
 import type { ToDo } from "../../../src/lib/planner/todo";
 
 function toDo(id: string, why: ToDo["why"]): ToDo {
-  const task: Task = { id, title: id, opens: 1, due: 30, deadline: null, deadlineFrom: null, who: "together", keeps: null, itemId: "i", origin: "built-in" };
+  const task: Task = {
+    id,
+    title: id,
+    opens: 1,
+    due: 30,
+    deadline: null,
+    deadlineFrom: null,
+    who: "together",
+    when: {},
+    keeps: null,
+    itemId: "i",
+    origin: "built-in",
+  };
   return { task, why };
 }
 

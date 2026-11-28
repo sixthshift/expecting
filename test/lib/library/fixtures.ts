@@ -21,6 +21,7 @@ export function item(id: string, from: number, topic: Topic, surprise = false): 
     discreet: false,
     when: {},
     extra: null,
+    core: false,
     variables: [],
     tasks: [],
     lines: [],

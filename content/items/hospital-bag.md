@@ -5,6 +5,7 @@ summary: "Pack the bag from the checklist, and check the hospital or birth centr
 weeks: [34, 38]
 type: moment
 topic: gear
+core: true
 sources:
   - title: "Pregnancy, Birth and Baby — Going to hospital or birthing centre"
     url: https://www.pregnancybirthbaby.org.au/labour-and-birth/preparing-for-birth/going-to-hospital

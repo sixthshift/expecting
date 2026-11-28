@@ -3,7 +3,20 @@ import type { Task } from "../../../src/content/schema";
 import { comingUp, toDoNow } from "../../../src/lib/planner/todo";
 
 function task(id: string, due: number, extra: Partial<Task> = {}): Task {
-  return { id, title: id, opens: 1, due, deadline: null, deadlineFrom: null, who: "together", keeps: null, itemId: "i", origin: "built-in", ...extra };
+  return {
+    id,
+    title: id,
+    opens: 1,
+    due,
+    deadline: null,
+    deadlineFrom: null,
+    who: "together",
+    when: {},
+    keeps: null,
+    itemId: "i",
+    origin: "built-in",
+    ...extra,
+  };
 }
 
 const order = (tasks: Task[], now: number, ticks: Record<string, string> = {}) => toDoNow(tasks, ticks, now).map((t) => `${t.task.id}:${t.why}`);

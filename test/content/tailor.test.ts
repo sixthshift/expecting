@@ -25,6 +25,15 @@ describe("tailorTasks", () => {
     expect(tailorTasks(items, {}, due, []).some((t) => t.itemId === "anti-d")).toBe(false);
   });
 
+  test("a task's own when narrows its item's: the fund's tasks only while you might have a fund", () => {
+    const fund = (facts: Record<string, string>) =>
+      tailorTasks(tailorItems(facts, new Set()), facts, due, []).some((t) => t.id === "check-health-fund-obstetrics-cover");
+    expect(fund({})).toBe(true);
+    expect(fund({ cover: "yes" })).toBe(true);
+    expect(fund({ cover: "unsure" })).toBe(true);
+    expect(fund({ cover: "no" })).toBe(false);
+  });
+
   test("own tasks join the checklist", () => {
     const tasks = tailorTasks([], {}, due, [{ id: "x", title: "Buy a pram", week: 30, createdAt: "2026-10-01" }]);
     expect(tasks.find((t) => t.id === "x")?.origin).toBe("own");

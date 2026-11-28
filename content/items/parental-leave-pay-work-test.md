@@ -3,6 +3,7 @@ id: parental-leave-pay-work-test
 title: The work test for Parental Leave Pay
 type: payment
 topic: money
+core: true
 ask: Do I qualify for Parental Leave Pay if I've only worked part-time, or changed jobs?
 aliases: [work test, 330 hours, 10 of 13 months, eligibility for PLP]
 weeks: [16, 30]

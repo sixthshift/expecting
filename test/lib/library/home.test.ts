@@ -13,6 +13,7 @@ describe("worth knowing", () => {
     deadline: null,
     deadlineFrom: null,
     who: "together" as const,
+    when: {},
     keeps: null,
     itemId: id,
     origin: "built-in" as const,

@@ -5,6 +5,7 @@ summary: "Many childcare centres have waiting lists, so get on them well before 
 weeks: [12, 30]
 type: moment
 topic: paperwork
+core: true
 surprise: true
 when: { childcare: "yes" }
 sources:

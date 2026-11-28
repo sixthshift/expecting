@@ -3,6 +3,7 @@ id: family-tax-benefit-claim
 title: Claiming Family Tax Benefit
 type: payment
 topic: money
+core: true
 ask: How and when do we claim Family Tax Benefit?
 aliases: [claim FTB, fortnightly or lump sum, income estimate, balancing]
 weeks: [27, 42]

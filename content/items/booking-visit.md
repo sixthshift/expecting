@@ -3,6 +3,7 @@ id: booking-visit
 title: The booking visit
 type: moment
 topic: appointments
+core: true
 ask: What is the booking-in appointment at the hospital?
 aliases: [booking appointment, hospital booking visit, first hospital appointment, 12 week appointment, 16 week appointment, antenatal booking]
 weeks: [10, 16]

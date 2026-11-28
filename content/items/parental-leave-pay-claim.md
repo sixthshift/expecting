@@ -5,6 +5,7 @@ summary: "You can claim Parental Leave Pay up to 3 months before the due date, a
 weeks: [27, 36]
 type: payment
 topic: money
+core: true
 surprise: true
 sources:
   - title: Services Australia — Claiming timeframes for Parental Leave Pay

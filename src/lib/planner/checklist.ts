@@ -16,6 +16,7 @@ function ownTaskToTask(row: OwnTaskRow): Task {
     deadline: null,
     deadlineFrom: null,
     who: "together",
+    when: {},
     keeps: null,
     itemId: null,
     origin: "own",

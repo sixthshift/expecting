@@ -3,6 +3,7 @@ id: parental-leave-pay-sharing
 title: Sharing Parental Leave Pay between you
 type: payment
 topic: money
+core: true
 ask: How do we split the Parental Leave Pay days between us?
 aliases: [share PLP, approve sharing, give approval to share, days at the same time, concurrent days, split parental leave pay]
 weeks: [26, 36]

@@ -27,6 +27,7 @@ verdict: avoid                   # can-i only: yes | limit | avoid | ask
 decide_by: 20                    # decision only: the week to decide by, from a source, within its weeks; it becomes a task
 private: true                    # family violence and the like only: leaves no trace (docs/architecture.md, Content)
 discreet: true                   # mental health, drugs, smoking: a question from it isn't named "from <title>" on the shared list
+core: true                       # its tasks start on To do: only an entry with tasks, never an extra's (below)
 sources:                         # every page a claim in the body comes from
   - title: Publisher — Page title
     url: https://...
@@ -60,12 +61,34 @@ its own urgency wording: never softer, never stronger, never merged.
 - `decision`: `## The options`, `## Things to weigh`, `## When to decide`.
 - `moment`, `payment`: what it is, when, what to do and by when; tasks in
   frontmatter if there are any (`tasks:`, each an `id`, `title` and
-  optionally `opens`, `due`, `deadline`, `who` and `keeps`; see CLAUDE.md,
-  Content). `keeps` is what doing it keeps, and the task offers the way
+  optionally `opens`, `due`, `deadline`, `who`, `when` and `keeps`; see CLAUDE.md,
+  Content). A task's `when` narrows the entry's, as a line's does: the
+  health fund's tasks are `{ cover: yes }`, so they go once you've said
+  you're going public. `keeps` is what doing it keeps, and the task offers the way
   there: `letter` (a letter to the baby), `photo`, or a first
   (`{ first: told-family }`, from `src/lib/journal/firsts.ts`); kept, it's ticked.
 - `card`: no headings; a paragraph or two.
 - `term`: no headings; one or two short paragraphs.
+
+## Core: what starts on To do
+
+To do holds the tasks of the entries you track (docs/product/planner.md,
+To do). An entry with `core: true` starts tracked; an extra's starts tracked
+once the extra is on; any other waits until one of you tracks it, offered
+on the To do page while its weeks are near. Either of you can stop tracking
+any of them, or say one task is "not for us".
+
+Core is the admin that costs you if it's missed and that nearly everyone it
+fits has to do: a claim or registration (Parental Leave Pay, Family Tax
+Benefit, Medicare, the birth), a hard date (notice to an employer, the
+glucose test), the care everyone books (the booking-in, the morphology
+scan), the vaccines recommended in every pregnancy, and the car seat and
+the bag. Not core: what's a choice (antenatal classes, a hospital tour, a
+first aid course, first-trimester screening), what only some need (your own
+Medicare card, a cervical screening test that may not be due, the partner's
+booster if it's been ten years), and anything about feeding. A task's own
+`when` takes off what the answers already rule out, so "core" never has to
+mean "everyone".
 
 ## Lines: what to get
 

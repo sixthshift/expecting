@@ -3,6 +3,7 @@ id: parental-leave-pay-income-test
 title: The income test for Parental Leave Pay
 type: payment
 topic: money
+core: true
 ask: Do we earn too much for Parental Leave Pay?
 aliases: [income limit, adjusted taxable income, family income test]
 weeks: [16, 30]

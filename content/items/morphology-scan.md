@@ -5,6 +5,7 @@ summary: "The detailed ultrasound at about 18 to 20 weeks that checks how the ba
 weeks: [16, 20]
 type: moment
 topic: appointments
+core: true
 appointment:
   - What did my morphology scan show?
 sources:

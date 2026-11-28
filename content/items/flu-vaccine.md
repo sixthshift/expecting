@@ -5,6 +5,7 @@ summary: "The flu vaccine is free and recommended at any stage of every pregnanc
 weeks: [4, 40]
 type: moment
 topic: appointments
+core: true
 sources:
   - title: Department of Health — Immunisation for pregnancy
     url: https://www.health.gov.au/topics/immunisation/when-to-get-vaccinated/immunisation-for-pregnancy

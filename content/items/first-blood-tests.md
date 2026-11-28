@@ -3,6 +3,7 @@ id: first-blood-tests
 title: The first blood tests
 type: moment
 topic: tests
+core: true
 ask: What are all the blood tests at the start for?
 aliases: [booking bloods, antenatal bloods, first trimester blood tests, routine bloods, pathology pregnancy]
 weeks: [5, 12]

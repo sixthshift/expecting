@@ -3,6 +3,7 @@ id: medicare-enrol-baby
 title: Enrolling the baby in Medicare
 type: payment
 topic: paperwork
+core: true
 ask: How do we get the baby on Medicare and get their Medicare card?
 aliases: [baby Medicare card, Newborn Child Declaration, enrol newborn, add baby to Medicare card]
 weeks: [36, 42]

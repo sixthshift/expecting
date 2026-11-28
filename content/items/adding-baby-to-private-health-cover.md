@@ -3,6 +3,7 @@ id: adding-baby-to-private-health-cover
 title: Adding the baby to your health fund
 type: payment
 topic: money
+core: true
 ask: When do we have to add the baby to our private health insurance?
 aliases: [family policy, add newborn to health fund, single parent family cover, baby cover from birth]
 weeks: [30, 42]
@@ -19,6 +20,8 @@ tasks:
   - id: add-baby-to-health-fund
     title: Add the baby to the health fund, by the fund's deadline
     due: 42
+    # Only a fund's member: hidden once you've said you're going public.
+    when: { cover: yes }
 ---
 It's important your baby is covered from birth, in case they need hospital treatment or other medical care straight away. Every fund has different rules for newborns, so the answer is in your fund's rules.
 

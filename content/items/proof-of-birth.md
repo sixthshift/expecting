@@ -3,6 +3,7 @@ id: proof-of-birth
 title: The Parent Pack and proof of birth
 type: payment
 topic: paperwork
+core: true
 ask: What's the form the hospital gives us, and what do we do with it?
 aliases: [Newborn Child Declaration, Parent Pack, proof of birth, doctor or midwife declaration, 56 days]
 weeks: [36, 42]

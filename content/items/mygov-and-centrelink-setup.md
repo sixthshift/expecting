@@ -3,6 +3,7 @@ id: mygov-and-centrelink-setup
 title: Setting up myGov and Centrelink before the claim
 type: payment
 topic: paperwork
+core: true
 ask: What do I need set up before I can claim anything?
 aliases: [myGov, Customer Reference Number, CRN, link Centrelink, prove identity, Express Plus Centrelink]
 weeks: [20, 27]

@@ -118,6 +118,11 @@ export const indexSchema = z
     when: whenSchema.default({}),
     /** Part of an extra in src/app/features/settings/model/extras.data.ts: shown only once you turn it on. */
     extra: z.string().optional(),
+    /**
+     * Its tasks start on your To do: the admin that costs you if missed (a claim, a deadline, a vaccine, the car seat).
+     * Any other entry's tasks are there only once you track it, or turn on its extra. Either way you can stop.
+     */
+    core: z.boolean().default(false),
     /** One of the things nobody tells you. A card is one by type. */
     surprise: z.boolean().default(false),
     /** Read, but never saved, asked about or remembered, so it leaves no trace in the space you share. */
@@ -146,6 +151,8 @@ export const indexSchema = z
             deadline: z.union([z.number().int(), z.object({ before: z.string(), weeks: z.number().int().min(0), week: z.number().int() }).strict()]).optional(),
             /** Whose job it is. */
             who: who.default("together"),
+            /** Only when your answers match, narrowing the item's own: `{ cover: [yes] }` for what only a fund's member does. */
+            when: whenSchema.default({}),
             /**
              * What doing it keeps, and where: `letter` (the Journal's letter to the baby), `photo`, a first
              * (`{ first: cot-up }`), or a view of Your people (`{ people: visitors }`). Its task offers the way there.
@@ -198,6 +205,13 @@ export const indexSchema = z
       if (line.task !== undefined && !fm.tasks.some((t) => t.id === line.task)) {
         ctx.addIssue({ code: "custom", path: ["lines", i, "task"], message: `"${line.task}" is not one of this item's tasks` });
       }
+    }
+    for (const [i, t] of fm.tasks.entries()) {
+      for (const message of checkWhen(t.when)) ctx.addIssue({ code: "custom", path: ["tasks", i, "when"], message });
+    }
+    if (fm.core) {
+      if (fm.tasks.length === 0) ctx.addIssue({ code: "custom", path: ["core"], message: "only an entry with tasks is core: core puts its tasks on To do" });
+      if (fm.extra !== undefined) ctx.addIssue({ code: "custom", path: ["core"], message: "an extra's entry is on To do once the extra is, so it isn't core" });
     }
     if (fm.extra !== undefined && !extra(fm.extra))
       ctx.addIssue({ code: "custom", path: ["extra"], message: `"${fm.extra}" is not an extra in extras.data.ts` });
@@ -297,6 +311,8 @@ export type Task = {
   /** Counted back from a date fact (whose, by `who`) when it's known: `deadline` stands in until then. */
   deadlineFrom: { fact: string; weeks: number } | null;
   who: Who;
+  /** Who it is for, narrowing its item's; empty for everyone. */
+  when: When;
   /** What doing it keeps, opened from the task; null when it keeps nothing. */
   keeps: Keeps | null;
   /** The item this task belongs to; null for a standalone task. */
@@ -344,6 +360,8 @@ type ItemFields = {
   when: When;
   /** The extra it belongs to, shown only when that's on; null for everyone. */
   extra: string | null;
+  /** Its tasks start on To do (content's `core`). */
+  core: boolean;
   /** The questions its body names (`$cover`), whose answers change its words. */
   variables: string[];
   tasks: Task[];

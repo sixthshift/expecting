@@ -3,6 +3,7 @@ id: private-health-insurance-and-pregnancy
 title: Private health insurance and the 12-month wait
 type: payment
 topic: care
+core: true
 ask: Will our health insurance cover the birth?
 aliases: [12 month waiting period, obstetrics cover, pregnancy cover, gold cover, hospital cover, upgrade to family cover]
 weeks: [1, 36]
@@ -23,14 +24,18 @@ tasks:
     title: Check our health fund covers obstetrics, and that the 12-month wait is served
     due: 8
     who: together
+    # Only a fund's member: hidden once you've said you're going public.
+    when: { cover: yes }
   - id: ask-fund-about-newborn-cover
     title: Ask the health fund how and when to cover the baby
     due: 12
     who: together
+    when: { cover: yes }
   - id: upgrade-to-family-policy
     title: Move to a family policy, if the fund asks for it before the birth
     due: 27
     who: together
+    when: { cover: yes }
 ---
 **The waiting period.** When you start a policy or raise your level of cover, you must serve waiting periods before you can claim. For pregnancy and birth (obstetrics) the maximum is 12 months, and most policies use it. During that time you can't claim any pregnancy-related expenses. To have private obstetric care paid for, you need the right cover at least 12 months before you become pregnant, or you pay for private care yourself.
 

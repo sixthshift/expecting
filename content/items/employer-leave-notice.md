@@ -5,6 +5,7 @@ summary: "Each working parent must give written notice at least 10 weeks before 
 weeks: [24, 34]
 type: payment
 topic: paperwork
+core: true
 sources:
   - title: Services Australia — How to claim Parental Leave Pay
     url: https://www.servicesaustralia.gov.au/how-to-claim-parental-leave-pay

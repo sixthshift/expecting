@@ -5,7 +5,7 @@ import { planTasks } from "../../../src/lib/planner/plan";
 import { upNext } from "../../../src/lib/planner/upNext";
 
 function task(id: string, due: number, extra: Partial<Task> = {}): Task {
-  return { id, title: id, opens: 1, due, deadline: null, deadlineFrom: null, who: "together", keeps: null, itemId: null, origin: "own", ...extra };
+  return { id, title: id, opens: 1, due, deadline: null, deadlineFrom: null, who: "together", when: {}, keeps: null, itemId: null, origin: "own", ...extra };
 }
 function appt(title: string, day: string): Appointment {
   return { id: title, title, day, time: null, place: null, notes: null, by: null, createdAt: "2026-10-01T00:00:00Z", editedBy: null, editedAt: null };

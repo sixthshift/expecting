@@ -5,6 +5,7 @@ summary: "Booking in is how you get a place at the hospital or birth centre you'
 weeks: [6, 14]
 type: moment
 topic: appointments
+core: true
 when: { booked: not-yet }
 sources:
   - title: Pregnancy, Birth and Baby — Maternity care in Australia

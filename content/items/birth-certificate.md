@@ -3,6 +3,7 @@ id: birth-certificate
 title: The birth certificate
 type: payment
 topic: paperwork
+core: true
 ask: Do we need to order a birth certificate, and what does it cost?
 aliases: [birth certificate, commemorative certificate, digital birth certificate, order certificate]
 weeks: [36, 42]

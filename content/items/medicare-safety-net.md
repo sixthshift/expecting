@@ -3,6 +3,7 @@ id: medicare-safety-net
 title: The Medicare Safety Net
 type: payment
 topic: money
+core: true
 ask: Is there a cap on what we pay out of pocket for scans and specialists?
 aliases: [safety net, Extended Medicare Safety Net, EMSN, register as a family, gap, out of pocket, extended Medicare safety net]
 weeks: [6, 42]

@@ -8,7 +8,19 @@ describe("right now", () => {
     ...item(id, from, "appointments"),
     to,
     tasks: [
-      { id: `${id}-task`, title: id, opens: from, due: to, deadline: null, deadlineFrom: null, who: "together", keeps: null, itemId: id, origin: "built-in" },
+      {
+        id: `${id}-task`,
+        title: id,
+        opens: from,
+        due: to,
+        deadline: null,
+        deadlineFrom: null,
+        who: "together",
+        when: {},
+        keeps: null,
+        itemId: id,
+        origin: "built-in",
+      },
     ],
   });
   const windows = [span("flu", 4, 40), span("gtt", 24, 28), span("rsv", 28, 36), span("whooping", 20, 32), span("car-seat", 30, 37)];

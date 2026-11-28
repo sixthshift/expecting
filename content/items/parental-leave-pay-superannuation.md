@@ -3,6 +3,7 @@ id: parental-leave-pay-superannuation
 title: Super on Parental Leave Pay
 type: payment
 topic: money
+core: true
 ask: Do we get superannuation on Parental Leave Pay?
 aliases: [PPLSC, super on leave pay, ATO super contribution]
 weeks: [27, 42]

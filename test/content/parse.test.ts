@@ -40,6 +40,7 @@ describe("parseItem", () => {
         deadline: null,
         deadlineFrom: null,
         who: "together",
+        when: {},
         keeps: null,
         itemId: "rsv-vaccine",
         origin: "built-in",
@@ -242,6 +243,7 @@ describe("types", () => {
         deadline: null,
         deadlineFrom: null,
         who: "carrying",
+        when: {},
         keeps: null,
         itemId: "x",
         origin: "built-in",
@@ -305,6 +307,21 @@ describe("types", () => {
     ["a question to add", "", '{% ask "Am I safe?" /%}', /a private entry has no \{% ask %\}/],
   ])("a private entry leaves no trace: rejects %s", (_name, fields, body, message) => {
     expect(() => typed(`type: guide\ntopic: special-circumstances\nprivate: true\n${fields}`, body)).toThrow(message);
+  });
+
+  test("a core entry's tasks start on To do, and a task can narrow who it's for", () => {
+    const item = typed("type: guide\ntopic: tests\nweeks: [8, 20]\ncore: true\ntasks:\n  - id: t\n    title: T\n    when: { cover: yes }");
+    expect(item.core).toBe(true);
+    expect(item.tasks[0]!.when).toEqual({ cover: ["yes"] });
+    expect(typed("type: guide\ntopic: tests\nweeks: [8, 20]\ntasks:\n  - id: t\n    title: T").core).toBe(false);
+  });
+
+  test.each([
+    ["core with no tasks", "weeks: [8, 20]\ncore: true", /only an entry with tasks is core/],
+    ["core in an extra", "weeks: [8, 20]\nextra: baby-shower\ncore: true\ntasks:\n  - id: t\n    title: T", /an extra's entry .* isn't core/],
+    ["a task's when on no answer", "weeks: [8, 20]\ntasks:\n  - id: t\n    title: T\n    when: { cover: maybe }", /"maybe" is not an answer to cover/],
+  ])("rejects %s", (_name, fields, message) => {
+    expect(() => typed(`type: guide\ntopic: tests\n${fields}`)).toThrow(message);
   });
 
   test("appointment questions are kept for the page", () => {

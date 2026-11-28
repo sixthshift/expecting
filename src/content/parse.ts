@@ -99,6 +99,7 @@ function toItem(fm: IndexFrontmatter, variables: string[]): Item {
     discreet: fm.discreet,
     when: fm.when,
     extra: fm.extra ?? null,
+    core: fm.core,
     variables,
     tasks:
       from === null || to === null
@@ -112,6 +113,7 @@ function toItem(fm: IndexFrontmatter, variables: string[]): Item {
               deadline: (typeof t.deadline === "object" ? t.deadline.week : t.deadline) ?? null,
               deadlineFrom: typeof t.deadline === "object" ? { fact: t.deadline.before, weeks: t.deadline.weeks } : null,
               who: t.who,
+              when: t.when,
               keeps: t.keeps ?? null,
               itemId: fm.id,
               origin: "built-in" as const,
@@ -149,6 +151,7 @@ function decideTask(fm: IndexFrontmatter, from: Week): Task[] {
       deadline: null,
       deadlineFrom: null,
       who: fm.who ?? "together",
+      when: {},
       keeps: null,
       itemId: fm.id,
       origin: "built-in",

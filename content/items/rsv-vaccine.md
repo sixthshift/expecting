@@ -5,6 +5,7 @@ summary: "A free vaccine from 28 weeks protects the baby from birth against resp
 weeks: [28, 36]
 type: moment
 topic: appointments
+core: true
 surprise: true
 appointment:
   - Where can I have the RSV vaccine, and when?

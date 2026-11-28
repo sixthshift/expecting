@@ -3,6 +3,7 @@ id: employer-paid-parental-leave
 title: Your employer's own paid parental leave
 type: payment
 topic: work
+core: true
 ask: Does my workplace pay maternity leave on top of the government's?
 aliases: [company maternity leave, employer paid leave, enterprise agreement parental leave, paid primary carer leave]
 weeks: [16, 28]

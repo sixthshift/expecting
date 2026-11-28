@@ -3,6 +3,7 @@ id: registering-the-birth
 title: Registering the birth
 type: payment
 topic: paperwork
+core: true
 ask: How do we register the baby's birth, and by when?
 aliases: [birth registration, register baby, Births Deaths and Marriages, BDM, 60 days, birth registration statement]
 weeks: [36, 42]
