@@ -5,7 +5,7 @@ import type { Task } from "../../../../content/schema";
 import { setInMotion } from "../../../../lib/planner/quiet";
 import type { QuietKind } from "../../../../lib/quiet";
 import { useItems } from "../../../library/hooks/useItems";
-import { useTasks } from "../../features/tasks/hooks/useTasks";
+import { useTasksForYou } from "../../features/tasks/hooks/useTasks";
 
 /**
  * The quiet Planner's context: what its page works out once while something
@@ -28,7 +28,7 @@ const PageContext = createContext<QuietPlannerPage | null>(null);
 export function QuietPlannerPageProvider({ children }: { children: ReactNode }) {
   const { data: quiet } = useQuietQuery();
   const kind = quiet?.kind ?? null;
-  const tasks = useTasks();
+  const tasks = useTasksForYou();
   const { data: ticks } = useChecklistQuery({ select: (c) => c.ticks });
   const items = useItems();
   const inMotion = useMemo(() => setInMotion(tasks, ticks, items), [tasks, ticks, items]);

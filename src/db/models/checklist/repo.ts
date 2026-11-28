@@ -1,8 +1,9 @@
 import { asc, eq } from "drizzle-orm";
 import type { OwnTaskRow } from "../../../lib/planner/checklist";
+import type { Skips, Tracking } from "../../../lib/planner/tracking";
 import type { Week } from "../../../lib/timeline";
 import { Repo } from "../../connection/client";
-import { ownTask, taskTick } from "./schema";
+import { itemTrack, ownTask, taskSkip, taskTick } from "./schema";
 
 export class ChecklistRepo extends Repo {
   /** When each ticked task was ticked, by task id. */
@@ -41,5 +42,33 @@ export class ChecklistRepo extends Repo {
       tx.delete(taskTick).where(eq(taskTick.taskId, id)).run();
       tx.delete(ownTask).where(eq(ownTask.id, id)).run();
     });
+  }
+
+  /** Every decision about tracking an entry, by entry id: the latest stands. */
+  tracking(): Tracking {
+    const rows = this.db.select().from(itemTrack).all();
+    return Object.fromEntries(rows.map((r) => [r.itemId, { tracked: r.tracked, by: r.changedBy, at: r.changedAt }]));
+  }
+
+  /** Track an entry's tasks, or stop: the latest decision stands, whoever made it. */
+  setTracked(itemId: string, tracked: boolean, by: string | null, now: Date = new Date()): void {
+    const row = { itemId, tracked, changedBy: by, changedAt: now.toISOString() };
+    this.db
+      .insert(itemTrack)
+      .values(row)
+      .onConflictDoUpdate({ target: itemTrack.itemId, set: { tracked: row.tracked, changedBy: row.changedBy, changedAt: row.changedAt } })
+      .run();
+  }
+
+  /** Every task said not for us, by task id. */
+  skips(): Skips {
+    const rows = this.db.select().from(taskSkip).all();
+    return Object.fromEntries(rows.map((r) => [r.taskId, { by: r.skippedBy, at: r.skippedAt }]));
+  }
+
+  /** Say a task isn't for us, or bring it back. Saying it again keeps who said it first. */
+  setSkipped(taskId: string, skipped: boolean, by: string | null, now: Date = new Date()): void {
+    if (skipped) this.db.insert(taskSkip).values({ taskId, skippedBy: by, skippedAt: now.toISOString() }).onConflictDoNothing().run();
+    else this.db.delete(taskSkip).where(eq(taskSkip.taskId, taskId)).run();
   }
 }

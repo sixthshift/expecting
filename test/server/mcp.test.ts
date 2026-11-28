@@ -96,9 +96,12 @@ test("initialises with Expecting's instructions, and lists its tools", async () 
       "read_library",
       "remove",
       "search_library",
+      "skip_task",
       "tasks",
       "this_week",
       "tick_task",
+      "to_track",
+      "track_entry",
       "week",
       "whats_new",
       "your_people",
@@ -178,6 +181,25 @@ describe("keeping", () => {
     await call("tick_task", { task: task.id });
     expect(JSON.parse((await call("tasks", { show: "done" })).text).map((t: { id: string }) => t.id)).toContain(task.id);
     expect((await call("tick_task", { task: "no-such-task" })).isError).toBe(true);
+  });
+
+  test("an entry is tracked onto the to do and off again, and one task said not for us", async () => {
+    const ids = async () => JSON.parse((await call("tasks", { show: "all" })).text).map((t: { id: string }) => t.id);
+    const offered = JSON.parse((await call("to_track")).text);
+    const entry = [...offered.now, ...offered.later].find((e: { entry: string }) => e.entry === "hospital-tour");
+    expect(entry).toBeDefined();
+    expect(await ids()).not.toContain(entry.tasks[0].id);
+    await call("track_entry", { entry: "hospital-tour" });
+    expect(await ids()).toContain(entry.tasks[0].id);
+    await call("skip_task", { task: entry.tasks[0].id });
+    expect(await ids()).not.toContain(entry.tasks[0].id);
+    await call("skip_task", { task: entry.tasks[0].id, skipped: false });
+    await call("track_entry", { entry: "hospital-tour", tracked: false });
+    expect(await ids()).not.toContain(entry.tasks[0].id);
+    const stopped = JSON.parse((await call("to_track")).text).stopped;
+    expect(stopped.find((e: { entry: string }) => e.entry === "hospital-tour")).toMatchObject({ stoppedBy: "Sam" });
+    expect((await call("track_entry", { entry: "no-such-entry" })).isError).toBe(true);
+    expect((await call("skip_task", { task: entry.tasks[0].id })).isError).toBe(true);
   });
 
   test("an appointment is kept, read with its week, and changed; an unknown one refused", async () => {

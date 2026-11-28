@@ -4,7 +4,7 @@
 // added or marked. Each kept as the person the connection speaks for.
 
 import { z } from "zod";
-import { isBuiltInItemId, isBuiltInLineId, isBuiltInTaskId } from "../../../content";
+import { builtInItems, isBuiltInItemId, isBuiltInLineId, isBuiltInTaskId } from "../../../content";
 import { AppointmentsRepo } from "../../../db/models/appointments/repo";
 import { ChecklistRepo } from "../../../db/models/checklist/repo";
 import { ListsRepo } from "../../../db/models/lists/repo";
@@ -17,6 +17,7 @@ import { sectionsOf } from "../../../lib/planner/lists/sections";
 import { listsOf } from "../../../lib/planner/lists/summaries";
 import { sameWords } from "../../../lib/planner/questions";
 import { comingUp, toDoNow, whenToDo } from "../../../lib/planner/todo";
+import { isTracked, toTrack } from "../../../lib/planner/tracking";
 import { answer, refuse, type Tools } from "../answer";
 import { known } from "../context";
 import { taskOf } from "../shapes";
@@ -33,7 +34,7 @@ export function plannerTools({ ctx, read, keep }: Tools) {
     {
       title: "To do",
       description:
-        "The to do: bookings, claims, purchases and paperwork, each with its window as pregnancy weeks (opens, due = best by, deadline = a hard date) and as days (opensOn, dueBy, deadlineOn), whose job it is (carrying, partner, together) and when it was done. `now` is what to do now, most urgent first; `coming` the next eight weeks; `all` everything; `done` what's ticked.",
+        "The to do: bookings, claims, purchases and paperwork from the entries you track (to_track lists the rest), each with its window as pregnancy weeks (opens, due = best by, deadline = a hard date) and as days (opensOn, dueBy, deadlineOn), whose job it is (carrying, partner, together) and when it was done. `now` is what to do now, most urgent first; `coming` the next eight weeks; `all` everything; `done` what's ticked.",
       inputSchema: { show: z.enum(["now", "coming", "all", "done"]).default("now") },
     },
     ({ show }) => {
@@ -59,6 +60,63 @@ export function plannerTools({ ctx, read, keep }: Tools) {
       if (!isBuiltInTaskId(task) && !repo.hasOwnTask(task)) return refuse(`No task ${task}: the tasks tool lists them.`);
       repo.setTicked(task, done, now);
       return answer(done ? "Ticked." : "Unticked.");
+    }
+  );
+
+  read(
+    "to_track",
+    {
+      title: "Entries you could track",
+      description:
+        "The to do holds the tasks of the entries you track: the core ones (claims, deadlines, vaccines) from the start, an extra's once it's on, any other once one of you tracks it. This lists the entries for you that aren't tracked, each with its tasks: `now` (open now or within a few weeks), `later` (further off) and `stopped` (tracked once, then stopped, with by whom). track_entry adds one.",
+      inputSchema: {},
+    },
+    () => {
+      const k = known(ctx());
+      const shown = toTrack(k.tasksForYou, k.items, k.tracking, k.position?.week ?? null);
+      const shape = (e: (typeof shown.now)[number]) => ({
+        entry: e.item.id,
+        title: e.item.title,
+        tasks: e.tasks.map((t) => taskOf(t, k)),
+        ...(e.stopped ? { stoppedBy: k.nameOf(e.stopped.by), stoppedAt: e.stopped.at } : {}),
+      });
+      return answer({ now: shown.now.map(shape), later: shown.later.map(shape), stopped: shown.stopped.map(shape) });
+    }
+  );
+
+  keep(
+    "track_entry",
+    {
+      title: "Track an entry's tasks",
+      description:
+        "Put a Library entry's tasks on the to do (or take them off, with tracked: false), by its id from to_track, read_entry or search_library. It changes the to do you share. Taking one off keeps any ticks.",
+      inputSchema: { entry: z.string().min(1).max(200), tracked: z.boolean().default(true) },
+    },
+    ({ entry, tracked }) => {
+      const { db, personId, now } = ctx();
+      const item = builtInItems.find((i) => i.id === entry);
+      if (!item || item.private || item.tasks.length === 0) return refuse(`No entry ${entry} with tasks: to_track lists them.`);
+      new ChecklistRepo(db).setTracked(entry, tracked, personId, now);
+      return answer(tracked ? "On the to do." : "Off the to do.");
+    }
+  );
+
+  keep(
+    "skip_task",
+    {
+      title: "Say a task isn't for you",
+      description:
+        "Take one task of a tracked entry off the to do, as not for us (or bring it back, with skipped: false), by its id from tasks or read_entry; the entry's other tasks stay. A task you've done is ticked instead (tick_task).",
+      inputSchema: { task: z.string().min(1).max(200), skipped: z.boolean().default(true) },
+    },
+    ({ task, skipped }) => {
+      const c = ctx();
+      if (!isBuiltInTaskId(task)) return refuse(`No built-in task ${task}: only Expecting's own can be skipped; delete your own with remove.`);
+      const item = builtInItems.find((i) => i.tasks.some((t) => t.id === task));
+      const k = known(c);
+      if (skipped && item && !isTracked(item, k.tracking)) return refuse(`${item.title} isn't tracked, so its tasks aren't on the to do.`);
+      new ChecklistRepo(c.db).setSkipped(task, skipped, c.personId, c.now);
+      return answer(skipped ? "Not for us: off the to do." : "Back on the to do.");
     }
   );
 

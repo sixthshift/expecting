@@ -6,10 +6,11 @@ import { ItemLink } from "../../../library/components/itemLink/ItemLink";
 import { useItems } from "../../../library/hooks/useItems";
 import { DeleteOwnTask } from "../../features/tasks/components/addTask/DeleteOwnTask";
 import { TaskRow } from "../../features/tasks/components/TaskRow";
+import { SkipButton } from "../../features/tasks/components/track/NotForUs";
 import { Whose } from "../../features/tasks/components/Whose";
 import { WhenNow } from "./WhenNow";
 
-/** The one thing to do first, given room: when, whose, and why it matters. Ticking it brings up the next. */
+/** The one thing to do first, given room: when, whose, and why it matters. Ticking it brings up the next; so does saying it's not for us. */
 export function NextUp({ entry }: { entry: ToDo }) {
   const { task } = entry;
   const { data: ticked } = useChecklistQuery({ select: (c) => Boolean(c.ticks[task.id]) });
@@ -20,7 +21,7 @@ export function NextUp({ entry }: { entry: ToDo }) {
         Next up
       </h3>
       <Card size="lg" className="flex flex-col gap-2">
-        <TaskRow task={task} ticked={ticked} action={task.origin === "own" ? <DeleteOwnTask task={task} /> : null} />
+        <TaskRow task={task} ticked={ticked} action={task.origin === "own" ? <DeleteOwnTask task={task} /> : <SkipButton task={task} />} />
         <div className="flex flex-col gap-2 pl-9">
           <span className="flex flex-wrap items-center gap-x-2 text-sm text-fg-subtle">
             <WhenNow entry={entry} />

@@ -4,10 +4,12 @@
 
 import { z } from "zod";
 import { builtInItems, loadPage } from "../../../content";
+import type { Item } from "../../../content/schema";
 import { asText } from "../../../content/text";
 import { rank } from "../../../lib/library/search";
+import { isTracked } from "../../../lib/planner/tracking";
 import { answer, refuse, type Tools } from "../answer";
-import { known } from "../context";
+import { type Known, known } from "../context";
 import { entryOf } from "../shapes";
 
 export function libraryTools({ ctx, read }: Tools) {
@@ -54,9 +56,7 @@ export function libraryTools({ ctx, read }: Tools) {
           item.from !== null ? `Weeks ${item.from}–${item.to}` : null,
           item.summary,
           asText(page.doc, k.facts),
-          item.tasks.length
-            ? `## Tasks\n\n${item.tasks.map((t) => `- ${t.title} (id ${t.id}; weeks ${t.opens}–${t.due}${t.deadline ? `, deadline week ${t.deadline}` : ""}${k.ticks[t.id] ? ", done" : ""})`).join("\n")}`
-            : null,
+          tasksOf(item, k),
           page.appointment.length ? `## To ask at the next appointment\n\n${page.appointment.map((q) => `- ${q}`).join("\n")}` : null,
           page.sources.length ? `## Sources\n\n${page.sources.map((s) => `- [${s.title}](${s.url})`).join("\n")}` : null,
         ]
@@ -65,4 +65,17 @@ export function libraryTools({ ctx, read }: Tools) {
       );
     }
   );
+}
+
+/** An entry's tasks for you, and whether they're on To do: tracked, each done or not for us; or not tracked, for track_entry. */
+function tasksOf(item: Item, k: Known): string | null {
+  const forYou = k.tasksForYou.filter((t) => t.itemId === item.id);
+  const tasks = forYou.length > 0 || k.items.some((i) => i.id === item.id) ? forYou : item.tasks;
+  if (tasks.length === 0) return null;
+  const tracked = isTracked(item, k.tracking);
+  const state = (id: string) => (k.ticks[id] ? ", done" : "") + (tracked && k.skips[id] ? ", not for us (skip_task brings it back)" : "");
+  return [
+    tracked ? "## Tasks, on your To do" : "## Tasks, not on your To do (track_entry adds them)",
+    tasks.map((t) => `- ${t.title} (id ${t.id}; weeks ${t.opens}–${t.due}${t.deadline ? `, deadline week ${t.deadline}` : ""}${state(t.id)})`).join("\n"),
+  ].join("\n\n");
 }

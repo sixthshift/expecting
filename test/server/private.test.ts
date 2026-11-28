@@ -40,6 +40,8 @@ const WRITES: Record<string, ((x: string) => unknown) | null> = {
   "checklist.ts:setTicked": (x) => ({ taskId: x, ticked: true }),
   "checklist.ts:addOwnTask": (x) => ({ id: UUID, title: x, week: 20 }),
   "checklist.ts:deleteOwnTask": (x) => ({ id: x }),
+  "checklist.ts:setTracked": (x) => ({ itemId: x, tracked: true }),
+  "checklist.ts:setSkipped": (x) => ({ taskId: x, skipped: true }),
   "appointments.ts:addAppointment": (x) => ({ id: UUID, title: x, day: "2026-11-06", time: null, place: x, notes: x }),
   "appointments.ts:editAppointment": (x) => ({ id: UUID, title: x, day: "2026-11-06", time: "10:30", place: x, notes: x }),
   "appointments.ts:deleteAppointment": (x) => ({ id: x }),

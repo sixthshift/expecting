@@ -9,7 +9,12 @@ import type { Made } from "../../src/lib/outbox";
 const made: Made = { at: "2026-10-30T07:30:00.000Z", by: "00000000-0000-4000-8000-0000000000aa" };
 const ID = "11111111-1111-4111-8111-111111111111";
 
-const checklist = { ticks: { "book-rsv-vaccine": "2026-10-01T00:00:00.000Z" }, ownTasks: [{ id: ID, title: "Cot", week: 30, createdAt: made.at }] };
+const checklist = {
+  ticks: { "book-rsv-vaccine": "2026-10-01T00:00:00.000Z" },
+  tracking: { "antenatal-classes": { tracked: true, by: null, at: "2026-10-01T00:00:00.000Z" } },
+  skips: { "get-flu-vaccine": { by: null, at: "2026-10-01T00:00:00.000Z" } },
+  ownTasks: [{ id: ID, title: "Cot", week: 30, createdAt: made.at }],
+};
 const questions = [{ id: ID, text: "Free?", answer: null, askedAt: null, itemId: null, by: null, createdAt: made.at, appointmentId: null }];
 const appointments = [
   {
@@ -199,6 +204,20 @@ const CASES: Record<string, [unknown, unknown[]]> = {
   ],
   addOwnTask: [checklist, [{ id: "22222222-2222-4222-8222-222222222222", title: " Pram ", week: 32 }]],
   deleteOwnTask: [checklist, [{ id: ID }]],
+  setTracked: [
+    checklist,
+    [
+      { itemId: "antenatal-classes", tracked: false },
+      { itemId: "hospital-tour", tracked: true },
+    ],
+  ],
+  setSkipped: [
+    checklist,
+    [
+      { taskId: "book-rsv-vaccine", skipped: true },
+      { taskId: "get-flu-vaccine", skipped: false },
+    ],
+  ],
   addQuestion: [questions, [{ id: "22222222-2222-4222-8222-222222222222", text: "Scan?", appointmentId: "33333333-3333-4333-8333-333333333333" }]],
   moveQuestion: [questions, [{ id: ID, appointmentId: "33333333-3333-4333-8333-333333333333" }]],
   markAsked: [
@@ -501,7 +520,7 @@ test.each(SAVES.flatMap((save) => (CASES[save.key]?.[1] ?? []).map((input) => [s
 test("a save changes what it says, and nothing it doesn't", () => {
   const byKey = Object.fromEntries(SAVES.map((s) => [s.key, s]));
   expect(byKey.setTicked!.apply(checklist, { taskId: "x", ticked: true }, made).ticks).toEqual({ ...checklist.ticks, x: made.at });
-  expect(byKey.deleteOwnTask!.apply({ ...checklist, ticks: { [ID]: made.at } }, { id: ID }, made)).toEqual({ ticks: {}, ownTasks: [] });
+  expect(byKey.deleteOwnTask!.apply({ ...checklist, ticks: { [ID]: made.at } }, { id: ID }, made)).toEqual({ ...checklist, ticks: {}, ownTasks: [] });
   expect(byKey.markAsked!.apply(questions, { id: ID, answer: " Yes " }, made)[0]).toMatchObject({ askedAt: made.at, answer: "Yes" });
   expect(
     byKey.editAppointment!.apply(appointments, { id: ID, title: " Midwife ", day: "2026-11-07", time: null, place: " ", notes: "Referral" }, made)[0]

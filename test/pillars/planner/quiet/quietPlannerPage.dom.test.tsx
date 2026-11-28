@@ -17,7 +17,7 @@ vi.mock("../../../../src/api/rpc/checklist", () => ({
   useChecklistQuery: ({ select }: { select: (c: { ticks: Record<string, string> }) => unknown }) => ({ data: select({ ticks }) }),
 }));
 vi.mock("../../../../src/pillars/library/hooks/useItems", () => ({ useItems: () => items }));
-vi.mock("../../../../src/pillars/planner/features/tasks/hooks/useTasks", () => ({ useTasks: () => tasks }));
+vi.mock("../../../../src/pillars/planner/features/tasks/hooks/useTasks", () => ({ useTasks: () => tasks, useTasksForYou: () => tasks }));
 
 const { QuietPlannerPageProvider, useQuietPlannerPage } = await import("../../../../src/pillars/planner/quiet/contexts/QuietPlannerPageContext");
 

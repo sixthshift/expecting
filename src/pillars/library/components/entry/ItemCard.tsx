@@ -1,9 +1,8 @@
 import { Badge } from "@sixthshift/design-system/badge";
 import { Card } from "@sixthshift/design-system/card";
 import { CalendarClock } from "lucide-react";
-import { useChecklistQuery } from "../../../../api/rpc/checklist";
 import { TOPICS, TYPE_LABELS } from "../../../../content/schema";
-import { TaskRow } from "../../../planner/features/tasks/components/TaskRow";
+import { EntryToDo } from "../../../planner/features/tasks/components/track/EntryToDo";
 import { useEntry, useLibraryItemPage } from "../../contexts/LibraryItemPageContext";
 import { rangeLabel } from "../../model/labels";
 import { Verdict } from "../content/Verdict";
@@ -18,7 +17,6 @@ import { Sources } from "./Sources";
 export function ItemCard() {
   const { item } = useEntry();
   const { Title } = useLibraryItemPage();
-  const { data: ticks } = useChecklistQuery({ select: (c) => c.ticks });
   const short = item.type === "card" || item.type === "term";
   return (
     <Card id={`item-${item.id}`} className="relative scroll-mt-4 overflow-hidden">
@@ -57,14 +55,7 @@ export function ItemCard() {
         {/* A card or a term is its body; anything longer leads with why it matters. */}
         {item.summary && !short ? <p className="max-w-prose text-fg-normal">{item.summary}</p> : null}
         {/* What to do first, then why. */}
-        {item.tasks.length > 0 ? (
-          <div className="flex flex-col border-y border-border-subtle py-2">
-            <h2 className="text-xs font-semibold tracking-wide text-fg-subtle uppercase">To do</h2>
-            {item.tasks.map((task) => (
-              <TaskRow key={task.id} task={task} ticked={Boolean(ticks[task.id])} />
-            ))}
-          </div>
-        ) : null}
+        <EntryToDo item={item} />
         <Body />
         <Sources />
       </article>

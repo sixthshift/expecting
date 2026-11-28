@@ -20,6 +20,7 @@ import { type ISODate, todayISO } from "../../lib/dates";
 import { extrasOn } from "../../lib/extras";
 import { type Answer, factsOf } from "../../lib/facts";
 import type { Person } from "../../lib/people";
+import { type Skips, type Tracking, trackedTasks } from "../../lib/planner/tracking";
 import { type Position, positionOn, type Week } from "../../lib/timeline";
 
 export type Context = { db: Database; personId: string; now: Date };
@@ -62,8 +63,19 @@ export class Known {
   get items(): Item[] {
     return this.once("items", () => tailorItems(this.facts, this.extras));
   }
+  /** Every task for you, tracked or not. */
+  get tasksForYou(): Task[] {
+    return this.once("tasksForYou", () => tailorTasks(this.items, this.facts, this.dueDate, new ChecklistRepo(this.ctx.db).ownTasks()));
+  }
+  get tracking(): Tracking {
+    return this.once("tracking", () => new ChecklistRepo(this.ctx.db).tracking());
+  }
+  get skips(): Skips {
+    return this.once("skips", () => new ChecklistRepo(this.ctx.db).skips());
+  }
+  /** To do: the tasks of the entries tracked, less those said not for us, and your own. */
   get tasks(): Task[] {
-    return this.once("tasks", () => tailorTasks(this.items, this.facts, this.dueDate, new ChecklistRepo(this.ctx.db).ownTasks()));
+    return this.once("tasks", () => trackedTasks(this.tasksForYou, this.items, this.tracking, this.skips));
   }
   get ticks(): Record<string, string> {
     return this.once("ticks", () => new ChecklistRepo(this.ctx.db).ticks());

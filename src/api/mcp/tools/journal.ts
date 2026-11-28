@@ -174,7 +174,7 @@ export function journalTools({ ctx, read, keep }: Tools) {
       const k = known(c);
       const from = (since ?? addDays(todayISO(c.now), -7)) as ISODate;
       const at = startOf(from);
-      const tasks = new Map(k.tasks.map((t) => [t.id, t.title]));
+      const tasks = new Map(k.tasksForYou.map((t) => [t.id, t.title]));
       const { marks } = new ListsRepo(c.db).all();
       return answer({
         since: from,
