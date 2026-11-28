@@ -60,7 +60,8 @@ stays in the app.
 
 - **Read:** where you are this week (the note, today's read, what to do
   now), any week and its days, about you (your answers and the extras
-  on), the to do (windows as weeks and days), the Library (search, in a
+  on), the to do (windows as weeks and days) and the entries you could
+  track onto it, the Library (search, in a
   word or a sentence, and an entry whole, its words fitted to your
   answers), the Journal (by week, days, kinds or words), what's new since
   a day, the appointments, the questions for them, the lists, Emergency
@@ -68,7 +69,8 @@ stays in the app.
 - **Keep:** a note or a letter, a movement, sickness, a craving or
   something gone off, how you're feeling, a first, an appointment, a
   question for an appointment, a task of your own, a line on a list. It
-  can also tick a task off, change an appointment (only what's changed),
+  can also tick a task off, track an entry onto the to do or off it, say
+  one task is not for us, change an appointment (only what's changed),
   move a question to another appointment, mark one asked, and mark a line
   got, arranged or not needed. A question already open in the same words
   isn't kept twice, and with nothing booked one isn't kept until the

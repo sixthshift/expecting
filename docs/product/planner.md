@@ -1,9 +1,9 @@
 # The Planner
 
-What to do, what to get, and what to ask: the admin, run for you. Up next
-(`/planner`), the lists of what to get (`/planner/lists`), the appointments
-(`/planner/appointments`), and the questions, each for one of them
-(`/planner/questions`): four places, a phone's tabs under the Planner's
+What to do, what to get, and what to ask: the admin, run for you. The
+overview (`/planner`), To do (`/planner/todo`), the lists of what to get
+(`/planner/lists`), the appointments (`/planner/appointments`), and the
+questions, each for one of them (`/planner/questions`): five places, a phone's tabs under the Planner's
 name and a desktop's rail, each its own address. This is where Expecting is directive: about bookings,
 claims and purchases, never about her body.
 
@@ -41,31 +41,109 @@ How it's built is [`architecture.md`](../architecture.md), Planner. Tasks themse
   grouped by the week it next asks something of you (when it opens, else
   its best-by, else its deadline) into stages ending at weeks people mark:
   before the first trimester ends, by halfway, before the third trimester,
-  by 32 weeks, by full term, before the birth. Folded away, with what
-  slipped long ago and what's done.
+  by 32 weeks, by full term, before the birth: the overview's run-up, and
+  the chart's.
 - **With no due date there's no now:** everything open, by its best-by
   week, To do as it was.
-- **Up next:** the same plan as one running order, a week
-  at a time from this one: each week's appointments, then its tasks (this
-  week's are To do now, next up first; a later week's are what next asks
-  of you then). The next appointment carries the questions for it, there
-  to tick off in the waiting room. A later week with nothing in it is left
-  out; four weeks, then Across the weeks. The lists have no dates, so
-  they're beside it, not on it: To get, each list with what's left and
-  got as a bar, and On the horizon under it. Missed, done, the
-  appointments been and a task of your own close it. That's a desktop's;
-  a phone has Up next alone in its first tab, the horizon under it, and the
-  next appointment says how many questions wait for it, the way to them
-  in the Questions tab.
+- **The overview** (`/planner`) is how the admin stands, a part each and
+  no long lists; each leads to its own place, where the doing is. Home is
+  this week across every pillar; the overview is the whole of the admin.
+  - **To do:** how many are left, done and behind (To do's own words),
+    Next up, three more of To do now, and how many more come in the next
+    four weeks, week by week in To do.
+  - **Appointments:** the next given room, how many questions wait for it
+    (to the Questions), the two after it, and adding one.
+  - **To get:** each list with what's left and got as a bar.
+  - **The run-up:** each stage, how far off, how many are left and done
+    as a bar, each to its place on the chart.
+
+  Two across on a desktop, one under another on a phone. It was Up next,
+  appointments and tasks a week at a time; once To do went week by week
+  that was To do's first weeks again, Home's coming up a third time, and
+  the stages a fourth. A hub was chosen over making To do the front
+  (`docs/mockups/planner-front.html`): the Planner's front says how things
+  stand, To do is where you work through them.
 - **Whose:** each phone knows who's holding it, so a task says "Yours" or
   "Sam's". Own tasks have no owner yet.
 
 ## To do
 
-Every built-in task the answers and extras make yours, plus your own
-tasks (a title and a week). A task that keeps something (a letter, a photo,
-a first, a list of your people) offers the way to keep it, and keeping it
-ticks the task.
+The tasks of the entries you track, plus your own (a title and a week), at
+`/planner/todo`: one list, looked at one way at a time. The overview says
+how it stands; To do is the list itself, and where you choose what's on it. A task that keeps something (a letter, a
+photo, a first, a list of your people) offers the way to keep it, and
+keeping it ticks the task.
+
+- **Three views, one list** (`?view=`), as the Journal's story has: each
+  answers a question you'd ask.
+  - **When** (the default), *what do we do now?*: Behind (past its best-by
+    week lately), then week by week (This week, Week 24, …), only the weeks
+    with something in them. A task goes by its best-by week, or its
+    deadline if sooner. Every task has a week, and the app runs on weeks,
+    so a week needs no explaining; buckets (Now / Next few weeks / Later,
+    then blocks of four weeks) were tried and dropped as invented. Behind
+    stays apart, so a slip isn't in a past week you scroll past. On a phone
+    weeks more than six off are folded. What slipped long ago is Missed
+    earlier, folded, as it is everywhere.
+  - **Topic**, *let's sort the money tonight*: Money & paperwork, Care &
+    appointments, Getting ready, Telling & celebrating, After the birth,
+    each saying how many are behind and done; your own tasks last.
+  - **Tracking**, *what are we tracking?*: the entries on To do, a card
+    each with its tasks and why it's there (on from the start, from an
+    extra, or you added it), soonest first; then what you could add, and
+    what you took off, folded, to put back. The one view for managing.
+- **A phone draws each view as a list, a desktop as a board.** The width
+  shows the groups side by side rather than one under another, each task a
+  card. When is a column per group, Behind to Later left to right,
+  nothing folded, scrolling sideways a column at a time when there are
+  more than fit: the cut-off edge fades, and "N more" and "N before"
+  above it move a column, since a mouse can't easily scroll sideways.
+  Topic's groups are too many and too uneven to sit in a row, so they flow
+  as a masonry board, about three across. Tracking is a column for each
+  reason an entry is on (from the start, your extras, you added it) and
+  one of what you could add, with what you took off at its foot. A grid of
+  topic by time was tried and was too cramped.
+- **Whose** (`?whose=`): everyone's, yours alone, or the other one's,
+  across every view. A task for both of you is everyone's only, so yours
+  says how many more are for both. It's as good as the content's `who`,
+  most of which is still to write.
+- **The same row everywhere:** the tick, when ("was week 20" in red,
+  "deadline week 28" as a warning, "weeks 27–30" before it opens, "by week
+  30"), whose, and the way into its entry, which on a desktop opens beside
+  the page. The entry says why it's on To do and has "Not for us"; the row
+  stays clean. Within a group, what's due first is first, and a tick
+  doesn't move a row until the next visit.
+- **What you could add is where it belongs:** in When at its time, in
+  Topic at the end of its group, dashed, with Add. Nothing is offered
+  late: an entry whose weeks have gone isn't.
+- **Done and Not for us** close every view, folded, then a task of your
+  own.
+
+- **Your answers decide what you see; tracking decides what's on To do.**
+  The answers take off what can't be yours (the health fund's tasks once
+  you've said you're going public), but they can't know whether you want a
+  hospital tour or are on your parents' Medicare card. So To do holds what
+  you've chosen, and Expecting chooses the first of it for you.
+- **The core starts tracked.** An entry marked core is the admin that costs
+  you if it's missed: the claims and registrations, the hard dates, the care
+  everyone books, the vaccines, the car seat and the bag. Expecting stays
+  directive about these: they're on To do from the start, so nobody has to
+  know to switch on Parental Leave Pay.
+- **An extra tracks its part in one go.** Turning one on puts its entries'
+  tasks on To do, as it always has; an extra brings more than tasks (the
+  Drawer's tools), so it stays its own switch.
+- **Any other entry is added when you say.** "Add to To do" on the entry,
+  or Add where To do offers it. Its tasks join To do, each in its week.
+- **Take off anything,** core or not, from its entry or its card in
+  Tracking; ticks are kept, so putting it back brings it back as it was. A
+  toast offers it back.
+- **"Not for us" on one task** of an entry you track, when the rest of it
+  is: off To do, folded under "Not for us" with who said so, and brought
+  back from there or from its entry. It isn't a tick: you never did it, so
+  it's never counted done, and never "set in motion" when something has
+  happened.
+- **Both of you, one To do.** Tracking and not for us are shared, like a
+  tick, and say who did them.
 
 ## Across the weeks
 
@@ -76,7 +154,7 @@ bunching up.
 - **The same plan as To do, drawn another way.** The same groups in the
   same order: To do now, then a group per stage ahead, each ending at a
   week people mark, then what's earlier and done, folded. The stages' ends
-  are dashed lines across the chart, so a stage card is visibly a slice of
+  are dashed lines across the chart, so a stage of the run-up is visibly a slice of
   it.
 - **A task a row,** not an entry a row: the Planner thinks in things to
   do. Each is a bar from the week it opens to the week it closes (its
@@ -244,6 +322,10 @@ Everything comes back as it was.
   decision is a Library entry whose decide-by becomes a task.
 - **Own tasks with a window or an owner,** and most built-in tasks'
   windows, which is content work.
+- **More of a task's own `when`:** the employer's tasks (notice, confirming
+  dates, its paid leave) only for whoever works for one. A `when` can only
+  name one of you, and these are for either, so for now a self-employed
+  couple says "Not for us".
 - **A gift registry** for the baby shower, with Your people.
 - **Lists after the birth,** with the weeks after the birth.
 - **Asking about a highlighted sentence,** or "The Library has this" as you
@@ -252,5 +334,7 @@ Everything comes back as it was.
 
 ## Open
 
+- Whether Home should offer an entry worth tracking in its week, as it
+  offers an extra, or leave that to To do.
 - An ask-first entry's own question is offered even when it's general
   ("How do I know if a medicine is safe?").

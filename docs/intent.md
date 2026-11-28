@@ -220,8 +220,13 @@ To do is how Expecting runs the admin. Home opens with it: the few
 things to do now, in the order they matter, each with why
 ([Planner](product/planner.md)).
 
-- **What's on it:** every task the answers and extras make yours, ordered
-  by when it matters, plus any of your own.
+- **What's on it:** the tasks of the entries you track, ordered by when it
+  matters, plus any of your own. The answers decide what could be yours;
+  tracking decides what is. The core admin (claims, hard dates, the care
+  everyone books, vaccines) starts tracked so nothing costly is missed; an
+  extra tracks its part when it's turned on; anything else you track when
+  it's for you. Take anything off, or say one task is "not for us". To do is
+  looked at by when, by topic, or by what you're tracking, for either of you.
 - **Nothing separate to manage.** Tick a task and it's ticked everywhere
   it appears.
 - **A task has a window, not just a week:**

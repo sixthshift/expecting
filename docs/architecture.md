@@ -227,7 +227,7 @@ Biome holds the layers (`noRestrictedImports` in `biome.json`): only `db/`,
   each place an address. Home and the Drawer have none: each is one
   page. On a phone the same places are tabs in the bar at the top
   (`PillarLayout`'s `tabs`, `BarTabs` in `src/app/mobile/components/`):
-  `JournalTabs` (story, collections, book) and `PlannerTabs` (up next, lists,
+  `JournalTabs` (story, collections, book) and `PlannerTabs` (overview, To do, lists,
   appointments, questions), under the pillar's name; a page that's one of
   them has no way back on a phone. The side panel is the thing's, on the right (below). Why a bar
   rather than a sidebar: five places sit in a row, and the width a sidebar
@@ -359,11 +359,28 @@ from a Library list (`HistoryState.from`). Content is [below](#content).
 
 The map of the code is `src/pillars/planner/README.md`.
 
-- **To do** (`/planner`): `src/pillars/planner/` and `src/pillars/planner/features/tasks/`
-  (`TaskRow`, `AddTask`, `KeepButton`), its shape `src/lib/planner/plan.ts`
+- **To do** (`/planner/todo`, and how it stands in the overview at `/planner`): `src/pillars/planner/` and `src/pillars/planner/features/tasks/`
+  (`TaskRow`, `AddTask`, `KeepButton`, `track/`), its shape `src/lib/planner/plan.ts`
   (`next`, `now`, `ahead` in `STAGES`, `earlier`, `done`) over `toDoNow`,
   worked out once for the page in `PlannerPageProvider` (`usePlan`).
   Ticks are `task_tick`, own tasks `own_task` (a title and a week).
+- **Tracking** (`src/lib/planner/tracking.ts`): `tailorTasks` gives every task
+  for you (the entry's answers and extras, then the task's own `when`);
+  `trackedTasks` keeps those of the entries tracked, less the ones said not
+  for us, and is what `useTasks` (Home, the Planner, the weeks, the timeline)
+  and MCP's `Known.tasks` read. An entry starts tracked if it's `core` or an
+  extra's; `item_track` holds each decision since (the latest stands, who and
+  when), `task_skip` each task said not for us. Neither touches a tick, so
+  the quiet Planner's "set in motion" reads every task for you
+  (`useTasksForYou`), tracked or not.
+- **To do's views** (`/planner/todo`, `?view=when|topic|tracking`,
+  `?whose=everyone|mine|theirs` on its leaf route): `src/lib/planner/views.ts`
+  (`byWhen`, `byTopic` with `TOPIC_GROUP` mapping every Library topic,
+  `byTracking`, `whoseFits`), drawn as lists on a phone
+  (`mobile/components/toDo/`) and as boards on a desktop
+  (`desktop/components/toDo/`), from the same parts (`components/toDo/views/`). A task
+  ticked this visit is placed as if it weren't (`tickedHere` in the page's
+  context).
 - **The weeks** ("Across the weeks", `/planner/weeks`, `?stage=37`): `WeeksPage`, the
   bars from `weeksChart` (`src/lib/planner/weeks.ts`).
 - **Lists** (`/planner/lists`, `/planner/lists/<id>`): `src/pillars/planner/` (`ListsPage`, `ListPage` and `ListPageProvider`, `features/lists/`),

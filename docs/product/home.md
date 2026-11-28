@@ -50,7 +50,9 @@ Week 30"), so a peek at another week says which.
   within two weeks or just missed, then what slipped in the last four
   weeks, then what's best done in the next two. Older slips are left to the
   Planner, so home never becomes a list of failures. It's the same list
-  the Planner leads with, and a tick is a tick everywhere.
+  the Planner leads with, and a tick is a tick everywhere. Only what you
+  track is on it; one that isn't for you is "Not for us" right there, and
+  the rest is in To do.
 - **Asked, one thing at a time, when it's due.** Whoever is holding the
   phone is asked how they are today ([journal.md](journal.md#how-youre-feeling));
   what Expecting needs to know is asked in the week it starts to matter,

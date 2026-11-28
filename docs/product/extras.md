@@ -18,6 +18,9 @@ is `src/app/features/settings/model/extras.data.ts`.
   time, once, in its week; onboarding offers only a few, so it stays short.
 - **Turning one off hides, never deletes.** Turned on again, everything is
   where it was: one rule for every extra.
+- **Turning one on tracks its part.** Its entries' tasks join To do at
+  once ([planner.md](planner.md#to-do)); either of you can stop tracking
+  one of them, or say one task is not for us, and the extra stays on.
 - **The best extras change the app, not just add reading.** Most bring an
   entry and its two or three tasks, and for many (food and drink, a doula,
   date nights, pets) that's the whole job. The ones worth most bring
