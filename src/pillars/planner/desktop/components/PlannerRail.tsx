@@ -1,12 +1,12 @@
 import { useLocation } from "@tanstack/react-router";
-import { CalendarDays, ChartGantt, ListChecks, MessageCircleQuestion, ShoppingBasket } from "lucide-react";
+import { CalendarDays, CalendarRange, ChartGantt, ListChecks, MessageCircleQuestion, ShoppingBasket } from "lucide-react";
 import { Rail, RailLink } from "../../../../app/desktop/components/Rail";
 import { inPlanner } from "../../../../lib/planner/lists/summaries";
 import { useListSummaries } from "../../features/lists/hooks/useLines";
 
 /**
- * The Planner's places on a desktop, down the left of each of its pages: what
- * to do, the appointments, the questions (a phone's tabs, `PlannerTabs`), the chart across
+ * The Planner's places on a desktop, down the left of each of its pages: up
+ * next, To do, the appointments, the questions (a phone's tabs, `PlannerTabs`), the chart across
  * the weeks, and the lists, each of them under Lists with what's still to get.
  * Only in the Planner's own world: while something has happened the chart
  * and the lists are put away, and its one page needs no rail.
@@ -16,8 +16,11 @@ export function PlannerRail() {
   const shown = useListSummaries().filter(inPlanner);
   return (
     <Rail label="Planner">
-      <RailLink to="/planner" icon={ListChecks} current={pathname === "/planner"}>
+      <RailLink to="/planner" icon={CalendarRange} current={pathname === "/planner"}>
         Up next
+      </RailLink>
+      <RailLink to="/planner/todo" icon={ListChecks} current={pathname === "/planner/todo"}>
+        To do
       </RailLink>
       <RailLink to="/planner/appointments" icon={CalendarDays} current={pathname === "/planner/appointments"}>
         Appointments

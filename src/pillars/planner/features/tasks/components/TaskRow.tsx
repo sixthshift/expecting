@@ -30,8 +30,8 @@ export function TaskRow({
   ticked: boolean;
   meta?: ReactNode;
   action?: ReactNode;
-  /** On a phone, put the meta and action on their own line under the title, for a long one. */
-  stack?: boolean;
+  /** On a phone, put the meta and action on their own line under the title, for a long one; `"always"` on a desktop too (a board's narrow column). */
+  stack?: boolean | "always";
   /** Ticked, and on its way out of this list: shown a beat, then folded away. */
   leaving?: boolean;
   /** Told of each tick or untick as it is made, before it is saved. */
@@ -57,20 +57,34 @@ export function TaskRow({
     );
 
   const row = (
-    <div className={stack ? "flex min-h-11 flex-wrap items-center gap-x-3 pb-2 desktop:flex-nowrap desktop:pb-0" : "flex min-h-11 items-center gap-3"}>
+    <div
+      className={
+        stack === "always"
+          ? "flex flex-wrap items-center gap-x-3 pb-1"
+          : stack
+            ? "flex min-h-11 flex-wrap items-center gap-x-3 pb-2 desktop:flex-nowrap desktop:pb-0"
+            : "flex min-h-11 items-center gap-3"
+      }
+    >
       <Checkbox
         checked={ticked}
         onCheckedChange={change}
         label={
           <span className={cn("transition-colors duration-(--motion-base)", ticked && "text-fg-subtle line-through decoration-fg-subtle")}>{task.title}</span>
         }
-        labelClassName="flex-1 min-h-11 items-center"
+        labelClassName={stack === "always" ? "flex-1 min-h-9 items-center" : "flex-1 min-h-11 items-center"}
         className="shrink-0"
       />
       {stack ? (
-        <span className="flex basis-full items-center gap-3 pl-9 text-xs text-fg-subtle desktop:ml-auto desktop:basis-auto desktop:shrink-0 desktop:pl-0">
-          {meta}
-          {actions}
+        <span
+          className={
+            stack === "always"
+              ? "-mt-1 flex min-w-0 basis-full flex-wrap items-center gap-x-3 gap-y-1 pl-9 text-xs text-fg-subtle"
+              : "flex basis-full items-center gap-3 pl-9 text-xs text-fg-subtle desktop:ml-auto desktop:basis-auto desktop:shrink-0 desktop:pl-0"
+          }
+        >
+          {stack === "always" ? <span className="min-w-min flex-1">{meta}</span> : meta}
+          {stack === "always" && actions ? <span className="ml-auto flex shrink-0 items-center gap-3">{actions}</span> : actions}
         </span>
       ) : (
         <>
@@ -89,7 +103,7 @@ export function TaskRow({
         leaving ? "grid-rows-[0fr] opacity-0 delay-500" : "grid-rows-[1fr]"
       )}
     >
-      <div className={cn("min-h-0", leaving && "overflow-hidden")}>{row}</div>
+      <div className={cn("min-h-0 min-w-0", leaving && "overflow-hidden")}>{row}</div>
     </div>
   );
 }

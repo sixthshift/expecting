@@ -9,6 +9,7 @@ import { toDoNow } from "../../../../../../lib/planner/todo";
 import { ItemLink } from "../../../../../library/components/itemLink/ItemLink";
 import { useTasks } from "../../hooks/useTasks";
 import { TaskRow } from "../TaskRow";
+import { SkipButton } from "../track/NotForUs";
 import { WhenToDo } from "../WhenToDo";
 import { Whose } from "../Whose";
 
@@ -71,17 +72,20 @@ export function ToDoNow() {
               }
               action={
                 entry.task.itemId ? (
-                  <ItemLink itemId={entry.task.itemId} aria-label={`Why: ${entry.task.title}`} className="shrink-0 px-1 text-xs text-fg-subtle underline">
-                    Why
-                  </ItemLink>
+                  <>
+                    <ItemLink itemId={entry.task.itemId} aria-label={`Why: ${entry.task.title}`} className="shrink-0 px-1 text-xs text-fg-subtle underline">
+                      Why
+                    </ItemLink>
+                    <SkipButton task={entry.task} />
+                  </>
                 ) : null
               }
             />
           ))}
         </div>
       )}
-      <Link to="/planner" className="flex min-h-11 w-fit items-center gap-1 text-sm text-fg-subtle hover:text-fg-normal">
-        {list.length > SHOWN ? `${list.length - SHOWN} more, and everything else, in the Planner` : "Everything in the Planner"}
+      <Link to="/planner/todo" className="flex min-h-11 w-fit items-center gap-1 text-sm text-fg-subtle hover:text-fg-normal">
+        {list.length > SHOWN ? `${list.length - SHOWN} more, and everything else, in To do` : "Everything in To do"}
         <ChevronRight aria-hidden size={16} />
       </Link>
     </section>

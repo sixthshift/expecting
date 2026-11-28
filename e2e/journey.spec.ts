@@ -563,6 +563,74 @@ test("an item draws its window against today, and offers its questions", async (
   await expect(page.getByText(text)).toBeVisible();
 });
 
+test("To do adds an entry from where it falls, says one task isn't for us and brings it back, and takes the entry off", async ({ page, open }) => {
+  await open("/planner/todo");
+  await expect(page.getByRole("radio", { name: "When" })).toBeChecked();
+  // The hospital tour isn't core: at 28+0 it's offered in week 32, and adding it puts its task there.
+  await page.getByRole("button", { name: "Add The hospital tour to your To do" }).click();
+  const tour = "Ask your hospital or birth centre whether you can tour the maternity unit";
+  await expect(page.getByRole("region", { name: /^Week 32/ }).getByRole("checkbox", { name: tour })).toBeVisible();
+
+  // On its entry: not for us, kept there to bring back.
+  await open("/library/hospital-tour");
+  const block = page.getByRole("region", { name: "On your To do" });
+  await block.getByRole("button", { name: `Not for us: ${tour}` }).click();
+  await expect(block.getByText(/you said not for us/)).toBeVisible();
+  await block.getByRole("button", { name: `Bring back: ${tour}` }).click();
+  await expect(block.getByRole("checkbox", { name: tour })).toBeVisible();
+
+  // Taken off, Tracking keeps it to put back.
+  await block.getByRole("button", { name: "Take The hospital tour off your To do" }).click();
+  await open("/planner/todo?view=tracking");
+  await page.getByRole("button", { name: /^Taken off/ }).click();
+  await expect(page.getByRole("button", { name: "Add The hospital tour to your To do" })).toHaveText(/Put back/);
+});
+
+test("To do is looked at by topic, and for one of you", async ({ page, open }) => {
+  await open("/planner/todo");
+  await page.getByRole("radio", { name: "Topic" }).click();
+  await expect(page).toHaveURL(/view=topic/);
+  await expect(
+    page.getByRole("region", { name: /^Money & paperwork/ }).getByRole("checkbox", { name: "Give your employer written notice of parental leave" })
+  ).toBeVisible();
+  await page.getByRole("radio", { name: "Mine" }).click();
+  await expect(page).toHaveURL(/whose=mine/);
+  await expect(page.getByText(/more are for both of you, under Everyone/)).toBeVisible();
+});
+
+test("Home peeks ahead at the next week, and comes back", async ({ page, open }) => {
+  await open("/");
+  const weeks = page.getByRole("navigation", { name: "Weeks" });
+  await weeks.getByRole("link", { name: "Week 29" }).click();
+  await expect(page).toHaveURL(/\/\?at=29$/);
+  await expect(page.getByRole("heading", { level: 1, name: "Next week Week 29" })).toBeVisible();
+  await expect(page.getByRole("region", { name: "Best done that week" })).toBeVisible();
+  // What to do now stays with now.
+  await expect(page.getByRole("region", { name: "To do now" })).toHaveCount(0);
+
+  await weeks.getByRole("link", { name: "Week 30" }).click();
+  await expect(page.getByRole("heading", { level: 1, name: "In 2 weeks Week 30" })).toBeVisible();
+  await weeks.getByRole("link", { name: "Back to this week" }).click();
+  await expect(page).toHaveURL((url) => url.pathname === "/" && url.search === "");
+  await expect(page.getByRole("heading", { level: 1, name: "This week Week 28" })).toBeVisible();
+  await unfold(page, "To do");
+  await expect(page.getByRole("region", { name: "To do now" })).toBeVisible();
+});
+
+test("an item draws its window against today, and offers its questions", async ({ page, open }) => {
+  await open("/library/rsv-vaccine");
+  const rsv = page.locator("#item-rsv-vaccine");
+  await expect(rsv.getByRole("figure", { name: /Weeks 28 to 36/ })).toBeVisible();
+  await expect(rsv.getByText("Open now · 8 weeks left")).toBeVisible();
+
+  const text = "If the baby comes within 2 weeks of the vaccine, will they need the infant antibody?";
+  await rsv.getByRole("button", { name: `Add to your questions: ${text}` }).click();
+  await expect(rsv.getByText("On your list").first()).toBeVisible();
+
+  await open("/planner/questions");
+  await expect(page.getByText(text)).toBeVisible();
+});
+
 test("an extra is off until one of you turns it on, then it's everywhere it belongs", async ({ page, open }) => {
   const hostTask = page.getByRole("checkbox", { name: "Decide who's hosting the shower, and pick a date" });
   await open("/planner");

@@ -18,6 +18,8 @@ export type PlannerPage = {
   stages: Stage[];
   /** Keep a task just ticked where it is, until the next visit. */
   stay: (taskId: string) => void;
+  /** The tasks ticked during this visit, kept where they were. */
+  tickedHere: ReadonlySet<string>;
 };
 
 const PageContext = createContext<PlannerPage | null>(null);
@@ -34,7 +36,7 @@ export function PlannerPageProvider({ children }: { children: ReactNode }) {
   const stay = useCallback((taskId: string) => setTickedHere((ids) => new Set(ids).add(taskId)), []);
   const { plan, stages } = usePlan(tickedHere);
 
-  const page = useMemo(() => ({ now, plan, stages, stay }), [now, plan, stages, stay]);
+  const page = useMemo(() => ({ now, plan, stages, stay, tickedHere }), [now, plan, stages, stay, tickedHere]);
 
   return <PageContext value={page}>{children}</PageContext>;
 }
