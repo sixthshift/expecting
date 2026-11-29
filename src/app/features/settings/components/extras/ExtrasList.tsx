@@ -17,7 +17,7 @@ import { SettingList } from "../settingRow/SettingList";
  * Every extra in src/app/features/settings/model/extras.data.ts you're offered (its `when`
  * fits, or it's on), with its switch: on, its items appear
  * wherever they belong; off, they're gone. Each says who last changed it,
- * and one that brings a tool says which.
+ * and one that brings a tool says which. Each says what it adds, and opens to list it.
  * The one a link opened Settings at is marked.
  */
 export function ExtrasList() {
@@ -49,17 +49,17 @@ export function ExtrasList() {
                   <div
                     key={e.id}
                     id={`setting-extra:${e.id}`}
-                    className={cn("flex scroll-mt-40 items-center gap-4 px-4 py-3", highlight === e.id && "bg-bg-brand-subtle")}
+                    className={cn("flex scroll-mt-40 items-start gap-4 px-4 py-3", highlight === e.id && "bg-bg-brand-subtle")}
                   >
                     <div className="flex min-w-0 flex-1 flex-col gap-0.5">
-                      <ExtraPitch extra={e} pitchClassName={quiet}>
+                      <ExtraPitch extra={e} pitchClassName={quiet} on={on}>
                         <label htmlFor={control} className="text-sm font-medium text-fg-strong">
                           {e.name}
                         </label>
                       </ExtraPitch>
                       {choice ? <span className={quiet}>{changedBy(choice, people)}</span> : null}
                     </div>
-                    <Switch id={control} checked={on} onCheckedChange={(next) => setExtras([{ id: e.id, on: next }])} />
+                    <Switch id={control} className="mt-0.5" checked={on} onCheckedChange={(next) => setExtras([{ id: e.id, on: next }])} />
                   </div>
                 );
               })}

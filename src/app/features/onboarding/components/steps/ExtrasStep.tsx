@@ -44,7 +44,7 @@ export function ExtrasStep() {
                 )}
               >
                 <span className="flex flex-1 flex-col gap-0.5">
-                  <ExtraPitch extra={e} pitchClassName={cn("text-sm", picked ? "text-fg-normal" : "text-fg-subtle")}>
+                  <ExtraPitch extra={e} details={false} pitchClassName={cn("text-sm", picked ? "text-fg-normal" : "text-fg-subtle")}>
                     <span className={cn("text-base", picked ? "text-fg-on-brand-subtle" : "text-fg-strong")}>{e.name}</span>
                   </ExtraPitch>
                 </span>
