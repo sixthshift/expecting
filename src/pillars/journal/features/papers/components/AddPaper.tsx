@@ -14,6 +14,7 @@ import { useQuietKind } from "../../../../../app/features/quiet/hooks/useQuietKi
 import { useLayout } from "../../../../../app/hooks/useLayout";
 import { useSave } from "../../../../../app/hooks/useSave";
 import { FileProblemError, keepOnPhone, type Prepared, prepareFile, previewUrl } from "../../../../../app/model/uploads";
+import { FormActions } from "../../../../../components/FormActions";
 import { type FileProblem, formatSize, isImage, MAX_ORIGINAL } from "../../../../../lib/files";
 import { MAX_PAGES, type PaperPage, paperProblem } from "../../../../../lib/journal/papers";
 import { newId } from "../../../../../lib/outbox";
@@ -209,14 +210,18 @@ export function AddPaper({ files: given, onAdded }: { files?: File[]; onAdded?: 
         <p className="text-xs text-fg-subtle">More than one page? Add each: they're kept together, as one paper.</p>
       ) : null}
       <PaperFields draft={draft} onChange={setDraft} quiet={quiet} />
-      <div className="flex flex-wrap items-center gap-2">
-        <Button type="submit" intent="brand" disabled={!complete(draft) || keeping || readying} loading={keeping}>
-          Keep it
-        </Button>
-        <Button type="button" variant="ghost" size="sm" onClick={reset}>
-          Start again
-        </Button>
-      </div>
+      <FormActions
+        primary={
+          <Button type="submit" intent="brand" disabled={!complete(draft) || keeping || readying} loading={keeping}>
+            Keep it
+          </Button>
+        }
+        cancel={
+          <Button type="button" variant="ghost" size="sm" onClick={reset}>
+            Start again
+          </Button>
+        }
+      />
       <p className="text-xs text-fg-subtle">
         You both see every paper, so keep only what you're happy for both to see. Expecting keeps it for you; it doesn't read it.
       </p>

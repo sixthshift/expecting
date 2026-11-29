@@ -6,6 +6,7 @@ import { Input } from "@sixthshift/design-system/input";
 import { Textarea } from "@sixthshift/design-system/textarea";
 import { TimePicker } from "@sixthshift/design-system/time-picker";
 import { type FormEvent, useState } from "react";
+import { FormActions } from "../../../../../components/FormActions";
 import { type ISODate, toTime } from "../../../../../lib/dates";
 
 /** An appointment as the form holds it: what, the day, and perhaps the time, the place and notes. */
@@ -80,16 +81,20 @@ export function AppointmentForm({
           maxLength={10_000}
         />
       </FormField>
-      <div className="flex flex-wrap items-center gap-2">
-        <Button type="submit" intent="brand" disabled={!ready}>
-          {submitLabel}
-        </Button>
-        {onCancel ? (
-          <Button type="button" variant="ghost" onClick={onCancel}>
-            Cancel
+      <FormActions
+        primary={
+          <Button type="submit" intent="brand" disabled={!ready}>
+            {submitLabel}
           </Button>
-        ) : null}
-      </div>
+        }
+        cancel={
+          onCancel ? (
+            <Button type="button" variant="ghost" onClick={onCancel}>
+              Cancel
+            </Button>
+          ) : null
+        }
+      />
     </form>
   );
 }

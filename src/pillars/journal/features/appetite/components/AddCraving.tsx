@@ -4,6 +4,7 @@ import { ToggleGroup } from "@sixthshift/design-system/toggle-group";
 import { type FormEvent, useState } from "react";
 import { appetiteSaves, useAppetiteQuery } from "../../../../../api/rpc/appetite";
 import { useSave } from "../../../../../app/hooks/useSave";
+import { FormActions } from "../../../../../components/FormActions";
 import { timeNow, todayISO } from "../../../../../lib/dates";
 import { cravingChips, notFood, notFoodQuestion } from "../../../../../lib/journal/appetite";
 import { newId } from "../../../../../lib/outbox";
@@ -108,9 +109,13 @@ export function AddCraving({ onAdded }: { onAdded?: (id: string) => void }) {
           </ul>
         </div>
       ) : null}
-      <Button type="submit" intent="brand" disabled={what.trim().length === 0} className="self-start">
-        Keep it
-      </Button>
+      <FormActions
+        primary={
+          <Button type="submit" intent="brand" disabled={what.trim().length === 0}>
+            Keep it
+          </Button>
+        }
+      />
     </form>
   );
 }

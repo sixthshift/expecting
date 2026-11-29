@@ -3,6 +3,7 @@ import { Textarea } from "@sixthshift/design-system/textarea";
 import { type FormEvent, useState } from "react";
 import { questionsSaves } from "../../../../../api/rpc/questions";
 import { useSave } from "../../../../../app/hooks/useSave";
+import { FormActions } from "../../../../../components/FormActions";
 import { newId } from "../../../../../lib/outbox";
 import { useAppointmentsAhead } from "../../../hooks/useAppointmentsAhead";
 import { ForAppointment } from "./AppointmentChoice";
@@ -43,12 +44,14 @@ export function AddQuestion({ text: start, at, onAdded }: { text?: string; at?: 
         rows={2}
         maxLength={1000}
       />
-      <div className="flex flex-wrap items-center gap-2">
-        {at ? null : <ForAppointment ahead={ahead} value={appointmentId} onChange={setChosen} />}
-        <Button type="submit" intent="brand" disabled={text.trim().length === 0}>
-          Add question
-        </Button>
-      </div>
+      <FormActions
+        primary={
+          <Button type="submit" intent="brand" disabled={text.trim().length === 0}>
+            Add question
+          </Button>
+        }
+        extra={at ? null : <ForAppointment ahead={ahead} value={appointmentId} onChange={setChosen} />}
+      />
     </form>
   );
 }

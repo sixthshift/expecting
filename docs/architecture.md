@@ -937,6 +937,12 @@ palette: `#9DC3E2` blue, `#9DD2D8` aqua, `#FADCE4` blush, `#FFB5CC` pink,
   stands as the name (beside the mark, a page's title), is the serif
   (`font-display`, medium); inside a sentence it is just a word, in the text's
   own face.
+- **A form's buttons are `FormActions`** (`src/components/`): in a modal
+  (a sheet, the "+", the side panel) at the bottom right, the main one last
+  and furthest right, Cancel before it, anything extra (when, a choice, a
+  note) pushed left; on a page, to the left under the fields, the main one
+  first. The design system's `ModalContext` says which, so a form used in
+  both (a note, a movement, an appointment) is right in each.
 - **Colour comes in accents,** never as a fill, and never as a border on
   one side of a box: a card is outlined all round or not at all.
 - **Contrast is tested,** all six (`test/styles/theme/contrast.test.ts`):

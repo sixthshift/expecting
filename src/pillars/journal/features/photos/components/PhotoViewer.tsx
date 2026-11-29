@@ -14,6 +14,7 @@ import { photosSaves, usePhotosQuery } from "../../../../../api/rpc/photos";
 import { useSettingsQuery } from "../../../../../api/rpc/settings";
 import { useSave } from "../../../../../app/hooks/useSave";
 import { isOnPhone } from "../../../../../app/model/uploads";
+import { FormActions } from "../../../../../components/FormActions";
 import { TitledModal } from "../../../../../components/TitledModal";
 import type { ISODate } from "../../../../../lib/dates";
 import { fileUrl } from "../../../../../lib/files";
@@ -58,14 +59,18 @@ function ChangePhoto({ photo, kinds, onDone }: { photo: Photo; kinds: readonly P
       />
       <WhenFields day={day} time={time} onDay={setDay} onTime={setTime} timeLabel="Time (if it matters)" />
       <Input value={caption} onChange={(e) => setCaption(e.target.value)} placeholder="A few words, if you want" aria-label="Its words" maxLength={2_000} />
-      <div className="flex gap-2">
-        <Button type="submit" intent="brand" size="sm">
-          Save
-        </Button>
-        <Button type="button" variant="ghost" size="sm" onClick={onDone}>
-          Cancel
-        </Button>
-      </div>
+      <FormActions
+        primary={
+          <Button type="submit" intent="brand" size="sm">
+            Save
+          </Button>
+        }
+        cancel={
+          <Button type="button" variant="ghost" size="sm" onClick={onDone}>
+            Cancel
+          </Button>
+        }
+      />
     </form>
   );
 }

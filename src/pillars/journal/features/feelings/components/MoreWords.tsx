@@ -3,6 +3,7 @@ import { Textarea } from "@sixthshift/design-system/textarea";
 import { ToggleGroup } from "@sixthshift/design-system/toggle-group";
 import { useState } from "react";
 import { usePeopleQuery } from "../../../../../api/rpc/people";
+import { FormActions } from "../../../../../components/FormActions";
 import { type OwnFeeling, WORDS, type Word } from "../../../../../lib/journal/feelings";
 import { otherOf } from "../../../../../lib/people";
 
@@ -44,12 +45,14 @@ export function MoreWords({ feeling, onDone }: { feeling: OwnFeeling; onDone: (m
         rows={2}
         maxLength={10_000}
       />
-      <div className="flex flex-wrap items-center gap-x-3 gap-y-1">
-        <Button type="submit" intent="brand" size="sm">
-          Done
-        </Button>
-        <p className="text-xs text-fg-subtle">{other ? `${other.name} sees how you are, not these words.` : "Only you see these words."}</p>
-      </div>
+      <FormActions
+        primary={
+          <Button type="submit" intent="brand" size="sm">
+            Done
+          </Button>
+        }
+        extra={<p className="text-xs text-fg-subtle">{other ? `${other.name} sees how you are, not these words.` : "Only you see these words."}</p>}
+      />
     </form>
   );
 }

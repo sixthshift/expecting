@@ -41,7 +41,7 @@ export function ReleaseNotes({ title, shown, onClose }: { title: string; shown: 
           </section>
         ))}
       </Modal.Body>
-      <Modal.Footer>
+      <Modal.Footer className="justify-end">
         <Button intent="brand" onClick={onClose}>
           Got it
         </Button>

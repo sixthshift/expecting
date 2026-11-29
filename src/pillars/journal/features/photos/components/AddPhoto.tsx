@@ -16,6 +16,7 @@ import { useSettingsQuery } from "../../../../../api/rpc/settings";
 import { useLayout } from "../../../../../app/hooks/useLayout";
 import { useSave } from "../../../../../app/hooks/useSave";
 import { FileProblemError, keepOnPhone, type Prepared, prepareFile, previewUrl } from "../../../../../app/model/uploads";
+import { FormActions } from "../../../../../components/FormActions";
 import { TitledModal } from "../../../../../components/TitledModal";
 import { type ISODate, todayISO } from "../../../../../lib/dates";
 import { FILE_PROBLEM, type FileProblem, isImage, MAX_ORIGINAL } from "../../../../../lib/files";
@@ -234,14 +235,18 @@ export function AddPhoto({
         aria-label="A few words, if you want"
         maxLength={2_000}
       />
-      <div className="flex flex-wrap items-center gap-2">
-        <Button type="submit" intent="brand" disabled={!kind || keeping} loading={keeping}>
-          {shots.length === 1 ? "Keep it" : `Keep all ${shots.length}`}
-        </Button>
-        <Button type="button" variant="ghost" size="sm" onClick={reset}>
-          Choose again
-        </Button>
-      </div>
+      <FormActions
+        primary={
+          <Button type="submit" intent="brand" disabled={!kind || keeping} loading={keeping}>
+            {shots.length === 1 ? "Keep it" : `Keep all ${shots.length}`}
+          </Button>
+        }
+        cancel={
+          <Button type="button" variant="ghost" size="sm" onClick={reset}>
+            Choose again
+          </Button>
+        }
+      />
       <p className="text-xs text-fg-subtle">You both see every photo.</p>
     </form>
   );

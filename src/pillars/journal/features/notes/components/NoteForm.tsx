@@ -3,6 +3,7 @@ import { Checkbox } from "@sixthshift/design-system/checkbox";
 import { Textarea } from "@sixthshift/design-system/textarea";
 import { type FormEvent, useState } from "react";
 import { usePeopleQuery } from "../../../../../api/rpc/people";
+import { FormActions } from "../../../../../components/FormActions";
 import { type ISODate, timeNow, todayISO } from "../../../../../lib/dates";
 import { WhenFields } from "../../../components/WhenFields";
 
@@ -64,21 +65,27 @@ export function NoteForm({
       <Checkbox checked={letter} onCheckedChange={setLetter} label="A letter to the baby" />
       {letter && (two || fromBoth) ? <Checkbox checked={fromBoth} onCheckedChange={setFromBoth} label="From both of us" /> : null}
       {choosing ? <WhenFields day={day ?? today} time={time} onDay={setDay} onTime={setTime} timeLabel="Time (if it matters)" /> : null}
-      <div className="flex flex-wrap items-center gap-2">
-        <Button type="submit" intent="brand" size={initial ? "sm" : "md"} disabled={body.trim().length === 0}>
-          {submitLabel}
-        </Button>
-        {onCancel ? (
-          <Button type="button" variant="ghost" size="sm" onClick={onCancel}>
-            Cancel
+      <FormActions
+        primary={
+          <Button type="submit" intent="brand" size={initial ? "sm" : "md"} disabled={body.trim().length === 0}>
+            {submitLabel}
           </Button>
-        ) : null}
-        {!choosing ? (
-          <Button type="button" variant="ghost" size="sm" onClick={() => setChoosing(true)}>
-            Today, now · Change
-          </Button>
-        ) : null}
-      </div>
+        }
+        cancel={
+          onCancel ? (
+            <Button type="button" variant="ghost" size="sm" onClick={onCancel}>
+              Cancel
+            </Button>
+          ) : null
+        }
+        extra={
+          choosing ? null : (
+            <Button type="button" variant="ghost" size="sm" onClick={() => setChoosing(true)}>
+              Today, now · Change
+            </Button>
+          )
+        }
+      />
     </form>
   );
 }

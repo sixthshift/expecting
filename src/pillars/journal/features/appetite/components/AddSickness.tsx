@@ -3,6 +3,7 @@ import { Input } from "@sixthshift/design-system/input";
 import { useState } from "react";
 import { appetiteSaves, useAppetiteQuery } from "../../../../../api/rpc/appetite";
 import { useSave } from "../../../../../app/hooks/useSave";
+import { FormActions } from "../../../../../components/FormActions";
 import { type ISODate, timeNow, todayISO } from "../../../../../lib/dates";
 import { type AppetiteEntry, type How, inputOf } from "../../../../../lib/journal/appetite";
 import { when } from "../../../../../lib/labels";
@@ -28,16 +29,20 @@ function MoreAboutIt({ entry, onDone }: { entry: AppetiteEntry; onDone: (more: {
     >
       <Input value={note} onChange={(e) => setNote(e.target.value)} placeholder="A few words, if you want" aria-label="About it" maxLength={10_000} />
       {choosing ? <WhenFields day={day} time={time} onDay={setDay} onTime={(t) => setTime(t ?? time)} /> : null}
-      <div className="flex flex-wrap items-center gap-2">
-        <Button type="submit" intent="brand" size="sm">
-          Done
-        </Button>
-        {!choosing ? (
-          <Button type="button" variant="ghost" size="sm" onClick={() => setChoosing(true)}>
-            {when(day, time)} · Change
+      <FormActions
+        primary={
+          <Button type="submit" intent="brand" size="sm">
+            Done
           </Button>
-        ) : null}
-      </div>
+        }
+        extra={
+          choosing ? null : (
+            <Button type="button" variant="ghost" size="sm" onClick={() => setChoosing(true)}>
+              {when(day, time)} · Change
+            </Button>
+          )
+        }
+      />
     </form>
   );
 }

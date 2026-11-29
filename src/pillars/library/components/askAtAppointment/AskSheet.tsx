@@ -6,6 +6,7 @@ import { Check } from "lucide-react";
 import { type FormEvent, useState } from "react";
 import { questionsSaves } from "../../../../api/rpc/questions";
 import { useSave } from "../../../../app/hooks/useSave";
+import { FormActions } from "../../../../components/FormActions";
 import { TitledModal } from "../../../../components/TitledModal";
 import { todayISO } from "../../../../lib/dates";
 import { newId } from "../../../../lib/outbox";
@@ -80,12 +81,14 @@ export function AskSheet({ onClose }: { onClose: () => void }) {
         />
         {onList ? <p className="text-xs text-fg-subtle">That one's already on your list.</p> : null}
         {forIt === null ? null : (
-          <div className="flex flex-wrap items-center justify-between gap-2">
-            <ForAppointment ahead={ahead} value={forIt.id} onChange={setChosen} />
-            <Button type="submit" intent="brand" disabled={text.trim().length === 0 || onList} className="ml-auto">
-              Add to my questions
-            </Button>
-          </div>
+          <FormActions
+            primary={
+              <Button type="submit" intent="brand" disabled={text.trim().length === 0 || onList}>
+                Add to my questions
+              </Button>
+            }
+            extra={<ForAppointment ahead={ahead} value={forIt.id} onChange={setChosen} />}
+          />
         )}
       </form>
       {forIt === null ? <NoneBooked /> : null}

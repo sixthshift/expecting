@@ -4,6 +4,7 @@ import { useState } from "react";
 import { firstsSaves, useFirstsQuery } from "../../../../../api/rpc/firsts";
 import { settingsSaves, useSettingsQuery } from "../../../../../api/rpc/settings";
 import { useSave } from "../../../../../app/hooks/useSave";
+import { FormActions } from "../../../../../components/FormActions";
 import { type ISODate, todayISO } from "../../../../../lib/dates";
 import { type FirstKey, firstOf, firstsOffered } from "../../../../../lib/journal/firsts";
 import { BABY, type Baby } from "../../../../../lib/theme";
@@ -67,14 +68,18 @@ export function MarkFirst({ first, onAdded }: { first?: FirstKey; onAdded?: (key
       >
         <p className="font-medium text-fg-strong">{firstOf(chosen).title}</p>
         <DayField label="When" value={day} onChange={setDay} />
-        <div className="flex gap-2">
-          <Button type="submit" intent="brand">
-            Mark it
-          </Button>
-          <Button type="button" variant="ghost" onClick={() => setChosen(null)}>
-            Another
-          </Button>
-        </div>
+        <FormActions
+          primary={
+            <Button type="submit" intent="brand">
+              Mark it
+            </Button>
+          }
+          cancel={
+            <Button type="button" variant="ghost" onClick={() => setChosen(null)}>
+              Another
+            </Button>
+          }
+        />
       </form>
     );
   }

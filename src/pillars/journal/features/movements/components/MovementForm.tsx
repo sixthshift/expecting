@@ -2,6 +2,7 @@ import { Button } from "@sixthshift/design-system/button";
 import { Checkbox } from "@sixthshift/design-system/checkbox";
 import { Input } from "@sixthshift/design-system/input";
 import { type FormEvent, useState } from "react";
+import { FormActions } from "../../../../../components/FormActions";
 import { type ISODate, timeNow, todayISO } from "../../../../../lib/dates";
 import { WhenFields } from "../../../components/WhenFields";
 
@@ -44,30 +45,36 @@ export function MovementForm({
       <Input value={body} onChange={(e) => setBody(e.target.value)} placeholder="A few words, if you want" aria-label="About the movement" maxLength={10_000} />
       {choosing ? <WhenFields day={day ?? today} time={time} onDay={setDay} onTime={setTime} /> : null}
       <Checkbox checked={different} onCheckedChange={setDifferent} label="Slower, weaker or stopped?" />
-      <div className="flex flex-wrap items-center gap-2">
-        <Button type="submit" intent="brand" size={initial ? "sm" : "md"}>
-          {submitLabel}
-        </Button>
-        {onCancel ? (
-          <Button type="button" variant="ghost" size="sm" onClick={onCancel}>
-            Cancel
+      <FormActions
+        primary={
+          <Button type="submit" intent="brand" size={initial ? "sm" : "md"}>
+            {submitLabel}
           </Button>
-        ) : null}
-        {!choosing ? (
-          <Button
-            type="button"
-            variant="ghost"
-            size="sm"
-            onClick={() => {
-              setDay(today);
-              setTime(timeNow());
-              setChoosing(true);
-            }}
-          >
-            Today, now · Change
-          </Button>
-        ) : null}
-      </div>
+        }
+        cancel={
+          onCancel ? (
+            <Button type="button" variant="ghost" size="sm" onClick={onCancel}>
+              Cancel
+            </Button>
+          ) : null
+        }
+        extra={
+          choosing ? null : (
+            <Button
+              type="button"
+              variant="ghost"
+              size="sm"
+              onClick={() => {
+                setDay(today);
+                setTime(timeNow());
+                setChoosing(true);
+              }}
+            >
+              Today, now · Change
+            </Button>
+          )
+        }
+      />
     </form>
   );
 }
