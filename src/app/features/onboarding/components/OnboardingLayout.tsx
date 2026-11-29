@@ -1,7 +1,8 @@
 import { useNavigate } from "@tanstack/react-router";
-import { ArrowLeft, Baby } from "lucide-react";
+import { ArrowLeft } from "lucide-react";
 import { type ReactNode, useEffect, useRef } from "react";
 import { ProgressBar } from "../../../../components/ProgressBar";
+import { StorkMark } from "../../../../components/StorkMark";
 import { useOnboardingPage } from "../contexts/OnboardingPageContext";
 import { stepHref } from "../model/paths";
 
@@ -37,9 +38,9 @@ export function OnboardingLayout({ title, lead, children }: { title: string; lea
             <ArrowLeft aria-hidden size={20} />
           </button>
         ) : (
-          <Baby aria-hidden size={22} className="text-fg-brand" />
+          <StorkMark height={22} surface="var(--expecting-page)" />
         )}
-        <span className="font-semibold text-fg-strong">Expecting</span>
+        <span className="font-display text-lg font-medium text-fg-strong">Expecting</span>
         {steps.length > 1 ? (
           <ProgressBar label="Getting started" value={index + 1} min={1} max={steps.length} className="ml-auto h-1 w-24 bg-bg-subtle" />
         ) : null}

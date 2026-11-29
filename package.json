@@ -17,6 +17,7 @@
     "version:next": "bun run scripts/version.ts",
     "names": "bun run scripts/names.ts",
     "palette": "bun run scripts/palette.ts && bun run scripts/palette-sheet.ts",
+    "icons": "bun scripts/icons.ts",
     "components:sheet": "bun run scripts/components-sheet.ts",
     "screenshots": "playwright test -c e2e/screenshots/config.ts"
   },

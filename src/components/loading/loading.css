@@ -1,6 +1,6 @@
 /*
  * The loading animations (src/components/loading/). Each loader's parts move
- * about points in its own 100-unit box, hence `transform-box: view-box`.
+ * about points in its own box, hence `transform-box: view-box`.
  */
 
 .loading-svg {
@@ -10,34 +10,48 @@
   overflow: visible;
 }
 
-/* The stork */
-.stork-glide {
-  animation: stork-glide 1.4s ease-in-out infinite alternate;
+/*
+ * The stork: one wingbeat a second. The wing beats as a wing seen from the
+ * side does, up over the back, edge-on past the shoulder, down below the
+ * belly (a flip through the back line, turning a little as it goes), its
+ * fingers trailing a beat behind. The body lifts on the downstroke; the
+ * bundle sways once a beat, lagging. Quiet: nothing bounces.
+ */
+.stork-body {
+  animation: stork-bob 0.5s ease-in-out infinite alternate;
 }
-.stork-wing {
+.stork-arm {
   transform-box: view-box;
-  transform-origin: 44px 46px;
-  animation: stork-flap 0.7s ease-in-out infinite alternate;
+  transform-origin: 42px 42px;
+  animation: stork-sweep 0.5s ease-in-out infinite alternate;
+}
+.stork-fore {
+  transform-box: view-box;
+  transform-origin: 42px 42px;
+  animation: stork-flap 0.5s cubic-bezier(0.45, 0, 0.55, 1) infinite alternate;
+}
+.stork-hand {
+  transform-box: view-box;
+  transform-origin: 37px 26px;
+  animation: stork-whip 0.5s ease-in-out -0.1s infinite alternate;
 }
 .stork-bundle {
   transform-box: view-box;
-  transform-origin: 88px 35px;
-  animation: stork-swing 1.4s ease-in-out infinite alternate;
-}
-.stork-cloud {
-  transform-box: view-box;
-  animation: stork-drift 3s linear infinite;
-}
-.stork-cloud-later {
-  animation-delay: -1.5s;
+  transform-origin: 90px 41px;
+  animation: stork-swing 1s ease-in-out -0.2s infinite alternate;
 }
 
-@keyframes stork-glide {
+@keyframes stork-bob {
   from {
-    transform: translateY(-2px);
+    transform: translateY(1.4px);
   }
   to {
-    transform: translateY(2px);
+    transform: translateY(-1.4px);
+  }
+}
+@keyframes stork-sweep {
+  to {
+    transform: rotate(-14deg);
   }
 }
 @keyframes stork-flap {
@@ -45,34 +59,28 @@
     transform: scaleY(1);
   }
   to {
-    transform: scaleY(-0.5);
+    transform: scaleY(-0.6);
+  }
+}
+@keyframes stork-whip {
+  from {
+    transform: rotate(4deg);
+  }
+  to {
+    transform: rotate(-10deg);
   }
 }
 @keyframes stork-swing {
   from {
-    transform: rotate(-8deg);
+    transform: rotate(-5deg);
   }
   to {
-    transform: rotate(8deg);
-  }
-}
-@keyframes stork-drift {
-  from {
-    transform: translateX(40px);
-    opacity: 0;
-  }
-  15%,
-  85% {
-    opacity: 1;
-  }
-  to {
-    transform: translateX(-60px);
-    opacity: 0;
+    transform: rotate(5deg);
   }
 }
 
-/* Still, for anyone who has asked their device for less motion. Last, so it
-   wins over the rules above at the same specificity. */
+/* Still, wing up, for anyone who has asked their device for less motion. Last,
+   so it wins over the rules above at the same specificity. */
 @media (prefers-reduced-motion: reduce) {
   .loading-svg * {
     animation: none;

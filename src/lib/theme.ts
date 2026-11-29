@@ -58,9 +58,10 @@ export function paintThemeColour(): void {
 }
 
 /**
- * The browser tab's icon in each theme: the Baby on a tile of the theme's
+ * The browser tab's icon in each theme: the stork on a tile of the theme's
  * brand colour, Baby Purple's the default in root.tsx's link. The installed
- * app's icon is another, the same for everyone (public/icon.svg).
+ * app's icon is another, the same for everyone (public/icon.svg). All are
+ * written by `bun run icons` (scripts/icons.ts).
  */
 const FAVICONS = {
   "baby-blue": "/favicon-baby-blue.svg",

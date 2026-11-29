@@ -702,10 +702,12 @@ Files kept for a record: photos and scans, the pages of results and papers.
 
 Installing and the service worker need HTTPS, except on `localhost`.
 
-- **Installable.** `public/manifest.webmanifest`, the icons rendered from
-  `public/icon.svg` (192, 512, a maskable 512, the Apple 180), and a favicon
-  per theme that `paintFavicon` (`src/lib/theme.ts`) switches. Public files,
-  served ahead of the gate.
+- **Installable.** `public/manifest.webmanifest`, the icons (`icon.svg`, 192,
+  512, a maskable 512, the Apple 180), and a favicon per theme that
+  `paintFavicon` (`src/lib/theme.ts`) switches. All of them are the stork, the
+  loader's drawing (`src/components/loading/storkPaths.ts`), written by
+  `bun run icons` (`scripts/icons.ts`), never by hand. Public files, served
+  ahead of the gate.
 - **Service worker,** hand-written: `src/pwa/worker.js`, emitted as `/sw.js`
   by `src/pwa/vite.ts` in a build only, with the build's files written in,
   so a new build is a new worker that takes over and drops the old caches.
@@ -922,10 +924,19 @@ palette: `#9DC3E2` blue, `#9DD2D8` aqua, `#FADCE4` blush, `#FFB5CC` pink,
   Pink (a girl) and Baby Purple (don't know or a surprise, and the default),
   each a file (`baby-*.css`) so each can be judged alone. Each sets every
   semantic token the design system reads, light and dark, plus
-  `--expecting-accent-*` for the progress gradients and `--expecting-page`
-  (a white with at most a temperature). `data-expecting-theme` on `<html>`
+  `--expecting-accent-*` for the progress gradients, `--expecting-page`
+  (a white with at most a temperature) and `--expecting-blush` (the stork's
+  cheek, pink in every theme). `data-expecting-theme` on `<html>`
   picks it (`src/lib/theme.ts`); an inline script applies the last one
   before paint.
+- **The mark is a stork,** flying with a bundle, drawn once
+  (`src/components/loading/storkPaths.ts`) in the line language of the
+  icons: one stroke weight, round caps, a dot eye and a blush. It is the
+  loader (`Stork`, flying), the logo beside the name (`StorkMark`, still) and
+  the app's icons and favicons (`bun run icons`). The name, wherever it
+  stands as the name (beside the mark, a page's title), is the serif
+  (`font-display`, medium); inside a sentence it is just a word, in the text's
+  own face.
 - **Colour comes in accents,** never as a fill, and never as a border on
   one side of a box: a card is outlined all round or not at all.
 - **Contrast is tested,** all six (`test/styles/theme/contrast.test.ts`):

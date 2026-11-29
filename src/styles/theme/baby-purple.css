@@ -10,12 +10,15 @@
  * this theme's own. Applied by `data-expecting-theme` on <html> (src/lib/theme.ts), or on any
  * element to preview it there.
  *
- * Beyond the design system's tokens, two of Expecting's own:
+ * Beyond the design system's tokens, Expecting's own:
  *   --expecting-accent-from/-to       the accent's two colours, for gradients
  *   --expecting-accent-soft-from/-to  the same, pale. Sparingly: the page stays
  *                                  near-white, and colour comes in accents
  *   --expecting-page                  the page: white, at most a temperature;
  *                                  by night a near-black, the temperature kept
+ *   --expecting-blush                 a cheek's rosiness, for the stork (the
+ *                                  loader): blossom in every theme, as a cheek
+ *                                  is pink whatever the colours
  */
 
 :root,
@@ -28,6 +31,7 @@
   --expecting-accent-to: var(--color-blossom-300);
   --expecting-accent-soft-from: var(--color-sky-100);
   --expecting-accent-soft-to: var(--color-blossom-100);
+  --expecting-blush: var(--color-blossom-300);
 
   --bg-strong: var(--color-mist-800);
   --bg-strong-hovered: var(--color-mist-900);
@@ -227,6 +231,7 @@
   --expecting-accent-to: var(--color-blossom-400);
   --expecting-accent-soft-from: var(--color-sky-950);
   --expecting-accent-soft-to: var(--color-blossom-950);
+  --expecting-blush: var(--color-blossom-400);
 
   --bg-strong: var(--color-mist-100);
   --bg-strong-hovered: var(--color-mist-50);

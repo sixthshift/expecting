@@ -1,7 +1,8 @@
 import { cn } from "@sixthshift/design-system/utils";
 import { Link } from "@tanstack/react-router";
-import { Baby, Search, Settings, Siren } from "lucide-react";
+import { Search, Settings, Siren } from "lucide-react";
 import { usePosition } from "../../../api/rpc/settings";
+import { StorkMark } from "../../../components/StorkMark";
 import { gestationLabel } from "../../../lib/timeline";
 import { CallBirthSuite } from "../../components/layout/CallBirthSuite";
 import { PillarNav } from "../../components/layout/PillarNav";
@@ -30,8 +31,8 @@ export function TopBar({ onPillar }: { onPillar: boolean }) {
     <header className="frame-top-bar sticky top-0 z-30 flex h-(--top-bar) items-center gap-3 border-b border-border-subtle bg-bg-normal/95 px-4 backdrop-blur print:hidden">
       <div className="flex flex-1 basis-0 items-center gap-2">
         <Link to="/" aria-label="Expecting, this week" className="flex min-h-10 shrink-0 items-center gap-2 rounded-md px-1.5 font-semibold text-fg-strong">
-          <Baby aria-hidden size={22} className="text-fg-brand" />
-          <span className="hidden xl:inline">Expecting</span>
+          <StorkMark height={22} />
+          <span className="hidden font-display text-lg font-medium xl:inline">Expecting</span>
         </Link>
         <WeekChip />
       </div>
