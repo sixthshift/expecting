@@ -1,9 +1,10 @@
 # The capture "+"
 
 One way in to keep anything, from any pillar, without leaving where you
-are: a movement, sickness, a craving, a note, a photo or scan, a result or
-paper, how you're feeling, a first, an appointment, a question for the
-appointment, or something to do. Each is filed into its pillar, the
+are: sickness, a craving, a note, a photo or scan, a result or paper, how
+you're feeling, a first, an appointment, a question for the appointment,
+something to do, or a movement (last, at the bottom, once movements are
+offered). Each is filed into its pillar, the
 Journal or the Planner.
 
 How it's built is [`architecture.md`](../architecture.md), Outside the

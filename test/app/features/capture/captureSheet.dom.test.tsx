@@ -96,7 +96,6 @@ describe("CaptureSheet", () => {
   it("offers all eleven, in their fixed order", () => {
     render(<CaptureSheet onClose={() => undefined} />);
     expect(offered()).toEqual([
-      "The baby moved",
       "Sick or queasy",
       "A craving",
       "A note",
@@ -107,6 +106,7 @@ describe("CaptureSheet", () => {
       "An appointment",
       "A question to ask",
       "Something to do",
+      "The baby moved",
     ]);
   });
 

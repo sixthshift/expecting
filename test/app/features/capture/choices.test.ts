@@ -3,7 +3,6 @@ import { captureChoices, sharedChoices } from "../../../../src/app/features/capt
 
 test("all eleven, in their fixed order, for a phone that's said who's holding it", () => {
   expect(captureChoices({ holding: true, quiet: false, movements: true })).toEqual([
-    "movement",
     "sick",
     "craving",
     "note",
@@ -14,6 +13,7 @@ test("all eleven, in their fixed order, for a phone that's said who's holding it
     "appointment",
     "question",
     "task",
+    "movement",
   ]);
 });
 

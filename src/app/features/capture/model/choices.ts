@@ -1,8 +1,9 @@
 // What the capture "+" offers, in a fixed order: rows that move are harder to
 // hit with a thumb, so there's no "most used first" and no last pick
-// remembered. Each files into its pillar: a movement, sickness, a craving, a
-// note, a photo, a paper, a feeling and a first into the Journal, an
-// appointment, a question and a task into the Planner.
+// remembered. Each files into its pillar: sickness, a craving, a note, a
+// photo, a paper, a feeling, a first and a movement into the Journal, an
+// appointment, a question and a task into the Planner. A movement is last,
+// at the bottom of the list.
 
 /** One thing the "+" can file. */
 export type Capture = "movement" | "sick" | "craving" | "note" | "photo" | "paper" | "feeling" | "first" | "appointment" | "question" | "task";
@@ -40,7 +41,6 @@ export const CHOICE: Record<Capture, { label: string; becomes: string; pillar: "
  */
 export function captureChoices({ holding, quiet, movements }: { holding: boolean; quiet: boolean; movements: boolean }): Capture[] {
   const all: [Capture, boolean][] = [
-    ["movement", movements && !quiet],
     ["sick", !quiet],
     ["craving", !quiet],
     ["note", true],
@@ -51,6 +51,7 @@ export function captureChoices({ holding, quiet, movements }: { holding: boolean
     ["appointment", true],
     ["question", true],
     ["task", !quiet],
+    ["movement", movements && !quiet],
   ];
   return all.filter(([, offered]) => offered).map(([c]) => c);
 }
