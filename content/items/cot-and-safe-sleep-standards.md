@@ -9,6 +9,8 @@ weeks: [24, 38]
 stakes: high
 summary: "A cot sold new must meet the mandatory standard for infant sleep products; a second-hand one isn't covered, so check it yourself; add one firm, flat, well-fitting mattress and nothing else soft in it."
 sources:
+  - title: Red Nose — Safe sleep for twins
+    url: https://rednose.org.au/safe-sleep-and-safer-pregnancy/newborn-to-1-year/safe-sleep-for-twins-multiple-births-week/
   - title: ACCC Product Safety — Infant sleep products mandatory standards
     url: https://www.productsafety.gov.au/business/search-mandatory-standards/infant-sleep-products-mandatory-standards
   - title: Red Nose — What is a safe cot?
@@ -23,13 +25,21 @@ related: [bassinet, portable-cot, second-hand-baby-gear]
 checked: 2026-10-31
 lines:
   - id: get-cot
-    title: Cot that meets the safety standard
+    title: Cot
     list: baby
     section: sleep
+    rank: 1
+  - id: get-cot-for-each-baby
+    title: A cot for each baby
+    list: baby
+    section: sleep
+    rank: 1
+    when: { babies: [twins, more] }
   - id: get-cot-mattress
-    title: Firm, flat mattress that fits the cot
+    title: Cot mattress, firm and flat, that fits
     list: baby
     section: sleep
+    rank: 2
 ---
 Your baby will spend more time in the cot than anywhere else, so it's worth getting right. You don't need the latest or most expensive model, but whatever cot you choose has to be safe: Pregnancy, Birth and Baby warns that an unsafe cot can cause injury or even death.
 
@@ -58,3 +68,7 @@ Keep the cot clear: no bumpers, pillows, doonas, loose bedding, lambswool or she
 ## Where it goes
 
 Sleep your baby in a safe cot in the same room as you for the first 6 to 12 months, always on their back, with their face and head uncovered. Place the cot away from curtains, blind cords and other cords, with mobiles and toys out of reach, and not under pictures or mirrors that could fall.
+
+## Twins and more
+
+Red Nose says the safest way to sleep twins at home is in their own cot each, so one baby or their bedding can't cover the other's face. If they must share a cot for a while, such as when travelling or in your room for the first few months, place them head to head at opposite ends, with no bedding and never with another child, and move them to separate cots once they can move freely around it.

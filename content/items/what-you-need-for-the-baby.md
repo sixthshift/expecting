@@ -16,63 +16,68 @@ related: [car-seat, cot-and-safe-sleep-standards, second-hand-baby-gear, pram, b
 checked: 2026-10-29
 lines:
   - id: get-cot-sheets
-    title: Cot sheets, enough for a spare in the wash
+    title: Cot sheets, with a spare for the wash
     list: baby
     section: sleep
+    rank: 3
   - id: get-baby-monitor
-    title: Baby monitor, if you want one
+    title: Baby monitor
     list: baby
     section: sleep
-  - id: get-bottles
-    title: Bottles
-    list: baby
-    section: feeding
-    when: { feeding: [formula, both] }
-  - id: get-sterilising-gear
-    title: Feeding and sterilising equipment
-    list: baby
-    section: feeding
-    when: { feeding: [formula, both] }
+    maybe: true
   - id: get-formula
     title: Formula
     list: baby
     section: feeding
+    rank: 3
     when: { feeding: [formula, both] }
   - id: get-breast-pump
-    title: Breast pump, if you'll express
+    title: Breast pump, for expressing
     list: baby
     section: feeding
+    maybe: true
     when: { feeding: [breast, both] }
+  - id: get-dummies
+    title: Dummies
+    list: baby
+    section: feeding
+    maybe: true
   - id: get-nappies
     title: Nappies, disposable or cloth
     list: baby
     section: changing
+    rank: 1
   - id: get-change-spot
-    title: Somewhere to change nappies
+    title: Somewhere to change nappies, like a change table
     list: baby
     section: changing
+    rank: 2
   - id: get-nappy-bag
     title: Nappy bag
     list: baby
-    section: changing
+    section: out-and-about
+    maybe: true
   - id: get-baby-bath
     title: Baby bath, or use the kitchen sink
     list: baby
     section: bathing
+    rank: 1
   - id: get-towels
     title: Towels and washcloths
     list: baby
     section: bathing
+    rank: 2
   - id: get-baby-toiletries
-    title: Baby toiletries
+    title: Toiletries for the baby
     list: baby
     section: bathing
+    rank: 3
   - id: get-all-in-ones
     title: All-in-ones
     list: baby
     section: clothes
   - id: get-wraps
-    title: Wraps for swaddling
+    title: Wraps, for swaddling
     list: baby
     section: clothes
   - id: get-singlets-beanies-socks
@@ -83,18 +88,22 @@ lines:
     title: Maternity pads
     list: baby
     section: for-you
+    rank: 1
   - id: get-breast-pads
     title: Breast pads
     list: baby
     section: for-you
+    rank: 4
   - id: get-comfortable-clothes
-    title: Comfortable clothes
+    title: Comfortable clothes for after
     list: baby
     section: for-you
+    rank: 5
   - id: get-water-bottle
     title: A big water bottle
     list: baby
     section: for-you
+    rank: 6
 ---
 Pregnancy, Birth and Baby says newborns don't need much other than love, milk and warmth. It adds that you don't need to buy everything new: second hand, borrowed and pre-used baby furniture and equipment save money. With a first baby, expect to spend more time and money getting the essentials together.
 

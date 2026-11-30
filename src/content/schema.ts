@@ -183,6 +183,10 @@ export const indexSchema = z
             when: whenSchema.default({}),
             /** A task of this item's that it belongs to, whose when it shows. */
             task: slug.optional(),
+            /** Its place in its section, lowest first; unranked after the ranked. */
+            rank: z.number().int().min(1).max(99).optional(),
+            /** Nice to have, not needed: shown as a maybe, after the rest. */
+            maybe: z.literal(true).optional(),
           })
           .strict()
       )
@@ -332,6 +336,10 @@ export type Line = {
   when: When;
   /** The task it belongs to, whose when it shows. */
   taskId: string | null;
+  /** Its place in its section, lowest first; none for unranked and your own. */
+  rank?: number;
+  /** Nice to have, not needed: after the rest of its section, marked as a maybe. */
+  maybe?: boolean;
   /** The item it comes from; null for your own. */
   itemId: string | null;
   origin: "built-in" | "own";

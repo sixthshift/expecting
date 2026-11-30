@@ -15,6 +15,17 @@ tasks:
   - id: save-feeding-support-contact
     title: Save a feeding support contact in both phones
     due: 36
+lines:
+  - id: get-bottles
+    title: Bottles
+    list: baby
+    section: feeding
+    rank: 1
+  - id: get-sterilising-gear
+    title: Sterilising gear for the bottles
+    list: baby
+    section: feeding
+    rank: 2
 ---
 How you'll feed your baby is one of the most important choices of new parenthood: breast milk, formula, or both (mixed feeding). It's worth working out the plan, and who to ask for help, before the birth, while you have time to think.
 

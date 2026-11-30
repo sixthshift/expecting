@@ -16,7 +16,8 @@ tasks:
     due: 36
 lines:
   - id: get-car-seat
-    title: Rear-facing car seat that meets AS/NZS 1754
+    title: Car seat, rear-facing, fitted
+    rank: 1
     list: baby
     section: out-and-about
     task: buy-and-fit-car-seat

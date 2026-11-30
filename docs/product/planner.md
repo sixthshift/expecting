@@ -183,8 +183,10 @@ still to get and tick it off together in a shop.
 - **One list per job,** not one big list and not a list per topic: you use
   a list in one place at one moment. Topics (sleep, feeding, out and about,
   for you) are sections inside it.
-  - **Before the birth:** everything to have ready, for the baby and for
-    you.
+  - **To have ready:** everything to have at home before the baby comes,
+    for the baby and for her. Named for its job, not a time: "Before the
+    birth" is also the run-up's last stage, and every list is before the
+    birth.
   - **Freezer meals:** cooking ahead and its shopping, while that extra is
     on. Your own lines are the meals.
   - **Your own:** "Bunnings run", "Ask Mum to bring". Name one, add lines,
@@ -192,8 +194,14 @@ still to get and tick it off together in a shop.
 - **The lines come from the Library,** each restating its entry and
   linking back for the why (standards, second hand, how many). Tailored
   like everything else: a line shows only while its entry does, and the
-  bottles and formula only unless you've said breastfeeding. The feeding
+  formula only unless you've said breastfeeding, the pump only unless you've said formula, and a cot for each baby with twins or more. Bottles are for everyone: expressed milk goes in one too. The feeding
   question is only about what to get, and never steers the choice.
+- **Shop words, the essentials first.** A line is what you'd ask for in a
+  shop ("Car seat, rear-facing, fitted", "Pram"), never a standard's
+  number: the entry it links to has that. In a section the essentials come
+  first, in the order a line's `rank` gives; the nice-to-haves (a
+  bassinet, a monitor, a sling) come after, marked "Maybe" until one of
+  you marks them, rather than "if you'd like one" on each.
 - **Your own lines** go on any list, for what Expecting couldn't know. A
   built-in line can't be deleted, but it can be not needed: folded at the
   foot, and brought back.

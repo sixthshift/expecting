@@ -22,6 +22,12 @@ sources:
     url: https://ranzcog.edu.au/wp-content/uploads/First-Few-Weeks-Following-Birth.pdf
 related: [term-lochia, term-afterpains, perineal-tears, caesarean-recovery, hospital-stay]
 checked: 2026-10-29
+lines:
+  - id: get-postpartum-underwear
+    title: Period undies, or firm supportive ones
+    list: baby
+    section: for-you
+    rank: 2
 ---
 After the birth you may feel elated, exhausted, emotionally drained, or all of them at once. That's normal: you've just been through a big, life-changing event.
 

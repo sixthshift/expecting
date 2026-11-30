@@ -102,7 +102,7 @@ export function extraTaskWhen(task: Task, now: Week | null, done: boolean): { te
   return { text: `by ${weekInSentence(task.due)}${at(task.due)}`, late: false };
 }
 
-/** The list a line goes on: "Before the birth". */
+/** The list a line goes on: "To have ready". */
 export function extraLineList(line: Line): string {
   return listOf(line.listId)?.title ?? line.listId;
 }

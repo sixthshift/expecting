@@ -25,16 +25,16 @@ type ListDef = {
 /** The lists Expecting knows, in the order they're shown. */
 export const LISTS = {
   baby: {
-    title: "Before the birth",
-    about: "Everything to have ready for the baby, and for you.",
+    title: "To have ready",
+    about: "Everything to have at home before the baby comes, for the baby and for her.",
     sections: {
       sleep: "Sleep",
       "out-and-about": "Out and about",
       feeding: "Feeding",
       changing: "Changing",
-      bathing: "Bathing",
+      bathing: "Bathing and care",
       clothes: "Clothes",
-      "for-you": "For you",
+      "for-you": "For her",
     },
     yours: "Also",
     words: GET,

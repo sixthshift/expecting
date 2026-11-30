@@ -299,7 +299,7 @@ export function plannerTools({ ctx, read, keep }: Tools) {
     {
       title: "Lists of what to get",
       description:
-        "The lists of what to get (before the birth, freezer meals, the hospital bag, and your own): without a list id, each list and how far along it is; with one, its lines by section (each section's key, for add_line), each to get, arranged, got or not needed.",
+        "The lists of what to get (to have ready, freezer meals, the hospital bag, and your own): without a list id, each list and how far along it is; with one, its lines by section (each section's key, for add_line), each to get, arranged, got or not needed.",
       inputSchema: { list: z.string().max(100).optional() },
     },
     ({ list }) => {

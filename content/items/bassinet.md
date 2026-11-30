@@ -21,9 +21,15 @@ related: [cot-and-safe-sleep-standards, portable-cot, second-hand-baby-gear]
 checked: 2026-10-31
 lines:
   - id: get-bassinet
-    title: Bassinet for your room, if you'd like one for the early months
+    title: Bassinet, for your room in the early months
     list: baby
     section: sleep
+    maybe: true
+  - id: get-bassinet-mattress
+    title: Bassinet mattress, firm and fitting tightly
+    list: baby
+    section: sleep
+    maybe: true
 ---
 The safest place for your baby to sleep for the first 6 to 12 months is in their own cot or bassinet, in the same room as you. Room sharing can halve the chance of sudden unexpected death in infancy (SUDI), and many parents choose a smaller bassinet in their bedroom for the early months, which can make night feeds easier.
 

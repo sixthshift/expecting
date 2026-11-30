@@ -17,7 +17,7 @@ and tick, To do now and Coming up on Home) and
 | **stage** | A stretch of what's ahead, ending at a week people mark ("By halfway"): what's ahead reads as a few goals. Its address is the week it ends (`?stage=20`). | `STAGES`, `stagesAhead` |
 | **ahead** | Still to come, by the week it next asks of you (opens, else best by, else deadline). On screen the run-up. | `Ahead`, `components/overview/RunUp.tsx` |
 | **weeks** | To do as a chart, a bar for each task, at `/planner/weeks`. On screen "Across the weeks". | `src/lib/planner/weeks.ts` (`weeksChart`), `features/weeks/` |
-| **list** | What to get, a list for each purpose: built in (`LISTS`: before the birth, freezer meals, the bag) or your own. The bag is It's time's (`isApart`). | `src/lib/planner/lists/builtIn.ts` |
+| **list** | What to get, a list for each purpose: built in (`LISTS`: to have ready, freezer meals, the bag) or your own. The bag is It's time's (`isApart`). | `src/lib/planner/lists/builtIn.ts` |
 | **line** | One thing on a list: built in (an item's `lines`, tailored like the item) or your own. | `Line`; `src/lib/planner/lists/lines.ts`; `useLines` |
 | **mark** | A line's state, set by either of you: arranged, got or not needed, how it was got, a few words. No mark is still to get. | `Mark`, `list_mark` |
 | **got** | A line marked got. Each list says it its own way (`words`: "Packed", "Done"). | `wordsFor` |

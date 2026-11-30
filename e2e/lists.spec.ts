@@ -3,10 +3,10 @@
 // and deleted, and every mark is still there after a reload, on both lists.
 import { expect, test } from "./fixtures";
 
-test("Before the birth: a line ticked got, another arranged with a few words, kept across a reload", async ({ page, open }) => {
+test("To have ready: a line ticked got, another arranged with a few words, kept across a reload", async ({ page, open }) => {
   await open("/planner/lists");
-  await page.getByRole("link", { name: /Before the birth/ }).click();
-  await expect(page.getByRole("heading", { level: 1, name: "Before the birth" })).toBeVisible();
+  await page.getByRole("link", { name: /To have ready/ }).click();
+  await expect(page.getByRole("heading", { level: 1, name: "To have ready" })).toBeVisible();
 
   // Its sections, in order, and the car seat's task beside it.
   await expect(page.getByRole("region", { name: "Out and about" }).getByText(/^by week 36$/)).toBeVisible();
@@ -15,7 +15,7 @@ test("Before the birth: a line ticked got, another arranged with a few words, ke
   await nappies.click();
   await expect(nappies).toBeChecked();
 
-  await page.getByRole("button", { name: "Change: Pram that meets the safety standard" }).click();
+  await page.getByRole("button", { name: "Change: Pram" }).click();
   const sheet = page.getByRole("dialog");
   await sheet.getByRole("radio", { name: "Arranged" }).click();
   await sheet.getByRole("textbox", { name: "A few words" }).fill("Mum's lending hers");

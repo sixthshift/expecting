@@ -61,8 +61,8 @@ test("the lists: a built-in one only once it has a line, then your own, each wit
   expect(listsOf(lines, own, marks)).toEqual([
     {
       id: "baby",
-      title: "Before the birth",
-      about: "Everything to have ready for the baby, and for you.",
+      title: "To have ready",
+      about: "Everything to have at home before the baby comes, for the baby and for her.",
       origin: "built-in",
       left: 4,
       arranged: 1,
@@ -89,6 +89,18 @@ test("in a section, what's got sinks below what's left, unless it was ticked dur
   expect(sleep!.lines.map((l) => l.id)).toEqual(["mattress", "sheets", "cot"]);
   expect(sleep!.got).toBe(1);
   expect(sectionsOf("baby", lines, marks, new Set(["cot"])).sections[0]!.lines.map((l) => l.id)).toEqual(["cot", "mattress", "sheets"]);
+});
+
+test("in a section, the ranked first by rank, then the unranked, then the maybes", () => {
+  const lines = [
+    line("monitor", "baby", "sleep", { maybe: true }),
+    line("bag", "baby", "sleep"),
+    line("sheets", "baby", "sleep", { rank: 3 }),
+    line("bassinet", "baby", "sleep", { maybe: true, rank: 1 }),
+    line("cot", "baby", "sleep", { rank: 1 }),
+  ];
+  const [sleep] = sectionsOf("baby", lines, {}).sections;
+  expect(sleep!.lines.map((l) => l.id)).toEqual(["cot", "sheets", "bag", "bassinet", "monitor"]);
 });
 
 test("a list's sections in its order, your loose lines under Also, and the not-needed apart", () => {

@@ -127,6 +127,8 @@ function toItem(fm: IndexFrontmatter, variables: string[]): Item {
       section: l.section,
       when: l.when,
       taskId: l.task ?? null,
+      ...(l.rank === undefined ? {} : { rank: l.rank }),
+      ...(l.maybe ? { maybe: true } : {}),
       itemId: fm.id,
       origin: "built-in" as const,
     })),

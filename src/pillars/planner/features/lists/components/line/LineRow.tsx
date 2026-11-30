@@ -16,9 +16,10 @@ export type LineTask = { label: string; soon: boolean; done: boolean };
 
 /**
  * One line with its tick: got, or back to still to get (keeping its words).
- * Under it, where it's up to as a badge and who set it, its words, and its
- * task's when, warning-coloured once it's close. A got line fades. The
- * button opens the rest.
+ * Under it, where it's up to as a badge and who set it, its words, its
+ * task's when (warning-coloured once it's close), and "Maybe" on a
+ * nice-to-have nobody has marked yet. A got line fades. The button opens
+ * the rest.
  */
 export function LineRow({
   line,
@@ -47,7 +48,8 @@ export function LineRow({
   const state =
     mark?.state === "got" ? (mark.how ? HOWS[mark.how] : null) : mark?.state === "arranged" || mark?.state === "not-needed" ? words[mark.state] : null;
   const showTask = task && !got;
-  const anything = state || mark?.note || showTask;
+  const maybe = line.maybe === true && !mark;
+  const anything = state || mark?.note || showTask || maybe;
 
   return (
     <div className="flex items-start gap-1 border-t border-border-subtle py-1 first:border-t-0">
@@ -67,6 +69,7 @@ export function LineRow({
               </Badge>
             ) : null}
             {state && by ? <span>{by}</span> : null}
+            {maybe ? <span>Maybe</span> : null}
             {mark?.note ? <span className="text-fg-normal">“{mark.note}”</span> : null}
             {showTask ? (
               task.done ? (
