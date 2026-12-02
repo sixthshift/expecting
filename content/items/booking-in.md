@@ -14,6 +14,7 @@ checked: 2026-10-29
 tasks:
   - id: book-in-hospital
     title: Book in with your hospital or birth centre
+    who: carrying
     due: 12
 ---
 Booking in is how you get a place at the hospital or birth centre where you'll give birth, and where your antenatal care happens. If you want to give birth in a hospital or birth centre, it's a good idea to book as early as possible.

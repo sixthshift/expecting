@@ -84,10 +84,11 @@ describe("decides", () => {
     expect(ids("rhd")).toContain("anti-d");
     expect(ids("cover")).toContain("rsv-vaccine");
     expect(ids("leaveStart")).toContain("employer-leave-notice");
+    expect(ids("work")).toContain("employer-leave-notice");
   });
 
   test("a question nothing is written against decides nothing", () => {
-    expect(ids("firstBaby")).toEqual([]);
+    expect(ids("birthPlace")).toEqual([]);
   });
 
   test("never a private entry: settings is seen on both phones", () => {

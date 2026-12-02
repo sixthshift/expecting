@@ -6,6 +6,7 @@ topic: birth
 ask: We're being offered a planned caesarean. What do we need to know?
 aliases: [elective caesarean, planned c-section, booked caesarean, caesarean at 39 weeks, caesarean for breech]
 weeks: [30, 39]
+core: true
 who: together
 stakes: high
 summary: "A planned caesarean is a birth booked before labour, for a medical reason or by your own choice; it's usually done at 39 weeks or later, and it's a major operation, so plan for help at home while you recover."
@@ -22,6 +23,13 @@ appointment:
   - Can my support person be with me in theatre, and take photos?
   - Which anaesthetic would I have, and could we have skin to skin in theatre?
 checked: 2026-10-29
+tasks:
+  - id: book-caesarean-date
+    title: Book the caesarean date with your doctor
+    due: 34
+    who: carrying
+    # Usually at 39 weeks or later; earlier with twins or problems in the pregnancy.
+    when: { birth: caesarean }
 ---
 A planned (elective) caesarean is a birth through a cut in your tummy and uterus, booked before labour starts. Around 2 in every 5 babies in Australia are born by caesarean. It's a birth like any other, and it's a major operation, so your doctor will explain the risks and benefits and you'll sign a consent form. In Australia you have the right to make the decision together with your doctor.
 

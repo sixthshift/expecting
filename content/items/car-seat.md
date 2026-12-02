@@ -13,6 +13,7 @@ checked: 2026-10-29
 tasks:
   - id: buy-and-fit-car-seat
     title: Buy and fit the car seat
+    who: partner
     due: 36
 lines:
   - id: get-car-seat

@@ -14,7 +14,7 @@ tasks:
   - id: buy-thank-you-cards
     title: Buy thank-you cards and stamps, and collect addresses
     opens: 30
-    due: 36
+    due: 38
 ---
 Gifts start arriving well before the baby: at the shower, in the post, dropped at the door. Thanking people is lovely; trying to remember months later who gave the tiny knitted hat is not.
 

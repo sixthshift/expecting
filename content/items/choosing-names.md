@@ -18,7 +18,7 @@ tasks:
   - id: check-naming-rules
     title: Check the shortlist against your state's naming rules
     opens: 28
-    due: 36
+    due: 32
 ---
 Plenty of couples don't settle on a name until they've met the baby. That's fine, but a shortlist agreed beforehand saves a hard conversation in a tired week.
 

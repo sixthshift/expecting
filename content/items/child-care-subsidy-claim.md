@@ -6,6 +6,7 @@ topic: money
 ask: When should we apply for the Child Care Subsidy?
 aliases: [claim CCS, confirm enrolment, Complying Written Arrangement, backdated 28 days]
 weeks: [30, 42]
+core: true
 stakes: high
 summary: "You can only claim the Child Care Subsidy after the birth, a claim can be backdated no more than 28 days, and nothing is paid until it's approved and you've confirmed the enrolment."
 sources:
@@ -17,6 +18,11 @@ sources:
     url: https://www.servicesaustralia.gov.au/before-birth-your-baby
 related: [child-care-subsidy, childcare-waitlists, returning-to-work]
 checked: 2026-10-29
+tasks:
+  - id: lodge-child-care-subsidy-claim
+    title: Claim the Child Care Subsidy once the baby's born and you have a place, as it backdates only 28 days
+    due: 42
+    when: { childcare: "yes" }
 ---
 The Child Care Subsidy (CCS) helps with the cost of child care. You can only submit a claim **after the birth of your baby**, but the timing still matters, because a claim doesn't reach far back.
 

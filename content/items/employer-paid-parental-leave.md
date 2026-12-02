@@ -20,6 +20,13 @@ tasks:
   - id: ask-employer-about-paid-leave
     title: Ask your employer what paid parental leave they offer
     due: 20
+    who: carrying
+    when: { work.carrying: [employee] }
+  - id: partner-ask-employer-about-paid-leave
+    title: Ask your employer what paid parental leave they offer
+    due: 20
+    who: partner
+    when: { work.partner: [employee] }
 ---
 Parental leave under the law is unpaid. Some employees can get payments during it from the government's Parental Leave Pay, from their employer, or from both.
 

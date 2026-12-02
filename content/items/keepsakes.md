@@ -12,7 +12,7 @@ tasks:
     due: 30
   - id: write-letter-to-the-baby
     title: Write a letter to the baby
-    due: 36
+    due: 38
     keeps: letter
   - id: buy-keepsake-kits
     title: Buy any kits you need (a belly cast kit, an ink or clay print kit)

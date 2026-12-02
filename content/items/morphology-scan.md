@@ -15,6 +15,7 @@ checked: 2026-10-29
 tasks:
   - id: book-morphology-scan
     title: Book the morphology scan
+    who: carrying
     due: 16
 ---
 The morphology scan is a detailed ultrasound, usually at 18 to 20 weeks, sometimes called a fetal anomaly scan. It looks at the baby's head and brain, spine, heart, abdomen, arms, legs, hands and feet, as well as your placenta, the umbilical cord and the amount of amniotic fluid.

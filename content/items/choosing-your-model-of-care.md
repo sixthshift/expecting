@@ -6,6 +6,7 @@ topic: care
 ask: Public, private, midwife or GP — who should look after us?
 aliases: [models of care, maternity care options, public or private, who do I see, antenatal care options, maternity model]
 weeks: [4, 12]
+decide_by: 10
 who: together
 stakes: high
 summary: "The four common models are public hospital care, shared care, midwifery group practice and a private obstetrician; what's on offer depends on where you live, so ask at your first visit."

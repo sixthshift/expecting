@@ -16,6 +16,8 @@ tasks:
   - id: give-written-leave-notice
     title: Give your employer written notice of parental leave
     due: 28
+    who: carrying
+    when: { work.carrying: [employee] }
     # 10 weeks before leave starts: week 30 for leave from the due date, until we know the date.
     deadline: { before: leaveStart, weeks: 10, week: 30 }
   - id: confirm-leave-dates
@@ -23,6 +25,21 @@ tasks:
     due: 34
     # 4 weeks before leave starts.
     deadline: { before: leaveStart, weeks: 4, week: 36 }
+    who: carrying
+    when: { work.carrying: [employee] }
+  # The partner's own notice, on the same two deadlines, counted from their own leave.
+  - id: partner-written-leave-notice
+    title: Give your employer written notice of your parental leave
+    due: 28
+    deadline: { before: leaveStart, weeks: 10, week: 30 }
+    who: partner
+    when: { work.partner: [employee] }
+  - id: partner-confirm-leave-dates
+    title: Confirm your leave dates with your employer
+    due: 34
+    deadline: { before: leaveStart, weeks: 4, week: 36 }
+    who: partner
+    when: { work.partner: [employee] }
 ---
 Under the National Employment Standards, employees can access up to 12 months of unpaid parental leave initially, and can request up to a further 12 months. Two notice deadlines apply to each working parent:
 

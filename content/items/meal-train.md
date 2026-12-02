@@ -13,7 +13,7 @@ tasks:
   - id: write-meal-train-details
     title: Write down dietary needs, drop-off times and the address for the organiser
     opens: 32
-    due: 36
+    due: 37
 ---
 A meal train is a roster of friends and family who each bring a meal on a given day in the first weeks home. People want to help, and a meal is one of the most useful things they can do.
 

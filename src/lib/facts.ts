@@ -72,15 +72,18 @@ export function questionsDue({ answers, now, dueDate }: { answers: readonly Answ
 }
 
 /**
- * What a question decides: the items it shows or hides (`when`), whose words
- * it changes (`$id` in the body), or whose deadline it counts back from.
+ * What a question decides: the items it shows or hides (`when`), or one of
+ * whose tasks, whose words it changes (`$id` in the body), or whose deadline it
+ * counts back from.
  */
 export function decides(id: string, items: readonly Item[]): Item[] {
   // A private entry is never named where both of you see it, settings included.
   return items.filter(
     (item) =>
       !item.private &&
-      (Object.keys(item.when).some((key) => key.split(".")[0] === id) || item.variables.includes(id) || item.tasks.some((t) => t.deadlineFrom?.fact === id))
+      ([item.when, ...item.tasks.map((t) => t.when)].some((when) => Object.keys(when).some((key) => key.split(".")[0] === id)) ||
+        item.variables.includes(id) ||
+        item.tasks.some((t) => t.deadlineFrom?.fact === id))
   );
 }
 

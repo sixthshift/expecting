@@ -6,6 +6,8 @@ topic: birth
 ask: I had a caesarean last time. Can I have a vaginal birth?
 aliases: [VBAC, NBAC, TOLAC, next birth after caesarean, repeat caesarean, birth after caesarean]
 weeks: [12, 36]
+decide_by: 26
+when: { firstBaby: no, previousCaesarean: yes }
 who: together
 stakes: high
 summary: "Often, yes: many people who've had a caesarean can safely plan a vaginal birth next time, though some end up with an emergency caesarean and there's a small chance of the scar tearing; a planned repeat caesarean is the other option, with its own risks."

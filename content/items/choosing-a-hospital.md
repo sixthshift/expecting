@@ -6,6 +6,7 @@ topic: care
 ask: Which hospital should we book into?
 aliases: [which hospital, catchment, maternity hospital, where to give birth, hospital catchment area]
 weeks: [4, 12]
+decide_by: 10
 who: together
 stakes: high
 summary: "As a public patient you may book at the local maternity hospital for your area; with a private obstetrician the hospital comes with the doctor. Either way, book as early as you can."

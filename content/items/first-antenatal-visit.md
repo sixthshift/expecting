@@ -16,6 +16,7 @@ checked: 2026-10-29
 tasks:
   - id: book-first-gp-visit
     title: Book a GP visit to talk through care options and get a referral
+    who: carrying
     due: 6
 ---
 "Antenatal" just means before birth. The first antenatal visit is best before 10 weeks, ideally at about 6 to 8 weeks.

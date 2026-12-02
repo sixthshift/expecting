@@ -16,6 +16,10 @@ sources:
     url: https://moneysmart.gov.au/how-life-insurance-works/income-protection-insurance
 related: [wills-and-guardianship, budgeting-for-leave]
 checked: 2026-10-29
+tasks:
+  - id: check-cover-through-super
+    title: Check what life cover and income protection you already have through super
+    due: 24
 ---
 This isn't financial advice, and it isn't a sales pitch: it's what Moneysmart, the government's money site, says to think through. For a decision about your own cover, Moneysmart points you to a financial adviser.
 

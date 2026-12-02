@@ -6,6 +6,7 @@ topic: birth
 ask: Can I have a water birth?
 aliases: [birth pool, water immersion, bath in labour, giving birth in the pool, water birth]
 weeks: [28, 38]
+decide_by: 34
 stakes: medium
 summary: "Labouring in warm water can ease pain and may lower your need for an epidural; giving birth in water is considered safe in a low-risk pregnancy where the hospital offers it, so ask early whether yours does."
 sources:

@@ -10,7 +10,7 @@ tasks:
   - id: agree-who-hears-first
     title: Agree who hears first, and who's allowed to share the news
     opens: 32
-    due: 36
+    due: 34
     keeps: { people: hearing }
   - id: announcement-message-list
     title: Make a contact list and a ready-to-send message for the birth

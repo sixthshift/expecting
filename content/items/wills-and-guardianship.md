@@ -16,6 +16,13 @@ sources:
     url: https://moneysmart.gov.au/how-life-insurance-works/life-cover
 related: [life-insurance-and-income-protection, parental-leave-pay-superannuation]
 checked: 2026-10-29
+tasks:
+  - id: make-wills-name-guardian
+    title: Make or update your wills, naming a guardian for the baby
+    due: 32
+  - id: nominate-super-beneficiaries
+    title: Nominate beneficiaries with each of your super funds
+    due: 32
 ---
 It's not the cheeriest job on the list, but it's a short one, and a baby is exactly the change it's meant for. Moneysmart says everyone over 18 should have a will, and to update it when your situation changes, naming having children as one of those times.
 

@@ -6,6 +6,7 @@ topic: birth
 ask: Who should be in the room, and how many people can we have?
 aliases: [birth partner, support people, mum at the birth, doula, student midwife]
 weeks: [28, 36]
+decide_by: 28
 who: together
 stakes: medium
 summary: "Choose someone who'll stay with you, keep calm and speak up for you, line up a backup, and ask your hospital how many support people it allows; for a caesarean it's usually one."

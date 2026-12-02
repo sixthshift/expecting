@@ -22,6 +22,10 @@ tasks:
   - id: get-proof-of-birth-signed
     title: Have the doctor or midwife complete the Proof of Birth declaration
     due: 42
+  - id: finalise-pre-birth-claim
+    title: Tell Services Australia the baby's born, with the proof of birth, to finalise the pre-birth claim
+    # Within 56 days of the baby coming into your care.
+    due: 42
 ---
 After the birth, your hospital or midwife gives you a **Parent Pack**. Inside is a **Newborn Child Declaration**. It's a small piece of paper that does a lot of work, so look after it.
 

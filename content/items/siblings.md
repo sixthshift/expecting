@@ -15,12 +15,13 @@ tasks:
     due: 28
   - id: arrange-older-child-care-for-birth
     title: Arrange who minds the older child when labour starts, and a back-up
+    who: partner
     opens: 28
     due: 34
   - id: buy-gift-from-the-baby
     title: Buy a gift from the baby for the older child
     opens: 30
-    due: 36
+    due: 34
 checked: 2026-10-31
 ---
 A new baby is a big change for an older child. Feeling left out, blaming the baby, or going backwards for a while (with toileting or sleep) is common and normal.

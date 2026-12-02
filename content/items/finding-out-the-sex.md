@@ -14,6 +14,7 @@ sources:
 tasks:
   - id: sealed-envelope
     title: Ask for the sex in a sealed envelope, if you want a reveal
+    who: carrying
     opens: 17
     due: 20
 checked: 2026-11-02

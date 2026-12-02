@@ -64,7 +64,10 @@ its own urgency wording: never softer, never stronger, never merged.
   optionally `opens`, `due`, `deadline`, `who`, `when` and `keeps`; see CLAUDE.md,
   Content). A task's `when` narrows the entry's, as a line's does: the
   health fund's tasks are `{ cover: yes }`, so they go once you've said
-  you're going public. `keeps` is what doing it keeps, and the task offers the way
+  you're going public. A job each of you does for yourself (notice to
+an employer) is a task for each, `who: carrying` and `who: partner`, each
+with its own answer (`when: { work.partner: [employee] }`); a deadline
+counted from a date (`leaveStart`) then counts from that person's. `keeps` is what doing it keeps, and the task offers the way
   there: `letter` (a letter to the baby), `photo`, or a first
   (`{ first: told-family }`, from `src/lib/journal/firsts.ts`); kept, it's ticked.
 - `card`: no headings; a paragraph or two.
@@ -88,7 +91,10 @@ first aid course, first-trimester screening), what only some need (your own
 Medicare card, a cervical screening test that may not be due, the partner's
 booster if it's been ten years), and anything about feeding. A task's own
 `when` takes off what the answers already rule out, so "core" never has to
-mean "everyone".
+mean "everyone": booking the caesarean date is core, for those planning one.
+
+A decision's `decide_by` is offered on To do at its week, as a choice is:
+set it only when the entry's `## When to decide` gives a time.
 
 ## Lines: what to get
 

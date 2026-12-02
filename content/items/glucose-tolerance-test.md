@@ -15,6 +15,7 @@ checked: 2026-10-29
 tasks:
   - id: book-glucose-tolerance-test
     title: Book the glucose tolerance test
+    who: carrying
     due: 25
     # Screening is between 24 and 28 weeks.
     deadline: 28

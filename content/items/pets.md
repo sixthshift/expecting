@@ -20,11 +20,12 @@ tasks:
   - id: install-baby-gates
     title: Put up baby gates or barriers to keep pets out of the baby's spaces
     opens: 30
-    due: 36
+    due: 38
   - id: arrange-pet-care-for-birth
     title: Arrange who looks after the pets while you're at the hospital
+    who: partner
     opens: 30
-    due: 36
+    due: 34
 related: [pets-and-the-baby, cat-litter]
 checked: 2026-11-01
 ---

@@ -6,6 +6,7 @@ topic: birth
 ask: Do I want the injection for the placenta?
 aliases: [third stage management, Syntocinon injection after birth, natural third stage, physiological third stage, active third stage, afterbirth]
 weeks: [30, 38]
+decide_by: 36
 who: carrying
 stakes: medium
 summary: "After the baby, the placenta comes either with an oxytocin injection and help from your midwife (active, usually up to 30 minutes, less bleeding) or on its own with your contractions (physiological, up to an hour); the Royal Australian and New Zealand College of Obstetricians and Gynaecologists (RANZCOG) recommends active for everyone, and you can choose physiological if you're well informed."

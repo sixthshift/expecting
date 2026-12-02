@@ -22,6 +22,10 @@ tasks:
   - id: choose-ftb-payment-choice
     title: Choose how to get Family Tax Benefit, fortnightly or after the year ends
     due: 30
+  - id: include-ftb-in-pre-birth-claim
+    title: Include Family Tax Benefit in the pre-birth claim
+    opens: 27
+    due: 30
 ---
 You claim Family Tax Benefit (FTB) online in your Centrelink account through myGov, under **Apply for Family Assistance Payments (including Paid Parental Leave)**: the same claim as Parental Leave Pay.
 

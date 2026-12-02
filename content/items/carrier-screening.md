@@ -6,6 +6,7 @@ topic: tests
 ask: Should we have carrier screening, and does Medicare cover it now?
 aliases: [reproductive carrier screening, genetic carrier screening, three-condition screen, cystic fibrosis carrier, SMA carrier, fragile X carrier, expanded carrier screening, Mackenzie's Mission]
 weeks: [4, 12]
+decide_by: 8
 who: together
 stakes: high
 summary: "A blood or saliva test for whether you carry a condition like cystic fibrosis; Medicare rebates the three-condition test, results take 2 to 8 weeks, so it's worth asking about at the first visit."

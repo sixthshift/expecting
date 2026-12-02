@@ -6,6 +6,7 @@ topic: labour
 ask: What are my options for pain relief, and do I have to decide now?
 aliases: [pain management in labour, drug-free labour, natural birth, vaginal birth, epidural or not, pain relief options]
 weeks: [30, 38]
+decide_by: 35
 who: carrying
 stakes: high
 summary: "There are many ways to manage labour pain, from moving, water and massage through transcutaneous electrical nerve stimulation (TENS) and water injections to gas, opioids and an epidural; talk your preferences through with your midwife or doctor before labour, with a plan B, and know it's normal to change your mind."

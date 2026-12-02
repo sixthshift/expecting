@@ -6,6 +6,7 @@ topic: care
 ask: How does it work with a private obstetrician?
 aliases: [private OB, obstetrician, private hospital, private maternity, specialist care]
 weeks: [4, 42]
+core: true
 stakes: high
 summary: "You see the same specialist through pregnancy, birth and after; you need a GP referral to claim Medicare, and costs vary a lot, so ask about fees before the first appointment."
 sources:
@@ -17,6 +18,11 @@ sources:
     url: https://www.pregnancybirthbaby.org.au/healthcare-and-services/medicare-insurance-and-digital-services/private-health-insurance-and-pregnancy
 related: [obstetrician-out-of-pocket-costs, private-health-insurance-and-pregnancy, choosing-your-model-of-care, private-patient-in-a-public-hospital]
 checked: 2026-10-29
+tasks:
+  - id: ask-obstetrician-fees
+    title: Ask the obstetrician about fees and out-of-pocket costs before the first appointment
+    due: 8
+    when: { care: obstetrician }
 ---
 With a private obstetrician, the doctor you choose looks after you through pregnancy, labour and the weeks after. Your check-ups are in their rooms. The birth is usually in a private hospital, though some obstetricians care for private patients in public hospitals.
 

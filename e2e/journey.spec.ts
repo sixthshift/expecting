@@ -503,7 +503,8 @@ test("Home opens with what to do now: a deadline coming up first, and why", asyn
   const tasks = toDo.getByRole("checkbox");
   await expect(tasks.nth(0)).toHaveAccessibleName("Book the glucose tolerance test");
   await expect(tasks.nth(1)).toHaveAccessibleName("Give your employer written notice of parental leave");
-  await expect(toDo.getByText("deadline week 30")).toBeVisible();
+  // Each of you working gives your own notice, so both carry the deadline.
+  await expect(toDo.getByText("deadline week 30")).toHaveCount(2);
   await toDo.getByRole("link", { name: "Why: Give your employer written notice of parental leave" }).click();
   await expect(page.getByRole("heading", { level: 1, name: "Telling your employer about parental leave" })).toBeAttached();
 });
