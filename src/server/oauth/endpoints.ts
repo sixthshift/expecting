@@ -1,44 +1,29 @@
 // The OAuth 2.1 endpoints an MCP client finds and uses on its own: the two
 // metadata documents, dynamic registration, the token endpoint and
 // revocation. All open (they are how a token is got); the authorising itself
-// is the page /connect, behind the password. Clients are public: no secret,
-// PKCE instead. Bearer tokens, never cookies, so any origin may call.
+// is the page /connect, behind the password (./consent.ts). Clients are
+// public: no secret, PKCE instead. Expecting has no scopes: a connection can
+// do what the person who allowed it can.
 
 import { z } from "zod";
 import { ConnectionsRepo } from "../../db/models/connections/repo";
-import { CONNECT_PATH, MCP_PATH, redirectAllowed } from "../../lib/connect";
+import { CONNECT_PATH, OAUTH_PATHS, redirectAllowed } from "../../lib/connect";
+import { clientKey } from "../auth/gate";
+import { LoginLimiter } from "../auth/password";
 import { getDb } from "../core/db";
-import { publicOrigin } from "./origin";
+import { json, oauthError } from "./http";
+import { mcpResource, publicOrigin, resourceMatches } from "./origin";
 
-export const CORS = {
-  "access-control-allow-origin": "*",
-  "access-control-allow-methods": "GET, POST, DELETE, OPTIONS",
-  "access-control-allow-headers": "authorization, content-type, mcp-protocol-version, mcp-session-id, last-event-id",
-  "access-control-expose-headers": "www-authenticate, mcp-session-id",
-};
-
-function json(body: unknown, status = 200, headers: Record<string, string> = {}): Response {
-  return Response.json(body, { status, headers: { ...CORS, "cache-control": "no-store", ...headers } });
-}
-
-function oauthError(error: string, description: string, status = 400): Response {
-  return json({ error, error_description: description }, status);
-}
-
-/** An answer to a CORS preflight. */
-export function preflight(): Response {
-  return new Response(null, { status: 204, headers: CORS });
-}
-
-/** Where the protected resource's metadata is, for a 401 to point at (RFC 9728). */
-export function resourceMetadataUrl(request: Request): string {
-  return `${publicOrigin(request)}/.well-known/oauth-protected-resource${MCP_PATH}`;
-}
-
-/** GET /.well-known/oauth-protected-resource[/api/mcp]: what /api/mcp is and who authorises it. */
+/** GET /.well-known/oauth-protected-resource[/api/mcp]: what /api/mcp is and who authorises it (RFC 9728). */
 export function protectedResource(request: Request): Response {
   const origin = publicOrigin(request);
-  return json({ resource: `${origin}${MCP_PATH}`, authorization_servers: [origin], bearer_methods_supported: ["header"], resource_name: "Expecting" });
+  return json({
+    resource: mcpResource(request),
+    authorization_servers: [origin],
+    bearer_methods_supported: ["header"],
+    scopes_supported: [],
+    resource_name: "Expecting",
+  });
 }
 
 /** GET /.well-known/oauth-authorization-server: where to register, authorise and swap codes (RFC 8414). */
@@ -47,14 +32,16 @@ export function authorizationServer(request: Request): Response {
   return json({
     issuer: origin,
     authorization_endpoint: `${origin}${CONNECT_PATH}`,
-    token_endpoint: `${origin}/api/oauth/token`,
-    registration_endpoint: `${origin}/api/oauth/register`,
-    revocation_endpoint: `${origin}/api/oauth/revoke`,
+    token_endpoint: `${origin}${OAUTH_PATHS.token}`,
+    registration_endpoint: `${origin}${OAUTH_PATHS.register}`,
+    revocation_endpoint: `${origin}${OAUTH_PATHS.revoke}`,
+    scopes_supported: [],
     response_types_supported: ["code"],
     grant_types_supported: ["authorization_code", "refresh_token"],
     code_challenge_methods_supported: ["S256"],
     token_endpoint_auth_methods_supported: ["none"],
     revocation_endpoint_auth_methods_supported: ["none"],
+    authorization_response_iss_parameter_supported: true,
   });
 }
 
@@ -63,14 +50,22 @@ const registration = z.object({
   redirect_uris: z.array(z.string().max(2000)).min(1).max(10),
 });
 
+/** Registering is open to anyone: this many an hour from one address, and this many waiting to be connected in all. */
+export const registrations = new LoginLimiter(20, 60 * 60_000);
+const MAX_UNCONNECTED = 100;
+
 /** POST /api/oauth/register: a client registers itself (RFC 7591). Every one is public, whatever it asked for. */
 export async function register(request: Request, now: Date = new Date()): Promise<Response> {
+  const from = clientKey(request);
+  if (registrations.locked(from, now.getTime())) return oauthError("too_many_requests", "Too many registrations: try again later", 429);
   const parsed = registration.safeParse(await request.json().catch(() => null));
   if (!parsed.success) return oauthError("invalid_client_metadata", "Needs redirect_uris");
   const { client_name, redirect_uris } = parsed.data;
   if (!redirect_uris.every(redirectAllowed)) return oauthError("invalid_redirect_uri", "Redirects go over HTTPS, or to this machine");
   const repo = new ConnectionsRepo(getDb());
   repo.prune(now);
+  if (repo.unconnectedClients() >= MAX_UNCONNECTED) return oauthError("too_many_requests", "Too many clients waiting to connect: try again later", 429);
+  registrations.fail(from, now.getTime());
   const client = repo.register(client_name ?? "An assistant", redirect_uris, now);
   return json(
     {
@@ -117,7 +112,9 @@ export async function token(request: Request, now: Date = new Date()): Promise<R
   const params = await form(request);
   const clientId = params.get("client_id") ?? "";
   const repo = new ConnectionsRepo(getDb());
-  if (!repo.client(clientId)) return oauthError("invalid_client", "Unknown client", 401);
+  repo.prune(now);
+  if (!repo.client(clientId)) return oauthError("invalid_client", "Unknown client: register again", 401);
+  if (!resourceMatches(params.get("resource"), request)) return oauthError("invalid_target", `Expecting answers only for ${mcpResource(request)}`);
   let tokens: ReturnType<ConnectionsRepo["redeem"]>;
   switch (params.get("grant_type")) {
     case "authorization_code": {
@@ -135,9 +132,9 @@ export async function token(request: Request, now: Date = new Date()): Promise<R
   return json({ access_token: tokens.accessToken, token_type: "Bearer", expires_in: tokens.expiresIn, refresh_token: tokens.refreshToken });
 }
 
-/** POST /api/oauth/revoke: drop a token (RFC 7009). Always a 200, known or not. */
+/** POST /api/oauth/revoke: drop a token (RFC 7009); a refresh token ends its connection. Always a 200, known or not. */
 export async function revoke(request: Request): Promise<Response> {
   const t = (await form(request)).get("token");
   if (t) new ConnectionsRepo(getDb()).revoke(t);
-  return new Response(null, { status: 200, headers: CORS });
+  return json({});
 }

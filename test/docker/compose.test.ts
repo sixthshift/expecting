@@ -1,7 +1,7 @@
 // docker/docker-compose.yml is text, so its contract is asserted here: one
 // `expecting` service pulling the published image, on port 9966 with the host
 // data folder (EXPECTING_DATA_DIR, default ./data) bind-mounted at
-// DATA_DIR=/data, and logins on unless EXPECTING_LOGIN says off. Docker
+// DATA_DIR=/data, logins on unless EXPECTING_LOGIN says off, and EXPECTING_URL passed through. Docker
 // itself is not run under vitest.
 import { readFileSync } from "node:fs";
 import { join } from "node:path";
@@ -70,8 +70,13 @@ describe("compose file", () => {
     expect(envValue(expecting.environment, "DATA_DIR")).toBe("/data");
   });
 
-  test("logins are on unless the host turns them off; the password itself is chosen in the app; the day is Sydney's unless EXPECTING_TZ says", () => {
-    expect(expecting.environment).toEqual({ DATA_DIR: "/data", EXPECTING_LOGIN: "${EXPECTING_LOGIN:-on}", TZ: "${EXPECTING_TZ:-Australia/Sydney}" });
+  test("logins are on unless the host turns them off; the password itself is chosen in the app; the day is Sydney's unless EXPECTING_TZ says; the public address is the host's to give", () => {
+    expect(expecting.environment).toEqual({
+      DATA_DIR: "/data",
+      EXPECTING_LOGIN: "${EXPECTING_LOGIN:-on}",
+      TZ: "${EXPECTING_TZ:-Australia/Sydney}",
+      EXPECTING_URL: "${EXPECTING_URL:-}",
+    });
   });
 
   test("restarts unless stopped", () => {

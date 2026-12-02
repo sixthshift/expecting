@@ -1,46 +1,28 @@
 import { createRoute } from "@tanstack/react-router";
+import { OAUTH_PATHS } from "../../lib/connect";
 import { rootRoute } from "../../routes/root";
-import { authorizationServer, preflight, protectedResource, register, revoke, token } from "../../server/oauth/endpoints";
+import { authorizationServer, protectedResource, register, revoke, token } from "../../server/oauth/endpoints";
+import { preflight } from "../../server/oauth/http";
 
 // How an MCP client finds out how to connect, registers, and gets and drops
-// tokens (src/server/oauth/endpoints.ts). Open, like /api/health: the
-// authorising is /connect, behind the password.
+// tokens (src/server/oauth/endpoints.ts), at OAUTH_PATHS, which the gate keeps
+// open: the authorising is /connect, behind the password.
 
-const protectedResourceRoute = createRoute({
-  getParentRoute: () => rootRoute,
-  path: "/.well-known/oauth-protected-resource",
-  server: { handlers: { GET: ({ request }) => protectedResource(request), OPTIONS: () => preflight() } },
-});
+type Handler = (request: Request) => Response | Promise<Response>;
 
-/** The same, at the address RFC 9728 derives from /api/mcp. */
-const mcpResourceRoute = createRoute({
-  getParentRoute: () => rootRoute,
-  path: "/.well-known/oauth-protected-resource/api/mcp",
-  server: { handlers: { GET: ({ request }) => protectedResource(request), OPTIONS: () => preflight() } },
-});
+function open(path: string, method: "GET" | "POST", handle: Handler) {
+  return createRoute({
+    getParentRoute: () => rootRoute,
+    path,
+    server: { handlers: { [method]: ({ request }: { request: Request }) => handle(request), OPTIONS: () => preflight() } },
+  });
+}
 
-const authorizationServerRoute = createRoute({
-  getParentRoute: () => rootRoute,
-  path: "/.well-known/oauth-authorization-server",
-  server: { handlers: { GET: ({ request }) => authorizationServer(request), OPTIONS: () => preflight() } },
-});
-
-const registerRoute = createRoute({
-  getParentRoute: () => rootRoute,
-  path: "/api/oauth/register",
-  server: { handlers: { POST: ({ request }) => register(request), OPTIONS: () => preflight() } },
-});
-
-const tokenRoute = createRoute({
-  getParentRoute: () => rootRoute,
-  path: "/api/oauth/token",
-  server: { handlers: { POST: ({ request }) => token(request), OPTIONS: () => preflight() } },
-});
-
-const revokeRoute = createRoute({
-  getParentRoute: () => rootRoute,
-  path: "/api/oauth/revoke",
-  server: { handlers: { POST: ({ request }) => revoke(request), OPTIONS: () => preflight() } },
-});
-
-export const oauthRoutes = [protectedResourceRoute, mcpResourceRoute, authorizationServerRoute, registerRoute, tokenRoute, revokeRoute] as const;
+export const oauthRoutes = [
+  open(OAUTH_PATHS.protectedResource, "GET", protectedResource),
+  open(OAUTH_PATHS.mcpProtectedResource, "GET", protectedResource),
+  open(OAUTH_PATHS.authorizationServer, "GET", authorizationServer),
+  open(OAUTH_PATHS.register, "POST", (request) => register(request)),
+  open(OAUTH_PATHS.token, "POST", (request) => token(request)),
+  open(OAUTH_PATHS.revoke, "POST", revoke),
+] as const;

@@ -2,31 +2,27 @@ import { WebStandardStreamableHTTPServerTransport } from "@modelcontextprotocol/
 import { createRoute } from "@tanstack/react-router";
 import { MCP_PATH } from "../../lib/connect";
 import { rootRoute } from "../../routes/root";
-import { grantOf } from "../../server/auth/gate";
-import { CORS, preflight, resourceMetadataUrl } from "../../server/oauth/endpoints";
+import { bearerRefusal, grantOf } from "../../server/oauth/bearer";
+import { oauthError, preflight, withCors } from "../../server/oauth/http";
+import { originAllowed } from "../../server/oauth/origin";
 import { mcpServer } from "../mcp/server";
 
 /**
  * /api/mcp: Expecting for Claude (src/api/mcp/). Streamable HTTP, stateless:
  * a server and a transport per request, answered as JSON, nothing kept
- * between. Judged by its bearer token, never the cookie: without a live one,
- * a 401 pointing at how to get one (RFC 9728).
+ * between. A request from a page not allowed to call it is a 403 (`originAllowed`,
+ * against DNS rebinding); then it is judged by its bearer token, never the
+ * cookie: without a live one, a 401 pointing at how to get one
+ * (src/server/oauth/bearer.ts).
  */
 export async function handleMcp(request: Request): Promise<Response> {
+  if (!originAllowed(request)) return oauthError("forbidden_origin", "Not from a page allowed to call Expecting", 403);
   const grant = grantOf(request);
-  if (!grant) {
-    return Response.json(
-      { error: "invalid_token", error_description: "Connect first" },
-      { status: 401, headers: { ...CORS, "www-authenticate": `Bearer resource_metadata="${resourceMetadataUrl(request)}"` } }
-    );
-  }
+  if (!grant) return bearerRefusal(request);
   const transport = new WebStandardStreamableHTTPServerTransport({ sessionIdGenerator: undefined, enableJsonResponse: true });
   const server = mcpServer(grant);
   await server.connect(transport);
-  const response = await transport.handleRequest(request);
-  const headers = new Headers(response.headers);
-  for (const [key, value] of Object.entries(CORS)) headers.set(key, value);
-  return new Response(response.body, { status: response.status, headers });
+  return withCors(await transport.handleRequest(request));
 }
 
 export const mcpRoute = createRoute({

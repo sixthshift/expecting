@@ -1,7 +1,7 @@
 import { mkdtempSync, rmSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
-import { afterAll, beforeAll, describe, expect, test, vi } from "vitest";
+import { afterAll, afterEach, beforeAll, beforeEach, describe, expect, test, vi } from "vitest";
 
 // The OAuth endpoints against a real database in a temp DATA_DIR, through a
 // whole connection: register, approve (as /connect does), swap, refresh.
@@ -9,6 +9,8 @@ let dir: string;
 let oauth: typeof import("../../src/server/oauth/endpoints");
 let db: typeof import("../../src/server/core/db");
 let gate: typeof import("../../src/server/auth/gate");
+let bearer: typeof import("../../src/server/oauth/bearer");
+let consent: typeof import("../../src/server/oauth/consent");
 let ConnectionsRepo: typeof import("../../src/db/models/connections/repo").ConnectionsRepo;
 let PeopleRepo: typeof import("../../src/db/models/people/repo").PeopleRepo;
 
@@ -19,6 +21,8 @@ beforeAll(async () => {
   oauth = await import("../../src/server/oauth/endpoints");
   db = await import("../../src/server/core/db");
   gate = await import("../../src/server/auth/gate");
+  bearer = await import("../../src/server/oauth/bearer");
+  consent = await import("../../src/server/oauth/consent");
   ({ ConnectionsRepo } = await import("../../src/db/models/connections/repo"));
   ({ PeopleRepo } = await import("../../src/db/models/people/repo"));
 });
@@ -48,9 +52,11 @@ test("the metadata says where to register, authorise and swap, at the public add
     authorization_endpoint: `${ORIGIN}/connect`,
     token_endpoint: `${ORIGIN}/api/oauth/token`,
     code_challenge_methods_supported: ["S256"],
+    scopes_supported: [],
+    authorization_response_iss_parameter_supported: true,
   });
   const resource = await oauth.protectedResource(request).json();
-  expect(resource).toMatchObject({ resource: `${ORIGIN}/api/mcp`, authorization_servers: [ORIGIN] });
+  expect(resource).toMatchObject({ resource: `${ORIGIN}/api/mcp`, authorization_servers: [ORIGIN], scopes_supported: [] });
 });
 
 describe("registering", () => {
@@ -60,14 +66,72 @@ describe("registering", () => {
     const local = await oauth.register(post("/api/oauth/register", JSON.stringify({ redirect_uris: ["http://localhost:33418/callback"] }), "application/json"));
     expect(local.status).toBe(201);
   });
+
+  test("is limited from one address", async () => {
+    const from = (n: number) =>
+      oauth.register(
+        new Request(`${ORIGIN}/api/oauth/register`, {
+          method: "POST",
+          headers: { "content-type": "application/json", "x-forwarded-for": "203.0.113.9" },
+          body: JSON.stringify({ client_name: `Spam ${n}`, redirect_uris: ["https://spam.example/cb"] }),
+        })
+      );
+    const statuses = [];
+    for (let n = 0; n < 21; n++) statuses.push((await from(n)).status);
+    expect(statuses.slice(0, 20).every((s) => s === 201)).toBe(true);
+    expect(statuses[20]).toBe(429);
+  });
 });
 
-test("a whole connection: register, approve, swap the code with its verifier, call, refresh", async () => {
+describe("consenting at /connect", () => {
+  const at = new Request(`${ORIGIN}/connect`);
+  beforeEach(() => {
+    vi.stubEnv("EXPECTING_URL", ORIGIN);
+  });
+  afterEach(() => {
+    vi.stubEnv("EXPECTING_URL", "");
+  });
+
+  test("needs Expecting's public address set, but on this machine, where the request's own is true", () => {
+    const client = new ConnectionsRepo(db.getDb()).register("MCPHub", ["https://mcphub.example/oauth/callback"]);
+    vi.stubEnv("EXPECTING_URL", "");
+    expect(consent.consentFor(at, client.id, "https://mcphub.example/oauth/callback", undefined)).toEqual({ ok: false, why: "no-address" });
+    const forged = new Request(`${ORIGIN}/connect`, { headers: { "x-forwarded-host": "expecting.example.ts.net", "x-forwarded-proto": "https" } });
+    expect(consent.consentFor(forged, client.id, "https://mcphub.example/oauth/callback", undefined)).toMatchObject({ ok: false, why: "no-address" });
+    const local = new Request("http://localhost:9966/connect");
+    expect(consent.consentFor(local, client.id, "https://mcphub.example/oauth/callback", undefined)).toMatchObject({
+      ok: true,
+      issuer: "http://localhost:9966",
+    });
+  });
+
+  test("names the client and where it sends you back to", () => {
+    const client = new ConnectionsRepo(db.getDb()).register("MCPHub", ["https://mcphub.example/oauth/callback"]);
+    expect(consent.consentFor(at, client.id, "https://mcphub.example/oauth/callback", `${ORIGIN}/api/mcp`)).toEqual({
+      ok: true,
+      clientName: "MCPHub",
+      sendsTo: "mcphub.example",
+      issuer: ORIGIN,
+    });
+  });
+
+  test("refuses a client it doesn't know, an address it didn't register, or another resource", () => {
+    const client = new ConnectionsRepo(db.getDb()).register("MCPHub", ["https://mcphub.example/oauth/callback"]);
+    expect(consent.consentFor(at, "nobody", "https://mcphub.example/oauth/callback", undefined)).toEqual({ ok: false, why: "unknown-client" });
+    expect(consent.consentFor(at, client.id, "https://evil.example/cb", undefined)).toEqual({ ok: false, why: "bad-redirect" });
+    expect(consent.consentFor(at, client.id, "https://mcphub.example/oauth/callback", "https://other.example/api/mcp")).toEqual({
+      ok: false,
+      why: "bad-resource",
+    });
+  });
+});
+
+test("a whole connection: register, approve, swap the code with its verifier, call, refresh, revoke", async () => {
   const registered = await (
     await oauth.register(post("/api/oauth/register", JSON.stringify({ client_name: "Claude", redirect_uris: [CALLBACK] }), "application/json"))
   ).json();
   const person = new PeopleRepo(db.getDb()).add("Sam", "carrying");
-  const code = new ConnectionsRepo(db.getDb()).approve(registered.client_id, person.id, challenge, CALLBACK);
+  const code = new ConnectionsRepo(db.getDb()).allow(registered.client_id, person.id, challenge, CALLBACK);
 
   const wrong = await oauth.token(
     post(
@@ -83,7 +147,7 @@ test("a whole connection: register, approve, swap the code with its verifier, ca
   );
   expect(wrong.status).toBe(400);
 
-  const again = new ConnectionsRepo(db.getDb()).approve(registered.client_id, person.id, challenge, CALLBACK);
+  const again = new ConnectionsRepo(db.getDb()).allow(registered.client_id, person.id, challenge, CALLBACK);
   const swapped = await oauth.token(
     post(
       "/api/oauth/token",
@@ -96,14 +160,27 @@ test("a whole connection: register, approve, swap the code with its verifier, ca
       }).toString()
     )
   );
+  const elsewhere = await oauth.token(
+    post(
+      "/api/oauth/token",
+      new URLSearchParams({
+        grant_type: "authorization_code",
+        client_id: registered.client_id,
+        code: again,
+        resource: "https://other.example/api/mcp",
+      }).toString()
+    )
+  );
+  expect(elsewhere.status).toBe(400);
+  expect((await elsewhere.json()).error).toBe("invalid_target");
   expect(swapped.status).toBe(200);
   const tokens = await swapped.json();
   expect(tokens).toMatchObject({ token_type: "Bearer", expires_in: 86_400 });
 
   const call = new Request(`${ORIGIN}/api/mcp`, { method: "POST", headers: { authorization: `Bearer ${tokens.access_token}` } });
   expect(gate.gate(call)).toBeNull();
-  expect(gate.grantOf(call)?.personId).toBe(person.id);
-  expect(gate.grantOf(new Request(`${ORIGIN}/api/mcp`, { method: "POST", headers: { authorization: "Bearer nonsense" } }))).toBeNull();
+  expect(bearer.grantOf(call)?.personId).toBe(person.id);
+  expect(bearer.grantOf(new Request(`${ORIGIN}/api/mcp`, { method: "POST", headers: { authorization: "Bearer nonsense" } }))).toBeNull();
 
   const refreshed = await oauth.token(
     post(
@@ -112,10 +189,13 @@ test("a whole connection: register, approve, swap the code with its verifier, ca
     )
   );
   expect(refreshed.status).toBe(200);
-  expect(gate.grantOf(call)).not.toBeNull();
+  expect(bearer.grantOf(call)).toBeNull();
+  const fresh = await refreshed.json();
+  const next = new Request(`${ORIGIN}/api/mcp`, { method: "POST", headers: { authorization: `Bearer ${fresh.access_token}` } });
+  expect(bearer.grantOf(next)?.personId).toBe(person.id);
 
-  await oauth.revoke(post("/api/oauth/revoke", new URLSearchParams({ token: tokens.access_token }).toString()));
-  expect(gate.grantOf(call)).toBeNull();
+  await oauth.revoke(post("/api/oauth/revoke", new URLSearchParams({ token: fresh.refresh_token }).toString()));
+  expect(bearer.grantOf(next)).toBeNull();
 });
 
 test("the OAuth endpoints are open; the rest of /api still isn't", () => {

@@ -41,6 +41,21 @@ describe("without a session", () => {
     expect(response?.headers.get("location")).toBe("http://expecting.lan/login?next=%2Fsettings");
   });
 
+  test("behind a proxy that ends HTTPS, log in is at the public address", () => {
+    const response = gateModule.gate(
+      request("/connect?state=s", { headers: { accept: "text/html", "x-forwarded-proto": "https", "x-forwarded-host": "example.test" } })
+    );
+    expect(response?.status).toBe(302);
+    expect(response?.headers.get("location")).toBe("https://example.test/login?next=%2Fconnect%3Fstate%3Ds");
+    const head = gateModule.gate(request("/settings", { method: "HEAD", headers: { accept: "text/html" } }));
+    expect(head?.status).toBe(302);
+  });
+
+  test("a probe under /.well-known/ that isn't ours is not found, not refused", () => {
+    expect(gateModule.gate(request("/.well-known/openid-configuration"))?.status).toBe(404);
+    expect(gateModule.gate(request("/.well-known/oauth-authorization-server"))).toBeNull();
+  });
+
   test("an API call is refused", () => {
     expect(gateModule.gate(request("/api/anything", { method: "POST" }))?.status).toBe(401);
   });

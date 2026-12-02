@@ -8,7 +8,7 @@
 # Settings. EXPECTING_LOGIN=off in docker/.env does without passwords, and
 # EXPECTING_TZ sets where you are (Australia/Perth; Sydney's otherwise).
 # test/docker/compose.test.ts asserts the image, service name, port, volume,
-# DATA_DIR, EXPECTING_LOGIN and TZ.
+# DATA_DIR, EXPECTING_LOGIN, TZ and EXPECTING_URL.
 services:
   expecting:
     image: ${EXPECTING_IMAGE:-ghcr.io/sixthshift/expecting:latest}
@@ -26,4 +26,7 @@ services:
       # Where you are (EXPECTING_TZ), so the day Claude keeps things on is
       # yours: a phone says its own day, Claude has none (docs/development.md).
       TZ: ${EXPECTING_TZ:-Australia/Sydney}
+      # The public HTTPS address Expecting is reached at (https://expecting.example.com),
+      # for connecting Claude: without it, /connect refuses (docs/development.md).
+      EXPECTING_URL: ${EXPECTING_URL:-}
     restart: unless-stopped

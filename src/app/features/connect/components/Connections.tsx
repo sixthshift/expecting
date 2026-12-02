@@ -1,8 +1,7 @@
 import { Button } from "@sixthshift/design-system/button";
-import { connectionsSaves, useConnectionsQuery } from "../../../../api/rpc/connections";
+import { connectionsSaves, useConnectionsQuery, useMcpAddressQuery } from "../../../../api/rpc/connections";
 import { useAccessQuery } from "../../../../api/rpc/session";
 import { CopyLine } from "../../../../components/CopyLine";
-import { MCP_PATH } from "../../../../lib/connect";
 import { formatDate, type ISODate } from "../../../../lib/dates";
 import { useSave } from "../../../hooks/useSave";
 
@@ -11,7 +10,7 @@ export function Connections() {
   const { data: connections } = useConnectionsQuery();
   const { data: login } = useAccessQuery({ select: (access) => access.login });
   const disconnect = useSave(connectionsSaves.disconnect);
-  const address = `${window.location.origin}${MCP_PATH}`;
+  const { data: address } = useMcpAddressQuery();
 
   return (
     <div className="flex flex-col gap-4 rounded-xl border border-border-subtle bg-bg-normal p-4">

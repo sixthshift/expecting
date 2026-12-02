@@ -29,7 +29,7 @@ beforeAll(async () => {
   new SettingsRepo(db.getDb()).update({ dueDate: due as never });
   const repo = new ConnectionsRepo(db.getDb());
   const client = repo.register("Claude", ["https://claude.ai/cb"]);
-  const code = repo.approve(client.id, personId, "c", "https://claude.ai/cb");
+  const code = repo.allow(client.id, personId, "c", "https://claude.ai/cb");
   token = repo.redeem(code, client.id, "https://claude.ai/cb", () => true)!.accessToken;
 });
 
@@ -61,6 +61,27 @@ test("without a live token, a 401 saying where to find out how to connect", asyn
   const { status, headers } = await rpc("tools/list", {}, "nonsense");
   expect(status).toBe(401);
   expect(headers.get("www-authenticate")).toContain('resource_metadata="https://expecting.example/.well-known/oauth-protected-resource/api/mcp"');
+  expect(headers.get("www-authenticate")).toContain('error="invalid_token"');
+  const none = await mcp.handleMcp(new Request("https://expecting.example/api/mcp", { method: "POST" }));
+  expect(none.status).toBe(401);
+  expect(none.headers.get("www-authenticate")).not.toContain("error=");
+});
+
+test("a call from a page not allowed to make it is refused before its token is looked at (DNS rebinding)", async () => {
+  const from = (origin: string) =>
+    mcp.handleMcp(
+      new Request("https://expecting.example/api/mcp", {
+        method: "POST",
+        headers: { origin, authorization: `Bearer ${token}`, "content-type": "application/json", accept: "application/json, text/event-stream" },
+        body: JSON.stringify({ jsonrpc: "2.0", id: 0, method: "tools/list", params: {} }),
+      })
+    );
+  expect((await from("https://evil.example")).status).toBe(403);
+  expect((await from("https://expecting.example")).status).toBe(403);
+  expect((await from("http://localhost:6274")).status).toBe(200);
+  vi.stubEnv("EXPECTING_URL", "https://expecting.example");
+  expect((await from("https://expecting.example")).status).toBe(200);
+  vi.stubEnv("EXPECTING_URL", "");
 });
 
 test("initialises with Expecting's instructions, and lists its tools", async () => {

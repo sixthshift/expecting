@@ -43,10 +43,15 @@ stays in the app.
 
 - **Connecting goes through your login.** Claude registers itself and
   sends you to `/connect`, which sits behind the login like every page.
-  Logged out, you log in first. The page asks whether to allow it, as you.
+  Logged out, you log in first. The page asks whether to allow it, as you,
+  and says where allowing sends you back to: a name can be anything a
+  client says, but that address can't be faked, so if it isn't where you
+  started connecting, don't allow it.
 - **A connection is one of you:** whoever allowed it. Whatever it keeps is
   kept as that person, so the Journal says who kept it, and feelings' words stay that person's,
-  as on their phone. Each of you can connect your own Claude.
+  as on their phone. Each of you can connect your own Claude. Connecting the
+  same one again replaces your connection rather than adding another, and
+  one that never finished connecting leaves nothing behind.
 - **Disconnecting is in Settings.** Each connection shows its client, whose
   it is, and when it was last used. Disconnecting ends its access at once.
 - **Logins off means no connecting.** Without a password there is nothing

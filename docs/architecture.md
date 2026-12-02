@@ -72,7 +72,10 @@ content/ (in the repo, bundled at build) ──▶ built-in items
   Request middleware judges by path: a page without a session goes to
   `/login`, an `/api/*` call gets a 401; only `/login`, `/join`, `/reset`,
   `/api/health` and the OAuth endpoints are open, and `/api/mcp` is judged
-  by its bearer token ([Claude](#claude-mcp)). Function middleware judges
+  by its bearer token ([Claude](#claude-mcp)). The redirect to `/login` is
+  at the public address (`publicOrigin`), never the request's own, which is
+  `http://` behind a proxy that ends HTTPS. Nothing else lives under
+  `/.well-known/`, so a probe there is a 404, not a 401. Function middleware judges
   each server function by the file it's defined in: without a session only
   `src/api/rpc/session.ts` answers (`getAccess`, `setUp`, `login`,
   `checkCode`, `join`, `resetPassword`, `logout`), so the app has one way of
@@ -83,6 +86,12 @@ content/ (in the repo, bundled at build) ──▶ built-in items
   other. For a LAN you trust. On is the default, and a value that is neither
   `on` nor `off` is an error, so a typo never opens anything. Turned back on,
   one of you without a password chooses it at the next login.
+
+- **No framing.** Every response (`src/server.ts`, through
+  `src/server/core/headers.ts`) forbids being shown in another site's frame
+  (`frame-ancestors 'none'`, `X-Frame-Options`), so no click meant for
+  another page can land on one of Expecting's buttons, `/connect`'s Allow
+  above all.
 
 Where it runs, HTTPS and reaching it from outside home are still open
 ([intent](intent.md#open-questions)). They decide the PWA, which needs
@@ -123,7 +132,7 @@ src/
     rest/       server routes: /api/health, /api/mcp and OAuth, an upload's bytes, an appointment's calendar file
     rpc/        server functions, what the app calls (/api/rpc/<id>)
     mcp/        the MCP server's tools
-  db/ server/   server only: the store, auth, boot
+  db/ server/   server only: the store, auth, boot; server/ops/ the changes both the app and Claude make, server/oauth/ how a client connects
   pwa/          the service worker, the Vite plugin that emits it, its registration
 ```
 
@@ -180,6 +189,20 @@ Biome holds the layers (`noRestrictedImports` in `biome.json`): only `db/`,
   `usePosition()` and `useNow()` (settings) need today as well as the due
   date. TanStack Start's compiler turns each server function into a fetch
   in the browser, so a page can import the file whole.
+- **A change both doors make is one operation.** The app's server
+  functions and Claude's tools change the same things, so each such change
+  is a function in `src/server/ops/<domain>.ts`: it takes who is acting and
+  when (`Act`; `acting()` for a server function, `src/server/core/acting.ts`)
+  and its input, checks it against the schema the server function
+  validates with, keeps the domain's rules (a question goes to an
+  appointment still ahead, a task is said not for us only while its entry
+  is tracked, a feeling is taken back only by its own person) and calls the
+  repository. A broken rule throws `Refused`, with why: the outbox drops
+  that save with a toast, and Claude gets it as a refusal. "When" is the
+  save's stamp (`madeAt`), so a save that waited offline is judged as it
+  stood when it was made. A delete answers with what it took, or null if
+  it was already gone, so a save sent twice is no error. Finding a thing by
+  an id a caller got wrong stays with the door, which knows how to say so.
 - **The query cache is the only store of data:** no data provider, no
   aggregate. `useItems()` (the items your facts and extras fit) and
   `useTasks()` (their tasks, timed, then your own) combine several, each a
@@ -777,29 +800,58 @@ Installing and the service worker need HTTPS, except on `localhost`.
   tailored items and tasks, each worked out only when asked for),
   `shapes.ts` the answers several pillars share, and `answer.ts` how a tool
   is registered (`read`, or `keep`, whose arguments pass `refusePrivate`
-  first) and answers. They call the repositories directly and keep the
-  app's rules: tailoring through `src/content/tailor.ts`, which the app's
+  first) and answers. A tool reads through the repositories and the app's
+  own rules: tailoring through `src/content/tailor.ts`, which the app's
   hooks use too, and the pages' own rules (It's time's `flagsFor`,
-  `theyllAsk`, `stillToReady`). The Library's search for a sentence is
-  `rank` (`src/lib/library/search.ts`) beside the app's `search`. Each tool
-  reads the server's clock, so `TZ` is where you are (the image's is
-  Sydney's; compose takes `EXPECTING_TZ`).
-- **OAuth 2.1, with your login as the consent.** Clients register
-  themselves (`/api/oauth/register`), are public (PKCE S256, no secret), and
-  find everything from the `/.well-known/` metadata
-  (`src/server/oauth/endpoints.ts`). Authorising is `/connect`, behind the
-  gate, so only one of you lets a client in (`approveConnection`). Codes
-  live a minute, access tokens a day, refresh tokens 400 days from last use
-  (replaced on each use); only their SHA-256 is stored (the `connections`
-  domain). Disconnecting deletes the connection and its tokens. A client
-  nobody connected is forgotten after a day, since registering is open.
-- **The gate:** the metadata, `register`, `token` and `revoke` are open.
-  `/api/mcp` is judged by its bearer token (`grantOf`); a cookie never
-  counts there, and anything else gets a 401 pointing at the metadata. With
-  logins off, `/connect` refuses.
+  `theyllAsk`, `stillToReady`). A `keep` changes things only through the
+  operations ([Data in the app](#data-in-the-app)), as `act()`, and a
+  `Refused` comes back to Claude as a refusal with why. The Library's
+  search for a sentence is `rank` (`src/lib/library/search.ts`) beside the
+  app's `search`. Each tool reads the server's clock, so `TZ` is where you
+  are (the image's is Sydney's; compose takes `EXPECTING_TZ`).
+- **OAuth 2.1, with your login as the consent** (`src/server/oauth/`).
+  Clients register themselves (`OAUTH_PATHS.register`), are public (PKCE
+  S256, no secret), and find everything from the `/.well-known/` metadata
+  (`endpoints.ts`); Expecting has no scopes (`scopes_supported: []`): a
+  connection can do what the person who allowed it can. `OAUTH_PATHS`
+  (`src/lib/connect.ts`) is the one list of their paths, read by the routes
+  (`src/api/rest/oauth.ts`) and the gate. Registering is open, so it is
+  limited (twenty an hour from one address, a hundred clients waiting at
+  most), and a client nobody connected is forgotten after a day.
+- **Consent is `/connect`,** behind the gate, so only one of you lets a
+  client in (`allowConnection`). `consent.ts` says what it may allow: a
+  client Expecting knows, to an address it registered, for Expecting's own
+  MCP address (`resource`, RFC 8707), with logins on and the public address
+  known (below). The page names where
+  allowing sends you back to, the one thing a client can't dress up (a
+  client registered as "Claude" by anyone can send you a link). The answer
+  carries `iss` (RFC 9207).
+- **A connection is made when its code is swapped,** not when it is allowed,
+  so one that never finishes leaves nothing; one per client and person,
+  letting the same one in again (or one registered again under the same
+  name and addresses) replacing it (the `connections` domain). Only
+  SHA-256s are stored. Codes live five minutes and are kept spent: one used
+  twice was stolen, and ends the connection it made. Access tokens live a
+  day, and refreshing ends the old one; refresh tokens 400 days from last
+  use, replaced each time, the spent one kept a while: used again within
+  two minutes it's a client that lost the answer and gets new tokens; later,
+  a replay, and the connection ends. Revoking an access token drops it;
+  revoking a refresh token, or disconnecting in Settings, ends the
+  connection. A connection with no live refresh token is pruned.
+- **`/api/mcp` is judged by its bearer token** (`bearer.ts`); a cookie
+  never counts there. Before that, a request carrying an `Origin` must be
+  from `EXPECTING_URL` or this machine, else a 403 (`originAllowed`): the MCP
+  spec's guard against DNS rebinding, where a rebound name brings its own
+  `Host`, so the request's headers can never vouch for it. Without one, a 401 pointing at the metadata (RFC
+  9728), with `error="invalid_token"` when a dead one was sent (RFC 6750).
+  With logins off, `/connect` refuses.
 - **The public address** is `EXPECTING_URL`, else the proxy's
-  `X-Forwarded-*`, else the request's (`src/server/oauth/origin.ts`). These
-  endpoints answer any origin (CORS `*`), since they take tokens, never
+  `X-Forwarded-*`, else the request's (`origin.ts`): the metadata, the
+  redirect to log in, and the MCP address Settings shows are all built on
+  it. Without `EXPECTING_URL` the headers say whatever anyone sends, so
+  `/connect` refuses (`addressKnown`) unless the request is on this machine
+  and never passed a proxy (a dev server, e2e). These endpoints
+  answer any origin (CORS `*`, `http.ts`), since they take tokens, never
   cookies.
 
 ## Look and feel

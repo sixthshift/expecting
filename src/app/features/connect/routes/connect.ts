@@ -1,6 +1,6 @@
 import { createRoute, lazyRouteComponent } from "@tanstack/react-router";
 import { z } from "zod";
-import { connectRequestQuery } from "../../../../api/rpc/connections";
+import { consentQuery } from "../../../../api/rpc/connections";
 import { peopleQuery } from "../../../../api/rpc/people";
 import { LoadingPage } from "../../../../components/loading/Loading";
 import { rootRoute } from "../../../../routes/root";
@@ -28,9 +28,9 @@ export const connect = createRoute({
   getParentRoute: () => rootRoute,
   path: "/connect",
   validateSearch: connectSearch,
-  loaderDeps: ({ search }) => ({ clientId: search.client_id ?? "", redirectUri: search.redirect_uri ?? "" }),
+  loaderDeps: ({ search }) => ({ clientId: search.client_id ?? "", redirectUri: search.redirect_uri ?? "", resource: search.resource }),
   loader: ({ context: { queryClient }, deps }) =>
-    Promise.all([queryClient.ensureQueryData(peopleQuery), queryClient.ensureQueryData(connectRequestQuery(deps.clientId, deps.redirectUri))]),
+    Promise.all([queryClient.ensureQueryData(peopleQuery), queryClient.ensureQueryData(consentQuery(deps.clientId, deps.redirectUri, deps.resource))]),
   pendingComponent: LoadingPage,
   component: lazyRouteComponent(() => import("../pages/ConnectPage"), "ConnectPage"),
 });

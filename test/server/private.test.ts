@@ -65,7 +65,7 @@ const WRITES: Record<string, ((x: string) => unknown) | null> = {
   "settings.ts:saveSettings": (x) => ({ dueDate: x }),
   "settings.ts:finishOnboarding": null,
   "emergency.ts:saveEmergency": (x) => ({ carerPhone: x, notes: x }),
-  "connections.ts:approveConnection": (x) => ({
+  "connections.ts:allowConnection": (x) => ({
     request: {
       response_type: "code",
       client_id: x,

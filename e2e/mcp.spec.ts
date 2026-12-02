@@ -30,9 +30,13 @@ test("connect Claude, call a tool as Jason, then disconnect it", async ({ page, 
   await expect(page.getByRole("heading", { name: "Connect Claude" })).toBeVisible();
   // As whoever is logged in: there's no choosing someone else.
   await expect(page.getByText("What it keeps is kept as Jason.", { exact: false })).toBeVisible();
+  // Where it sends you back to, which a client can't dress up.
+  await expect(page.getByText("127.0.0.1:5555")).toBeVisible();
+  const origin = new URL(page.url()).origin;
   await page.getByRole("button", { name: "Allow" }).click();
   await expect(page.getByRole("heading", { name: "Back in Claude" })).toBeVisible();
   expect(back!.searchParams.get("state")).toBe("1234");
+  expect(back!.searchParams.get("iss")).toBe(origin);
 
   const tokens = await (
     await page.request.post("/api/oauth/token", {
