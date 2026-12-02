@@ -6,19 +6,9 @@ import { usePeopleQuery } from "../../../../api/rpc/people";
 import { Alone } from "../../../../components/Alone";
 import { authorisation, sendBack } from "../../../../lib/connect";
 import { useAction } from "../../../hooks/useAction";
+import { Refused } from "../components/Refused";
 
 const route = getRouteApi("/connect");
-
-/** Why a request can't go ahead, in words; nothing is sent back to the client. */
-const REFUSED = {
-  "login-off": "Logins are off (EXPECTING_LOGIN=off), so there's no password to stand between Expecting and anyone else. Turn them on to connect.",
-  "no-address":
-    "Expecting doesn't know its own public address, so it can't be sure who it would be letting in. Set EXPECTING_URL to it (https://…) where Expecting runs, restart it, then connect again from Claude.",
-  "unknown-client": "This didn't come from anything Expecting knows. Start connecting again from Claude.",
-  "bad-redirect": "This didn't come from anything Expecting knows. Start connecting again from Claude.",
-  "bad-resource": "This asks to connect to somewhere other than Expecting. Start connecting again from Claude, with Expecting's address from Settings.",
-  "bad-request": "This link is missing something it needs. Start connecting again from Claude.",
-} as const;
 
 /** Letting Claude (or another MCP client) into Expecting, as whoever is logged in, or not. */
 export function ConnectPage() {
@@ -29,11 +19,7 @@ export function ConnectPage() {
   const [allow, allowing] = useAction(async () => window.location.assign((await allowConnection({ data: { request: request.data! } })).to));
 
   if (!consent.ok || !request.success) {
-    return (
-      <Alone title="Connect" className="flex flex-col gap-5">
-        <p className="text-sm text-fg-normal">{REFUSED[consent.ok ? "bad-request" : consent.why]}</p>
-      </Alone>
-    );
+    return <Refused why={consent.ok ? "bad-request" : consent.why} />;
   }
 
   return (
