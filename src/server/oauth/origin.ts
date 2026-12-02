@@ -3,10 +3,12 @@
 // the request's own. Every address Expecting hands out is built on it: the
 // OAuth metadata, the redirect to log in, the MCP address Settings shows.
 //
-// Without EXPECTING_URL the address is whatever a request's headers say, so
-// anyone can make it say anything: fine for a redirect to log in, not for
-// letting a client in. Connecting needs EXPECTING_URL, but on this machine
-// (a dev server, e2e), where the request's own address is the true one.
+// Derived, it is the address the request came in at: through a proxy, the one
+// the proxy says (X-Forwarded-Proto and -Host, which Caddy and the like write
+// themselves); straight in, the request's own. A client reaching Expecting
+// directly or through a hub reaches it at the same address, so that is the
+// one to hand back. Forged headers only change the answer their sender gets:
+// nothing is cached. EXPECTING_URL is for a proxy that doesn't forward the host.
 
 import { MCP_PATH } from "../../lib/connect";
 
@@ -27,12 +29,6 @@ export function isLoopback(origin: string): boolean {
   } catch {
     return false;
   }
-}
-
-/** Whether Expecting's public address can be trusted: EXPECTING_URL is set, or the request is on this machine and never left it. */
-export function addressKnown(request: Request, env: Env = process.env): boolean {
-  if (fixedOrigin(env)) return true;
-  return isLoopback(request.url) && !request.headers.has("x-forwarded-host");
 }
 
 /**

@@ -26,7 +26,8 @@ services:
       # Where you are (EXPECTING_TZ), so the day Claude keeps things on is
       # yours: a phone says its own day, Claude has none (docs/development.md).
       TZ: ${EXPECTING_TZ:-Australia/Sydney}
-      # The public HTTPS address Expecting is reached at (https://expecting.example.com),
-      # for connecting Claude: without it, /connect refuses (docs/development.md).
+      # Optional: Expecting's public HTTPS address (https://expecting.example.com).
+      # It's worked out from the proxy's X-Forwarded-* headers; set this only for a
+      # proxy that doesn't forward the host (docs/development.md).
       EXPECTING_URL: ${EXPECTING_URL:-}
     restart: unless-stopped

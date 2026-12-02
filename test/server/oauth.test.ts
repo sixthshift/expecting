@@ -1,7 +1,7 @@
 import { mkdtempSync, rmSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
-import { afterAll, afterEach, beforeAll, beforeEach, describe, expect, test, vi } from "vitest";
+import { afterAll, beforeAll, describe, expect, test, vi } from "vitest";
 
 // The OAuth endpoints against a real database in a temp DATA_DIR, through a
 // whole connection: register, approve (as /connect does), swap, refresh.
@@ -85,24 +85,25 @@ describe("registering", () => {
 
 describe("consenting at /connect", () => {
   const at = new Request(`${ORIGIN}/connect`);
-  beforeEach(() => {
-    vi.stubEnv("EXPECTING_URL", ORIGIN);
-  });
-  afterEach(() => {
-    vi.stubEnv("EXPECTING_URL", "");
-  });
-
-  test("needs Expecting's public address set, but on this machine, where the request's own is true", () => {
+  test("works out Expecting's address from the proxy, or the request itself, with nothing set", () => {
     const client = new ConnectionsRepo(db.getDb()).register("MCPHub", ["https://mcphub.example/oauth/callback"]);
-    vi.stubEnv("EXPECTING_URL", "");
-    expect(consent.consentFor(at, client.id, "https://mcphub.example/oauth/callback", undefined)).toEqual({ ok: false, why: "no-address" });
-    const forged = new Request(`${ORIGIN}/connect`, { headers: { "x-forwarded-host": "expecting.example.ts.net", "x-forwarded-proto": "https" } });
-    expect(consent.consentFor(forged, client.id, "https://mcphub.example/oauth/callback", undefined)).toMatchObject({ ok: false, why: "no-address" });
-    const local = new Request("http://localhost:9966/connect");
-    expect(consent.consentFor(local, client.id, "https://mcphub.example/oauth/callback", undefined)).toMatchObject({
+    const proxied = new Request("http://10.0.0.2:9966/connect", { headers: { "x-forwarded-host": "expecting.example.ts.net", "x-forwarded-proto": "https" } });
+    expect(consent.consentFor(proxied, client.id, "https://mcphub.example/oauth/callback", `${ORIGIN}/api/mcp`)).toMatchObject({ ok: true, issuer: ORIGIN });
+    const direct = new Request("http://localhost:9966/connect");
+    expect(consent.consentFor(direct, client.id, "https://mcphub.example/oauth/callback", undefined)).toMatchObject({
       ok: true,
       issuer: "http://localhost:9966",
     });
+  });
+
+  test("EXPECTING_URL, if set, is the address whatever the request says", () => {
+    vi.stubEnv("EXPECTING_URL", "https://expecting.example.com");
+    const client = new ConnectionsRepo(db.getDb()).register("MCPHub", ["https://mcphub.example/oauth/callback"]);
+    expect(consent.consentFor(at, client.id, "https://mcphub.example/oauth/callback", undefined)).toMatchObject({
+      ok: true,
+      issuer: "https://expecting.example.com",
+    });
+    vi.stubEnv("EXPECTING_URL", "");
   });
 
   test("names the client and where it sends you back to", () => {

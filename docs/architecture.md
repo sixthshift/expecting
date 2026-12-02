@@ -821,8 +821,7 @@ Installing and the service worker need HTTPS, except on `localhost`.
 - **Consent is `/connect`,** behind the gate, so only one of you lets a
   client in (`allowConnection`). `consent.ts` says what it may allow: a
   client Expecting knows, to an address it registered, for Expecting's own
-  MCP address (`resource`, RFC 8707), with logins on and the public address
-  known (below). The page names where
+  MCP address (`resource`, RFC 8707), with logins on. The page names where
   allowing sends you back to, the one thing a client can't dress up (a
   client registered as "Claude" by anyone can send you a link). The answer
   carries `iss` (RFC 9207).
@@ -842,15 +841,18 @@ Installing and the service worker need HTTPS, except on `localhost`.
   never counts there. Before that, a request carrying an `Origin` must be
   from `EXPECTING_URL` or this machine, else a 403 (`originAllowed`): the MCP
   spec's guard against DNS rebinding, where a rebound name brings its own
-  `Host`, so the request's headers can never vouch for it. Without one, a 401 pointing at the metadata (RFC
-  9728), with `error="invalid_token"` when a dead one was sent (RFC 6750).
+  `Host`, so the request's headers can never vouch for it. Without a live
+  token, a 401 pointing at the metadata (RFC 9728), with
+  `error="invalid_token"` when a dead one was sent (RFC 6750).
   With logins off, `/connect` refuses.
-- **The public address** is `EXPECTING_URL`, else the proxy's
-  `X-Forwarded-*`, else the request's (`origin.ts`): the metadata, the
-  redirect to log in, and the MCP address Settings shows are all built on
-  it. Without `EXPECTING_URL` the headers say whatever anyone sends, so
-  `/connect` refuses (`addressKnown`) unless the request is on this machine
-  and never passed a proxy (a dev server, e2e). These endpoints
+- **The public address is derived,** as any web app does: the proxy's
+  `X-Forwarded-Proto` and `-Host`, else the request's own (`origin.ts`).
+  A client connecting directly (Claude) or through a hub (MCPHub) reaches
+  Expecting at the same address, so it works the same with nothing set; the
+  metadata, the redirect to log in, and the MCP address Settings shows are
+  all built on it. Forged headers only change the answer their sender gets,
+  and nothing is cached. `EXPECTING_URL` overrides it, for a proxy that
+  doesn't forward the host. These endpoints
   answer any origin (CORS `*`, `http.ts`), since they take tokens, never
   cookies.
 
