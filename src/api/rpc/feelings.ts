@@ -6,43 +6,31 @@ import { queryOptions } from "@tanstack/react-query";
 import { createServerFn } from "@tanstack/react-start";
 import { z } from "zod";
 import { FeelingsRepo, type NewFeeling } from "../../db/models/feelings/repo";
-import { isISODate, TIME } from "../../lib/dates";
-import { type Feeling, isOwn, type OwnFeeling, STEPS, WORDS } from "../../lib/journal/feelings";
+import { type Feeling, isOwn, type OwnFeeling } from "../../lib/journal/feelings";
 import { save, stamped } from "../../lib/outbox";
+import { acting } from "../../server/core/acting";
 import { getDb } from "../../server/core/db";
-import { madeAt } from "../../server/core/madeAt";
 import { personId } from "../../server/core/person";
+import * as ops from "../../server/ops/journal";
 import { queryHook } from "../queryHook";
 
-const feeling = z
-  .object({
-    id: z.uuid(),
-    day: z.string().refine(isISODate, "Not a date"),
-    time: z.string().regex(TIME).nullable(),
-    step: z.enum(STEPS),
-    words: z
-      .array(z.enum(WORDS))
-      .max(WORDS.length)
-      .transform((words) => [...new Set(words)]),
-    note: z.string().max(10_000).nullable(),
-  })
-  .strict();
+const feeling = ops.feelingInput;
 
 const listFeelings = createServerFn({ method: "GET" }).handler(() => new FeelingsRepo(getDb()).list(personId()));
 
 const addFeeling = createServerFn({ method: "POST" })
   .validator(feeling)
-  .handler(({ data }) => new FeelingsRepo(getDb()).add(data, personId(), madeAt()));
+  .handler(({ data }) => ops.addFeeling(acting(), data));
 
 const changeFeeling = createServerFn({ method: "POST" })
   .validator(feeling)
-  .handler(({ data }) => {
-    if (!new FeelingsRepo(getDb()).change(data, personId())) throw new Error("Only the person it's about can change it");
-  });
+  .handler(({ data }) => ops.changeFeeling(acting(), data));
 
 const deleteFeeling = createServerFn({ method: "POST" })
   .validator(z.object({ id: z.uuid() }).strict())
-  .handler(({ data }) => new FeelingsRepo(getDb()).delete(data.id, personId()));
+  .handler(({ data }) => {
+    ops.deleteFeeling(acting(), data.id);
+  });
 
 /** Every feeling, as this phone's person may see it: their own whole, the other's step only. */
 export type Feelings = (Feeling | OwnFeeling)[];

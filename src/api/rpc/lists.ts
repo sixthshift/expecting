@@ -1,32 +1,19 @@
 import { queryOptions } from "@tanstack/react-query";
 import { createServerFn } from "@tanstack/react-start";
 import { z } from "zod";
-import { isBuiltInLineId } from "../../content";
 import { type Lists, ListsRepo } from "../../db/models/lists/repo";
 import { save, stamped } from "../../lib/outbox";
-import { listOf } from "../../lib/planner/lists/builtIn";
-import { HOWS, type How, LINE_STATES, type LineState, type Mark } from "../../lib/planner/lists/lines";
+import type { How, LineState, Mark } from "../../lib/planner/lists/lines";
+import { acting } from "../../server/core/acting";
 import { getDb } from "../../server/core/db";
 import { madeAt } from "../../server/core/madeAt";
 import { personId } from "../../server/core/person";
+import * as ops from "../../server/ops/lists";
 import { queryHook } from "../queryHook";
 
-const title = z
-  .string()
-  .transform((t) => t.trim())
-  .refine((t) => t.length > 0 && t.length <= 200, "a title of 1–200 characters");
+const title = ops.lineTitle;
 
 const id = z.object({ id: z.uuid() }).strict();
-
-/** A list that's there: a built-in one, or one of yours. */
-function hasList(listId: string): boolean {
-  return listOf(listId) !== undefined || new ListsRepo(getDb()).hasList(listId);
-}
-
-/** A section of a built-in list, or none; a list of your own has none. */
-function fitsSection(listId: string, section: string | null): boolean {
-  return section === null || section in (listOf(listId)?.sections ?? {});
-}
 
 const getLists = createServerFn({ method: "GET" }).handler(() => new ListsRepo(getDb()).all());
 
@@ -43,43 +30,22 @@ const deleteList = createServerFn({ method: "POST" })
   .handler(({ data }) => new ListsRepo(getDb()).deleteList(data.id));
 
 const addLine = createServerFn({ method: "POST" })
-  .validator(z.object({ id: z.uuid(), listId: z.string().min(1).max(100), title, section: z.string().max(100).nullable() }).strict())
-  .handler(({ data }) => {
-    if (!hasList(data.listId)) throw new Error(`No list ${data.listId}`);
-    if (!fitsSection(data.listId, data.section)) throw new Error(`No section ${data.section} on ${data.listId}`);
-    return new ListsRepo(getDb()).addLine(data, personId(), madeAt());
-  });
+  .validator(ops.lineInput)
+  .handler(({ data }) => ops.addLine(acting(), data));
 
 const changeLine = createServerFn({ method: "POST" })
   .validator(z.object({ id: z.uuid(), title, section: z.string().max(100).nullable() }).strict())
-  .handler(({ data }) => {
-    const repo = new ListsRepo(getDb());
-    const line = repo.all().ownLines.find((l) => l.id === data.id);
-    if (!line) return;
-    if (!fitsSection(line.listId, data.section)) throw new Error(`No section ${data.section} on ${line.listId}`);
-    repo.changeLine(data.id, data);
-  });
+  .handler(({ data }) => ops.changeLine(acting(), data));
 
 const deleteLine = createServerFn({ method: "POST" })
   .validator(id)
-  .handler(({ data }) => new ListsRepo(getDb()).deleteLine(data.id));
-
-const markInput = z
-  .object({
-    lineId: z.string().min(1).max(200),
-    state: z.enum(LINE_STATES).nullable(),
-    how: z.enum(Object.keys(HOWS) as [How, ...How[]]).nullable(),
-    note: z.string().max(500).nullable(),
-  })
-  .strict();
+  .handler(({ data }) => {
+    ops.deleteLine(acting(), data.id);
+  });
 
 const markLine = createServerFn({ method: "POST" })
-  .validator(markInput)
-  .handler(({ data }) => {
-    const repo = new ListsRepo(getDb());
-    if (!isBuiltInLineId(data.lineId) && !repo.hasLine(data.lineId)) throw new Error(`No line ${data.lineId}`);
-    repo.mark(data.lineId, data, personId(), madeAt());
-  });
+  .validator(ops.markInput)
+  .handler(({ data }) => ops.markLine(acting(), data));
 
 export type { Lists };
 export const listsQuery = queryOptions({ queryKey: ["lists"], queryFn: () => getLists() });

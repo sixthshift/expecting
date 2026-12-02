@@ -2,24 +2,22 @@
 // (the wrong day, kept twice) by removing it and keeping it again, and how an
 // appointment is cancelled. Anything either of you kept from the Journal or
 // the Planner, but never the other's feeling, and never a photo or a paper,
-// which only the app adds and takes away. Answers with what it was, so it
-// can be kept again as it should be.
+// which only the app adds and takes away. Through the same operations as the
+// app (src/server/ops/), and answers with what it was, so it can be kept
+// again as it should be.
 
 import { z } from "zod";
-import { AppetiteRepo } from "../../../db/models/appetite/repo";
-import { AppointmentsRepo } from "../../../db/models/appointments/repo";
-import { ChecklistRepo } from "../../../db/models/checklist/repo";
-import { FeelingsRepo } from "../../../db/models/feelings/repo";
-import { FirstsRepo } from "../../../db/models/firsts/repo";
-import { JournalRepo } from "../../../db/models/journal/repo";
-import { ListsRepo } from "../../../db/models/lists/repo";
-import { QuestionsRepo } from "../../../db/models/questions/repo";
-import { isOwn } from "../../../lib/journal/feelings";
+import { deleteAppointment } from "../../../server/ops/appointments";
+import { deleteOwnTask } from "../../../server/ops/checklist";
+import { deleteAppetite, deleteEntry, deleteFeeling, firstKey, unmarkFirst } from "../../../server/ops/journal";
+import { deleteLine } from "../../../server/ops/lists";
+import { deleteQuestion } from "../../../server/ops/questions";
 import { answer, refuse, type Tools } from "../answer";
 
 const WHAT = ["note", "letter", "movement", "sick", "craving", "off", "feeling", "first", "question", "appointment", "task", "line"] as const;
+type What = (typeof WHAT)[number];
 
-export function removeTools({ ctx, keep }: Tools) {
+export function removeTools({ act, keep }: Tools) {
   keep(
     "remove",
     {
@@ -29,73 +27,58 @@ export function removeTools({ ctx, keep }: Tools) {
       inputSchema: { what: z.enum(WHAT), id: z.string().min(1).max(200) },
     },
     ({ what, id }) => {
-      const { db, personId } = ctx();
-      const none = refuse(`No ${what} ${id}.`);
-      switch (what) {
-        case "note":
-        case "letter":
-        case "movement": {
-          const repo = new JournalRepo(db);
-          const entry = repo.list().find((e) => e.id === id && e.kind === what);
-          if (!entry) return none;
-          repo.delete(id);
-          return answer({ removed: what, was: { day: entry.day, time: entry.time, text: entry.body } });
-        }
-        case "sick":
-        case "craving":
-        case "off": {
-          const repo = new AppetiteRepo(db);
-          const entry = repo.list().find((e) => e.id === id && e.kind === what);
-          if (!entry) return none;
-          repo.delete(id);
-          return answer({ removed: what, was: { day: entry.day, time: entry.time, how: entry.how, what: entry.what, note: entry.note } });
-        }
-        case "feeling": {
-          const repo = new FeelingsRepo(db);
-          const feeling = repo.list(personId).find((f) => f.id === id);
-          if (!feeling) return none;
-          if (!isOwn(feeling)) return refuse("That's the other parent's feeling: only they can take it back.");
-          repo.delete(id, personId);
-          return answer({ removed: what, was: { day: feeling.day, time: feeling.time, step: feeling.step, words: feeling.words, note: feeling.note } });
-        }
-        case "first": {
-          const repo = new FirstsRepo(db);
-          const mark = repo.list().find((f) => f.key === id && f.day);
-          if (!mark) return none;
-          repo.unmark(id);
-          return answer({ removed: what, was: { first: id, day: mark.day } });
-        }
-        case "question": {
-          const repo = new QuestionsRepo(db);
-          const question = repo.list().find((q) => q.id === id);
-          if (!question) return none;
-          repo.delete(id);
-          return answer({ removed: what, was: { text: question.text, entry: question.itemId, asked: question.askedAt, answer: question.answer } });
-        }
-        case "appointment": {
-          const repo = new AppointmentsRepo(db);
-          const appointment = repo.list().find((a) => a.id === id);
-          if (!appointment) return none;
-          repo.delete(id);
-          const { title, day, time, place, notes } = appointment;
-          return answer({ removed: what, was: { title, day, time, place, notes } });
-        }
-        case "task": {
-          const repo = new ChecklistRepo(db);
-          const task = repo.ownTasks().find((t) => t.id === id);
-          if (!task) return refuse(`No task of your own ${id}: a built-in task can't be removed, only ticked.`);
-          repo.deleteOwnTask(id);
-          return answer({ removed: what, was: { title: task.title, week: task.week } });
-        }
-        case "line": {
-          const repo = new ListsRepo(db);
-          const line = repo.all().ownLines.find((l) => l.id === id);
-          if (!line) return refuse(`No line of your own ${id}: a built-in line can't be removed; mark it not needed.`);
-          repo.deleteLine(id);
-          return answer({ removed: what, was: { list: line.listId, title: line.title, section: line.section } });
-        }
+      const was = removed(what, id);
+      if (was === null) {
+        if (what === "task") return refuse(`No task of your own ${id}: a built-in task can't be removed, only ticked.`);
+        if (what === "line") return refuse(`No line of your own ${id}: a built-in line can't be removed; mark it not needed.`);
+        return refuse(`No ${what} ${id}.`);
       }
+      return answer({ removed: what, was });
     },
     true
   );
+
+  /** Take `id` away as `what`: what it was, as Claude can keep it again; null when there's no such thing. */
+  function removed(what: What, id: string): Record<string, unknown> | null {
+    const a = act();
+    switch (what) {
+      case "note":
+      case "letter":
+      case "movement": {
+        const e = deleteEntry(a, id, what);
+        return e && { day: e.day, time: e.time, text: e.body };
+      }
+      case "sick":
+      case "craving":
+      case "off": {
+        const e = deleteAppetite(a, id, what);
+        return e && { day: e.day, time: e.time, how: e.how, what: e.what, note: e.note };
+      }
+      case "feeling": {
+        const f = deleteFeeling(a, id);
+        return f && { day: f.day, time: f.time, step: f.step, words: f.words, note: f.note };
+      }
+      case "first": {
+        const key = firstKey.safeParse(id);
+        const mark = key.success ? unmarkFirst(a, key.data) : null;
+        return mark && { first: id, day: mark.day };
+      }
+      case "question": {
+        const q = deleteQuestion(a, id);
+        return q && { text: q.text, entry: q.itemId, asked: q.askedAt, answer: q.answer };
+      }
+      case "appointment": {
+        const x = deleteAppointment(a, id);
+        return x && { title: x.title, day: x.day, time: x.time, place: x.place, notes: x.notes };
+      }
+      case "task": {
+        const t = deleteOwnTask(a, id);
+        return t && { title: t.title, week: t.week };
+      }
+      case "line": {
+        const l = deleteLine(a, id);
+        return l && { list: l.listId, title: l.title, section: l.section };
+      }
+    }
+  }
 }

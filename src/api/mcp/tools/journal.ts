@@ -20,6 +20,7 @@ import { HOWS } from "../../../lib/journal/appetite";
 import { isOwn, STEPS, WORDS } from "../../../lib/journal/feelings";
 import { FIRST_KEYS, firstOf } from "../../../lib/journal/firsts";
 import { FileStore } from "../../../server/files/store";
+import * as journal from "../../../server/ops/journal";
 import { answer, refuse, type Tools } from "../answer";
 import { type Context, type Known, known, startOf } from "../context";
 import { week } from "./home";
@@ -132,7 +133,7 @@ function says(entry: object, words: readonly string[]): boolean {
   return words.every((w) => text.includes(w));
 }
 
-export function journalTools({ ctx, read, keep }: Tools) {
+export function journalTools({ ctx, act, read, keep }: Tools) {
   read(
     "journal",
     {
@@ -228,8 +229,8 @@ export function journalTools({ ctx, read, keep }: Tools) {
       },
     },
     ({ text, kind, fromBoth, day: d, time: t }) => {
-      const { db, personId, now } = ctx();
-      const entry = new JournalRepo(db).add({ id: crypto.randomUUID(), day: d ?? todayISO(now), time: t ?? null, body: text, kind, fromBoth }, personId, now);
+      const a = act();
+      const entry = journal.addNote(a, { id: crypto.randomUUID(), day: d ?? todayISO(a.at), time: t ?? null, body: text, kind, fromBoth });
       return answer({ kept: kind, id: entry.id });
     }
   );
@@ -243,12 +244,8 @@ export function journalTools({ ctx, read, keep }: Tools) {
       inputSchema: { text: z.string().trim().max(10_000).default(""), different: z.boolean().default(false), day, time },
     },
     ({ text, different, day: d, time: t }) => {
-      const { db, personId, now } = ctx();
-      const entry = new JournalRepo(db).addMovement(
-        { id: crypto.randomUUID(), day: d ?? todayISO(now), time: t ?? timeNow(now), body: text, different },
-        personId,
-        now
-      );
+      const a = act();
+      const entry = journal.addMovement(a, { id: crypto.randomUUID(), day: d ?? todayISO(a.at), time: t ?? timeNow(a.at), body: text, different });
       return answer({ kept: "movement", id: entry.id });
     }
   );
@@ -261,12 +258,16 @@ export function journalTools({ ctx, read, keep }: Tools) {
       inputSchema: { how: z.enum(HOWS), note: z.string().trim().max(10_000).optional(), day, time },
     },
     ({ how, note, day: d, time: t }) => {
-      const { db, personId, now } = ctx();
-      const entry = new AppetiteRepo(db).add(
-        { id: crypto.randomUUID(), kind: "sick", day: d ?? todayISO(now), time: t ?? null, how, what: null, note: note || null },
-        personId,
-        now
-      );
+      const a = act();
+      const entry = journal.addAppetite(a, {
+        id: crypto.randomUUID(),
+        kind: "sick",
+        day: d ?? todayISO(a.at),
+        time: t ?? null,
+        how,
+        what: null,
+        note: note || null,
+      });
       return answer({ kept: "sickness", id: entry.id });
     }
   );
@@ -279,12 +280,16 @@ export function journalTools({ ctx, read, keep }: Tools) {
       inputSchema: { what: z.string().trim().min(1).max(200), goneOff: z.boolean().default(false), note: z.string().trim().max(10_000).optional(), day, time },
     },
     ({ what, goneOff, note, day: d, time: t }) => {
-      const { db, personId, now } = ctx();
-      const entry = new AppetiteRepo(db).add(
-        { id: crypto.randomUUID(), kind: goneOff ? "off" : "craving", day: d ?? todayISO(now), time: t ?? null, how: null, what, note: note || null },
-        personId,
-        now
-      );
+      const a = act();
+      const entry = journal.addAppetite(a, {
+        id: crypto.randomUUID(),
+        kind: goneOff ? "off" : "craving",
+        day: d ?? todayISO(a.at),
+        time: t ?? null,
+        how: null,
+        what,
+        note: note || null,
+      });
       return answer({ kept: goneOff ? "gone off" : "craving", id: entry.id });
     }
   );
@@ -304,12 +309,8 @@ export function journalTools({ ctx, read, keep }: Tools) {
       },
     },
     ({ step, words, note, day: d, time: t }) => {
-      const { db, personId, now } = ctx();
-      const feeling = new FeelingsRepo(db).add(
-        { id: crypto.randomUUID(), day: d ?? todayISO(now), time: t ?? null, step, words: [...new Set(words)], note: note || null },
-        personId,
-        now
-      );
+      const a = act();
+      const feeling = journal.addFeeling(a, { id: crypto.randomUUID(), day: d ?? todayISO(a.at), time: t ?? null, step, words, note: note || null });
       return answer({ kept: "feeling", id: feeling.id });
     }
   );
@@ -322,8 +323,8 @@ export function journalTools({ ctx, read, keep }: Tools) {
       inputSchema: { first: z.enum(FIRST_KEYS), day },
     },
     ({ first, day: d }) => {
-      const { db, personId, now } = ctx();
-      new FirstsRepo(db).mark(first, d ?? todayISO(now), personId, now);
+      const a = act();
+      journal.markFirst(a, first, d ?? todayISO(a.at));
       return answer({ kept: "first", id: first });
     }
   );

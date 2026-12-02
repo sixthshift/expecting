@@ -4,9 +4,8 @@
 // added or marked. Each kept as the person the connection speaks for.
 
 import { z } from "zod";
-import { builtInItems, isBuiltInItemId, isBuiltInLineId, isBuiltInTaskId } from "../../../content";
+import { isBuiltInItemId, isBuiltInLineId } from "../../../content";
 import { AppointmentsRepo } from "../../../db/models/appointments/repo";
-import { ChecklistRepo } from "../../../db/models/checklist/repo";
 import { ListsRepo } from "../../../db/models/lists/repo";
 import { QuestionsRepo } from "../../../db/models/questions/repo";
 import { isISODate, TIME } from "../../../lib/dates";
@@ -17,7 +16,11 @@ import { sectionsOf } from "../../../lib/planner/lists/sections";
 import { listsOf } from "../../../lib/planner/lists/summaries";
 import { sameWords } from "../../../lib/planner/questions";
 import { comingUp, toDoNow, whenToDo } from "../../../lib/planner/todo";
-import { isTracked, toTrack } from "../../../lib/planner/tracking";
+import { toTrack } from "../../../lib/planner/tracking";
+import * as appointments from "../../../server/ops/appointments";
+import * as checklist from "../../../server/ops/checklist";
+import * as lists from "../../../server/ops/lists";
+import * as questions from "../../../server/ops/questions";
 import { answer, refuse, type Tools } from "../answer";
 import { known } from "../context";
 import { taskOf } from "../shapes";
@@ -28,7 +31,7 @@ const day = z.string().refine(isISODate, "A date, YYYY-MM-DD");
 /** A line's state as Claude says it, and as it's kept: still to get is no state. */
 const STATES = { "to-get": null, arranged: "arranged", got: "got", "not-needed": "not-needed" } as const satisfies Record<string, LineState | null>;
 
-export function plannerTools({ ctx, read, keep }: Tools) {
+export function plannerTools({ ctx, act, read, keep }: Tools) {
   read(
     "tasks",
     {
@@ -55,10 +58,9 @@ export function plannerTools({ ctx, read, keep }: Tools) {
       inputSchema: { task: z.string().min(1).max(200), done: z.boolean().default(true) },
     },
     ({ task, done }) => {
-      const { db, now } = ctx();
-      const repo = new ChecklistRepo(db);
-      if (!isBuiltInTaskId(task) && !repo.hasOwnTask(task)) return refuse(`No task ${task}: the tasks tool lists them.`);
-      repo.setTicked(task, done, now);
+      const a = act();
+      if (!checklist.hasTask(a, task)) return refuse(`No task ${task}: the tasks tool lists them.`);
+      checklist.setTicked(a, task, done);
       return answer(done ? "Ticked." : "Unticked.");
     }
   );
@@ -93,10 +95,8 @@ export function plannerTools({ ctx, read, keep }: Tools) {
       inputSchema: { entry: z.string().min(1).max(200), tracked: z.boolean().default(true) },
     },
     ({ entry, tracked }) => {
-      const { db, personId, now } = ctx();
-      const item = builtInItems.find((i) => i.id === entry);
-      if (!item || item.private || item.tasks.length === 0) return refuse(`No entry ${entry} with tasks: to_track lists them.`);
-      new ChecklistRepo(db).setTracked(entry, tracked, personId, now);
+      if (!checklist.isTrackable(entry)) return refuse(`No entry ${entry} with tasks: to_track lists them.`);
+      checklist.setTracked(act(), entry, tracked);
       return answer(tracked ? "On the to do." : "Off the to do.");
     }
   );
@@ -110,12 +110,7 @@ export function plannerTools({ ctx, read, keep }: Tools) {
       inputSchema: { task: z.string().min(1).max(200), skipped: z.boolean().default(true) },
     },
     ({ task, skipped }) => {
-      const c = ctx();
-      if (!isBuiltInTaskId(task)) return refuse(`No built-in task ${task}: only Expecting's own can be skipped; delete your own with remove.`);
-      const item = builtInItems.find((i) => i.tasks.some((t) => t.id === task));
-      const k = known(c);
-      if (skipped && item && !isTracked(item, k.tracking)) return refuse(`${item.title} isn't tracked, so its tasks aren't on the to do.`);
-      new ChecklistRepo(c.db).setSkipped(task, skipped, c.personId, c.now);
+      checklist.setSkipped(act(), task, skipped);
       return answer(skipped ? "Not for us: off the to do." : "Back on the to do.");
     }
   );
@@ -128,8 +123,7 @@ export function plannerTools({ ctx, read, keep }: Tools) {
       inputSchema: { title: z.string().trim().min(1).max(200), week },
     },
     ({ title, week: w }) => {
-      const { db, now } = ctx();
-      const task = new ChecklistRepo(db).addOwnTask({ title, week: w }, now);
+      const task = checklist.addOwnTask(act(), { id: crypto.randomUUID(), title, week: w });
       return answer({ kept: "task", id: task.id });
     }
   );
@@ -167,8 +161,7 @@ export function plannerTools({ ctx, read, keep }: Tools) {
       inputSchema: { title: what, day: day.describe("Its day, YYYY-MM-DD"), time: time.default(null), place: place.default(null), notes: notes.default(null) },
     },
     (input) => {
-      const { db, personId, now } = ctx();
-      const kept = new AppointmentsRepo(db).add({ id: crypto.randomUUID(), ...input }, personId, now);
+      const kept = appointments.addAppointment(act(), { id: crypto.randomUUID(), ...input });
       return answer({ kept: "appointment", id: kept.id });
     }
   );
@@ -181,13 +174,12 @@ export function plannerTools({ ctx, read, keep }: Tools) {
       inputSchema: { id: z.uuid(), title: what.optional(), day: day.optional(), time: time.optional(), place: place.optional(), notes: notes.optional() },
     },
     ({ id, ...changes }) => {
-      const { db, personId, now } = ctx();
-      const repo = new AppointmentsRepo(db);
-      const was = repo.list().find((a) => a.id === id);
+      const a = act();
+      const was = new AppointmentsRepo(a.db).list().find((x) => x.id === id);
       if (!was) return refuse(`No appointment ${id}: the appointments tool lists them.`);
       const next = { id, title: was.title, day: was.day, time: was.time, place: was.place, notes: was.notes };
       for (const [key, value] of Object.entries(changes)) if (value !== undefined) Object.assign(next, { [key]: value });
-      repo.edit(next, personId, now);
+      appointments.editAppointment(a, next);
       return answer({ changed: "appointment", ...next });
     }
   );
@@ -230,8 +222,7 @@ export function plannerTools({ ctx, read, keep }: Tools) {
 
   /** The appointment a question goes to: the one named, still ahead; else the next. */
   function aheadOf(appointment: string | undefined): { id: string } | string {
-    const c = ctx();
-    const { ahead } = splitAppointments(new AppointmentsRepo(c.db).list(), known(c).today);
+    const ahead = appointments.appointmentsAhead(act());
     if (appointment === undefined)
       return ahead[0] ?? "Nothing's booked: a question is for an appointment, so add it first (add_appointment), then the question to it.";
     return ahead.find((a) => a.id === appointment) ?? `No appointment ${appointment} still ahead: the appointments tool lists them.`;
@@ -246,15 +237,11 @@ export function plannerTools({ ctx, read, keep }: Tools) {
       inputSchema: { text: z.string().trim().min(1).max(1000), entry: z.string().max(200).optional(), appointment: z.uuid().optional() },
     },
     ({ text, entry, appointment }) => {
-      const { db, personId, now } = ctx();
       if (entry && !isBuiltInItemId(entry)) return refuse(`No entry ${entry}.`);
-      const repo = new QuestionsRepo(db);
-      const same = repo.list().find((q) => q.askedAt === null && sameWords(q.text) === sameWords(text));
-      if (same) return answer({ alreadyKept: "question", id: same.id });
       const to = aheadOf(appointment);
       if (typeof to === "string") return refuse(to);
-      const question = repo.add(text, { itemId: entry ?? null, by: personId, appointmentId: to.id }, now);
-      return answer({ kept: "question", id: question.id, appointment: to.id });
+      const { question, kept } = questions.addQuestion(act(), { id: crypto.randomUUID(), text, itemId: entry || undefined, appointmentId: to.id });
+      return answer(kept ? { kept: "question", id: question.id, appointment: to.id } : { alreadyKept: "question", id: question.id });
     }
   );
 
@@ -266,15 +253,10 @@ export function plannerTools({ ctx, read, keep }: Tools) {
       inputSchema: { id: z.uuid(), appointment: z.uuid() },
     },
     ({ id, appointment }) => {
-      const { db } = ctx();
-      const repo = new QuestionsRepo(db);
-      const question = repo.list().find((q) => q.id === id);
-      if (!question) return refuse(`No question ${id}: the questions tool lists them.`);
-      if (question.askedAt !== null) return refuse("That one was asked: keep it again (add_question) to ask it again.");
-      const to = aheadOf(appointment);
-      if (typeof to === "string") return refuse(to);
-      repo.move(id, to.id);
-      return answer({ moved: "question", appointment: to.id });
+      const a = act();
+      if (!new QuestionsRepo(a.db).list().some((q) => q.id === id)) return refuse(`No question ${id}: the questions tool lists them.`);
+      questions.moveQuestion(a, id, appointment);
+      return answer({ moved: "question", appointment });
     }
   );
 
@@ -286,10 +268,9 @@ export function plannerTools({ ctx, read, keep }: Tools) {
       inputSchema: { id: z.uuid(), answer: z.string().max(5000).default("") },
     },
     ({ id, answer: told }) => {
-      const { db, now } = ctx();
-      const repo = new QuestionsRepo(db);
-      if (!repo.list().some((q) => q.id === id)) return refuse(`No question ${id}: the questions tool lists them.`);
-      repo.markAsked(id, told, now);
+      const a = act();
+      if (!new QuestionsRepo(a.db).list().some((q) => q.id === id)) return refuse(`No question ${id}: the questions tool lists them.`);
+      questions.markAsked(a, id, told);
       return answer("Marked asked.");
     }
   );
@@ -336,12 +317,10 @@ export function plannerTools({ ctx, read, keep }: Tools) {
       inputSchema: { list: z.string().min(1).max(100), title: z.string().trim().min(1).max(200), section: z.string().max(100).optional() },
     },
     ({ list, title, section }) => {
-      const { db, personId, now } = ctx();
-      const repo = new ListsRepo(db);
-      const builtIn = listOf(list);
-      if (!builtIn && !repo.hasList(list)) return refuse(`No list ${list}: the lists tool lists them.`);
-      if (section && !(builtIn && section in builtIn.sections)) return refuse(`No section ${section} on ${list}: the lists tool gives each list's.`);
-      const line = repo.addLine({ id: crypto.randomUUID(), listId: list, title, section: section ?? null }, personId, now);
+      const a = act();
+      if (!lists.hasList(a, list)) return refuse(`No list ${list}: the lists tool lists them.`);
+      if (!lists.fitsSection(list, section ?? null)) return refuse(`No section ${section} on ${list}: the lists tool gives each list's.`);
+      const line = lists.addLine(a, { id: crypto.randomUUID(), listId: list, title, section: section ?? null });
       return answer({ kept: "line", id: line.id });
     }
   );
@@ -360,11 +339,11 @@ export function plannerTools({ ctx, read, keep }: Tools) {
       },
     },
     ({ line, state, how, note }) => {
-      const { db, personId, now } = ctx();
-      const repo = new ListsRepo(db);
+      const a = act();
+      const repo = new ListsRepo(a.db);
       if (!isBuiltInLineId(line) && !repo.hasLine(line)) return refuse(`No line ${line}: the lists tool gives each list's lines.`);
       const was = repo.all().marks[line];
-      repo.mark(line, { state: STATES[state], how: how ?? null, note: note ?? was?.note ?? null }, personId, now);
+      lists.markLine(a, { lineId: line, state: STATES[state], how: how ?? null, note: note ?? was?.note ?? null });
       return answer({ marked: line, state });
     }
   );

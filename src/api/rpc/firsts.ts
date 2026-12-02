@@ -8,9 +8,11 @@ import { FirstsRepo } from "../../db/models/firsts/repo";
 import { isISODate } from "../../lib/dates";
 import { FIRST_KEYS, type FirstKey, type FirstMark } from "../../lib/journal/firsts";
 import { save, stamped } from "../../lib/outbox";
+import { acting } from "../../server/core/acting";
 import { getDb } from "../../server/core/db";
 import { madeAt } from "../../server/core/madeAt";
 import { personId } from "../../server/core/person";
+import * as ops from "../../server/ops/journal";
 import { queryHook } from "../queryHook";
 
 const key = z.enum(FIRST_KEYS);
@@ -19,11 +21,13 @@ const listFirsts = createServerFn({ method: "GET" }).handler(() => new FirstsRep
 
 const markFirst = createServerFn({ method: "POST" })
   .validator(z.object({ key, day: z.string().refine(isISODate, "Not a date") }).strict())
-  .handler(({ data }) => new FirstsRepo(getDb()).mark(data.key, data.day, personId(), madeAt()));
+  .handler(({ data }) => ops.markFirst(acting(), data.key, data.day));
 
 const unmarkFirst = createServerFn({ method: "POST" })
   .validator(z.object({ key }).strict())
-  .handler(({ data }) => new FirstsRepo(getDb()).unmark(data.key));
+  .handler(({ data }) => {
+    ops.unmarkFirst(acting(), data.key);
+  });
 
 const setFirstWords = createServerFn({ method: "POST" })
   .validator(z.object({ key, body: z.string().max(10_000) }).strict())

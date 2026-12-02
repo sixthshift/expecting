@@ -1,13 +1,12 @@
 import { queryOptions } from "@tanstack/react-query";
 import { createServerFn } from "@tanstack/react-start";
 import { z } from "zod";
-import { isBuiltInItemId } from "../../content";
 import { QuestionsRepo } from "../../db/models/questions/repo";
 import { save, stamped } from "../../lib/outbox";
 import type { Question } from "../../lib/planner/questions";
+import { acting } from "../../server/core/acting";
 import { getDb } from "../../server/core/db";
-import { madeAt } from "../../server/core/madeAt";
-import { personId } from "../../server/core/person";
+import * as ops from "../../server/ops/questions";
 import { queryHook } from "../queryHook";
 
 const id = z.object({ id: z.uuid() }).strict();
@@ -15,29 +14,16 @@ const id = z.object({ id: z.uuid() }).strict();
 const listQuestions = createServerFn({ method: "GET" }).handler(() => new QuestionsRepo(getDb()).list());
 
 const addQuestion = createServerFn({ method: "POST" })
-  .validator(
-    z
-      .object({
-        id: z.uuid(),
-        text: z.string().trim().min(1).max(1000),
-        /** The Library entry it was asked from; a private one is refused before this (src/server/privacy/). */
-        itemId: z.string().refine(isBuiltInItemId, "Not an entry").optional(),
-        /** The appointment it is for: every question is for one. */
-        appointmentId: z.uuid(),
-      })
-      .strict()
-  )
-  .handler(({ data }) =>
-    new QuestionsRepo(getDb()).add(data.text, { itemId: data.itemId, by: personId(), appointmentId: data.appointmentId }, madeAt(), data.id)
-  );
+  .validator(ops.questionInput)
+  .handler(({ data }) => ops.addQuestion(acting(), data).question);
 
 const moveQuestion = createServerFn({ method: "POST" })
   .validator(z.object({ id: z.uuid(), appointmentId: z.uuid() }).strict())
-  .handler(({ data }) => new QuestionsRepo(getDb()).move(data.id, data.appointmentId));
+  .handler(({ data }) => ops.moveQuestion(acting(), data.id, data.appointmentId));
 
 const markAsked = createServerFn({ method: "POST" })
   .validator(z.object({ id: z.uuid(), answer: z.string().max(5000) }).strict())
-  .handler(({ data }) => new QuestionsRepo(getDb()).markAsked(data.id, data.answer, madeAt()));
+  .handler(({ data }) => ops.markAsked(acting(), data.id, data.answer));
 
 const reopenQuestion = createServerFn({ method: "POST" })
   .validator(id)
@@ -45,7 +31,9 @@ const reopenQuestion = createServerFn({ method: "POST" })
 
 const deleteQuestion = createServerFn({ method: "POST" })
   .validator(id)
-  .handler(({ data }) => new QuestionsRepo(getDb()).delete(data.id));
+  .handler(({ data }) => {
+    ops.deleteQuestion(acting(), data.id);
+  });
 
 /** The questions, each for an appointment. */
 export type Questions = Awaited<ReturnType<typeof listQuestions>>;

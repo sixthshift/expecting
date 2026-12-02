@@ -1,15 +1,14 @@
 import { queryOptions } from "@tanstack/react-query";
 import { createServerFn } from "@tanstack/react-start";
 import { z } from "zod";
-import { builtInItems, isBuiltInTaskId } from "../../content";
 import { ChecklistRepo } from "../../db/models/checklist/repo";
 import { save, stamped } from "../../lib/outbox";
 import type { OwnTaskRow } from "../../lib/planner/checklist";
 import type { Skips, Tracking } from "../../lib/planner/tracking";
-import { WEEKS, type Week } from "../../lib/timeline";
+import type { Week } from "../../lib/timeline";
+import { acting } from "../../server/core/acting";
 import { getDb } from "../../server/core/db";
-import { madeAt } from "../../server/core/madeAt";
-import { personId } from "../../server/core/person";
+import * as ops from "../../server/ops/checklist";
 import { queryHook } from "../queryHook";
 
 /** The ticks, which entries are tracked, the tasks said not for us, and the tasks you added yourselves. */
@@ -18,38 +17,27 @@ const getChecklist = createServerFn({ method: "GET" }).handler(() => {
   return { ticks: repo.ticks(), tracking: repo.tracking(), skips: repo.skips(), ownTasks: repo.ownTasks() };
 });
 
-/** The entries with tasks: only these can be tracked. A private entry has none. */
-const trackable = new Set(builtInItems.filter((i) => i.tasks.length > 0).map((i) => i.id));
-
 const setTracked = createServerFn({ method: "POST" })
-  .validator(z.object({ itemId: z.string().refine((id) => trackable.has(id), "not an entry with tasks"), tracked: z.boolean() }).strict())
-  .handler(({ data }) => new ChecklistRepo(getDb()).setTracked(data.itemId, data.tracked, personId(), madeAt()));
+  .validator(z.object({ itemId: z.string().max(200), tracked: z.boolean() }).strict())
+  .handler(({ data }) => ops.setTracked(acting(), data.itemId, data.tracked));
 
 const setSkipped = createServerFn({ method: "POST" })
-  .validator(z.object({ taskId: z.string().refine(isBuiltInTaskId, "not a built-in task"), skipped: z.boolean() }).strict())
-  .handler(({ data }) => new ChecklistRepo(getDb()).setSkipped(data.taskId, data.skipped, personId(), madeAt()));
+  .validator(z.object({ taskId: z.string().max(200), skipped: z.boolean() }).strict())
+  .handler(({ data }) => ops.setSkipped(acting(), data.taskId, data.skipped));
 
 const setTicked = createServerFn({ method: "POST" })
   .validator(z.object({ taskId: z.string().min(1).max(200), ticked: z.boolean() }).strict())
-  .handler(({ data }) => {
-    const repo = new ChecklistRepo(getDb());
-    if (!isBuiltInTaskId(data.taskId) && !repo.hasOwnTask(data.taskId)) throw new Error(`No task ${data.taskId}`);
-    repo.setTicked(data.taskId, data.ticked, madeAt());
-  });
-
-const ownTaskInput = z
-  .object({ id: z.uuid(), title: z.string(), week: z.number().int().min(WEEKS.first).max(WEEKS.last) })
-  .strict()
-  .transform((t) => ({ ...t, title: t.title.trim() }))
-  .refine((t) => t.title.length > 0 && t.title.length <= 200, "a title of 1–200 characters");
+  .handler(({ data }) => ops.setTicked(acting(), data.taskId, data.ticked));
 
 const addOwnTask = createServerFn({ method: "POST" })
-  .validator(ownTaskInput)
-  .handler(({ data }) => new ChecklistRepo(getDb()).addOwnTask(data, madeAt()));
+  .validator(ops.ownTaskInput)
+  .handler(({ data }) => ops.addOwnTask(acting(), data));
 
 const deleteOwnTask = createServerFn({ method: "POST" })
   .validator(z.object({ id: z.uuid() }).strict())
-  .handler(({ data }) => new ChecklistRepo(getDb()).deleteOwnTask(data.id));
+  .handler(({ data }) => {
+    ops.deleteOwnTask(acting(), data.id);
+  });
 
 /** The checklist: what's ticked, what's tracked, what's not for us, and the tasks you added yourselves. */
 export type Checklist = Awaited<ReturnType<typeof getChecklist>>;

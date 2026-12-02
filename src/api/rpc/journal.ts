@@ -7,35 +7,17 @@ import { queryOptions } from "@tanstack/react-query";
 import { createServerFn } from "@tanstack/react-start";
 import { z } from "zod";
 import { JournalRepo } from "../../db/models/journal/repo";
-import { isISODate, TIME } from "../../lib/dates";
 import type { JournalEntry } from "../../lib/journal/journal";
 import { save, stamped } from "../../lib/outbox";
+import { acting } from "../../server/core/acting";
 import { getDb } from "../../server/core/db";
-import { madeAt } from "../../server/core/madeAt";
-import { known, personId } from "../../server/core/person";
+import { known } from "../../server/core/person";
+import * as ops from "../../server/ops/journal";
 import { queryHook } from "../queryHook";
 
-const note = z
-  .object({
-    id: z.uuid(),
-    day: z.string().refine(isISODate, "Not a date"),
-    time: z.string().regex(TIME).nullable(),
-    body: z.string().trim().min(1).max(10_000),
-    /** A letter to the baby, perhaps from both of you. */
-    kind: z.enum(["note", "letter"]),
-    fromBoth: z.boolean(),
-  })
-  .strict();
+const note = ops.noteInput;
 
-const movement = z
-  .object({
-    id: z.uuid(),
-    day: z.string().refine(isISODate, "Not a date"),
-    time: z.string().regex(TIME),
-    body: z.string().trim().max(10_000),
-    different: z.boolean(),
-  })
-  .strict();
+const movement = ops.movementInput;
 
 /** What every entry keeps beside what was written: who and when. */
 const kept = {
@@ -49,11 +31,11 @@ const listJournal = createServerFn({ method: "GET" }).handler(() => new JournalR
 
 const addNote = createServerFn({ method: "POST" })
   .validator(note)
-  .handler(({ data }) => new JournalRepo(getDb()).add(data, personId(), madeAt()));
+  .handler(({ data }) => ops.addNote(acting(), data));
 
 const editNote = createServerFn({ method: "POST" })
   .validator(note)
-  .handler(({ data }) => new JournalRepo(getDb()).edit(data, personId(), madeAt()));
+  .handler(({ data }) => ops.editNote(acting(), data));
 
 const restoreNote = createServerFn({ method: "POST" })
   .validator(note.extend({ different: z.literal(false), ...kept }).strict())
@@ -63,15 +45,17 @@ const restoreNote = createServerFn({ method: "POST" })
 
 const deleteNote = createServerFn({ method: "POST" })
   .validator(z.object({ id: z.uuid() }).strict())
-  .handler(({ data }) => new JournalRepo(getDb()).delete(data.id));
+  .handler(({ data }) => {
+    ops.deleteEntry(acting(), data.id);
+  });
 
 const addMovement = createServerFn({ method: "POST" })
   .validator(movement)
-  .handler(({ data }) => new JournalRepo(getDb()).addMovement(data, personId(), madeAt()));
+  .handler(({ data }) => ops.addMovement(acting(), data));
 
 const editMovement = createServerFn({ method: "POST" })
   .validator(movement)
-  .handler(({ data }) => new JournalRepo(getDb()).editMovement(data, personId(), madeAt()));
+  .handler(({ data }) => ops.editMovement(acting(), data));
 
 const restoreMovement = createServerFn({ method: "POST" })
   .validator(movement.extend({ kind: z.literal("movement"), fromBoth: z.literal(false).default(false), ...kept }).strict())
@@ -79,7 +63,9 @@ const restoreMovement = createServerFn({ method: "POST" })
 
 const deleteMovement = createServerFn({ method: "POST" })
   .validator(z.object({ id: z.uuid() }).strict())
-  .handler(({ data }) => new JournalRepo(getDb()).delete(data.id));
+  .handler(({ data }) => {
+    ops.deleteEntry(acting(), data.id);
+  });
 
 /** Everything kept in the Journal. */
 export type Journal = Awaited<ReturnType<typeof listJournal>>;

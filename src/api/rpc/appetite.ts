@@ -6,52 +6,46 @@ import { queryOptions } from "@tanstack/react-query";
 import { createServerFn } from "@tanstack/react-start";
 import { z } from "zod";
 import { AppetiteRepo } from "../../db/models/appetite/repo";
-import { isISODate, TIME } from "../../lib/dates";
-import { APPETITE_KINDS, type AppetiteEntry, type AppetiteInput, HOWS, isWhole, tidy } from "../../lib/journal/appetite";
+import { type AppetiteEntry, type AppetiteInput, isWhole, tidy } from "../../lib/journal/appetite";
 import { save, stamped } from "../../lib/outbox";
+import { acting } from "../../server/core/acting";
 import { getDb } from "../../server/core/db";
-import { madeAt } from "../../server/core/madeAt";
-import { known, personId } from "../../server/core/person";
+import { known } from "../../server/core/person";
+import * as ops from "../../server/ops/journal";
 import { queryHook } from "../queryHook";
 
-const fields = {
-  id: z.uuid(),
-  kind: z.enum(APPETITE_KINDS),
-  day: z.string().refine(isISODate, "Not a date"),
-  time: z.string().regex(TIME).nullable(),
-  how: z.enum(HOWS).nullable(),
-  what: z.string().max(200).nullable(),
-  note: z.string().max(10_000).nullable(),
-};
-
-/** Sickness says how bad; a craving or something gone off says what. */
-const whole = (input: AppetiteInput) => isWhole(input);
-const WHOLE = "Sickness needs how bad, and a craving what";
-
-const entry = z.object(fields).strict().refine(whole, WHOLE);
+const entry = ops.appetiteInput;
 
 const listAppetite = createServerFn({ method: "GET" }).handler(() => new AppetiteRepo(getDb()).list());
 
 const addAppetite = createServerFn({ method: "POST" })
   .validator(entry)
-  .handler(({ data }) => new AppetiteRepo(getDb()).add(data, personId(), madeAt()));
+  .handler(({ data }) => ops.addAppetite(acting(), data));
 
 const editAppetite = createServerFn({ method: "POST" })
   .validator(entry)
-  .handler(({ data }) => new AppetiteRepo(getDb()).edit(data, personId(), madeAt()));
+  .handler(({ data }) => ops.editAppetite(acting(), data));
 
 const restoreAppetite = createServerFn({ method: "POST" })
   .validator(
     z
-      .object({ ...fields, by: z.uuid().nullable(), createdAt: z.iso.datetime(), editedBy: z.uuid().nullable(), editedAt: z.iso.datetime().nullable() })
+      .object({
+        ...ops.appetiteFields,
+        by: z.uuid().nullable(),
+        createdAt: z.iso.datetime(),
+        editedBy: z.uuid().nullable(),
+        editedAt: z.iso.datetime().nullable(),
+      })
       .strict()
-      .refine(whole, WHOLE)
+      .refine(isWhole, ops.APPETITE_WHOLE)
   )
   .handler(({ data }) => new AppetiteRepo(getDb()).restore({ ...data, by: known(data.by), editedBy: known(data.editedBy) }));
 
 const deleteAppetite = createServerFn({ method: "POST" })
   .validator(z.object({ id: z.uuid() }).strict())
-  .handler(({ data }) => new AppetiteRepo(getDb()).delete(data.id));
+  .handler(({ data }) => {
+    ops.deleteAppetite(acting(), data.id);
+  });
 
 /** Every sickness, craving and thing gone off, kept by either of you. */
 export type Appetite = AppetiteEntry[];

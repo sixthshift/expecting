@@ -6,41 +6,32 @@ import { queryOptions } from "@tanstack/react-query";
 import { createServerFn } from "@tanstack/react-start";
 import { z } from "zod";
 import { AppointmentsRepo } from "../../db/models/appointments/repo";
-import { isISODate, TIME } from "../../lib/dates";
 import { save, stamped } from "../../lib/outbox";
 import type { Appointment } from "../../lib/planner/appointments";
+import { acting } from "../../server/core/acting";
 import { getDb } from "../../server/core/db";
-import { madeAt } from "../../server/core/madeAt";
-import { personId } from "../../server/core/person";
+import type { AppointmentInput } from "../../server/ops/appointments";
+import * as ops from "../../server/ops/appointments";
 import { queryHook } from "../queryHook";
 
-const appointment = z
-  .object({
-    id: z.uuid(),
-    title: z.string().trim().min(1).max(200),
-    day: z.string().refine(isISODate, "Not a date"),
-    time: z.string().regex(TIME).nullable(),
-    place: z.string().max(500).nullable(),
-    notes: z.string().max(10_000).nullable(),
-  })
-  .strict();
-
 /** What a phone sends for an appointment, new or changed. */
-export type AppointmentInput = z.infer<typeof appointment>;
+export type { AppointmentInput } from "../../server/ops/appointments";
 
 const listAppointments = createServerFn({ method: "GET" }).handler(() => new AppointmentsRepo(getDb()).list());
 
 const addAppointment = createServerFn({ method: "POST" })
-  .validator(appointment)
-  .handler(({ data }) => new AppointmentsRepo(getDb()).add(data, personId(), madeAt()));
+  .validator(ops.appointmentInput)
+  .handler(({ data }) => ops.addAppointment(acting(), data));
 
 const editAppointment = createServerFn({ method: "POST" })
-  .validator(appointment)
-  .handler(({ data }) => new AppointmentsRepo(getDb()).edit(data, personId(), madeAt()));
+  .validator(ops.appointmentInput)
+  .handler(({ data }) => ops.editAppointment(acting(), data));
 
 const deleteAppointment = createServerFn({ method: "POST" })
   .validator(z.object({ id: z.uuid() }).strict())
-  .handler(({ data }) => new AppointmentsRepo(getDb()).delete(data.id));
+  .handler(({ data }) => {
+    ops.deleteAppointment(acting(), data.id);
+  });
 
 export type Appointments = Awaited<ReturnType<typeof listAppointments>>;
 export const appointmentsQuery = queryOptions({ queryKey: ["appointments"], queryFn: () => listAppointments() });
