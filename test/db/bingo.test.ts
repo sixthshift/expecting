@@ -10,7 +10,7 @@ const CARD = SQUARES.slice(0, 24).map((s) => s.id);
 const OTHER = SQUARES.slice(24, 48).map((s) => s.id);
 
 test("a card dealt, and dealt again while nothing's marked; once something is, it stays", () => {
-  const sam = new PeopleRepo(db()).add("Sam", "carrying");
+  const sam = new PeopleRepo(db()).add("Sam", "carrying", "$argon2id$test");
   const repo = new BingoRepo(db());
   expect(repo.deal(sam.id, CARD, AT)).toBe(true);
   expect(repo.deal(sam.id, OTHER, AT)).toBe(true);
@@ -22,8 +22,8 @@ test("a card dealt, and dealt again while nothing's marked; once something is, i
 
 test("a square marked only on its own card; changed in place; unmarked", () => {
   const people = new PeopleRepo(db());
-  const sam = people.add("Sam", "carrying");
-  const jason = people.add("Jason", "partner");
+  const sam = people.add("Sam", "carrying", "$argon2id$test");
+  const jason = people.add("Jason", "partner", "$argon2id$test");
   const repo = new BingoRepo(db());
   repo.deal(sam.id, CARD, AT);
   repo.deal(jason.id, OTHER, AT);

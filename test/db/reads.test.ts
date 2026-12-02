@@ -7,8 +7,8 @@ const db = useTestDb();
 
 test("each of you has your own reads, and the first time an entry was opened is kept", () => {
   const people = new PeopleRepo(db());
-  const sam = people.add("Sam", "carrying");
-  const jason = people.add("Jason", "partner");
+  const sam = people.add("Sam", "carrying", "$argon2id$test");
+  const jason = people.add("Jason", "partner", "$argon2id$test");
   const repo = new ReadsRepo(db());
   repo.markRead(sam.id, "rsv-vaccine", "2026-11-01T09:00:00.000Z");
   repo.markRead(sam.id, "rsv-vaccine", "2026-11-02T09:00:00.000Z");

@@ -1,8 +1,6 @@
 // Who may in: a request with a live session cookie, which says which of you
 // it is. Everything else is sent to log in, or, before anyone is here, to set
-// Expecting up (the same page, /login). EXPECTING_LOGIN=off stops asking for
-// passwords, not who you are: logging in is tapping your name, and the rule is
-// the same.
+// Expecting up (the same page, /login).
 //
 // Two checks share the rule. Pages and /api/* are judged by path, in request
 // middleware. A server function's path is a generated id, so it is judged by
@@ -19,18 +17,7 @@ import { MCP_PATH, OAUTH_PATHS } from "../../lib/connect";
 import { getDb } from "../core/db";
 import { publicOrigin } from "../oauth/origin";
 import { readSessionCookie } from "./cookie";
-import { LoginLimiter, loginRequired } from "./password";
-
-let required: boolean | undefined;
-
-/** Whether logins are on, read from the environment once. Throws on a value that is neither on nor off. */
-export function loginOn(): boolean {
-  if (required === undefined) {
-    required = loginRequired();
-    if (!required) console.warn("expecting: EXPECTING_LOGIN=off, so anyone who reaches it gets in without a password.");
-  }
-  return required;
-}
+import { LoginLimiter } from "./password";
 
 export const limiter = new LoginLimiter();
 

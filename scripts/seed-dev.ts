@@ -9,10 +9,11 @@
 //
 //   bun scripts/seed-dev.ts            (DATA_DIR, default ./data)
 //
-// On a new database (one of you, or no due date) it sets one up first: a due
-// date ten weeks off (week 30), the other of you (no password: the first login
-// sets it), onboarding done and the questions answered. What's already there
-// it keeps.
+// On a new database it sets one up first: whichever of you isn't there yet
+// (Cindy, carrying, and Jason, partner, each with the password DEV_PASSWORD,
+// printed), a due date ten weeks off (week 30), onboarding done and the
+// questions answered. What's already there it keeps. The database is the dev
+// server's: start it once first, so the tables are there.
 //
 // Run it again to start over: what it added has ids beginning `5eed` (and
 // their uploads' folders), dropped first; the firsts, ticks, marks, picks,
@@ -47,11 +48,19 @@ const pick = <T>(xs: readonly T[]): T => xs[Math.floor(rand() * xs.length)]!;
 
 const nowIso = new Date().toISOString();
 const NAMES = { carrying: "Cindy", partner: "Jason" } as const;
-const already = db.query<{ id: string; name: string; role: "carrying" | "partner" }, []>("SELECT id, name, role FROM person ORDER BY created_at").all();
-if (already.length === 0) throw new Error("No one here yet: open the app and set yourself up first.");
-if (already.length === 1) {
-  const role = already[0]!.role === "carrying" ? "partner" : "carrying";
-  db.query("INSERT INTO person (id, name, role, created_at) VALUES (?, ?, ?, ?)").run(crypto.randomUUID(), NAMES[role], role, nowIso);
+/** The password each of you is added with: a dev database's, never a real one. */
+const DEV_PASSWORD = "expecting-dev";
+if (!db.query("SELECT 1 FROM sqlite_master WHERE name = 'person'").get()) throw new Error(`No tables in ${DATA_DIR}: start the dev server once first.`);
+const taken = new Set(
+  db
+    .query<{ role: "carrying" | "partner" }, []>("SELECT role FROM person")
+    .all()
+    .map((p) => p.role)
+);
+for (const role of (["carrying", "partner"] as const).filter((r) => !taken.has(r))) {
+  const hash = await Bun.password.hash(DEV_PASSWORD, { algorithm: "argon2id" });
+  db.query("INSERT INTO person (id, name, role, created_at, password_hash) VALUES (?, ?, ?, ?, ?)").run(crypto.randomUUID(), NAMES[role], role, nowIso, hash);
+  console.log(`Added ${NAMES[role]}, whose password is "${DEV_PASSWORD}".`);
 }
 const settingsNow = db.query<{ due_date: string | null }, []>("SELECT due_date FROM settings WHERE id = 1").get();
 if (!settingsNow?.due_date) {

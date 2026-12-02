@@ -24,7 +24,7 @@ beforeAll(async () => {
   const { ConnectionsRepo } = await import("../../src/db/models/connections/repo");
   const { PeopleRepo } = await import("../../src/db/models/people/repo");
   const { SettingsRepo } = await import("../../src/db/models/settings/repo");
-  personId = new PeopleRepo(db.getDb()).add("Sam", "carrying").id;
+  personId = new PeopleRepo(db.getDb()).add("Sam", "carrying", "$argon2id$test").id;
   const due = new Date(Date.now() + 12 * 7 * 86_400_000).toISOString().slice(0, 10);
   new SettingsRepo(db.getDb()).update({ dueDate: due as never });
   const repo = new ConnectionsRepo(db.getDb());
@@ -294,7 +294,7 @@ describe("keeping", () => {
 
     const { PeopleRepo } = await import("../../src/db/models/people/repo");
     const { FeelingsRepo } = await import("../../src/db/models/feelings/repo");
-    const other = new PeopleRepo(db.getDb()).add("Alex", "partner").id;
+    const other = new PeopleRepo(db.getDb()).add("Alex", "partner", "$argon2id$test").id;
     const theirs = new FeelingsRepo(db.getDb()).add({ id: crypto.randomUUID(), day: todayISO(), time: null, step: "low", words: [], note: null }, other);
     expect((await call("remove", { what: "feeling", id: theirs.id })).isError).toBe(true);
     expect(new FeelingsRepo(db.getDb()).list(other).some((f) => f.id === theirs.id)).toBe(true);

@@ -17,7 +17,7 @@ const db = useTestDb();
 const at = new Date("2026-11-10T09:00:00");
 
 function acting(): Act {
-  const sam = new PeopleRepo(db()).add("Sam", "carrying");
+  const sam = new PeopleRepo(db()).add("Sam", "carrying", "$argon2id$test");
   return { db: db(), personId: sam.id, at };
 }
 
@@ -107,7 +107,7 @@ test("a line goes on a list that's there, in one of its sections", () => {
 
 test("a feeling is taken back only by its own person", () => {
   const act = acting();
-  const jo = new PeopleRepo(db()).add("Jo", "partner");
+  const jo = new PeopleRepo(db()).add("Jo", "partner", "$argon2id$test");
   const theirs = new FeelingsRepo(db()).add({ id: crypto.randomUUID(), day: "2026-11-10", time: null, step: "low", words: [], note: null }, jo.id, at);
   expect(() => deleteFeeling(act, theirs.id)).toThrow(Refused);
   expect(deleteFeeling({ ...act, personId: jo.id }, theirs.id)).toMatchObject({ id: theirs.id });

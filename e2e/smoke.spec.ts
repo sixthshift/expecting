@@ -171,7 +171,7 @@ test("server functions refuse a caller without a session", async ({ page, open, 
     // But one: who's here to log in as (getAccess, src/api/rpc/session.ts), which says your names and nothing else.
     if (response.status() === 200) {
       const body = await response.text();
-      expect(body, url).toContain("hasPassword");
+      expect(body, url).toContain("people");
       expect(body, url).not.toMatch(/dueDate|password_hash|\$argon2/);
       continue;
     }

@@ -8,8 +8,8 @@ const ID = "11111111-1111-4111-8111-111111111111";
 
 test("a note keeps who wrote it, then who changed it and when; deleted, it can be put back as it was", () => {
   const people = new PeopleRepo(db());
-  const sam = people.add("Sam", "carrying");
-  const alex = people.add("Alex", "partner");
+  const sam = people.add("Sam", "carrying", "$argon2id$test");
+  const alex = people.add("Alex", "partner", "$argon2id$test");
   const repo = new JournalRepo(db());
   const note = repo.add(
     { id: ID, day: "2026-10-30", time: "07:30", body: "  First kick!  ", kind: "note", fromBoth: false },
@@ -48,7 +48,7 @@ test("the same save sent twice adds the note once", () => {
 
 test("a note outlives the person who wrote it", () => {
   const people = new PeopleRepo(db());
-  const sam = people.add("Sam", "carrying");
+  const sam = people.add("Sam", "carrying", "$argon2id$test");
   const repo = new JournalRepo(db());
   repo.add({ id: ID, day: "2026-10-30", time: null, body: "Told Mum", kind: "note", fromBoth: false }, sam.id);
   db().run("DELETE FROM person WHERE id = ?", [sam.id]);
@@ -57,7 +57,7 @@ test("a note outlives the person who wrote it", () => {
 
 test("a movement needs no words, can be marked as different, and is changed only as a movement", () => {
   const people = new PeopleRepo(db());
-  const sam = people.add("Sam", "carrying");
+  const sam = people.add("Sam", "carrying", "$argon2id$test");
   const repo = new JournalRepo(db());
   const moved = repo.addMovement({ id: ID, day: "2026-10-30", time: "21:15", body: "  ", different: false }, sam.id, new Date("2026-10-30T10:00:00Z"));
   expect(moved).toMatchObject({ kind: "movement", body: "", different: false, by: sam.id });

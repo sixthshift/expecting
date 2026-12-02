@@ -54,8 +54,6 @@ stays in the app.
   one that never finished connecting leaves nothing behind.
 - **Disconnecting is in Settings.** Each connection shows its client, whose
   it is, and when it was last used. Disconnecting ends its access at once.
-- **Logins off means no connecting.** Without a password there is nothing
-  to keep anyone else out, and Claude's connection comes from the internet.
 - **It needs a public HTTPS address.** The Claude app and claude.ai reach
   Expecting from Anthropic's servers, not from your phone, so a Tailscale
   name alone isn't enough (Tailscale Funnel or a reverse proxy is).

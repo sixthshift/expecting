@@ -11,7 +11,7 @@ const AT = new Date("2026-11-01T00:00:00Z");
 const LATER = new Date("2026-12-01T00:00:00Z");
 
 test("someone added by the phone's id, once however often it's sent, renamed, with words trimmed", () => {
-  const sam = new PeopleRepo(db()).add("Sam", "carrying");
+  const sam = new PeopleRepo(db()).add("Sam", "carrying", "$argon2id$test");
   const repo = new CircleRepo(db());
   repo.addPerson({ id: MUM, name: " Mum ", note: " " }, sam.id, AT);
   repo.addPerson({ id: MUM, name: "Again", note: null }, null, AT);

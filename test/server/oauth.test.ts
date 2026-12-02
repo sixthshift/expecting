@@ -131,7 +131,7 @@ test("a whole connection: register, approve, swap the code with its verifier, ca
   const registered = await (
     await oauth.register(post("/api/oauth/register", JSON.stringify({ client_name: "Claude", redirect_uris: [CALLBACK] }), "application/json"))
   ).json();
-  const person = new PeopleRepo(db.getDb()).add("Sam", "carrying");
+  const person = new PeopleRepo(db.getDb()).add("Sam", "carrying", "$argon2id$test");
   const code = new ConnectionsRepo(db.getDb()).allow(registered.client_id, person.id, challenge, CALLBACK);
 
   const wrong = await oauth.token(

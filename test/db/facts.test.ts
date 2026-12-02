@@ -35,7 +35,7 @@ test("a skip or a clear is kept as an answer with no value", () => {
 });
 
 test("an answer says who gave it", () => {
-  const sam = new PeopleRepo(db()).add("Sam", "partner");
+  const sam = new PeopleRepo(db()).add("Sam", "partner", "$argon2id$test");
   const repo = new FactsRepo(db());
   repo.answer({ question: "cover", about: null, value: "no", answeredBy: sam.id });
   expect(repo.latest()[0]!.answeredBy).toBe(sam.id);

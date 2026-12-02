@@ -5,10 +5,9 @@
 # `docker build -f docker/Dockerfile -t expecting:local .`. No `version` key:
 # Compose v2 ignores it. Each of you has your own password: the first visit
 # sets up whichever of you comes first, and the other joins by an invite from
-# Settings. EXPECTING_LOGIN=off in docker/.env does without passwords, and
-# EXPECTING_TZ sets where you are (Australia/Perth; Sydney's otherwise).
-# test/docker/compose.test.ts asserts the image, service name, port, volume,
-# DATA_DIR, EXPECTING_LOGIN, TZ and EXPECTING_URL.
+# Settings. EXPECTING_TZ in docker/.env sets where you are (Australia/Perth;
+# Sydney's otherwise). test/docker/compose.test.ts asserts the image, service
+# name, port, volume, DATA_DIR, TZ and EXPECTING_URL.
 services:
   expecting:
     image: ${EXPECTING_IMAGE:-ghcr.io/sixthshift/expecting:latest}
@@ -19,10 +18,6 @@ services:
       - ${EXPECTING_DATA_DIR:-./data}:/data
     environment:
       DATA_DIR: /data
-      # on (the default) asks each of you for your own password; off lets
-      # anyone who reaches it in, for a LAN you trust. Each phone still says
-      # which of you is holding it either way.
-      EXPECTING_LOGIN: ${EXPECTING_LOGIN:-on}
       # Where you are (EXPECTING_TZ), so the day Claude keeps things on is
       # yours: a phone says its own day, Claude has none (docs/development.md).
       TZ: ${EXPECTING_TZ:-Australia/Sydney}

@@ -3,9 +3,6 @@ import { otherRole, type Person, type Role } from "../../../lib/people";
 import { Repo } from "../../connection/client";
 import { person } from "./schema";
 
-/** A person's password: its hash, null until one is chosen (never, with logins off). */
-export type Password = { hash: string | null };
-
 export class PeopleRepo extends Repo {
   /** Everyone, in the order they joined. */
   list(): Person[] {
@@ -17,11 +14,11 @@ export class PeopleRepo extends Repo {
   }
 
   /**
-   * Someone joins, with their password's hash (none with logins off). Throws,
-   * adding nothing, when there are two of you already or their role is taken
-   * (the `person_two_at_most` trigger): ask `openRole` first.
+   * Someone joins, with their password's hash. Throws, adding nothing, when
+   * there are two of you already or their role is taken (the
+   * `person_two_at_most` trigger): ask `openRole` first.
    */
-  add(name: string, role: Role, { passwordHash = null, now = new Date() }: { passwordHash?: string | null; now?: Date } = {}): Person {
+  add(name: string, role: Role, passwordHash: string, now: Date = new Date()): Person {
     const row = { id: crypto.randomUUID(), name: name.trim(), role };
     this.db
       .insert(person)
@@ -36,8 +33,9 @@ export class PeopleRepo extends Repo {
     return people.length === 1 ? otherRole(people[0]!.role) : null;
   }
 
-  password(id: string): Password | null {
-    return this.db.select({ hash: person.passwordHash }).from(person).where(eq(person.id, id)).get() ?? null;
+  /** `id`'s password hash; null for nobody by that id. */
+  passwordHash(id: string): string | null {
+    return this.db.select({ hash: person.passwordHash }).from(person).where(eq(person.id, id)).get()?.hash ?? null;
   }
 
   /** `id` chose a new password. */

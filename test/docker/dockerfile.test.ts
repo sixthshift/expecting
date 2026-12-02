@@ -65,6 +65,10 @@ describe("runtime contract", () => {
     expect(lines).toContainEqual(expect.stringMatching(/^RUN\s+bun run build$/));
   });
 
+  test("builds the reset link beside the server, the way back in for one of you locked out", () => {
+    expect(lines).toContainEqual("RUN bun build scripts/reset-link.ts --target bun --outfile .output/reset-link.js");
+  });
+
   test("takes the commit as a build arg, for the build to inline", () => {
     expect(lines).toContainEqual(expect.stringMatching(/^ARG\s+EXPECTING_COMMIT=/));
     expect(lines).toContainEqual(expect.stringMatching(/^ENV\s+EXPECTING_COMMIT=\$EXPECTING_COMMIT$/));

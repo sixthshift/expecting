@@ -24,6 +24,8 @@ ARG EXPECTING_COMMIT=""
 ENV EXPECTING_COMMIT=$EXPECTING_COMMIT
 # `build` sets NODE_ENV=production itself.
 RUN bun run build
+# The way back in for one of you alone and locked out (scripts/reset-link.ts).
+RUN bun build scripts/reset-link.ts --target bun --outfile .output/reset-link.js
 
 # --- Stage 2: runtime ------------------------------------------------------
 # `-slim` is Debian slim plus Bun: bun:sqlite is built into the binary and

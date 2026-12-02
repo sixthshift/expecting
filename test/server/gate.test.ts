@@ -90,7 +90,7 @@ describe("without a session", () => {
 });
 
 test("with a session, every server function answers, and it says who", () => {
-  const sam = new PeopleRepo(db.getDb()).add("Sam", "carrying").id;
+  const sam = new PeopleRepo(db.getDb()).add("Sam", "carrying", "$argon2id$test").id;
   const token = new SessionRepo(db.getDb()).create(sam);
   const call = request("/api/rpc/abc", { method: "POST", headers: { cookie: `expecting_session=${token}` } });
   expect(gateModule.refuseFunction(call, PEOPLE)).toBeNull();

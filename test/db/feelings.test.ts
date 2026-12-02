@@ -9,7 +9,7 @@ const NOW = new Date("2026-10-30T00:00:00Z");
 
 function twoOfUs() {
   const people = new PeopleRepo(db());
-  return { sam: people.add("Sam", "carrying").id, alex: people.add("Alex", "partner").id };
+  return { sam: people.add("Sam", "carrying", "$argon2id$test").id, alex: people.add("Alex", "partner", "$argon2id$test").id };
 }
 
 test("its person sees a feeling whole; the other sees only the step", () => {

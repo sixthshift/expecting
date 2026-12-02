@@ -1,7 +1,6 @@
 import { createRoute, lazyRouteComponent, redirect } from "@tanstack/react-router";
 import { z } from "zod";
 import { connectionsQuery } from "../../../../api/rpc/connections";
-import { accessQuery } from "../../../../api/rpc/session";
 import { isSection } from "../model/sections";
 import { settings } from "./settings";
 
@@ -16,7 +15,7 @@ export const section = createRoute({
   beforeLoad: ({ params }) => {
     if (!isSection(params.section)) throw redirect({ to: "/settings", replace: true });
   },
-  // Whether there is a way out to offer (with logins off, there is no logging out), and what Claude has connected.
-  loader: ({ context: { queryClient } }) => Promise.all([queryClient.ensureQueryData(accessQuery), queryClient.ensureQueryData(connectionsQuery)]),
+  // What Claude has connected.
+  loader: ({ context: { queryClient } }) => queryClient.ensureQueryData(connectionsQuery),
   component: lazyRouteComponent(() => import("../pages/SettingsPage"), "SettingsPage"),
 });

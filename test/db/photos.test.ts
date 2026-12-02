@@ -36,8 +36,8 @@ test("an upload is kept once, however often it's sent, and says what it is", () 
 
 test("a photo shows one upload, is shared and changed by either of you, and holds its upload while it's here", () => {
   const people = new PeopleRepo(db());
-  const sam = people.add("Sam", "carrying").id;
-  const alex = people.add("Alex", "partner").id;
+  const sam = people.add("Sam", "carrying", "$argon2id$test").id;
+  const alex = people.add("Alex", "partner", "$argon2id$test").id;
   const files = new FilesRepo(db());
   files.add(upload(FILE));
   const repo = new PhotosRepo(db());

@@ -11,7 +11,7 @@ test("nothing has happened until someone says so", () => {
 });
 
 test("the latest word stands, with who said it and when, and bringing Expecting back clears it", () => {
-  const sam = new PeopleRepo(db()).add("Sam", "partner");
+  const sam = new PeopleRepo(db()).add("Sam", "partner", "$argon2id$test");
   const repo = new QuietRepo(db());
   repo.set("news", null, at(1));
   repo.set("loss", sam.id, at(2));
@@ -21,7 +21,7 @@ test("the latest word stands, with who said it and when, and bringing Expecting 
 });
 
 test("it outlives the person who said it", () => {
-  const sam = new PeopleRepo(db()).add("Sam", "partner");
+  const sam = new PeopleRepo(db()).add("Sam", "partner", "$argon2id$test");
   const repo = new QuietRepo(db());
   repo.set("loss", sam.id, at(1));
   db().run("DELETE FROM person");

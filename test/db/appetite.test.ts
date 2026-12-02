@@ -10,8 +10,8 @@ const LATER = new Date("2026-10-30T08:00:00Z");
 
 test("sickness keeps how bad, a craving keeps what, both shared and changed by either of you", () => {
   const people = new PeopleRepo(db());
-  const sam = people.add("Sam", "carrying").id;
-  const alex = people.add("Alex", "partner").id;
+  const sam = people.add("Sam", "carrying", "$argon2id$test").id;
+  const alex = people.add("Alex", "partner", "$argon2id$test").id;
   const repo = new AppetiteRepo(db());
 
   const sick = repo.add({ id: ID, kind: "sick", day: "2026-10-30", time: "03:10", how: "vomited", what: " stray ", note: "  " }, alex, NOW);
@@ -65,7 +65,7 @@ test("a deleted entry comes back as it was, and the store refuses one that doesn
 
 test("an entry outlives the person who kept it, as nobody's", () => {
   const people = new PeopleRepo(db());
-  const sam = people.add("Sam", "carrying").id;
+  const sam = people.add("Sam", "carrying", "$argon2id$test").id;
   const repo = new AppetiteRepo(db());
   repo.add({ id: ID, kind: "craving", day: "2026-10-30", time: null, how: null, what: "Ice", note: null }, sam, NOW);
   db().run("DELETE FROM person WHERE id = ?", [sam]);

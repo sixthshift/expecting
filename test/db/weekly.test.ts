@@ -9,8 +9,8 @@ const LATER = new Date("2026-11-02T00:00:00Z");
 
 test("neither sees the other's answer until both have answered", () => {
   const people = new PeopleRepo(db());
-  const jason = people.add("Jason", "partner");
-  const sam = people.add("Sam", "carrying");
+  const jason = people.add("Jason", "partner", "$argon2id$test");
+  const sam = people.add("Sam", "carrying", "$argon2id$test");
   const repo = new WeeklyRepo(db());
   repo.answer(20, sam.id, " Google ", AT);
   expect(repo.view(jason.id).weeks).toEqual([]);
@@ -21,7 +21,7 @@ test("neither sees the other's answer until both have answered", () => {
 });
 
 test("answered again keeps when it was first answered; emptied, it's taken back", () => {
-  const sam = new PeopleRepo(db()).add("Sam", "carrying");
+  const sam = new PeopleRepo(db()).add("Sam", "carrying", "$argon2id$test");
   const repo = new WeeklyRepo(db());
   repo.answer(9, sam.id, "Patience", AT);
   repo.answer(9, sam.id, "Patience, and pancakes", LATER);

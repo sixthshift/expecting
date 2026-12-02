@@ -1,5 +1,4 @@
 import { usePeopleQuery } from "../../../../../api/rpc/people";
-import { useAccessQuery } from "../../../../../api/rpc/session";
 import { otherOf, ROLE_NAMES } from "../../../../../lib/people";
 import { ChangePassword } from "./ChangePassword";
 import { Invite } from "./Invite";
@@ -10,12 +9,9 @@ import { Reset } from "./Reset";
  * Who this phone is logged in as, and the account's upkeep: an invite for the
  * other while there's a place, a link for the other to choose a new password,
  * your own password, and the ways out (this phone, or every one of yours).
- * With logins off, the invite, choosing a password without the one you have
- * (the way back in for one of you alone who forgot it), and logging out.
  */
 export function Account() {
   const { data: people } = usePeopleQuery();
-  const { data: login } = useAccessQuery({ select: (access) => access.login });
   const other = otherOf(people.people, people.me);
 
   return (
@@ -29,9 +25,9 @@ export function Account() {
         {other ? `Expecting is shared with ${other.name}.` : null}
       </p>
       {people.openRole ? <Invite who={ROLE_NAMES[people.openRole]} /> : null}
-      {login && other ? <Reset name={other.name} /> : null}
-      <ChangePassword askCurrent={login} />
-      <LogOut login={login} />
+      {other ? <Reset name={other.name} /> : null}
+      <ChangePassword />
+      <LogOut />
     </div>
   );
 }

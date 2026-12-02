@@ -1,17 +1,16 @@
 // What /connect may allow (src/api/rpc/connections.ts asks): an
 // authorisation request from a client Expecting knows, to an address it
-// registered, for Expecting's own MCP endpoint, with logins on. Anything else
+// registered, for Expecting's own MCP endpoint. Anything else
 // is refused on the page and nothing is sent back, since where to send it
 // can't be trusted.
 
 import { ConnectionsRepo } from "../../db/models/connections/repo";
 import { hostOf } from "../../lib/connect";
-import { loginOn } from "../auth/gate";
 import { getDb } from "../core/db";
 import { publicOrigin, resourceMatches } from "./origin";
 
 /** Why a request can't go ahead. */
-export type Refused = "login-off" | "unknown-client" | "bad-redirect" | "bad-resource";
+export type Refused = "unknown-client" | "bad-redirect" | "bad-resource";
 
 /**
  * What the page can say about a request: who's asking, where it sends you
@@ -21,7 +20,6 @@ export type Refused = "login-off" | "unknown-client" | "bad-redirect" | "bad-res
 export type Consent = { ok: true; clientName: string; sendsTo: string; issuer: string } | { ok: false; why: Refused };
 
 export function consentFor(request: Request, clientId: string, redirectUri: string, resource: string | undefined): Consent {
-  if (!loginOn()) return { ok: false, why: "login-off" };
   const client = new ConnectionsRepo(getDb()).client(clientId);
   if (!client) return { ok: false, why: "unknown-client" };
   if (!client.redirectUris.includes(redirectUri)) return { ok: false, why: "bad-redirect" };

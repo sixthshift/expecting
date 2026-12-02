@@ -42,7 +42,7 @@ const input = (fields: Partial<PaperInput> = {}): PaperInput => ({
 
 test("a paper keeps its pages in order, each as its upload says, and is kept once however often it's sent", () => {
   const people = new PeopleRepo(db());
-  const alex = people.add("Alex", "partner").id;
+  const alex = people.add("Alex", "partner", "$argon2id$test").id;
   const files = new FilesRepo(db());
   files.add(upload(PDF, true));
   const repo = new PapersRepo(db());
@@ -79,7 +79,7 @@ test("a photographed letter is one paper of several pages, in the order they wer
 
 test("changed by either of you, never its pages; deleted with its pages, saying which uploads to drop", () => {
   const people = new PeopleRepo(db());
-  const sam = people.add("Sam", "carrying").id;
+  const sam = people.add("Sam", "carrying", "$argon2id$test").id;
   const files = new FilesRepo(db());
   files.add(upload(PAGE_1));
   files.add(upload(PAGE_2));

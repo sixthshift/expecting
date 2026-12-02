@@ -12,7 +12,7 @@ const C1 = "00000000-0000-4000-8000-0000000000c1";
 const C2 = "00000000-0000-4000-8000-0000000000c2";
 
 test("a start: the waters, its contractions, leaving and getting there, each keeping its first time", () => {
-  const sam = new PeopleRepo(db()).add("Sam", "carrying");
+  const sam = new PeopleRepo(db()).add("Sam", "carrying", "$argon2id$test");
   const repo = new ItsTimeRepo(db());
   repo.begin(A, true, sam.id, at("02:14"));
   // The other phone opens one too: it's the same start, and its saves land on it.

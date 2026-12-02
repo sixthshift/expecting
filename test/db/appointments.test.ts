@@ -7,7 +7,7 @@ const db = useTestDb();
 const ID = "11111111-1111-4111-8111-111111111111";
 
 test("an appointment is kept with what, when, where and notes, blank words as none, earliest first", () => {
-  const sam = new PeopleRepo(db()).add("Sam", "carrying");
+  const sam = new PeopleRepo(db()).add("Sam", "carrying", "$argon2id$test");
   const repo = new AppointmentsRepo(db());
   repo.add(
     { id: ID, title: "  20-week scan ", day: "2026-11-20", time: "09:15", place: "  ", notes: "Full bladder" },
@@ -38,7 +38,7 @@ test("the same save sent twice adds it once", () => {
 });
 
 test("changed, it says who and when; deleted, it's gone", () => {
-  const sam = new PeopleRepo(db()).add("Sam", "carrying");
+  const sam = new PeopleRepo(db()).add("Sam", "carrying", "$argon2id$test");
   const repo = new AppointmentsRepo(db());
   repo.add({ id: ID, title: "Midwife", day: "2026-11-06", time: null, place: "Clinic" }, null);
   repo.edit({ id: ID, title: "Midwife", day: "2026-11-07", time: "10:30", place: "", notes: "Bring the referral" }, sam.id, new Date("2026-11-02T00:00:00Z"));

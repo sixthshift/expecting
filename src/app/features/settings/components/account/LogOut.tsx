@@ -4,8 +4,8 @@ import { logOutEverywhere } from "../../../../../api/rpc/people";
 import { logout } from "../../../../../api/rpc/session";
 import { logOut } from "../../../../model/loggedOut";
 
-/** Logging out: on this phone, or (with logins on) on every one of yours, each asked first. */
-export function LogOut({ login }: { login: boolean }) {
+/** Logging out: on this phone, or on every one of yours, each asked first. */
+export function LogOut() {
   const [leaving, setLeaving] = useState<"here" | "everywhere" | null>(null);
 
   const leave = () => logOut(leaving === "everywhere" ? logOutEverywhere : logout);
@@ -16,9 +16,7 @@ export function LogOut({ login }: { login: boolean }) {
         <p className="text-sm text-fg-normal">
           {leaving === "everywhere"
             ? "Log out on every phone and computer logged in as you, this one too? Each will ask for your password. Nothing is lost."
-            : login
-              ? "Log out on this phone? Coming back takes your password. Nothing is lost."
-              : "Log out on this phone, to hand it to the other of you? Nothing is lost."}
+            : "Log out on this phone? Coming back takes your password. Nothing is lost."}
         </p>
         <div className="flex flex-wrap gap-2">
           <Button intent="danger" onClick={leave}>
@@ -36,11 +34,9 @@ export function LogOut({ login }: { login: boolean }) {
       <Button variant="outline" onClick={() => setLeaving("here")}>
         Log out
       </Button>
-      {login ? (
-        <Button variant="outline" onClick={() => setLeaving("everywhere")}>
-          Log out everywhere
-        </Button>
-      ) : null}
+      <Button variant="outline" onClick={() => setLeaving("everywhere")}>
+        Log out everywhere
+      </Button>
     </div>
   );
 }

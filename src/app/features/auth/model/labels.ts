@@ -8,7 +8,6 @@ export const JOIN_PROBLEMS = {
   code: "That code isn't live: it's been used, or it's more than a week old. Ask for a new one.",
   locked: LOCKED,
   full: "There are two of you already.",
-  password: "Choose a password.",
 } as const;
 
 /** Why a new password by a reset link didn't go ahead. */

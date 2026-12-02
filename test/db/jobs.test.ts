@@ -8,10 +8,10 @@ const AT = new Date("2026-11-01T00:00:00Z");
 
 test("neither sees the other's answer to a job until both have answered it; only how many", () => {
   const people = new PeopleRepo(db());
-  const jason = people.add("Jason", "partner");
+  const jason = people.add("Jason", "partner", "$argon2id$test");
   const repo = new JobsRepo(db());
   expect(repo.view(jason.id).together).toBe(false);
-  const sam = people.add("Sam", "carrying");
+  const sam = people.add("Sam", "carrying", "$argon2id$test");
   repo.pick("nappies", sam.id, "you", AT);
   repo.pick("washing", sam.id, "me", AT);
 
@@ -27,8 +27,8 @@ test("neither sees the other's answer to a job until both have answered it; only
 
 test("answered again, it's the new answer; taken back, the other's is hidden again", () => {
   const people = new PeopleRepo(db());
-  const jason = people.add("Jason", "partner");
-  const sam = people.add("Sam", "carrying");
+  const jason = people.add("Jason", "partner", "$argon2id$test");
+  const sam = people.add("Sam", "carrying", "$argon2id$test");
   const repo = new JobsRepo(db());
   repo.pick("bills", sam.id, "me", AT);
   repo.pick("bills", jason.id, "together", AT);

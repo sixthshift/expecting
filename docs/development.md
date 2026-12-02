@@ -20,7 +20,7 @@ The dev server runs on http://localhost:9966, bound to all interfaces so the dev
 
 The first start creates `./data/` and migrates `expecting.db`.
 
-The first visit to a new `./data` asks you to set it up as one of you (which, your name and your password), as the image does; the other joins by an invite from Settings. Deleting `./data` starts again. `EXPECTING_LOGIN=off` in `.env` does without passwords.
+The first visit to a new `./data` asks you to set it up as one of you (which, your name and your password), as the image does; the other joins by an invite from Settings. Deleting `./data` starts again. `bun scripts/seed-dev.ts` fills it with a pregnancy's worth of everything, adding whichever of you isn't there yet (Cindy and Jason, each with the password `expecting-dev`). Locked out, `bun run reset-link <name>` prints a link to choose a new password.
 
 In VS Code, the `dev` task (`Cmd/Ctrl+Shift+B`) runs the same command in a dedicated panel.
 

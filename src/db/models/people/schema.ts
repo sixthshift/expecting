@@ -14,8 +14,8 @@ export const person = sqliteTable(
     /** carrying (pregnant, or will be) | partner. */
     role: text("role", { enum: ["carrying", "partner"] }).notNull(),
     createdAt: text("created_at").notNull(),
-    /** argon2id; null until one is chosen (never, with logins off). */
-    passwordHash: text("password_hash"),
+    /** argon2id. */
+    passwordHash: text("password_hash").notNull(),
   },
   (t) => [check("person_name", sql`length(trim(${t.name})) > 0`), check("person_role", sql`${t.role} IN ('carrying', 'partner')`)]
 );

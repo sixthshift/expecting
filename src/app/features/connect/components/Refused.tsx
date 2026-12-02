@@ -1,5 +1,5 @@
 import { Message } from "@sixthshift/design-system/message";
-import { LockOpen, type LucideIcon, RotateCcw } from "lucide-react";
+import { type LucideIcon, RotateCcw } from "lucide-react";
 import { Alone } from "../../../../components/Alone";
 
 /**
@@ -8,12 +8,6 @@ import { Alone } from "../../../../components/Alone";
  * plus a request that doesn't parse.
  */
 const REFUSED = {
-  "login-off": {
-    title: "Logins are off",
-    body: "Expecting is running with EXPECTING_LOGIN=off, so there's no password to stand between it and anyone else.",
-    next: "Turn logins on where Expecting runs, then start connecting again from Claude.",
-    Icon: LockOpen,
-  },
   "unknown-client": {
     title: "Expecting doesn't know this app",
     body: "This request came from something that hasn't introduced itself to Expecting.",

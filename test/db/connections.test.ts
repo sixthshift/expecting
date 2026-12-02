@@ -13,7 +13,7 @@ const CALLBACK = "https://claude.ai/api/mcp/auth_callback";
 function setUp() {
   const repo = new ConnectionsRepo(db());
   const people = new PeopleRepo(db());
-  const jason = people.list().find((p) => p.name === "Jason") ?? people.add("Jason", "partner", { now });
+  const jason = people.list().find((p) => p.name === "Jason") ?? people.add("Jason", "partner", "$argon2id$test", now);
   const client = repo.register("Claude", [CALLBACK], now);
   const code = repo.allow(client.id, jason.id, "challenge", CALLBACK, now);
   return { repo, jason, client, code, redirect: CALLBACK };
@@ -76,7 +76,7 @@ describe("letting the same client in again", () => {
 
   test("by the other parent, is their own connection beside it", () => {
     const { repo, client } = connected();
-    const sam = new PeopleRepo(db()).add("Sam", "carrying", { now });
+    const sam = new PeopleRepo(db()).add("Sam", "carrying", "$argon2id$test", now);
     repo.redeem(repo.allow(client.id, sam.id, "c", CALLBACK, now), client.id, CALLBACK, yes, now);
     expect(repo.list().map((c) => c.personName)).toEqual(["Jason", "Sam"]);
   });

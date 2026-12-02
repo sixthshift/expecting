@@ -12,8 +12,8 @@ test("an empty page has no values and no change", () => {
 
 test("fields are saved, changed and cleared, and the page says who changed it last", () => {
   const people = new PeopleRepo(db());
-  const jason = people.add("Jason", "partner");
-  const sam = people.add("Sam", "carrying");
+  const jason = people.add("Jason", "partner", "$argon2id$test");
+  const sam = people.add("Sam", "carrying", "$argon2id$test");
   const repo = new EmergencyRepo(db());
 
   repo.set({ birthSuitePhone: "02 9999 0000", bloodGroup: "O negative" }, jason.id, at(1));

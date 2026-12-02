@@ -1,6 +1,5 @@
 import { Button } from "@sixthshift/design-system/button";
 import { connectionsSaves, useConnectionsQuery, useMcpAddressQuery } from "../../../../api/rpc/connections";
-import { useAccessQuery } from "../../../../api/rpc/session";
 import { CopyLine } from "../../../../components/CopyLine";
 import { formatDate, type ISODate } from "../../../../lib/dates";
 import { useSave } from "../../../hooks/useSave";
@@ -8,24 +7,17 @@ import { useSave } from "../../../hooks/useSave";
 /** Settings' Claude: the address to add it at, what's connected, and disconnecting one. */
 export function Connections() {
   const { data: connections } = useConnectionsQuery();
-  const { data: login } = useAccessQuery({ select: (access) => access.login });
   const disconnect = useSave(connectionsSaves.disconnect);
   const { data: address } = useMcpAddressQuery();
 
   return (
     <div className="flex flex-col gap-4 rounded-xl border border-border-subtle bg-bg-normal p-4">
-      {login ? (
-        <>
-          <p className="text-sm text-fg-normal">
-            Claude can work in Expecting as one of you: read the weeks, the Library and the Journal, and keep what the + keeps. In Claude, add a custom
-            connector at this address, then allow it here.
-          </p>
-          <CopyLine text={address} className="bg-bg-subtle" />
-          <p className="text-xs text-fg-subtle">The Claude app and claude.ai reach Expecting from the internet, so it needs a public HTTPS address.</p>
-        </>
-      ) : (
-        <p className="text-sm text-fg-normal">Claude can connect only with logins on: without a password, there's nothing to keep anyone else out.</p>
-      )}
+      <p className="text-sm text-fg-normal">
+        Claude can work in Expecting as one of you: read the weeks, the Library and the Journal, and keep what the + keeps. In Claude, add a custom connector at
+        this address, then allow it here.
+      </p>
+      <CopyLine text={address} className="bg-bg-subtle" />
+      <p className="text-xs text-fg-subtle">The Claude app and claude.ai reach Expecting from the internet, so it needs a public HTTPS address.</p>
       {connections.length > 0 ? (
         <ul className="flex flex-col divide-y divide-border-subtle">
           {connections.map((c) => (

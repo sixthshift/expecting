@@ -27,7 +27,7 @@ test("a list of your own, a line on it, renamed and changed, by its phone's ids,
 });
 
 test("a mark says who set it last; how is kept only once got, words are trimmed, and with neither a state nor words it goes", () => {
-  const sam = new PeopleRepo(db()).add("Sam", "carrying");
+  const sam = new PeopleRepo(db()).add("Sam", "carrying", "$argon2id$test");
   const repo = new ListsRepo(db());
   repo.mark("get-car-seat", { state: "arranged", how: "bought", note: "  Mum's lending hers " }, sam.id, AT);
   expect(repo.all().marks).toEqual({
@@ -60,7 +60,7 @@ test("deleting a line deletes its mark; deleting a list, its lines and their mar
 
 test("a person forgotten leaves their lists, lines and marks, by nobody", () => {
   const people = new PeopleRepo(db());
-  const sam = people.add("Sam", "carrying");
+  const sam = people.add("Sam", "carrying", "$argon2id$test");
   const repo = new ListsRepo(db());
   repo.addList({ id: LIST, title: "Bunnings run" }, sam.id);
   repo.mark("get-car-seat", { state: "got" }, sam.id);

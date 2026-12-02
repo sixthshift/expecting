@@ -10,7 +10,6 @@ import { z } from "zod";
 import { InviteRepo, SessionRepo } from "../../db/models/auth/repo";
 import { PeopleRepo } from "../../db/models/people/repo";
 import { readSessionCookie, SESSION_COOKIE } from "../../server/auth/cookie";
-import { loginOn } from "../../server/auth/gate";
 import { hashPassword, verifyPassword } from "../../server/auth/password";
 import { getDb } from "../../server/core/db";
 import { personId } from "../../server/core/person";
@@ -26,19 +25,16 @@ const getPeople = createServerFn({ method: "GET" }).handler(() => {
 export type ChangeResult = { ok: true } | { ok: false; error: "wrong" };
 
 /**
- * Your own password. The current one is asked, unless you have none yet, or
- * logins are off: then
- * whoever reaches Expecting is trusted already, and this is the way back in
- * for one of you alone who forgot theirs (turn logins off, choose a new one,
- * turn them on). Your other phones are logged out; this one stays in.
+ * Your own password, the current one asked first. Your other phones are
+ * logged out; this one stays in.
  */
 export const choosePassword = createServerFn({ method: "POST" })
-  .validator(z.object({ current: z.string().max(1024).optional(), password: z.string().min(MIN_PASSWORD).max(1024) }).strict())
+  .validator(z.object({ current: z.string().max(1024), password: z.string().min(MIN_PASSWORD).max(1024) }).strict())
   .handler(async ({ data }): Promise<ChangeResult> => {
     const id = personId();
     const people = new PeopleRepo(getDb());
-    const hash = people.password(id)?.hash;
-    if (loginOn() && hash && !(data.current && (await verifyPassword(data.current, hash)))) return { ok: false, error: "wrong" };
+    const hash = people.passwordHash(id);
+    if (!hash || !(await verifyPassword(data.current, hash))) return { ok: false, error: "wrong" };
     people.setPassword(id, await hashPassword(data.password));
     new SessionRepo(getDb()).endAllFor(id, readSessionCookie(getRequest()) ?? undefined);
     return { ok: true };
@@ -60,7 +56,6 @@ export const makeInvite = createServerFn({ method: "POST" }).handler(() => {
 
 /** A link for the other of you to choose a new password, alive a day. Using it logs out every phone of theirs. */
 export const makeReset = createServerFn({ method: "POST" }).handler(() => {
-  if (!loginOn()) throw new Error("Logins are off");
   const by = personId();
   const other = new PeopleRepo(getDb()).list().find((p) => p.id !== by);
   if (!other) throw new Error("There's nobody else");

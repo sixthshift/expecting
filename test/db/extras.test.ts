@@ -11,7 +11,7 @@ test("nothing is decided until someone chooses", () => {
 });
 
 test("the latest choice stands, with who made it and when", () => {
-  const sam = new PeopleRepo(db()).add("Sam", "partner");
+  const sam = new PeopleRepo(db()).add("Sam", "partner", "$argon2id$test");
   const repo = new ExtrasRepo(db());
   repo.set({ id: "baby-shower", on: true, changedBy: null }, at(1));
   repo.set({ id: "babymoon", on: false, changedBy: null }, at(2));
@@ -24,7 +24,7 @@ test("the latest choice stands, with who made it and when", () => {
 
 test("a choice outlives the person who made it", () => {
   const people = new PeopleRepo(db());
-  const sam = people.add("Sam", "partner");
+  const sam = people.add("Sam", "partner", "$argon2id$test");
   const repo = new ExtrasRepo(db());
   repo.set({ id: "babymoon", on: true, changedBy: sam.id }, at(1));
   db().run("DELETE FROM person");

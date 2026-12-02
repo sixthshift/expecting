@@ -35,7 +35,7 @@ test("a question keeps the id its phone gave it, and the same save sent twice ad
 });
 
 test("a question remembers the entry it was asked from and who added it", () => {
-  const sam = new PeopleRepo(db()).add("Sam", "carrying");
+  const sam = new PeopleRepo(db()).add("Sam", "carrying", "$argon2id$test");
   const repo = new QuestionsRepo(db());
   const q = repo.add("Can you check my iron?", { itemId: "anaemia", by: sam.id });
   expect(repo.list()[0]).toMatchObject({ id: q.id, itemId: "anaemia", by: sam.id });

@@ -16,6 +16,7 @@
     "db:generate": "drizzle-kit generate",
     "version:next": "bun run scripts/version.ts",
     "names": "bun run scripts/names.ts",
+    "reset-link": "bun run scripts/reset-link.ts",
     "palette": "bun run scripts/palette.ts && bun run scripts/palette-sheet.ts",
     "icons": "bun scripts/icons.ts",
     "components:sheet": "bun run scripts/components-sheet.ts",

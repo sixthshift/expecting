@@ -5,7 +5,7 @@ import { PeopleRepo } from "../../src/db/models/people/repo";
 import { safeNext } from "../../src/lib/next";
 import { readSessionCookie, sessionCookieOptions } from "../../src/server/auth/cookie";
 import { isOpenFunction, isOpenPath } from "../../src/server/auth/gate";
-import { hashPassword, LoginLimiter, loginRequired, verifyPassword } from "../../src/server/auth/password";
+import { hashPassword, LoginLimiter, verifyPassword } from "../../src/server/auth/password";
 import { useTestDb } from "../db/helpers";
 
 test("a password's hash checks the password and nothing else, salted afresh each time", async () => {
@@ -14,13 +14,6 @@ test("a password's hash checks the password and nothing else, salted afresh each
   expect(await verifyPassword("correct horse", hash)).toBe(true);
   expect(await verifyPassword("wrong horse", hash)).toBe(false);
   expect(await hashPassword("correct horse")).not.toBe(hash);
-});
-
-test("logins are on unless EXPECTING_LOGIN is off, and a value that is neither is refused", () => {
-  expect(loginRequired({})).toBe(true);
-  expect(loginRequired({ EXPECTING_LOGIN: "on" })).toBe(true);
-  expect(loginRequired({ EXPECTING_LOGIN: " OFF " })).toBe(false);
-  expect(() => loginRequired({ EXPECTING_LOGIN: "false" })).toThrow(/on or off/);
 });
 
 test("ten failures lock a client out until they age out", () => {
@@ -74,7 +67,7 @@ describe("what is open without a session", () => {
 
 describe("sessions", () => {
   const db = useTestDb();
-  const sam = () => new PeopleRepo(db()).add("Sam", "carrying").id;
+  const sam = () => new PeopleRepo(db()).add("Sam", "carrying", "$argon2id$test").id;
 
   test("a created session is its person's, and ends", () => {
     const repo = new SessionRepo(db());
@@ -106,7 +99,7 @@ describe("sessions", () => {
   test("logging out everywhere ends a person's sessions, but the one kept, and not the other's", () => {
     const repo = new SessionRepo(db());
     const id = sam();
-    const jason = new PeopleRepo(db()).add("Jason", "partner").id;
+    const jason = new PeopleRepo(db()).add("Jason", "partner", "$argon2id$test").id;
     const [here, there, his] = [repo.create(id), repo.create(id), repo.create(jason)];
     repo.endAllFor(id, here);
     expect([repo.check(here), repo.check(there), repo.check(his)]).toEqual([id, null, jason]);
@@ -129,7 +122,7 @@ describe("invites", () => {
   const days = (n: number) => new Date(now.getTime() + n * 86_400_000);
 
   test("a code is twelve characters in threes, easy to read off a screen and type", () => {
-    const sam = new PeopleRepo(db()).add("Sam", "carrying").id;
+    const sam = new PeopleRepo(db()).add("Sam", "carrying", "$argon2id$test").id;
     const { code } = new InviteRepo(db()).create("join", sam, null, now);
     expect(code).toMatch(/^[0-9A-HJKMNP-TV-Z]{3}(-[0-9A-HJKMNP-TV-Z]{3}){3}$/);
     expect(normaliseCode(code.toLowerCase().replaceAll("-", " "))).toBe(code);
@@ -138,7 +131,7 @@ describe("invites", () => {
 
   test("an invite to join lives a week, and works once", () => {
     const repo = new InviteRepo(db());
-    const sam = new PeopleRepo(db()).add("Sam", "carrying").id;
+    const sam = new PeopleRepo(db()).add("Sam", "carrying", "$argon2id$test").id;
     const { code, expiresAt } = repo.create("join", sam, null, now);
     expect(expiresAt).toBe(days(7).toISOString());
     expect(repo.find(code, "join", days(6))).toEqual({ kind: "join", personId: null, by: sam, expiresAt });
@@ -150,7 +143,7 @@ describe("invites", () => {
 
   test("one at a time: a new invite ends the last", () => {
     const repo = new InviteRepo(db());
-    const sam = new PeopleRepo(db()).add("Sam", "carrying").id;
+    const sam = new PeopleRepo(db()).add("Sam", "carrying", "$argon2id$test").id;
     const first = repo.create("join", sam, null, now);
     const second = repo.create("join", sam, null, now);
     expect(repo.find(first.code, "join", now)).toBeNull();
@@ -160,8 +153,8 @@ describe("invites", () => {
   test("a reset is for one person, lives a day, and only its code is kept", () => {
     const repo = new InviteRepo(db());
     const people = new PeopleRepo(db());
-    const sam = people.add("Sam", "carrying").id;
-    const jason = people.add("Jason", "partner").id;
+    const sam = people.add("Sam", "carrying", "$argon2id$test").id;
+    const jason = people.add("Jason", "partner", "$argon2id$test").id;
     const { code } = repo.create("reset", sam, jason, now);
     expect(repo.find(code, "reset", now)?.personId).toBe(jason);
     expect(repo.find(code, "reset", days(2))).toBeNull();

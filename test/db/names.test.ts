@@ -8,8 +8,8 @@ const at = (day: number) => new Date(Date.UTC(2026, 9, day));
 
 test("a name is a match only when both of you like it, and each sees only their own votes", () => {
   const people = new PeopleRepo(db());
-  const jason = people.add("Jason", "partner");
-  const sam = people.add("Sam", "carrying");
+  const jason = people.add("Jason", "partner", "$argon2id$test");
+  const sam = people.add("Sam", "carrying", "$argon2id$test");
   const repo = new NamesRepo(db());
   const ada = repo.add("Ada", jason.id, at(1));
   const iris = repo.add("Iris", sam.id, at(2));
@@ -39,14 +39,14 @@ test("a name is a match only when both of you like it, and each sees only their 
 });
 
 test("alone, nothing matches", () => {
-  const jason = new PeopleRepo(db()).add("Jason", "partner");
+  const jason = new PeopleRepo(db()).add("Jason", "partner", "$argon2id$test");
   const repo = new NamesRepo(db());
   repo.vote(repo.add("Ada", jason.id), jason.id, true);
   expect(repo.view(jason.id)).toMatchObject({ shortlist: [], together: false });
 });
 
 test("a name is in the game once, whatever its case", () => {
-  const jason = new PeopleRepo(db()).add("Jason", "partner");
+  const jason = new PeopleRepo(db()).add("Jason", "partner", "$argon2id$test");
   const repo = new NamesRepo(db());
   const ada = repo.add("Ada", jason.id);
   expect(repo.add("ADA", jason.id)).toBe(ada);
@@ -56,7 +56,7 @@ test("a name is in the game once, whatever its case", () => {
 });
 
 test("a name keeps the id its phone gave it; sent twice, it is the one name", () => {
-  const jason = new PeopleRepo(db()).add("Jason", "partner");
+  const jason = new PeopleRepo(db()).add("Jason", "partner", "$argon2id$test");
   const repo = new NamesRepo(db());
   const id = "11111111-1111-4111-8111-111111111111";
   expect(repo.add("Ada", jason.id, new Date(), id)).toBe(id);
@@ -66,8 +66,8 @@ test("a name keeps the id its phone gave it; sent twice, it is the one name", ()
 
 test("a deck name joins the game when first swiped, and the other only sees it if it was liked", () => {
   const people = new PeopleRepo(db());
-  const jason = people.add("Jason", "partner");
-  const sam = people.add("Sam", "carrying");
+  const jason = people.add("Jason", "partner", "$argon2id$test");
+  const sam = people.add("Sam", "carrying", "$argon2id$test");
   const repo = new NamesRepo(db());
   const hazel = repo.swipe("Hazel", jason.id, true, at(1));
   const beryl = repo.swipe("Beryl", jason.id, false, at(1));
@@ -84,7 +84,7 @@ test("a deck name joins the game when first swiped, and the other only sees it i
 });
 
 test("a vote taken back by name; a deck name nobody has voted on leaves the game, an added one stays", () => {
-  const jason = new PeopleRepo(db()).add("Jason", "partner");
+  const jason = new PeopleRepo(db()).add("Jason", "partner", "$argon2id$test");
   const repo = new NamesRepo(db());
   repo.swipe("Hazel", jason.id, true);
   const ada = repo.add("Ada", jason.id);
@@ -97,8 +97,8 @@ test("a vote taken back by name; a deck name nobody has voted on leaves the game
 
 test("a superlike puts a name on the shortlist without the other: starred, never saying whose, one a day", () => {
   const people = new PeopleRepo(db());
-  const jason = people.add("Jason", "partner");
-  const sam = people.add("Sam", "carrying");
+  const jason = people.add("Jason", "partner", "$argon2id$test");
+  const sam = people.add("Sam", "carrying", "$argon2id$test");
   const repo = new NamesRepo(db());
   // Sam passed on Hazel; Jason's superlike puts it on all the same.
   repo.swipe("Hazel", sam.id, false, at(1));
@@ -124,8 +124,8 @@ test("a superlike puts a name on the shortlist without the other: starred, never
 
 test("either of you takes a name off the shortlist: it leaves the game, until it's typed again", () => {
   const people = new PeopleRepo(db());
-  const jason = people.add("Jason", "partner");
-  const sam = people.add("Sam", "carrying");
+  const jason = people.add("Jason", "partner", "$argon2id$test");
+  const sam = people.add("Sam", "carrying", "$argon2id$test");
   const repo = new NamesRepo(db());
   const ada = repo.add("Ada", jason.id, at(1));
   repo.vote(ada, jason.id, true);

@@ -12,9 +12,7 @@ export function LoginPage() {
       ? "Set it up as one of you. The other joins later, from an invite you send."
       : only
         ? `Log in as ${only.name}. Joining? Open the invite ${only.name} sent you.`
-        : access.login
-          ? "Which of you, then your password, once per phone or computer."
-          : "Which of you, once per phone or computer.";
+        : "Which of you, then your password, once per phone or computer.";
   return (
     <Alone title="Expecting" subtitle={subtitle}>
       {access.people.length === 0 ? <SetUpForm /> : <LoginForm />}

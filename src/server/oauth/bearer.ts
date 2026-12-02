@@ -1,5 +1,5 @@
 // How /api/mcp knows who is calling: by the bearer token a client got by
-// connecting, never the cookie. Logins off or on, a client needs one.
+// connecting, never the cookie.
 
 import { ConnectionsRepo, type Grant } from "../../db/models/connections/repo";
 import { OAUTH_PATHS } from "../../lib/connect";

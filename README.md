@@ -118,7 +118,6 @@ push to `main`. To build your own instead, see
 | Variable | Default | What it does |
 |---|---|---|
 | `EXPECTING_DATA_DIR` | `./data` | The folder on the host that holds everything |
-| `EXPECTING_LOGIN` | `on` | `off` stops asking for passwords (each phone still says which of you is holding it). Only for a home network you trust |
 | `EXPECTING_IMAGE` | the published image | Run another image, such as one you built |
 
 ## Looking after it
@@ -131,9 +130,9 @@ push to `main`. To build your own instead, see
   `docker compose down` leaves it alone.
 - **A forgotten password:** the other of you can make you a reset link in
   Settings.
-- **Alone and locked out:** put `EXPECTING_LOGIN=off` in `docker/.env`,
-  run `docker compose up -d`, choose a new password in Settings, then take
-  the line out and run it again.
+- **Alone and locked out:** run
+  `docker compose exec expecting bun .output/reset-link.js <your name>`. It
+  prints a link to choose a new password, which works once, for a day.
 - **Someone else set it up first, or you want a fresh start:** stop the
   container and delete `docker/data/`. That deletes everything.
 

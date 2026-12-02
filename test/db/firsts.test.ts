@@ -7,8 +7,8 @@ const db = useTestDb();
 
 test("a first is marked on its day, moved, and each of you keeps your own words for it", () => {
   const people = new PeopleRepo(db());
-  const sam = people.add("Sam", "carrying");
-  const alex = people.add("Alex", "partner");
+  const sam = people.add("Sam", "carrying", "$argon2id$test");
+  const alex = people.add("Alex", "partner", "$argon2id$test");
   const repo = new FirstsRepo(db());
   repo.mark("first-kick", "2026-07-14", sam.id, new Date("2026-07-14T10:00:00Z"));
   repo.mark("first-kick", "2026-07-12", alex.id, new Date("2026-07-15T10:00:00Z"));

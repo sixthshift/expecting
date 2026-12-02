@@ -57,8 +57,9 @@ content/ (in the repo, bundled at build) ──▶ built-in items
   `/reset?code=…`, a day, once), which logs out every phone of theirs.
   Each changes your own password (`choosePassword`) and can log out
   everywhere (`logOutEverywhere`). Alone and locked out, the way back is the
-  server: turn logins off, choose a new password in Settings, turn them back
-  on.
+  server: `scripts/reset-link.ts`, built into the image as
+  `.output/reset-link.js`, makes the same reset link for you, so reaching the
+  machine's shell is the proof.
 - **Sessions.** Logging in sets an HTTP-only cookie whose token is stored
   only as a SHA-256 (`session.person_id` says whose), so a copy of the
   database is not a login. A session lives 400 days from its last use.
@@ -80,12 +81,8 @@ content/ (in the repo, bundled at build) ──▶ built-in items
   `src/api/rpc/session.ts` answers (`getAccess`, `setUp`, `login`,
   `checkCode`, `join`, `resetPassword`, `logout`), so the app has one way of
   calling the server.
-- **`EXPECTING_LOGIN=off`** stops asking for passwords, not who you are:
-  `/login` is your names and tapping one logs you in; Settings lets you
-  choose a password without the old one; Log out hands the phone to the
-  other. For a LAN you trust. On is the default, and a value that is neither
-  `on` nor `off` is an error, so a typo never opens anything. Turned back on,
-  one of you without a password chooses it at the next login.
+- **Every account has a password:** setting up and joining both take it,
+  and logging in always asks it.
 
 - **No framing.** Every response (`src/server.ts`, through
   `src/server/core/headers.ts`) forbids being shown in another site's frame
@@ -821,7 +818,7 @@ Installing and the service worker need HTTPS, except on `localhost`.
 - **Consent is `/connect`,** behind the gate, so only one of you lets a
   client in (`allowConnection`). `consent.ts` says what it may allow: a
   client Expecting knows, to an address it registered, for Expecting's own
-  MCP address (`resource`, RFC 8707), with logins on. The page names where
+  MCP address (`resource`, RFC 8707). The page names where
   allowing sends you back to, the one thing a client can't dress up (a
   client registered as "Claude" by anyone can send you a link). The answer
   carries `iss` (RFC 9207).
@@ -844,7 +841,6 @@ Installing and the service worker need HTTPS, except on `localhost`.
   `Host`, so the request's headers can never vouch for it. Without a live
   token, a 401 pointing at the metadata (RFC 9728), with
   `error="invalid_token"` when a dead one was sent (RFC 6750).
-  With logins off, `/connect` refuses.
 - **The public address is derived,** as any web app does: the proxy's
   `X-Forwarded-Proto` and `-Host`, else the request's own (`origin.ts`).
   A client connecting directly (Claude) or through a hub (MCPHub) reaches

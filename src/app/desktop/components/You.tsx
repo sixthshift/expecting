@@ -3,7 +3,7 @@ import { Popover } from "@sixthshift/design-system/popover";
 import { Link } from "@tanstack/react-router";
 import { Suspense, useState } from "react";
 import { usePeopleQuery } from "../../../api/rpc/people";
-import { logout, useAccessQuery } from "../../../api/rpc/session";
+import { logout } from "../../../api/rpc/session";
 import { logOut } from "../../model/loggedOut";
 
 /**
@@ -52,16 +52,11 @@ export function You() {
   );
 }
 
-/** Logging out here, once it's been asked: with logins on coming back takes your password; off, it's handing the computer over. */
+/** Logging out here, once it's been asked: coming back takes your password. */
 function Leave({ onCancel }: { onCancel: () => void }) {
-  const { data: login } = useAccessQuery({ select: (access) => access.login });
   return (
     <div className="flex flex-col gap-3">
-      <p className="text-sm text-fg-normal">
-        {login
-          ? "Log out on this computer? Coming back takes your password. Nothing is lost."
-          : "Log out on this computer, to hand it to the other of you? Nothing is lost."}
-      </p>
+      <p className="text-sm text-fg-normal">Log out on this computer? Coming back takes your password. Nothing is lost.</p>
       <div className="flex flex-wrap gap-2">
         <Button intent="danger" onClick={() => logOut(logout)}>
           Yes, log out

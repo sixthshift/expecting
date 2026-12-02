@@ -1,17 +1,5 @@
 // Each of you has a password, held only as its argon2id hash on your person
-// row (PeopleRepo), unless EXPECTING_LOGIN=off, which stops asking for them.
-
-/**
- * Whether the gate asks for the password: EXPECTING_LOGIN is `on` (the
- * default) or `off`. Anything else throws, so a typo is an error rather than
- * a guess at which way it meant. Pure.
- */
-export function loginRequired(env: Record<string, string | undefined> = process.env): boolean {
-  const value = env.EXPECTING_LOGIN?.trim().toLowerCase() || "on";
-  if (value === "on") return true;
-  if (value === "off") return false;
-  throw new Error(`EXPECTING_LOGIN is "${env.EXPECTING_LOGIN}": set it to on or off.`);
-}
+// row (PeopleRepo).
 
 export function hashPassword(password: string): Promise<string> {
   return Bun.password.hash(password, { algorithm: "argon2id" });
