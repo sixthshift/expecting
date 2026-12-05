@@ -2,10 +2,10 @@ import { queryOptions } from "@tanstack/react-query";
 import { createServerFn } from "@tanstack/react-start";
 import { z } from "zod";
 import { ChecklistRepo } from "../../db/models/checklist/repo";
+import type { ISODate } from "../../lib/dates";
 import { save, stamped } from "../../lib/outbox";
 import type { OwnTaskRow } from "../../lib/planner/checklist";
 import type { Skips, Tracking } from "../../lib/planner/tracking";
-import type { Week } from "../../lib/timeline";
 import { acting } from "../../server/core/acting";
 import { getDb } from "../../server/core/db";
 import * as ops from "../../server/ops/checklist";
@@ -58,10 +58,10 @@ export const checklistSaves = {
   addOwnTask: save({
     key: "addOwnTask",
     query: checklistQuery.queryKey,
-    send: (data: { id: string; title: string; week: Week }, made) => addOwnTask({ data, headers: stamped(made) }),
-    apply: (c: Checklist, { id, title, week }, made) => {
+    send: (data: { id: string; title: string; dueOn: ISODate }, made) => addOwnTask({ data, headers: stamped(made) }),
+    apply: (c: Checklist, { id, title, dueOn }, made) => {
       if (c.ownTasks.some((t) => t.id === id)) return c;
-      const task: OwnTaskRow = { id, title: title.trim(), week, createdAt: made.at };
+      const task: OwnTaskRow = { id, title: title.trim(), dueOn, createdAt: made.at };
       return { ...c, ownTasks: [...c.ownTasks, task] };
     },
   }),

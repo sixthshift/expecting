@@ -14,6 +14,7 @@
 import type { Item, Task, Topic } from "../../content/schema";
 import { otherRole, type Role } from "../people";
 import { WEEKS, type Week } from "../timeline";
+import { dueDay } from "./checklist";
 import { isTracked, type Skips, type Trackable, type Tracking } from "./tracking";
 
 export const TODO_VIEWS = ["when", "topic", "tracking"] as const;
@@ -79,6 +80,8 @@ export function standing(tasks: readonly Task[], ticks: Readonly<Record<string, 
 
 /** When a task is, in a few words, and whether that's a warning: "was week 20", "deadline week 28", "weeks 30–34" (not open yet), "by week 32". */
 export function whenWords(task: Task, now: Week | null): { text: string; tone: "late" | "deadline" | null } {
+  const day = dueDay(task);
+  if (day) return task.due < (now ?? task.due) ? { text: `was due ${day}`, tone: "late" } : { text: `by ${day}`, tone: null };
   if (now === null) return { text: `by week ${task.due}`, tone: null };
   if (task.deadline !== null && task.deadline < now) return { text: `deadline was week ${task.deadline}`, tone: "late" };
   if (task.due < now) {

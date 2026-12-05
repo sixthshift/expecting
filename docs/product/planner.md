@@ -69,7 +69,7 @@ How it's built is [`architecture.md`](../architecture.md), Planner. Tasks themse
 
 ## To do
 
-The tasks of the entries you track, plus your own (a title and a week), at
+The tasks of the entries you track, plus your own (a title and the day it's due by), at
 `/planner/todo`: one list, looked at one way at a time. The overview says
 how it stands; To do is the list itself, and where you choose what's on it. A task that keeps something (a letter, a
 photo, a first, a list of your people) offers the way to keep it, and
@@ -118,7 +118,13 @@ keeping it ticks the task.
   Topic at the end of its group, dashed, with Add. Nothing is offered
   late: an entry whose weeks have gone isn't.
 - **Done and Not for us** close every view, folded, then a task of your
-  own.
+  own: its words and the day it's due by, picked like every date in the
+  app (day first, weeks from Monday), starting on the last day of this
+  week, from today to the end of week 42. The day is kept, not its week:
+  the week is worked out from the due date when it's read, as today's is,
+  so a booking on the 12th stays on the 12th if the due date moves. Its
+  row says the day ("by Fri 12 Feb", "was due Fri 12 Feb" in red) rather
+  than a week.
 
 - **Your answers decide what you see; tracking decides what's on To do.**
   The answers take off what can't be yours (the health fund's tasks once

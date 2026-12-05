@@ -73,7 +73,7 @@ export function removeTools({ act, keep }: Tools) {
       }
       case "task": {
         const t = deleteOwnTask(a, id);
-        return t && { title: t.title, week: t.week };
+        return t && { title: t.title, dueBy: t.dueOn };
       }
       case "line": {
         const l = deleteLine(a, id);

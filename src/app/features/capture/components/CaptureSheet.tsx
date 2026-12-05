@@ -87,7 +87,7 @@ export function CaptureSheet({
         {chosen === null ? (
           <ChoiceList choices={choices} onChoose={setChosen} />
         ) : (
-          <CaptureForm capture={chosen} me={people.me} now={now} text={text} files={files} letter={letter} first={first} onFiled={filed} />
+          <CaptureForm capture={chosen} me={people.me} text={text} files={files} letter={letter} first={first} onFiled={filed} />
         )}
       </Modal.Body>
     </Modal>

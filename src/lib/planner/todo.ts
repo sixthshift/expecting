@@ -15,6 +15,7 @@
 import type { Task } from "../../content/schema";
 import { weekInSentence } from "../labels";
 import type { Week } from "../timeline";
+import { dueDay } from "./checklist";
 
 /** How many weeks ahead "now" looks: a task best done within them is on the list. */
 const HORIZON_WEEKS = 2;
@@ -31,7 +32,9 @@ export function whenToDo({ task, why }: ToDo, now: Week): string {
   if (why === "deadline" && task.deadline !== null) {
     return task.deadline < now ? `deadline was ${weekInSentence(task.deadline)}` : `deadline ${weekInSentence(task.deadline)}`;
   }
-  if (why === "slipped") return `was due ${weekInSentence(task.due)}`;
+  const day = dueDay(task);
+  if (why === "slipped") return `was due ${day ?? weekInSentence(task.due)}`;
+  if (day) return `by ${day}`;
   return task.due === now ? "this week" : `by ${weekInSentence(task.due)}`;
 }
 

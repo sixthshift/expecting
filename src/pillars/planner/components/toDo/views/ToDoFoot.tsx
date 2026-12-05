@@ -1,6 +1,4 @@
 import type { Task } from "../../../../../content/schema";
-import { WEEKS } from "../../../../../lib/timeline";
-import { usePlannerPage } from "../../../contexts/PlannerPageContext";
 import { AddTask } from "../../../features/tasks/components/addTask/AddTask";
 import { NotForUsRow } from "../../../features/tasks/components/track/NotForUs";
 import { useNotForUs } from "../../../features/tasks/hooks/useTracking";
@@ -9,7 +7,6 @@ import { ToDoRow } from "./ToDoRow";
 
 /** What closes a view: what's done and what's not for us, folded, and a task of your own. */
 export function ToDoFoot({ done }: { done: readonly Task[] }) {
-  const { now } = usePlannerPage();
   const notForUs = useNotForUs();
   return (
     <>
@@ -30,7 +27,7 @@ export function ToDoFoot({ done }: { done: readonly Task[] }) {
         </Fold>
       ) : null}
       {/* Expecting knows what needs doing; this is for the odd thing it couldn't. */}
-      <AddTask week={now ?? WEEKS.first} />
+      <AddTask />
     </>
   );
 }

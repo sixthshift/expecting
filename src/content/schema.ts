@@ -6,7 +6,7 @@ import type { Node } from "@markdoc/markdoc";
 import { z } from "zod";
 import { extra } from "../app/features/settings/model/extras";
 import { checkWhen, question, type When, whenSchema } from "../app/features/settings/model/facts";
-import { isISODate } from "../lib/dates";
+import { type ISODate, isISODate } from "../lib/dates";
 import { VIEW_KEYS, type View } from "../lib/drawer/circle";
 import { FIRST_KEYS, type FirstKey } from "../lib/journal/firsts";
 import type { Who } from "../lib/people";
@@ -310,6 +310,8 @@ export type Task = {
   opens: Week;
   /** Best by. */
   due: Week;
+  /** The day it's due by, for a task of your own (whose `due` is the week it falls in). */
+  dueOn?: ISODate;
   /** A hard deadline, when there is one. */
   deadline: Week | null;
   /** Counted back from a date fact (whose, by `who`) when it's known: `deadline` stands in until then. */

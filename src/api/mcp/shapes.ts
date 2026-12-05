@@ -19,7 +19,7 @@ export function taskOf(task: Task, k: Known) {
     ...(due
       ? {
           opensOn: weekStarts(task.opens, due),
-          dueBy: weekDates(task.due, due)!.end,
+          dueBy: task.dueOn ?? weekDates(task.due, due)!.end,
           deadlineOn: task.deadline === null ? null : weekDates(task.deadline, due)!.end,
         }
       : {}),

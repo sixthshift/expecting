@@ -24,7 +24,6 @@ import * as questions from "../../../server/ops/questions";
 import { answer, refuse, type Tools } from "../answer";
 import { known } from "../context";
 import { taskOf } from "../shapes";
-import { week } from "./home";
 
 const day = z.string().refine(isISODate, "A date, YYYY-MM-DD");
 
@@ -119,11 +118,11 @@ export function plannerTools({ ctx, act, read, keep }: Tools) {
     "add_task",
     {
       title: "Add a task",
-      description: "Add a task of your own to the to do, on a pregnancy week (1–42), when it's best done.",
-      inputSchema: { title: z.string().trim().min(1).max(200), week },
+      description: "Add a task of your own to the to do, due by a day (YYYY-MM-DD); it sits in the pregnancy week that day falls in.",
+      inputSchema: { title: z.string().trim().min(1).max(200), dueBy: day.describe("The day it's due by, YYYY-MM-DD") },
     },
-    ({ title, week: w }) => {
-      const task = checklist.addOwnTask(act(), { id: crypto.randomUUID(), title, week: w });
+    ({ title, dueBy }) => {
+      const task = checklist.addOwnTask(act(), { id: crypto.randomUUID(), title, dueOn: dueBy });
       return answer({ kept: "task", id: task.id });
     }
   );

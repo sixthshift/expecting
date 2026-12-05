@@ -35,7 +35,7 @@ describe("tailorTasks", () => {
   });
 
   test("own tasks join the checklist", () => {
-    const tasks = tailorTasks([], {}, due, [{ id: "x", title: "Buy a pram", week: 30, createdAt: "2026-10-01" }]);
+    const tasks = tailorTasks([], {}, due, [{ id: "x", title: "Buy a pram", dueOn: "2026-10-30", createdAt: "2026-10-01" }]);
     expect(tasks.find((t) => t.id === "x")?.origin).toBe("own");
   });
 });

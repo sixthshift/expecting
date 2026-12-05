@@ -139,7 +139,8 @@ test("the Planner draws what's to do across the weeks, in its stages, opened at 
 
 test("an own task is added in To do, and lands on its week", async ({ page, open }) => {
   await open("/planner/todo");
-  await page.getByRole("textbox", { name: "New task for Week 28" }).fill("Pack the snacks for the hospital");
+  // Due by the end of this week unless a day is picked, so it lands on week 28.
+  await page.getByRole("textbox", { name: "New task" }).fill("Pack the snacks for the hospital");
   await page.getByRole("button", { name: "Add task" }).click();
   const task = page.getByRole("checkbox", { name: "Pack the snacks for the hospital" });
   await expect(task).toBeVisible();

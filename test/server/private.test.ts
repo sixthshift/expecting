@@ -38,7 +38,7 @@ const UUID = "00000000-0000-4000-8000-000000000000";
  */
 const WRITES: Record<string, ((x: string) => unknown) | null> = {
   "checklist.ts:setTicked": (x) => ({ taskId: x, ticked: true }),
-  "checklist.ts:addOwnTask": (x) => ({ id: UUID, title: x, week: 20 }),
+  "checklist.ts:addOwnTask": (x) => ({ id: UUID, title: x, dueOn: "2026-10-15" }),
   "checklist.ts:deleteOwnTask": (x) => ({ id: x }),
   "checklist.ts:setTracked": (x) => ({ itemId: x, tracked: true }),
   "checklist.ts:setSkipped": (x) => ({ taskId: x, skipped: true }),

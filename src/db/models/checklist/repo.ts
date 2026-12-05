@@ -1,7 +1,7 @@
 import { asc, eq } from "drizzle-orm";
+import type { ISODate } from "../../../lib/dates";
 import type { OwnTaskRow } from "../../../lib/planner/checklist";
 import type { Skips, Tracking } from "../../../lib/planner/tracking";
-import type { Week } from "../../../lib/timeline";
 import { Repo } from "../../connection/client";
 import { itemTrack, ownTask, taskSkip, taskTick } from "./schema";
 
@@ -22,7 +22,12 @@ export class ChecklistRepo extends Repo {
   }
 
   ownTasks(): OwnTaskRow[] {
-    return this.db.select().from(ownTask).orderBy(asc(ownTask.createdAt)).all();
+    return this.db
+      .select()
+      .from(ownTask)
+      .orderBy(asc(ownTask.createdAt))
+      .all()
+      .map((r) => ({ ...r, dueOn: r.dueOn as ISODate }));
   }
 
   hasOwnTask(id: string): boolean {
@@ -30,7 +35,7 @@ export class ChecklistRepo extends Repo {
   }
 
   /** Add a task, by the id the phone gave it; one already here (the same save, sent twice) is left as it is. */
-  addOwnTask(task: { id?: string; title: string; week: Week }, now: Date = new Date()): OwnTaskRow {
+  addOwnTask(task: { id?: string; title: string; dueOn: ISODate }, now: Date = new Date()): OwnTaskRow {
     const row: OwnTaskRow = { ...task, id: task.id ?? crypto.randomUUID(), createdAt: now.toISOString() };
     this.db.insert(ownTask).values(row).onConflictDoNothing().run();
     return row;

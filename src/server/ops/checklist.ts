@@ -4,9 +4,9 @@
 import { z } from "zod";
 import { builtInItems, isBuiltInTaskId } from "../../content";
 import { ChecklistRepo } from "../../db/models/checklist/repo";
+import { type ISODate, isISODate } from "../../lib/dates";
 import type { OwnTaskRow } from "../../lib/planner/checklist";
 import { isTracked } from "../../lib/planner/tracking";
-import { WEEKS } from "../../lib/timeline";
 import { type Act, Refused } from "./act";
 
 /** The entries with tasks: only these can be tracked. A private entry has none. */
@@ -41,7 +41,14 @@ export function setSkipped(act: Act, taskId: string, skipped: boolean): void {
 }
 
 export const ownTaskInput = z
-  .object({ id: z.uuid(), title: z.string(), week: z.number().int().min(WEEKS.first).max(WEEKS.last) })
+  .object({
+    id: z.uuid(),
+    title: z.string(),
+    dueOn: z
+      .string()
+      .refine(isISODate, "a date as YYYY-MM-DD")
+      .transform((d) => d as ISODate),
+  })
   .strict()
   .transform((t) => ({ ...t, title: t.title.trim() }))
   .refine((t) => t.title.length > 0 && t.title.length <= 200, "a title of 1–200 characters");

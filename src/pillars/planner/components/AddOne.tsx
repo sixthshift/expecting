@@ -2,13 +2,14 @@ import { Button } from "@sixthshift/design-system/button";
 import { Input } from "@sixthshift/design-system/input";
 import { cn } from "@sixthshift/design-system/utils";
 import { Plus } from "lucide-react";
-import { type FormEvent, useState } from "react";
+import { type FormEvent, type ReactNode, useState } from "react";
 
 /**
  * Something of your own in one line (a task, a line on a list, a list): its
  * words, from `start` if given, and the way to add them, a "+" named `add`
  * (or, with `addText`, a button saying it). Nothing until there are words;
- * `onAdd` with them, then the box is cleared for the next.
+ * `onAdd` with them, then the box is cleared for the next. `children`: more
+ * to choose under the words (a task's day), sent with them.
  */
 export function AddOne({
   label,
@@ -17,6 +18,7 @@ export function AddOne({
   addText = false,
   start = "",
   className,
+  children,
   onAdd,
 }: {
   label: string;
@@ -25,6 +27,7 @@ export function AddOne({
   addText?: boolean;
   start?: string;
   className?: string;
+  children?: ReactNode;
   onAdd: (title: string) => void;
 }) {
   const [title, setTitle] = useState(start.slice(0, 200));
@@ -38,17 +41,20 @@ export function AddOne({
   }
 
   return (
-    <form onSubmit={submit} className={cn("flex gap-2", className)}>
-      <Input value={title} onChange={(e) => setTitle(e.target.value)} placeholder={placeholder} aria-label={label} maxLength={200} className="flex-1" />
-      {addText ? (
-        <Button type="submit" variant="outline" disabled={empty}>
-          {add}
-        </Button>
-      ) : (
-        <Button type="submit" variant="outline" iconOnly aria-label={add} disabled={empty}>
-          <Plus aria-hidden size={16} />
-        </Button>
-      )}
+    <form onSubmit={submit} className={cn("flex flex-col gap-2", className)}>
+      <div className="flex gap-2">
+        <Input value={title} onChange={(e) => setTitle(e.target.value)} placeholder={placeholder} aria-label={label} maxLength={200} className="flex-1" />
+        {addText ? (
+          <Button type="submit" variant="outline" disabled={empty}>
+            {add}
+          </Button>
+        ) : (
+          <Button type="submit" variant="outline" iconOnly aria-label={add} disabled={empty}>
+            <Plus aria-hidden size={16} />
+          </Button>
+        )}
+      </div>
+      {children}
     </form>
   );
 }

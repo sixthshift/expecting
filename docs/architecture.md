@@ -383,7 +383,7 @@ The map of the code is `src/pillars/planner/README.md`.
   (`TaskRow`, `AddTask`, `KeepButton`, `track/`), its shape `src/lib/planner/plan.ts`
   (`next`, `now`, `ahead` in `STAGES`, `earlier`, `done`) over `toDoNow`,
   worked out once for the page in `PlannerPageProvider` (`usePlan`).
-  Ticks are `task_tick`, own tasks `own_task` (a title and a week).
+  Ticks are `task_tick`, own tasks `own_task` (a title and the day it is due by, `due_on`; its week comes from the due date on read).
 - **Tracking** (`src/lib/planner/tracking.ts`): `tailorTasks` gives every task
   for you (the entry's answers and extras, then the task's own `when`);
   `trackedTasks` keeps those of the entries tracked, less the ones said not

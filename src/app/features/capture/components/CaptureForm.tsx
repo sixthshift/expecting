@@ -1,6 +1,5 @@
 import type { FirstKey } from "../../../../lib/journal/firsts";
 import type { Person } from "../../../../lib/people";
-import { WEEKS, type Week } from "../../../../lib/timeline";
 import { AddCraving } from "../../../../pillars/journal/features/appetite/components/AddCraving";
 import { AddSickness } from "../../../../pillars/journal/features/appetite/components/AddSickness";
 import { CheckInNow } from "../../../../pillars/journal/features/feelings/components/checkIn/CheckInNow";
@@ -22,7 +21,6 @@ import type { Capture } from "../model/choices";
 export function CaptureForm({
   capture,
   me,
-  now,
   text,
   files,
   letter,
@@ -31,7 +29,6 @@ export function CaptureForm({
 }: {
   capture: Capture;
   me: Person | null;
-  now: Week | null;
   text?: string;
   files?: File[];
   letter?: boolean;
@@ -61,7 +58,7 @@ export function CaptureForm({
     case "question":
       return <AddQuestion text={text} onAdded={onAdded} />;
     case "task":
-      return <AddTask week={now ?? WEEKS.first} text={text} onAdded={onAdded} />;
+      return <AddTask text={text} onAdded={onAdded} />;
     default:
       return capture satisfies never;
   }

@@ -25,6 +25,7 @@ export function tailorTasks(items: readonly Item[], facts: Facts, dueDate: ISODa
   const shown = new Set(items.map((i) => i.id));
   return buildChecklist(
     builtInTasks.filter((t) => (t.itemId === null || shown.has(t.itemId)) && applies(t.when, facts)).map((t) => timeTask(t, facts, dueDate)),
-    ownTasks
+    ownTasks,
+    dueDate
   );
 }

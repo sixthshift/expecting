@@ -1,18 +1,24 @@
 // The checklist: every built-in task plus our own, in timeline order.
 
 import type { Task } from "../../content/schema";
-import type { Week } from "../timeline";
+import { formatDate, type ISODate } from "../dates";
+import { positionOn, WEEKS } from "../timeline";
 
-/** A task of our own, as stored: a week. */
-export type OwnTaskRow = { id: string; title: string; week: Week; createdAt: string };
+/** A task of our own, as stored: the day it's due by. */
+export type OwnTaskRow = { id: string; title: string; dueOn: ISODate; createdAt: string };
 
-/** An own task can be done any time up to its week, has no hard deadline, and is both of yours. */
-function ownTaskToTask(row: OwnTaskRow): Task {
+/**
+ * An own task can be done any time up to its day, has no hard deadline, and is
+ * both of yours. Its week is the one its day falls in, by the due date (held to
+ * 1–42); without one, week 1.
+ */
+function ownTaskToTask(row: OwnTaskRow, dueDate: ISODate | null): Task {
   return {
     id: row.id,
     title: row.title,
     opens: 1,
-    due: row.week,
+    due: dueDate ? positionOn(row.dueOn, dueDate).week : WEEKS.first,
+    dueOn: row.dueOn,
     deadline: null,
     deadlineFrom: null,
     who: "together",
@@ -24,10 +30,15 @@ function ownTaskToTask(row: OwnTaskRow): Task {
 }
 
 /** Built-in and own tasks together, by due week; ties keep built-in order, then own tasks. */
-export function buildChecklist(builtIn: readonly Task[], own: readonly OwnTaskRow[]): Task[] {
-  const all = [...builtIn, ...own.map(ownTaskToTask)];
+export function buildChecklist(builtIn: readonly Task[], own: readonly OwnTaskRow[], dueDate: ISODate | null): Task[] {
+  const all = [...builtIn, ...own.map((row) => ownTaskToTask(row, dueDate))];
   return all
     .map((task, i) => ({ task, i }))
     .sort((a, b) => a.task.due - b.task.due || a.i - b.i)
     .map(({ task }) => task);
+}
+
+/** The day a task of your own is due by, in a few words ("Fri 12 Feb"); null for one kept by its week. */
+export function dueDay(task: Task): string | null {
+  return task.dueOn ? formatDate(task.dueOn, { weekday: "short", day: "numeric", month: "short" }) : null;
 }

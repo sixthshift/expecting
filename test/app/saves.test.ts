@@ -13,7 +13,7 @@ const checklist = {
   ticks: { "book-rsv-vaccine": "2026-10-01T00:00:00.000Z" },
   tracking: { "antenatal-classes": { tracked: true, by: null, at: "2026-10-01T00:00:00.000Z" } },
   skips: { "get-flu-vaccine": { by: null, at: "2026-10-01T00:00:00.000Z" } },
-  ownTasks: [{ id: ID, title: "Cot", week: 30, createdAt: made.at }],
+  ownTasks: [{ id: ID, title: "Cot", dueOn: "2027-01-15", createdAt: made.at }],
 };
 const questions = [{ id: ID, text: "Free?", answer: null, askedAt: null, itemId: null, by: null, createdAt: made.at, appointmentId: null }];
 const appointments = [
@@ -202,7 +202,7 @@ const CASES: Record<string, [unknown, unknown[]]> = {
       { taskId: "x", ticked: true },
     ],
   ],
-  addOwnTask: [checklist, [{ id: "22222222-2222-4222-8222-222222222222", title: " Pram ", week: 32 }]],
+  addOwnTask: [checklist, [{ id: "22222222-2222-4222-8222-222222222222", title: " Pram ", dueOn: "2027-01-29" }]],
   deleteOwnTask: [checklist, [{ id: ID }]],
   setTracked: [
     checklist,

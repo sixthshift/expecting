@@ -1,5 +1,4 @@
-import { sql } from "drizzle-orm";
-import { check, integer, sqliteTable, text } from "drizzle-orm/sqlite-core";
+import { integer, sqliteTable, text } from "drizzle-orm/sqlite-core";
 import { person } from "../people/schema";
 
 /**
@@ -12,18 +11,14 @@ export const taskTick = sqliteTable("task_tick", {
   tickedAt: text("ticked_at").notNull(),
 });
 
-/** A standalone task we added ourselves. Due in a week of the pregnancy. */
-export const ownTask = sqliteTable(
-  "own_task",
-  {
-    id: text("id").primaryKey(),
-    title: text("title").notNull(),
-    /** Pregnancy week, 1–42. */
-    week: integer("week").notNull(),
-    createdAt: text("created_at").notNull(),
-  },
-  (t) => [check("own_task_week", sql`${t.week} BETWEEN 1 AND 42`)]
-);
+/** A standalone task we added ourselves, due on a day; its week is worked out from the due date on read. */
+export const ownTask = sqliteTable("own_task", {
+  id: text("id").primaryKey(),
+  title: text("title").notNull(),
+  /** The day it's due by, YYYY-MM-DD. */
+  dueOn: text("due_on").notNull(),
+  createdAt: text("created_at").notNull(),
+});
 
 /**
  * One of you tracking an entry's tasks on To do, or stopping (src/lib/planner/tracking.ts).
