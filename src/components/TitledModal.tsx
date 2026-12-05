@@ -23,7 +23,7 @@ export function TitledModal({
       <Modal.Header>
         <h2 className="font-display text-lg font-semibold text-fg-strong">{title}</h2>
       </Modal.Header>
-      <Modal.Body className={cn("px-6 pb-6", className)}>{children}</Modal.Body>
+      <Modal.Body className={cn("px-6 pt-1.5 pb-6", className)}>{children}</Modal.Body>
     </Modal>
   );
 }

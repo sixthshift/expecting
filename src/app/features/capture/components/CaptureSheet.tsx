@@ -83,7 +83,7 @@ export function CaptureSheet({
           {chosen ? CHOICE[chosen].label : shared ? "Keep what was shared" : "Add"}
         </h2>
       </Modal.Header>
-      <Modal.Body className="px-6 pb-6">
+      <Modal.Body className="px-6 pt-1.5 pb-6">
         {chosen === null ? (
           <ChoiceList choices={choices} onChoose={setChosen} />
         ) : (

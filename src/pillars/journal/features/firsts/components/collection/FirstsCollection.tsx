@@ -65,7 +65,7 @@ export function FirstsCollection() {
           <Modal.Header>
             <h2 className="font-display text-lg font-semibold text-fg-strong">Mark a first</h2>
           </Modal.Header>
-          <Modal.Body className="px-6 pb-6">
+          <Modal.Body className="px-6 pt-1.5 pb-6">
             <MarkFirst onAdded={() => setMarking(false)} />
           </Modal.Body>
         </Modal>

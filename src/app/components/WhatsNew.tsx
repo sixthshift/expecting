@@ -33,7 +33,7 @@ export function ReleaseNotes({ title, shown, onClose }: { title: string; shown: 
   return (
     <Modal size="md" onOpenChange={(next) => !next && onClose()}>
       <Modal.Header>{title}</Modal.Header>
-      <Modal.Body className="flex flex-col gap-5">
+      <Modal.Body className="flex flex-col gap-5 pt-1.5">
         {[...shown].reverse().map((release) => (
           <section key={release.version} className="flex flex-col gap-1">
             {shown.length > 1 && <p className="text-xs text-fg-subtle">{release.version}</p>}
