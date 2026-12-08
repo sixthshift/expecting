@@ -1,5 +1,5 @@
 import { Button } from "@sixthshift/design-system/button";
-import { Input } from "@sixthshift/design-system/input";
+import { TextInput } from "@sixthshift/design-system/text-input";
 import { useState } from "react";
 import { appetiteSaves, useAppetiteQuery } from "../../../../../api/rpc/appetite";
 import { useSave } from "../../../../../app/hooks/useSave";
@@ -27,7 +27,7 @@ function MoreAboutIt({ entry, onDone }: { entry: AppetiteEntry; onDone: (more: {
         onDone({ day, time, note: note.trim() || null });
       }}
     >
-      <Input value={note} onChange={(e) => setNote(e.target.value)} placeholder="A few words, if you want" aria-label="About it" maxLength={10_000} />
+      <TextInput value={note} onChange={(e) => setNote(e.target.value)} placeholder="A few words, if you want" aria-label="About it" maxLength={10_000} />
       {choosing ? <WhenFields day={day} time={time} onDay={setDay} onTime={(t) => setTime(t ?? time)} /> : null}
       <FormActions
         primary={

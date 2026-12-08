@@ -1,5 +1,5 @@
 import { Button } from "@sixthshift/design-system/button";
-import { Input } from "@sixthshift/design-system/input";
+import { TextInput } from "@sixthshift/design-system/text-input";
 import { type FormEvent, useState } from "react";
 import { circleSaves } from "../../../../../../api/rpc/circle";
 import { useSave } from "../../../../../../app/hooks/useSave";
@@ -19,7 +19,14 @@ export function AddPerson() {
 
   return (
     <form onSubmit={submit} className="flex gap-2">
-      <Input value={name} onChange={(e) => setName(e.target.value)} placeholder="Add someone…" aria-label="Someone to add" maxLength={80} className="flex-1" />
+      <TextInput
+        value={name}
+        onChange={(e) => setName(e.target.value)}
+        placeholder="Add someone…"
+        aria-label="Someone to add"
+        maxLength={80}
+        className="flex-1"
+      />
       <Button type="submit" intent="brand" disabled={name.trim().length === 0}>
         Add them
       </Button>

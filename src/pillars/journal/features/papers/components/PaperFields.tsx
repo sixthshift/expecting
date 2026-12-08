@@ -4,9 +4,9 @@
 
 import { Button } from "@sixthshift/design-system/button";
 import { FormField } from "@sixthshift/design-system/form-field";
-import { Input } from "@sixthshift/design-system/input";
 import { Select } from "@sixthshift/design-system/select";
 import { Switch } from "@sixthshift/design-system/switch";
+import { TextInput } from "@sixthshift/design-system/text-input";
 import { ToggleGroup } from "@sixthshift/design-system/toggle-group";
 import { useNow, useSettingsQuery } from "../../../../../api/rpc/settings";
 import { builtInItems } from "../../../../../content";
@@ -119,7 +119,7 @@ export function PaperFields({ draft, onChange, quiet }: { draft: PaperDraft; onC
         </FormField>
       ) : null}
       <FormField label="Its name">
-        <Input
+        <TextInput
           value={draft.title}
           onChange={(e) => set({ title: e.target.value, titled: e.target.value.trim().length > 0 })}
           placeholder={draft.kind ? PAPER_TITLE_PLACEHOLDER[draft.kind] : "What it says at the top"}
@@ -134,7 +134,7 @@ export function PaperFields({ draft, onChange, quiet }: { draft: PaperDraft; onC
           {[dated(draft.day, today), week !== null ? weekLabel(week) : null].filter(Boolean).join(" · ")} · Change
         </Button>
       )}
-      <Input
+      <TextInput
         value={draft.note}
         onChange={(e) => set({ note: e.target.value })}
         placeholder="The midwife kept the original"

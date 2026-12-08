@@ -38,6 +38,18 @@ const contrast = (a: string, b: string) => {
   return (x! + 0.05) / (y! + 0.05);
 };
 
+/** A stylesheet's first rule's declarations, comments dropped. */
+function firstBlock(css: string) {
+  const body = /\{([^{}]*)\}/.exec(css.replace(/\/\*[\s\S]*?\*\//g, ""))?.[1] ?? "";
+  const out: Record<string, string> = {};
+  for (const m of body.matchAll(/(--[\w-]+):\s*([^;]+);/g)) out[m[1]!] = m[2]!.trim();
+  return out;
+}
+const mapping = firstBlock(await Bun.file(new URL("../node_modules/@sixthshift/design-system/src/theming/mapping.css", import.meta.url)).text());
+const baseCss = (await Bun.file(new URL("base.css", THEME_DIR)).text()).replace(/\/\*[\s\S]*?\*\//g, "");
+const baseRamps = firstBlock(baseCss);
+const baseLight = firstBlock(baseCss.slice(baseCss.indexOf("}") + 1));
+
 type Theme = { id: string; name: string; for: string; tokens: Record<string, string> };
 const themes: Theme[] = [];
 for (const [id, name, who] of [
@@ -45,10 +57,16 @@ for (const [id, name, who] of [
   ["baby-pink", "Baby Pink", "A girl"],
   ["baby-purple", "Baby Purple", "Don't know, or a surprise · the default"],
 ] as const) {
-  // The light block only: the dark one, after it, sets the same tokens again.
-  const css = (await Bun.file(new URL(`${id}.css`, THEME_DIR)).text()).split("/* In the dark")[0]!;
+  // By day, as the app gets it: the design system's mapping, then base.css's
+  // ramps and departures, then the theme's own block, with each role-named
+  // ramp step (`--color-brand-600`) read back to the palette's (`lilac-600`).
+  const own = firstBlock(await Bun.file(new URL(`${id}.css`, THEME_DIR)).text());
+  const merged = { ...mapping, ...baseRamps, ...baseLight, ...own };
   const tokens: Record<string, string> = {};
-  for (const m of css.matchAll(/(--[\w-]+):\s*([^;]+);/g)) tokens[m[1]!] = m[2]!.trim();
+  for (const [k, v] of Object.entries(merged)) {
+    if (k.startsWith("--color-")) continue;
+    tokens[k] = v.replace(/var\(--color-(neutral|brand|success|warning|danger)-(\d+)\)/g, (s, role, step) => merged[`--color-${role}-${step}`] ?? s);
+  }
   themes.push({ id, name, for: who, tokens });
 }
 const resolve = (v: string) => {

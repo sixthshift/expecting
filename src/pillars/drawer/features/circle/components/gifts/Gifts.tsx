@@ -1,7 +1,7 @@
 import { Button } from "@sixthshift/design-system/button";
 import { Checkbox } from "@sixthshift/design-system/checkbox";
-import { Input } from "@sixthshift/design-system/input";
 import { Select } from "@sixthshift/design-system/select";
+import { TextInput } from "@sixthshift/design-system/text-input";
 import { X } from "lucide-react";
 import { type FormEvent, useState } from "react";
 import { circleSaves } from "../../../../../../api/rpc/circle";
@@ -65,7 +65,7 @@ function AddGift({ people }: { people: readonly CirclePerson[] }) {
 
   return (
     <form onSubmit={submit} className="flex flex-col gap-2 sm:flex-row">
-      <Input
+      <TextInput
         value={what}
         onChange={(e) => setWhat(e.target.value)}
         placeholder="A gift: the pram, a knitted blanket"

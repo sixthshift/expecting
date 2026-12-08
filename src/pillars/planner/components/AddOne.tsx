@@ -1,5 +1,5 @@
 import { Button } from "@sixthshift/design-system/button";
-import { Input } from "@sixthshift/design-system/input";
+import { TextInput } from "@sixthshift/design-system/text-input";
 import { cn } from "@sixthshift/design-system/utils";
 import { Plus } from "lucide-react";
 import { type FormEvent, type ReactNode, useState } from "react";
@@ -43,7 +43,7 @@ export function AddOne({
   return (
     <form onSubmit={submit} className={cn("flex flex-col gap-2", className)}>
       <div className="flex gap-2">
-        <Input value={title} onChange={(e) => setTitle(e.target.value)} placeholder={placeholder} aria-label={label} maxLength={200} className="flex-1" />
+        <TextInput value={title} onChange={(e) => setTitle(e.target.value)} placeholder={placeholder} aria-label={label} maxLength={200} className="flex-1" />
         {addText ? (
           <Button type="submit" variant="outline" disabled={empty}>
             {add}

@@ -152,7 +152,7 @@ export function AddPaper({ files: given, onAdded }: { files?: File[]; onAdded?: 
               maxSize={MAX_ORIGINAL}
               label="Drop a PDF or photos of the pages here, or choose them"
               hint="Several photos make one paper, a page each. PDF, JPEG, PNG or HEIC, up to 30 MB each."
-              onFilesChange={(files) => void ready(files)}
+              onFilesAccepted={(files) => void ready(files)}
               onFilesRejected={(rejected) => setProblem(paperProblem(rejected[0]?.reason === "size" ? "big" : "type"))}
             />
           ))}

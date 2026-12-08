@@ -1,6 +1,6 @@
 import { Button } from "@sixthshift/design-system/button";
 import { FormField } from "@sixthshift/design-system/form-field";
-import { Input } from "@sixthshift/design-system/input";
+import { TextInput } from "@sixthshift/design-system/text-input";
 import { useQueryClient } from "@tanstack/react-query";
 import { getRouteApi } from "@tanstack/react-router";
 import { type FormEvent, useState } from "react";
@@ -49,7 +49,7 @@ export function SetUpForm() {
         ))}
       </fieldset>
       <FormField label="Your name">
-        <Input value={name} onChange={(e) => setName(e.target.value)} required autoComplete="given-name" maxLength={60} />
+        <TextInput value={name} onChange={(e) => setName(e.target.value)} required autoComplete="given-name" maxLength={60} />
       </FormField>
       {fields}
       <Button type="submit" intent="brand" className="self-start" loading={pending} disabled={!role || name.trim() === ""}>

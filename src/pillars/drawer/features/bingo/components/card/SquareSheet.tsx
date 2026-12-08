@@ -1,7 +1,7 @@
 import { Button } from "@sixthshift/design-system/button";
 import { DatePicker } from "@sixthshift/design-system/date-picker";
 import { FormField } from "@sixthshift/design-system/form-field";
-import { Input } from "@sixthshift/design-system/input";
+import { TextInput } from "@sixthshift/design-system/text-input";
 import { type FormEvent, useState } from "react";
 import { bingoSaves } from "../../../../../../api/rpc/bingo";
 import { DetailSheet } from "../../../../../../app/components/DetailSheet";
@@ -51,14 +51,14 @@ export function SquareSheet({
           <FormField label="When it happened">
             <DatePicker
               value={day}
-              onChange={(d) => setDay((d as ISODate | undefined) ?? today)}
+              onValueChange={(d) => setDay((d as ISODate | undefined) ?? today)}
               segmentOrder="dmy"
               weekStartsOn={1}
               clearable={false}
               maxDate={today}
             />
           </FormField>
-          <Input value={note} onChange={(e) => setNote(e.target.value)} placeholder="A few words: who, where" aria-label="A few words" maxLength={200} />
+          <TextInput value={note} onChange={(e) => setNote(e.target.value)} placeholder="A few words: who, where" aria-label="A few words" maxLength={200} />
           {onTheirs ? (
             <p className="text-sm text-fg-normal">
               It's on {other.name}'s card too{theyMarked ? ", and they've marked it." : ": they can mark theirs."}

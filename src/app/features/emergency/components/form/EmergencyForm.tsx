@@ -1,7 +1,7 @@
 import { Button } from "@sixthshift/design-system/button";
 import { Checkbox } from "@sixthshift/design-system/checkbox";
 import { FormField } from "@sixthshift/design-system/form-field";
-import { Input } from "@sixthshift/design-system/input";
+import { TextInput } from "@sixthshift/design-system/text-input";
 import { Textarea } from "@sixthshift/design-system/textarea";
 import { type FormEvent, useState } from "react";
 import { emergencySaves } from "../../../../../api/rpc/emergency";
@@ -38,7 +38,7 @@ export function EmergencyForm({ emergency, done }: { emergency: EmergencyInfo; d
                 {field.kind === "lines" ? (
                   <Textarea value={draft[field.id]} onChange={set(field.id)} rows={2} autosize maxLength={EMERGENCY_MAX} />
                 ) : (
-                  <Input
+                  <TextInput
                     value={draft[field.id]}
                     onChange={set(field.id)}
                     maxLength={EMERGENCY_MAX}

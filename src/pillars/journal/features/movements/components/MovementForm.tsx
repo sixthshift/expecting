@@ -1,6 +1,6 @@
 import { Button } from "@sixthshift/design-system/button";
 import { Checkbox } from "@sixthshift/design-system/checkbox";
-import { Input } from "@sixthshift/design-system/input";
+import { TextInput } from "@sixthshift/design-system/text-input";
 import { type FormEvent, useState } from "react";
 import { FormActions } from "../../../../../components/FormActions";
 import { type ISODate, timeNow, todayISO } from "../../../../../lib/dates";
@@ -42,7 +42,13 @@ export function MovementForm({
 
   return (
     <form onSubmit={submit} className="flex flex-col gap-3">
-      <Input value={body} onChange={(e) => setBody(e.target.value)} placeholder="A few words, if you want" aria-label="About the movement" maxLength={10_000} />
+      <TextInput
+        value={body}
+        onChange={(e) => setBody(e.target.value)}
+        placeholder="A few words, if you want"
+        aria-label="About the movement"
+        maxLength={10_000}
+      />
       {choosing ? <WhenFields day={day ?? today} time={time} onDay={setDay} onTime={setTime} /> : null}
       <Checkbox checked={different} onCheckedChange={setDifferent} label="Slower, weaker or stopped?" />
       <FormActions

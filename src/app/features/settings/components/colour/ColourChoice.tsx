@@ -16,6 +16,7 @@ export function ColourChoice({ value, onChoose }: { value: Baby; onChoose: (baby
           <label
             key={baby}
             data-expecting-theme={THEMES[baby]}
+            data-brand={THEMES[baby]}
             className={cn(
               "relative flex cursor-pointer flex-col gap-2 rounded-xl border bg-bg-normal p-2 transition-colors has-focus-visible:outline-2 has-focus-visible:outline-offset-2 has-focus-visible:outline-focus-ring sm:p-3",
               chosen ? "border-border-brand ring-1 ring-border-brand" : "border-border-subtle hover:border-border-brand-hovered"

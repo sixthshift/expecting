@@ -1,5 +1,5 @@
 import { Button } from "@sixthshift/design-system/button";
-import { Input } from "@sixthshift/design-system/input";
+import { TextInput } from "@sixthshift/design-system/text-input";
 import { ToggleGroup } from "@sixthshift/design-system/toggle-group";
 import { ChevronRight } from "lucide-react";
 import { type FormEvent, useState } from "react";
@@ -45,7 +45,7 @@ export function LineSheet({ line, mark, onClose }: { line: Line; mark: Mark | un
   return (
     <DetailSheet title={line.title} label={line.title} onClose={onClose}>
       <form onSubmit={submit} className="flex flex-col gap-4">
-        {own ? <Input value={title} onChange={(e) => setTitle(e.target.value)} aria-label="What it is" maxLength={200} /> : null}
+        {own ? <TextInput value={title} onChange={(e) => setTitle(e.target.value)} aria-label="What it is" maxLength={200} /> : null}
         <ToggleGroup
           type="single"
           appearance="separate"
@@ -70,7 +70,7 @@ export function LineSheet({ line, mark, onClose }: { line: Line; mark: Mark | un
             options={Object.entries(HOWS).map(([value, label]) => ({ value, label }))}
           />
         ) : null}
-        <Input
+        <TextInput
           value={note}
           onChange={(e) => setNote(e.target.value)}
           placeholder="A few words, if you want: newborn size, Mum's lending hers"

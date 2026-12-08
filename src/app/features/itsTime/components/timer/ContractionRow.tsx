@@ -1,5 +1,5 @@
 import { Button } from "@sixthshift/design-system/button";
-import { Input } from "@sixthshift/design-system/input";
+import { TextInput } from "@sixthshift/design-system/text-input";
 import { Undo2 } from "lucide-react";
 import { type FormEvent, useState } from "react";
 import { itsTimeSaves } from "../../../../../api/rpc/itsTime";
@@ -56,7 +56,7 @@ export function ContractionRow({ contraction: c, newest }: { contraction: Contra
             ))}
           </div>
           <div className="flex gap-2">
-            <Input value={words} onChange={(e) => setWords(e.target.value)} maxLength={WORDS_MAX} aria-label="A few words" className="flex-1" />
+            <TextInput value={words} onChange={(e) => setWords(e.target.value)} maxLength={WORDS_MAX} aria-label="A few words" className="flex-1" />
             <Button type="submit" size="sm" intent="brand">
               Save
             </Button>

@@ -1,6 +1,6 @@
 import { Button } from "@sixthshift/design-system/button";
 import { FormField } from "@sixthshift/design-system/form-field";
-import { Input } from "@sixthshift/design-system/input";
+import { TextInput } from "@sixthshift/design-system/text-input";
 import { getRouteApi } from "@tanstack/react-router";
 import { type FormEvent, useState } from "react";
 import { login, useAccessQuery } from "../../../../../api/rpc/session";
@@ -68,7 +68,7 @@ export function LoginForm() {
       {person ? (
         <>
           <FormField label="Password" feedback={error ? { message: errors[error], intent: "danger" } : undefined}>
-            <Input
+            <TextInput
               type="password"
               name="password"
               autoComplete="current-password"

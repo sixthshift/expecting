@@ -1,5 +1,5 @@
 import { Button } from "@sixthshift/design-system/button";
-import { Input } from "@sixthshift/design-system/input";
+import { TextInput } from "@sixthshift/design-system/text-input";
 import { ToggleGroup } from "@sixthshift/design-system/toggle-group";
 import { type FormEvent, useState } from "react";
 import { appetiteSaves, useAppetiteQuery } from "../../../../../api/rpc/appetite";
@@ -88,7 +88,7 @@ export function AddCraving({ onAdded }: { onAdded?: (id: string) => void }) {
         onValueChange={(value) => setKind(value as "craving" | "off")}
         options={KIND_OPTIONS}
       />
-      <Input
+      <TextInput
         value={what}
         onChange={(e) => setWhat(e.target.value)}
         placeholder={kind === "craving" ? "Pickles, ice, hot chips…" : "Coffee, onions…"}

@@ -1,7 +1,7 @@
 import { Button } from "@sixthshift/design-system/button";
 import { DatePicker } from "@sixthshift/design-system/date-picker";
 import { FormField } from "@sixthshift/design-system/form-field";
-import { Input } from "@sixthshift/design-system/input";
+import { TextInput } from "@sixthshift/design-system/text-input";
 import { ToggleGroup } from "@sixthshift/design-system/toggle-group";
 import { type FormEvent, useState } from "react";
 import { circleSaves } from "../../../../../../api/rpc/circle";
@@ -45,8 +45,8 @@ export function PersonSheet({ person, view, onClose }: { person: CirclePerson; v
   return (
     <DetailSheet title={person.name} label={person.name} onClose={onClose}>
       <form onSubmit={submit} className="flex flex-col gap-4">
-        <Input value={name} onChange={(e) => setName(e.target.value)} aria-label="Name" maxLength={80} />
-        <Input
+        <TextInput value={name} onChange={(e) => setName(e.target.value)} aria-label="Name" maxLength={80} />
+        <TextInput
           value={note}
           onChange={(e) => setNote(e.target.value)}
           placeholder="A few words: Sam's sister, a number"
@@ -59,7 +59,7 @@ export function PersonSheet({ person, view, onClose }: { person: CirclePerson; v
           <Choice label="When they hear" options={HEARS} value={hears} onChange={setHears} />
         ) : view === "help" ? (
           <>
-            <Input
+            <TextInput
               value={help}
               onChange={(e) => setHelp(e.target.value)}
               placeholder="What they'll help with: the school run, a clean"
@@ -69,7 +69,7 @@ export function PersonSheet({ person, view, onClose }: { person: CirclePerson; v
             <FormField label="Their day on the meal train">
               <DatePicker
                 value={mealDay ?? undefined}
-                onChange={(d) => setMealDay((d as ISODate | undefined) ?? null)}
+                onValueChange={(d) => setMealDay((d as ISODate | undefined) ?? null)}
                 segmentOrder="dmy"
                 weekStartsOn={1}
                 clearable

@@ -1,0 +1,162 @@
+/*
+ * What the three themes share: the four ramps that don't change with the
+ * baby's colour, and where Expecting departs from the design system's own
+ * mapping (every semantic token as a step on the ramps; see its
+ * src/theming/mapping.css). Each baby-*.css adds only its brand ramp and
+ * Expecting's own tokens.
+ *
+ * The ramps are the role-named ones the design system reads, pointed at the
+ * palette (palette.css): mist as the neutral, sea, peach and cherry.
+ */
+
+:root {
+  --color-neutral-50: var(--color-mist-50);
+  --color-neutral-100: var(--color-mist-100);
+  --color-neutral-200: var(--color-mist-200);
+  --color-neutral-300: var(--color-mist-300);
+  --color-neutral-400: var(--color-mist-400);
+  --color-neutral-500: var(--color-mist-500);
+  --color-neutral-600: var(--color-mist-600);
+  --color-neutral-700: var(--color-mist-700);
+  --color-neutral-800: var(--color-mist-800);
+  --color-neutral-900: var(--color-mist-900);
+  --color-neutral-950: var(--color-mist-950);
+
+  --color-success-50: var(--color-sea-50);
+  --color-success-100: var(--color-sea-100);
+  --color-success-200: var(--color-sea-200);
+  --color-success-300: var(--color-sea-300);
+  --color-success-400: var(--color-sea-400);
+  --color-success-500: var(--color-sea-500);
+  --color-success-600: var(--color-sea-600);
+  --color-success-700: var(--color-sea-700);
+  --color-success-800: var(--color-sea-800);
+  --color-success-900: var(--color-sea-900);
+  --color-success-950: var(--color-sea-950);
+
+  --color-warning-50: var(--color-peach-50);
+  --color-warning-100: var(--color-peach-100);
+  --color-warning-200: var(--color-peach-200);
+  --color-warning-300: var(--color-peach-300);
+  --color-warning-400: var(--color-peach-400);
+  --color-warning-500: var(--color-peach-500);
+  --color-warning-600: var(--color-peach-600);
+  --color-warning-700: var(--color-peach-700);
+  --color-warning-800: var(--color-peach-800);
+  --color-warning-900: var(--color-peach-900);
+  --color-warning-950: var(--color-peach-950);
+
+  --color-danger-50: var(--color-cherry-50);
+  --color-danger-100: var(--color-cherry-100);
+  --color-danger-200: var(--color-cherry-200);
+  --color-danger-300: var(--color-cherry-300);
+  --color-danger-400: var(--color-cherry-400);
+  --color-danger-500: var(--color-cherry-500);
+  --color-danger-600: var(--color-cherry-600);
+  --color-danger-700: var(--color-cherry-700);
+  --color-danger-800: var(--color-cherry-800);
+  --color-danger-900: var(--color-cherry-900);
+  --color-danger-950: var(--color-cherry-950);
+}
+
+/* By day: the mapping, but secondary text a step darker, so it holds on the
+   near-white pages, and white on a success fill. Selectors as the mapping's,
+   so these win by source order. */
+:root:not([data-theme]),
+:root[data-theme="light"] {
+  --fg-subtle: var(--color-neutral-600);
+  --fg-subtle-hovered: var(--color-neutral-700);
+  --fg-subtle-pressed: var(--color-neutral-800);
+  --fg-on-success: white;
+}
+
+/* In the dark: surfaces rise from the page in mist, lighter as they come
+   forward, and hovering goes lighter too. Fills are the pastels themselves
+   (400) with dark text on them, tints the 950s, text in colour the 300s:
+   colour stays in accents, dimmer than by day, so nothing glows. */
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --bg-strong: var(--color-neutral-100);
+  --bg-strong-hovered: var(--color-neutral-50);
+  --bg-strong-pressed: white;
+  --bg-success: var(--color-success-400);
+  --bg-success-hovered: var(--color-success-300);
+  --bg-success-pressed: var(--color-success-200);
+  --bg-success-disabled: var(--color-success-700);
+  --bg-warning: var(--color-warning-400);
+  --bg-warning-hovered: var(--color-warning-300);
+  --bg-warning-pressed: var(--color-warning-200);
+  --bg-warning-disabled: var(--color-warning-700);
+  --bg-danger: var(--color-danger-400);
+  --bg-danger-hovered: var(--color-danger-300);
+  --bg-danger-pressed: var(--color-danger-200);
+  --bg-danger-disabled: var(--color-danger-700);
+  --fg-on-strong-disabled: var(--color-neutral-400);
+  --fg-normal: var(--color-neutral-100);
+  --fg-normal-hovered: var(--color-neutral-50);
+  --fg-normal-pressed: var(--color-neutral-50);
+  --fg-subtle: var(--color-neutral-300);
+  --fg-subtle-hovered: var(--color-neutral-200);
+  --fg-subtle-pressed: var(--color-neutral-100);
+  --fg-success-disabled: var(--color-success-600);
+  --fg-on-success-subtle-disabled: var(--color-success-600);
+  --fg-on-success: var(--color-neutral-950);
+  --fg-on-success-hovered: var(--color-neutral-950);
+  --fg-on-success-pressed: black;
+  --fg-on-success-disabled: var(--color-neutral-400);
+  --fg-on-success-strong: var(--color-neutral-950);
+  --fg-warning-disabled: var(--color-warning-600);
+  --fg-on-warning-subtle-disabled: var(--color-warning-600);
+  --fg-on-warning: var(--color-neutral-950);
+  --fg-on-warning-hovered: var(--color-neutral-950);
+  --fg-on-warning-pressed: black;
+  --fg-on-warning-disabled: var(--color-neutral-400);
+  --fg-on-warning-strong: var(--color-neutral-950);
+  --fg-danger-disabled: var(--color-danger-600);
+  --fg-on-danger-subtle-disabled: var(--color-danger-600);
+  --fg-on-danger: var(--color-neutral-950);
+  --fg-on-danger-hovered: var(--color-neutral-950);
+  --fg-on-danger-pressed: black;
+  --fg-on-danger-disabled: var(--color-neutral-400);
+  --fg-on-danger-strong: var(--color-neutral-950);
+  --border-strong: var(--color-neutral-100);
+  --border-strong-hovered: var(--color-neutral-50);
+  --border-strong-pressed: white;
+}
+
+/* The brand's part of the dark departure, again for any element carrying
+   `data-brand` (a theme previewed inside another, as settings' colour choice
+   draws it): the design system re-derives the brand tokens there, from the
+   mapping, so a departure must be declared there too. */
+:root[data-theme="dark"],
+:root[data-theme="dark"] [data-brand] {
+  --bg-brand: var(--color-brand-400);
+  --bg-brand-hovered: var(--color-brand-300);
+  --bg-brand-pressed: var(--color-brand-200);
+  --bg-brand-disabled: var(--color-brand-700);
+  --fg-brand-disabled: var(--color-brand-600);
+  --fg-on-brand-subtle-disabled: var(--color-brand-600);
+  --fg-on-brand: var(--color-neutral-950);
+  --fg-on-brand-hovered: var(--color-neutral-950);
+  --fg-on-brand-pressed: black;
+  --fg-on-brand-strong: var(--color-neutral-950);
+  --border-brand-subtle: var(--color-brand-800);
+  --border-brand-subtle-hovered: var(--color-brand-700);
+  --border-brand-subtle-pressed: var(--color-brand-600);
+  --border-brand-subtle-disabled: var(--color-brand-900);
+  --border-brand: var(--color-brand-400);
+  --border-brand-hovered: var(--color-brand-300);
+  --border-brand-pressed: var(--color-brand-200);
+}
+
+/* The focus ring is the brand's too, but the design system doesn't re-derive
+   it in a brand scope: without this, a previewed theme's ring would be the
+   page's. */
+:root:not([data-theme]) [data-brand],
+:root[data-theme="light"] [data-brand] {
+  --focus-ring: var(--color-brand-500);
+}
+
+:root[data-theme="dark"] [data-brand] {
+  --focus-ring: var(--color-brand-400);
+}

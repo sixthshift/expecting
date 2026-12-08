@@ -8,8 +8,8 @@
 
 import { Button } from "@sixthshift/design-system/button";
 import { Card } from "@sixthshift/design-system/card";
-import { Input } from "@sixthshift/design-system/input";
 import { toast } from "@sixthshift/design-system/overlay";
+import { TextInput } from "@sixthshift/design-system/text-input";
 import { ToggleGroup } from "@sixthshift/design-system/toggle-group";
 import { useState } from "react";
 import { appetiteSaves } from "../../../../../api/rpc/appetite";
@@ -61,10 +61,10 @@ function EntryForm({ entry, onSave, onCancel }: { entry: AppetiteEntry; onSave: 
             onValueChange={(value) => setKind(value as AppetiteKind)}
             options={KIND_OPTIONS}
           />
-          <Input value={what} onChange={(e) => setWhat(e.target.value)} aria-label="What" maxLength={200} />
+          <TextInput value={what} onChange={(e) => setWhat(e.target.value)} aria-label="What" maxLength={200} />
         </>
       )}
-      <Input value={note} onChange={(e) => setNote(e.target.value)} placeholder="A few words, if you want" aria-label="About it" maxLength={10_000} />
+      <TextInput value={note} onChange={(e) => setNote(e.target.value)} placeholder="A few words, if you want" aria-label="About it" maxLength={10_000} />
       <WhenFields day={day} time={time} onDay={setDay} onTime={(t) => setTime(t ?? time)} />
       <div className="flex flex-wrap items-center gap-2">
         <Button type="submit" intent="brand" size="sm" disabled={!sick && what.trim().length === 0}>

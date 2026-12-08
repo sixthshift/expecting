@@ -4,8 +4,8 @@
 // one a week.
 
 import { Button } from "@sixthshift/design-system/button";
-import { Input } from "@sixthshift/design-system/input";
 import { toast } from "@sixthshift/design-system/overlay";
+import { TextInput } from "@sixthshift/design-system/text-input";
 import { ToggleGroup } from "@sixthshift/design-system/toggle-group";
 import { ChevronLeft, ChevronRight, Download } from "lucide-react";
 import { type FormEvent, useEffect, useState } from "react";
@@ -58,7 +58,7 @@ function ChangePhoto({ photo, kinds, onDone }: { photo: Photo; kinds: readonly P
         options={offered.map((k) => ({ value: k, label: PHOTO_KIND_LABEL[k] }))}
       />
       <WhenFields day={day} time={time} onDay={setDay} onTime={setTime} timeLabel="Time (if it matters)" />
-      <Input value={caption} onChange={(e) => setCaption(e.target.value)} placeholder="A few words, if you want" aria-label="Its words" maxLength={2_000} />
+      <TextInput value={caption} onChange={(e) => setCaption(e.target.value)} placeholder="A few words, if you want" aria-label="Its words" maxLength={2_000} />
       <FormActions
         primary={
           <Button type="submit" intent="brand" size="sm">

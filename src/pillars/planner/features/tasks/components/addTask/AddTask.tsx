@@ -36,7 +36,7 @@ export function AddTask({ text, onAdded }: { text?: string; onAdded?: () => void
       <FormField label="Due by">
         <DatePicker
           value={dueOn}
-          onChange={(d) => (d ? setDueOn(d as ISODate) : null)}
+          onValueChange={(d) => (d ? setDueOn(d as ISODate) : null)}
           segmentOrder="dmy"
           weekStartsOn={1}
           clearable={false}

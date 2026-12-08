@@ -1,5 +1,5 @@
 import { Button } from "@sixthshift/design-system/button";
-import { Input } from "@sixthshift/design-system/input";
+import { TextInput } from "@sixthshift/design-system/text-input";
 import { useNavigate } from "@tanstack/react-router";
 import { type FormEvent, useState } from "react";
 import { listsSaves } from "../../../../../../api/rpc/lists";
@@ -29,7 +29,7 @@ export function OwnName({ id, title }: { id: string; title: string }) {
     <div className="flex flex-col gap-1">
       {renaming ? (
         <form onSubmit={submit} className="flex max-w-xl gap-2">
-          <Input value={name} onChange={(e) => setName(e.target.value)} aria-label="The list's name" maxLength={200} className="flex-1" autoFocus />
+          <TextInput value={name} onChange={(e) => setName(e.target.value)} aria-label="The list's name" maxLength={200} className="flex-1" autoFocus />
           <Button type="submit" intent="brand" size="sm">
             Save
           </Button>

@@ -41,7 +41,7 @@ export function DateForm({ label, description, value, submitLabel, onSave, clear
       <FormField label={label} description={description}>
         <DatePicker
           value={date}
-          onChange={(d) => setDate(d as ISODate | undefined)}
+          onValueChange={(d) => setDate(d as ISODate | undefined)}
           segmentOrder="dmy"
           weekStartsOn={1}
           clearable={clearable}

@@ -2,7 +2,7 @@ import { Button } from "@sixthshift/design-system/button";
 import { DatePicker } from "@sixthshift/design-system/date-picker";
 import type { ISOTime } from "@sixthshift/design-system/date-time";
 import { FormField } from "@sixthshift/design-system/form-field";
-import { Input } from "@sixthshift/design-system/input";
+import { TextInput } from "@sixthshift/design-system/text-input";
 import { Textarea } from "@sixthshift/design-system/textarea";
 import { TimePicker } from "@sixthshift/design-system/time-picker";
 import { type FormEvent, useState } from "react";
@@ -39,7 +39,7 @@ export function AppointmentForm({
   return (
     <form onSubmit={submit} className="flex flex-col gap-3">
       <FormField label="What it is">
-        <Input
+        <TextInput
           value={draft.title}
           onChange={(e) => set({ title: e.target.value })}
           placeholder="Midwife, 20-week scan, GP"
@@ -51,18 +51,18 @@ export function AppointmentForm({
         <FormField label="Day">
           <DatePicker
             value={draft.day ?? undefined}
-            onChange={(d) => set({ day: (d as ISODate | undefined) ?? null })}
+            onValueChange={(d) => set({ day: (d as ISODate | undefined) ?? null })}
             segmentOrder="dmy"
             weekStartsOn={1}
             clearable={false}
           />
         </FormField>
         <FormField label="Time (if you know it)">
-          <TimePicker value={(draft.time ?? undefined) as ISOTime | undefined} onChange={(t) => set({ time: toTime(t) })} clockFormat="12h" />
+          <TimePicker value={(draft.time ?? undefined) as ISOTime | undefined} onValueChange={(t) => set({ time: toTime(t) })} clockFormat="12h" />
         </FormField>
       </div>
       <FormField label="Where (if you want)">
-        <Input
+        <TextInput
           value={draft.place}
           onChange={(e) => set({ place: e.target.value })}
           placeholder="The hospital's antenatal clinic"

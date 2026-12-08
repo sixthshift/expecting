@@ -6,8 +6,8 @@
 
 import { Button } from "@sixthshift/design-system/button";
 import { FileDropzone } from "@sixthshift/design-system/file-dropzone";
-import { Input } from "@sixthshift/design-system/input";
 import { Spinner } from "@sixthshift/design-system/spinner";
+import { TextInput } from "@sixthshift/design-system/text-input";
 import { ToggleGroup } from "@sixthshift/design-system/toggle-group";
 import { Camera, Images } from "lucide-react";
 import { type FormEvent, useEffect, useState } from "react";
@@ -164,7 +164,7 @@ export function AddPhoto({
             maxSize={MAX_ORIGINAL}
             label="Drop photos here, or choose them"
             hint="Bump photos, scans, anything worth keeping. JPEG, PNG or HEIC, up to 30 MB."
-            onFilesChange={(files) => void ready(files)}
+            onFilesAccepted={(files) => void ready(files)}
             onFilesRejected={(rejected) => setProblem(FILE_PROBLEM[rejected[0]?.reason === "size" ? "big" : "type"])}
           />
         )}
@@ -228,7 +228,7 @@ export function AddPhoto({
           {[first.fromPhoto ? `Taken ${shownWhen.replace(/^Today/, "today")}` : shownWhen, week].filter(Boolean).join(" · ")} · Change
         </Button>
       )}
-      <Input
+      <TextInput
         value={caption}
         onChange={(e) => setCaption(e.target.value)}
         placeholder={kind ? PLACEHOLDER[kind] : "A few words, if you want"}

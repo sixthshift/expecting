@@ -1,21 +1,22 @@
 /*
- * Expecting's own theme, in place of the design system's Linen: a palette from
+ * Expecting's own theme, on the design system's Linen: a palette from
  * the reference (#9DC3E2 #9DD2D8 #FADCE4 #FFB5CC #E2B9DB) and three themes on
  * it — Baby Blue for a boy, Baby Pink for a girl, Baby Purple when you don't know or are
  * keeping it a surprise (the default). One is active at a time, chosen by
  * `data-expecting-theme` on <html>.
  *
- * A theme for the design system is its semantic tokens and a radius scale,
- * plus the system's theme-independent half (its Tailwind bridge and component
- * recipes), which the package ships only inside Linen's export — so it is
- * imported here by path.
+ * Built on the design system's Linen, which derives every semantic token from
+ * five role-named ramps: Expecting declares its own after it and they replace
+ * Linen's (base.css the four the themes share, and where Expecting departs
+ * from the mapping; each baby-*.css its brand ramp).
  */
 
+@import "@sixthshift/design-system/themes/linen.css";
 @import "./palette.css";
+@import "./base.css";
 @import "./baby-purple.css";
 @import "./baby-blue.css";
 @import "./baby-pink.css";
-@import "../../../node_modules/@sixthshift/design-system/src/theming/tailwind.css";
 @import "@fontsource-variable/figtree";
 @import "@fontsource-variable/fraunces/soft.css";
 
@@ -26,39 +27,15 @@
   --font-display--font-variation-settings: "SOFT" 100;
 }
 
-/* Two parts of the design system that don't suit Expecting as they are.
-   The progress bar's track is bg-strong: a near-black bar by day, so an empty
-   bar reads as a full one (0 of 42 looked done); here the track is a faint
-   line in both modes, and the fill carries the colour. And a disabled button
-   is its fill at half opacity: by day a pale wash, but a pastel halved over a
-   near-black page is a muddy mid-tone; in the dark it is the intent's tint
-   instead, which recedes as the pale wash does. */
-@layer overrides {
-  .progress-bar {
-    --progress-bar-track-bg: var(--border-subtle);
-  }
-
-  [data-theme="dark"] .btn[data-variant="solid"]:disabled {
-    --button-bg: var(--intent-tint-bg);
-    --button-fg: var(--intent-tint-fg);
-  }
-}
-
-/* Corners: softer than Tailwind's own, after the reference's pill shapes.
-   Mono: the design system's own stack, as Linen set it. Elevation: the
-   design system's four steps (`shadow-xs` to `shadow-lg` read them, and
-   anything on a step left out renders flat), at Linen's values, which are
-   Tailwind's own. Mode-free and the same in all three themes. */
+/* Type: Figtree in place of Linen's Inter. Corners: softer than Linen's
+   (Tailwind's own), after the reference's pill shapes. Mode-free and the same
+   in all three themes; everything else (mono, shadows, borders, focus) is
+   Linen's. */
 :root {
   --font-sans: Figtree Variable, ui-sans-serif, system-ui, sans-serif;
-  --font-mono: JetBrains Mono Variable, ui-monospace, monospace;
   --border-radius-xs: 0.25rem;
   --border-radius-sm: 0.375rem;
   --border-radius-md: 0.5rem;
   --border-radius-lg: 0.75rem;
   --border-radius-xl: 1rem;
-  --box-shadow-xs: 0 1px 2px 0 rgb(0 0 0 / 0.05);
-  --box-shadow-sm: 0 1px 3px 0 rgb(0 0 0 / 0.1), 0 1px 2px -1px rgb(0 0 0 / 0.1);
-  --box-shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
-  --box-shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
 }

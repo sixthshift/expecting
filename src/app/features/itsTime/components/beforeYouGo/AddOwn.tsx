@@ -1,5 +1,5 @@
 import { Button } from "@sixthshift/design-system/button";
-import { Input } from "@sixthshift/design-system/input";
+import { TextInput } from "@sixthshift/design-system/text-input";
 import { type FormEvent, useState } from "react";
 import { itsTimeSaves } from "../../../../../api/rpc/itsTime";
 import { WORDS_MAX } from "../../../../../lib/itsTime";
@@ -18,7 +18,7 @@ export function AddOwn() {
   }
   return (
     <form onSubmit={submit} className="flex gap-2 py-2">
-      <Input
+      <TextInput
         value={title}
         onChange={(e) => setTitle(e.target.value)}
         maxLength={WORDS_MAX}

@@ -1,5 +1,5 @@
 import { Button } from "@sixthshift/design-system/button";
-import { Input } from "@sixthshift/design-system/input";
+import { TextInput } from "@sixthshift/design-system/text-input";
 import { Plus } from "lucide-react";
 import { type FormEvent, useState } from "react";
 import { namesSaves } from "../../../../../../api/rpc/names";
@@ -20,7 +20,7 @@ export function AddName() {
 
   return (
     <form onSubmit={submit} className="flex gap-2">
-      <Input
+      <TextInput
         value={name}
         onChange={(e) => setName(e.target.value)}
         placeholder="Add a name you like"

@@ -1,5 +1,6 @@
 // Every theme, light and dark, keeps its text readable where it is drawn: the
-// semantic tokens resolved from each theme file through the palette, then
+// semantic tokens resolved as the app gets them (the design system's mapping,
+// then base.css and each theme file, through the palette), then
 // checked pair by pair at AA — 4.5:1 for body text, 3:1 for UI edges and marks.
 // A change to a token mapping, or to the palette under it, can't quietly make
 // one of the six unreadable.
@@ -8,18 +9,39 @@ import { describe, expect, test } from "vitest";
 import { contrast } from "../../../scripts/palette";
 
 const read = (file: string) => readFileSync(new URL(`../../../src/styles/theme/${file}`, import.meta.url), "utf8");
-
-const palette = Object.fromEntries([...read("palette.css").matchAll(/(--color-[a-z]+-\d+): (#[0-9a-f]{6});/g)].map(([, name, hex]) => [name!, hex!]));
+const mapping = readFileSync(new URL("../../../node_modules/@sixthshift/design-system/src/theming/mapping.css", import.meta.url), "utf8");
 
 const NAMED: Record<string, string> = { white: "#ffffff", black: "#000000" };
 
-/** One block's tokens, each resolved to a hex (the overlay, an rgba, is left out). */
-function resolve(block: string): Record<string, string> {
+/**
+ * What <html> gets in one theme and mode, as the app ships it: every rule of
+ * the design system's mapping, then the palette, base.css and the theme's own
+ * file, whose selector reaches <html> itself (a brand scope or a preview
+ * doesn't), later rules winning; then each token followed through its var()s
+ * to a hex (the overlay, an rgba, is left out).
+ */
+function resolve(theme: string, mode: "light" | "dark"): Record<string, string> {
+  const reaches = new Set([
+    ":root",
+    `:root[data-theme="${mode}"]`,
+    `:root[data-expecting-theme="${theme}"]`,
+    `:root[data-theme="${mode}"][data-expecting-theme="${theme}"]`,
+    ...(mode === "light" ? [":root:not([data-theme])"] : []),
+  ]);
+  const raw: Record<string, string> = {};
+  for (const css of [mapping, read("palette.css"), read("base.css"), read(`${theme}.css`)])
+    for (const [, selector, block] of css.replace(/\/\*[\s\S]*?\*\//g, "").matchAll(/([^{}]+)\{([^{}]*)\}/g))
+      if (selector!.split(",").some((s) => reaches.has(s.trim())))
+        for (const [, name, value] of block!.matchAll(/(--[a-z0-9-]+):\s*([^;]+);/g)) raw[name!] = value!.trim();
+  const follow = (value: string): string | undefined => {
+    if (NAMED[value]) return NAMED[value];
+    if (value.startsWith("var(")) return raw[value.slice(4, -1)] && follow(raw[value.slice(4, -1)]!);
+    return value;
+  };
   const tokens: Record<string, string> = {};
-  for (const [, name, raw] of block.matchAll(/(--[a-z-]+):\s*([^;]+);/g)) {
-    const value = raw!.trim();
-    const hex = NAMED[value] ?? (value.startsWith("var(") ? palette[value.slice(4, -1)] : value);
-    if (hex?.match(/^#[0-9a-f]{6}$/i)) tokens[name!] = hex;
+  for (const name of Object.keys(raw)) {
+    const hex = follow(raw[name]!);
+    if (!name.startsWith("--color-") && hex?.match(/^#[0-9a-f]{6}$/i)) tokens[name] = hex;
   }
   return tokens;
 }
@@ -66,7 +88,7 @@ const UI: [fg: string, bg: string][] = SURFACES.flatMap((bg) =>
 );
 
 for (const theme of ["baby-purple", "baby-blue", "baby-pink"]) {
-  const [light, dark] = [...read(`${theme}.css`).matchAll(/\{([^}]*)\}/g)].map(([, block]) => resolve(block!));
+  const [light, dark] = [resolve(theme, "light"), resolve(theme, "dark")];
 
   for (const [mode, tokens] of [
     ["light", light!],

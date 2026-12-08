@@ -1,6 +1,6 @@
 import { Button } from "@sixthshift/design-system/button";
 import { FormField } from "@sixthshift/design-system/form-field";
-import { Input } from "@sixthshift/design-system/input";
+import { TextInput } from "@sixthshift/design-system/text-input";
 import { type FormEvent, useState } from "react";
 import { choosePassword } from "../../../../../api/rpc/people";
 import { useAction } from "../../../../hooks/useAction";
@@ -39,7 +39,7 @@ export function ChangePassword() {
   return (
     <form onSubmit={submit} className="flex flex-col gap-4 rounded-lg bg-bg-subtle p-3">
       <FormField label="Your password now" feedback={wrong ? { message: "That's not it.", intent: "danger" } : undefined}>
-        <Input
+        <TextInput
           type="password"
           name="current"
           autoComplete="current-password"

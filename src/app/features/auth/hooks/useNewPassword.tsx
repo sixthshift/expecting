@@ -1,5 +1,5 @@
 import { FormField } from "@sixthshift/design-system/form-field";
-import { Input } from "@sixthshift/design-system/input";
+import { TextInput } from "@sixthshift/design-system/text-input";
 import { useState } from "react";
 import { MIN_PASSWORD } from "../../../../api/rpc/session";
 
@@ -21,7 +21,7 @@ export function useNewPassword() {
   const fields = (
     <>
       <FormField label="Password" description={`At least ${MIN_PASSWORD} characters.`}>
-        <Input
+        <TextInput
           type="password"
           name="password"
           autoComplete="new-password"
@@ -32,7 +32,7 @@ export function useNewPassword() {
         />
       </FormField>
       <FormField label="The same again" feedback={mismatch ? { message: "Those two don't match.", intent: "danger" } : undefined}>
-        <Input
+        <TextInput
           type="password"
           name="again"
           autoComplete="new-password"

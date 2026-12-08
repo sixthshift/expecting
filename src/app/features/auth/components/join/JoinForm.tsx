@@ -1,6 +1,6 @@
 import { Button } from "@sixthshift/design-system/button";
 import { FormField } from "@sixthshift/design-system/form-field";
-import { Input } from "@sixthshift/design-system/input";
+import { TextInput } from "@sixthshift/design-system/text-input";
 import { type FormEvent, useState } from "react";
 import { join } from "../../../../../api/rpc/session";
 import { ROLE_NAMES, type Role } from "../../../../../lib/people";
@@ -33,7 +33,7 @@ export function JoinForm({ code, role, by }: { code: string; role: Role; by: str
         {by} has invited you to share Expecting, as {ROLE_NAMES[role]}.
       </p>
       <FormField label="Your name">
-        <Input value={name} onChange={(e) => setName(e.target.value)} required autoComplete="given-name" maxLength={60} />
+        <TextInput value={name} onChange={(e) => setName(e.target.value)} required autoComplete="given-name" maxLength={60} />
       </FormField>
       {fields}
       {problem ? <p className="text-sm text-fg-danger">{JOIN_PROBLEMS[problem]}</p> : null}

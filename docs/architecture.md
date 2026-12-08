@@ -961,7 +961,7 @@ Installing and the service worker need HTTPS, except on `localhost`.
 
 ### Theme
 
-Expecting's own, not the design system's Linen, built from a reference
+Expecting's own colours on the design system's Linen, from a reference
 palette: `#9DC3E2` blue, `#9DD2D8` aqua, `#FADCE4` blush, `#FFB5CC` pink,
 `#E2B9DB` lilac.
 
@@ -972,13 +972,20 @@ palette: `#9DC3E2` blue, `#9DD2D8` aqua, `#FADCE4` blush, `#FFB5CC` pink,
   `docs/palette.html`, every family and theme to open in a browser.
 - **Three themes,** picked by the colours question: Baby Blue (a boy), Baby
   Pink (a girl) and Baby Purple (don't know or a surprise, and the default),
-  each a file (`baby-*.css`) so each can be judged alone. Each sets every
-  semantic token the design system reads, light and dark, plus
-  `--expecting-accent-*` for the progress gradients, `--expecting-page`
+  each a file (`baby-*.css`) so each can be judged alone. The design system
+  derives every semantic token from five role-named ramps
+  (`--color-{neutral,brand,success,warning,danger}-*`), so Linen is imported
+  first and Expecting's ramps replace its own: `base.css` points the four the
+  themes share at the palette (mist, sea, peach, cherry) and holds where
+  Expecting departs from the mapping (secondary text a step darker by day;
+  in the dark, pastel fills with dark text), and each theme file is its brand
+  ramp plus `--expecting-accent-*` for the progress gradients, `--expecting-page`
   (a white with at most a temperature) and `--expecting-blush` (the stork's
   cheek, pink in every theme). `data-expecting-theme` on `<html>`
   picks it (`src/lib/theme.ts`); an inline script applies the last one
-  before paint.
+  before paint. A theme previewed inside another (the colour choice in
+  Settings) also carries `data-brand`, so the design system re-derives the
+  brand tokens there.
 - **The mark is a stork,** flying with a bundle, drawn once
   (`src/components/loading/storkPaths.ts`) in the line language of the
   icons: one stroke weight, round caps, a dot eye and a blush. It is the
@@ -1004,10 +1011,6 @@ palette: `#9DC3E2` blue, `#9DD2D8` aqua, `#FADCE4` blush, `#FFB5CC` pink,
   mode each phone's (`data-theme`, the design system's `bootstrapTheme()`
   and `useTheme()`): Light, Dark or System, under Appearance. Expecting's own
   hook is `useAppTheme`, so "theme" means one thing in each file.
-- **Two design-system parts are restyled** in the theme's `overrides`
-  layer: the progress bar's track is a faint line (its near-black made an
-  empty bar look full), and a disabled solid button in the dark is its
-  intent's tint.
 
 ## Data
 
