@@ -2,6 +2,7 @@
 // few days kept in the Journal, then photographs the pages the README shows:
 // four on a phone, one on a desktop.
 import { type Browser, type BrowserContextOptions, expect, type Page, test } from "@playwright/test";
+import { unfold } from "../fixtures";
 
 const OUT = "docs/screenshots";
 const PASSWORD = "screenshots-only";
@@ -62,17 +63,20 @@ test("set up: Sam at 26 weeks, Jason by invite, a few days kept", async ({ brows
   await page.getByRole("button", { name: "Don't know / surprise" }).click();
   const allSet = page.getByRole("heading", { name: "You're all set" });
   const skip = page.getByRole("button", { name: "Skip for now" });
-  while (!(await allSet.isVisible())) {
-    const question = await page.getByRole("heading", { level: 1 }).textContent();
-    await skip.click();
-    await expect(page.getByRole("heading", { level: 1, name: question ?? "" })).toBeHidden();
+  // Skip each question until the last step: the last skip can land as the
+  // step changes, so a click that finds no button is let go and the loop looks again.
+  for (;;) {
     await expect(allSet.or(skip)).toBeVisible();
+    if (await allSet.isVisible()) break;
+    const question = await page.getByRole("heading", { level: 1 }).textContent();
+    await skip.click({ timeout: 5_000 }).catch(() => {});
+    await expect(page.getByRole("heading", { level: 1, name: question ?? "" })).toBeHidden();
   }
   await page.getByRole("button", { name: "Open Expecting" }).click();
   await expect(page.getByRole("heading", { level: 1, name: /Week 26/ })).toBeVisible();
 
   // Jason joins by Sam's invite.
-  await page.goto("/settings", { waitUntil: "networkidle" });
+  await page.goto("/settings/account", { waitUntil: "networkidle" });
   const account = page.getByRole("region", { name: "Account" });
   await account.getByRole("button", { name: "Invite the partner" }).click();
   const link = await account.locator("code").textContent();
@@ -97,12 +101,15 @@ test("set up: Sam at 26 weeks, Jason by invite, a few days kept", async ({ brows
   await expect(page.getByRole("dialog")).toBeHidden();
 
   await page.goto("/", { waitUntil: "networkidle" });
+  // On a phone, the check-in and the tasks are folded under the one thing.
+  await unfold(page, "To keep");
   const checkIn = page.getByRole("region", { name: "How are you today, Sam?" });
   await checkIn.getByText("Good", { exact: true }).click();
   await checkIn.getByRole("button", { name: "Done" }).click();
   await expect(page.getByRole("heading", { name: "Good today" })).toBeVisible();
   // A couple keeping up: what was due before they started is done.
-  for (const task of ["Book antenatal classes", "Shortlist childcare centres and join their waiting lists"]) {
+  await unfold(page, "To do");
+  for (const task of ["Get this year's flu vaccine", "Shortlist childcare centres and join their waiting lists"]) {
     await page.getByRole("checkbox", { name: task }).first().click();
     await expect(page.getByRole("checkbox", { name: task })).toHaveCount(0);
   }
