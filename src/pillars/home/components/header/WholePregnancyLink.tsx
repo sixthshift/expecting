@@ -1,3 +1,4 @@
+import { Button } from "@sixthshift/design-system/button";
 import { Link } from "@tanstack/react-router";
 import { ChevronRight } from "lucide-react";
 import { useHomePage } from "../../contexts/HomePageContext";
@@ -6,13 +7,11 @@ import { useHomePage } from "../../contexts/HomePageContext";
 export function WholePregnancyLink() {
   const { week, peeking } = useHomePage();
   return (
-    <Link
-      to="/timeline"
-      search={peeking && week !== null ? { at: week } : {}}
-      className="flex min-h-11 items-center gap-1 text-sm font-medium text-fg-brand hover:underline"
-    >
-      The whole pregnancy
-      <ChevronRight aria-hidden size={16} />
-    </Link>
+    <Button asChild inline intent="brand" className="min-h-11 gap-1">
+      <Link to="/timeline" search={peeking && week !== null ? { at: week } : {}}>
+        The whole pregnancy
+        <ChevronRight aria-hidden size={16} />
+      </Link>
+    </Button>
   );
 }

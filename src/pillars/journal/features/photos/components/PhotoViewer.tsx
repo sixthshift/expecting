@@ -1,3 +1,4 @@
+import { Caption } from "@sixthshift/design-system/caption";
 // One photo, opened: as big as the screen allows, what it is and when, its
 // words, the ones beside it, and changing, downloading or deleting it. And
 // the bump side by side: two weeks next to each other, the point of taking
@@ -126,9 +127,9 @@ export function PhotoViewer({ ids, index: start, kinds, onClose }: { ids: string
           <Button variant="ghost" size="sm" onClick={() => go(-1)}>
             <ChevronLeft aria-hidden size={16} /> Previous
           </Button>
-          <span className="text-xs text-fg-subtle">
+          <Caption>
             {at + 1} of {here.length}
-          </span>
+          </Caption>
           <Button variant="ghost" size="sm" onClick={() => go(1)}>
             Next <ChevronRight aria-hidden size={16} />
           </Button>
@@ -139,10 +140,10 @@ export function PhotoViewer({ ids, index: start, kinds, onClose }: { ids: string
       ) : (
         <>
           {photo.caption ? <p className="whitespace-pre-wrap text-fg-normal">{photo.caption}</p> : null}
-          <p className="text-xs text-fg-subtle">
+          <Caption as="p">
             {[keptBy(name(photo.by)), when(photo.day, photo.time), changedBy(photo, people.me, people.people)].filter(Boolean).join(" · ")}
-          </p>
-          {isOnPhone(photo.fileId) ? <p className="text-xs text-fg-subtle">Still on this phone: it goes up as soon as it can.</p> : null}
+          </Caption>
+          {isOnPhone(photo.fileId) ? <Caption as="p">Still on this phone: it goes up as soon as it can.</Caption> : null}
           <ChangeOrDelete
             key={photo.id}
             asks="Delete this photo? It goes from both phones, and can't be put back."

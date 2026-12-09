@@ -1,3 +1,4 @@
+import { Body } from "@sixthshift/design-system/body";
 import { Button } from "@sixthshift/design-system/button";
 import { useChecklistQuery } from "../../../../../api/rpc/checklist";
 import { useEmergencyQuery } from "../../../../../api/rpc/emergency";
@@ -52,10 +53,10 @@ export function Ready() {
         ) : (
           <p className="text-fg-normal">Everything the night needs is filled in.</p>
         )}
-        <p className="text-sm text-fg-normal">
+        <Body>
           Once, together: ring {home ? "your midwife's" : "the birth suite's"} number now to check it, and ask what they'll want on the night. Then read this
           page through, so it's familiar when it counts.
-        </p>
+        </Body>
       </Part>
     </div>
   );

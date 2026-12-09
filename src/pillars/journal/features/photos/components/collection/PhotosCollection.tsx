@@ -1,3 +1,5 @@
+import { Caption } from "@sixthshift/design-system/caption";
+import { Muted } from "@sixthshift/design-system/muted";
 // Photos and scans in the Journal: the bump, week by week (the fun part:
 // a row of weeks, and two of them side by side), and every photo and scan
 // under its week. Shared: both of you see all of them, and either can change
@@ -66,11 +68,7 @@ function BumpRow({
       <ol className="-mx-1 flex gap-3 overflow-x-auto px-1 pb-2">
         {weeks.map((b) => (
           <li key={b.week} className="shrink-0">
-            <button
-              type="button"
-              onClick={() => onOpen(b)}
-              className="flex flex-col items-center gap-1 rounded-lg focus-visible:ring-2 focus-visible:ring-border-focus"
-            >
+            <button type="button" onClick={() => onOpen(b)} className="flex flex-col items-center gap-1 rounded-lg">
               <Picture
                 fileId={b.photo.fileId}
                 variant="thumb"
@@ -86,13 +84,13 @@ function BumpRow({
             <button
               type="button"
               onClick={onTake}
-              className="flex flex-col items-center gap-1 rounded-lg focus-visible:ring-2 focus-visible:ring-border-focus"
+              className="flex flex-col items-center gap-1 rounded-lg"
               aria-label={`Take ${weekLabel(toTake).toLowerCase()}'s bump photo`}
             >
               <span className="flex size-24 items-center justify-center rounded-lg border-2 border-dashed border-border-normal text-fg-brand">
                 <Camera aria-hidden size={24} />
               </span>
-              <span className="text-xs text-fg-subtle">{weekLabel(toTake)}</span>
+              <Caption>{weekLabel(toTake)}</Caption>
             </button>
           </li>
         ) : null}
@@ -132,9 +130,7 @@ export function PhotosCollection({ quiet }: { quiet: QuietKind | null }) {
         <QuietAddPhoto quiet={quiet} />
       ) : (
         <>
-          <p className="text-sm text-fg-subtle">
-            The bump and the scans, kept at full size on your own server. Either of you can add one, and you both see them all.
-          </p>
+          <Muted as="p">The bump and the scans, kept at full size on your own server. Either of you can add one, and you both see them all.</Muted>
           {dueDate && bumps.length > 0 ? (
             <BumpRow
               weeks={bumps}
@@ -156,11 +152,7 @@ export function PhotosCollection({ quiet }: { quiet: QuietKind | null }) {
           <ul className="grid grid-cols-3 gap-2 sm:grid-cols-4 desktop:grid-cols-6">
             {group.photos.map((photo) => (
               <li key={photo.id}>
-                <button
-                  type="button"
-                  onClick={() => open(photo.id)}
-                  className="relative block w-full overflow-hidden rounded-md focus-visible:ring-2 focus-visible:ring-border-focus"
-                >
+                <button type="button" onClick={() => open(photo.id)} className="relative block w-full overflow-hidden rounded-md">
                   <Picture fileId={photo.fileId} variant="thumb" alt={describePhoto(photo, dueDate)} className="aspect-square w-full object-cover" />
                   {photo.kind === "scan" ? (
                     <span aria-hidden className="absolute bottom-1 left-1 rounded-full bg-bg-normal px-2 text-xs text-fg-normal">

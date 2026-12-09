@@ -1,3 +1,4 @@
+import { Card } from "@sixthshift/design-system/card";
 import { ChevronRight, MapPin } from "lucide-react";
 import { useEmergencyQuery } from "../../../../../api/rpc/emergency";
 import { ItemLink } from "../../../../../pillars/library/components/itemLink/ItemLink";
@@ -21,7 +22,7 @@ export function GettingThere() {
   const { values } = useEmergencyQuery().data;
   return (
     <Part id="getting-there" title={home ? "If you need to go in" : "Getting there"}>
-      <div className="flex flex-col gap-3 rounded-xl border border-border-subtle bg-bg-normal px-4 py-3">
+      <Card className="flex flex-col gap-3 px-4 py-3">
         {values.hospital ? (
           <div className="flex flex-col gap-2">
             <p className="whitespace-pre-line font-medium text-fg-strong">{values.hospital}</p>
@@ -47,7 +48,7 @@ export function GettingThere() {
           </div>
         )}
         <p className="font-medium text-fg-strong">If you think the baby will come before you get there, call 000.</p>
-      </div>
+      </Card>
       <ItemLink itemId="getting-to-hospital" className="flex min-h-11 w-fit items-center gap-1 text-sm text-fg-subtle hover:text-fg-normal">
         Getting to the hospital
         <ChevronRight aria-hidden size={16} />

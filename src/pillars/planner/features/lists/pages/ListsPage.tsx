@@ -1,3 +1,4 @@
+import { Body } from "@sixthshift/design-system/body";
 import { ListTodo } from "lucide-react";
 import { PillarLayout } from "../../../../../app/components/layout/PillarLayout";
 import { inPlanner } from "../../../../../lib/planner/lists/summaries";
@@ -52,9 +53,7 @@ export function ListsPage() {
         ) : (
           <div className="flex max-w-xl items-start gap-3 rounded-xl border border-dashed border-border-normal p-4">
             <ListTodo aria-hidden size={18} className="mt-0.5 shrink-0 text-fg-subtle" />
-            <p className="text-sm text-fg-normal">
-              For anything Expecting doesn't know: a Bunnings run, what to ask Mum to bring, the market on Saturday. You both see it and tick it.
-            </p>
+            <Body>For anything Expecting doesn't know: a Bunnings run, what to ask Mum to bring, the market on Saturday. You both see it and tick it.</Body>
           </div>
         )}
         <AddList />

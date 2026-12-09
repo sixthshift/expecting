@@ -1,3 +1,4 @@
+import { Body } from "@sixthshift/design-system/body";
 import { Button } from "@sixthshift/design-system/button";
 import { type FormEvent, useState } from "react";
 import { resetPassword } from "../../../../../api/rpc/session";
@@ -25,9 +26,9 @@ export function ResetForm({ code, name }: { code: string; name: string }) {
 
   return (
     <form onSubmit={submit} className="flex flex-col gap-6">
-      <p className="text-sm text-fg-normal">
+      <Body>
         A new password for {name}. Every phone and computer logged in as {name} will need it.
-      </p>
+      </Body>
       {fields}
       {problem ? <p className="text-sm text-fg-danger">{RESET_PROBLEMS[problem]}</p> : null}
       <Button type="submit" intent="brand" className="self-start" loading={pending}>

@@ -1,3 +1,4 @@
+import { Caption } from "@sixthshift/design-system/caption";
 // A paper in a list: its first page small, its name, and what and when, with
 // a pin when it's kept handy. The same row in the Journal, on Emergency info
 // and under a Library entry.
@@ -26,7 +27,7 @@ function PageThumb({ page, alt, className }: { page: PaperPage | undefined; alt:
       className={cn("flex flex-col items-center justify-center gap-0.5 rounded-md bg-bg-subtle text-fg-brand", className)}
     >
       <FileText aria-hidden size={20} />
-      <span aria-hidden className="text-[10px] font-semibold text-fg-subtle">
+      <span aria-hidden className="text-2xs font-semibold text-fg-subtle">
         PDF
       </span>
     </span>
@@ -35,15 +36,11 @@ function PageThumb({ page, alt, className }: { page: PaperPage | undefined; alt:
 
 export function PaperRow({ paper, dueDate, onOpen }: { paper: Paper; dueDate: ISODate | null; onOpen: () => void }) {
   return (
-    <button
-      type="button"
-      onClick={onOpen}
-      className="flex min-h-14 w-full items-center gap-3 rounded-md p-2 text-left hover:bg-bg-normal-hovered focus-visible:ring-2 focus-visible:ring-border-focus"
-    >
+    <button type="button" onClick={onOpen} className="flex min-h-14 w-full items-center gap-3 rounded-md p-2 text-left hover:bg-bg-normal-hovered">
       <PageThumb page={paper.pages[0]} alt="" className="size-12 shrink-0" />
       <span className="flex min-w-0 flex-1 flex-col">
         <span className="truncate font-medium text-fg-strong">{paper.title}</span>
-        <span className="truncate text-xs text-fg-subtle">{paperLine(paper, dueDate)}</span>
+        <Caption className="truncate">{paperLine(paper, dueDate)}</Caption>
       </span>
       {paper.handy ? (
         <span className="flex shrink-0 items-center gap-1 text-xs text-fg-brand">

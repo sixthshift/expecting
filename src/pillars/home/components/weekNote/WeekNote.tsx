@@ -1,4 +1,6 @@
+import { Caption } from "@sixthshift/design-system/caption";
 import { Card } from "@sixthshift/design-system/card";
+import { Muted } from "@sixthshift/design-system/muted";
 import { ToggleGroup } from "@sixthshift/design-system/toggle-group";
 import { ExternalLink } from "lucide-react";
 import { useState } from "react";
@@ -39,11 +41,11 @@ export function WeekNote({
   return (
     <Card>
       <article aria-labelledby={`note-${note.week}`} className="flex flex-col gap-3">
-        <span className="text-xs font-semibold tracking-widest text-fg-subtle uppercase">{eyebrow ?? `Week ${note.week}`}</span>
+        <Caption className="font-semibold tracking-widest uppercase">{eyebrow ?? `Week ${note.week}`}</Caption>
         <h3 id={`note-${note.week}`} className="text-lg leading-snug font-display font-semibold text-fg-strong">
           {note.title}
         </h3>
-        {size ? <p className="text-sm text-fg-subtle">{capitalise(size)}.</p> : null}
+        {size ? <Muted as="p">{capitalise(size)}.</Muted> : null}
         <ToggleGroup
           type="single"
           appearance="segmented"
@@ -66,7 +68,7 @@ export function WeekNote({
           </section>
         ))}
         {note.source ? (
-          <p className="flex flex-wrap items-center gap-x-2 text-xs text-fg-subtle">
+          <Caption as="p" className="flex flex-wrap items-center gap-x-2">
             <a href={note.source.url} target="_blank" rel="noreferrer" className="inline-flex items-center gap-1 underline">
               {note.source.title}
               <ExternalLink aria-hidden size={12} />
@@ -84,7 +86,7 @@ export function WeekNote({
               </a>
             ) : null}
             {note.checked ? <span>checked {formatDate(note.checked as ISODate, { day: "numeric", month: "short", year: "numeric" })}</span> : null}
-          </p>
+          </Caption>
         ) : null}
       </article>
     </Card>

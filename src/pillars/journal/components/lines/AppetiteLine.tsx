@@ -1,3 +1,4 @@
+import { Muted } from "@sixthshift/design-system/muted";
 // A day's sickness, or a craving, on one line.
 
 import { IceCreamCone, Waves } from "lucide-react";
@@ -30,7 +31,7 @@ export function AppetiteLine({ entries }: { entries: AppetiteEntry[] }) {
               <IceCreamCone aria-hidden size={14} />
               {first.kind === "off" ? `Gone off ${first.what}` : first.what}
             </span>
-            {times ? <span className="text-sm text-fg-subtle">{times}</span> : null}
+            {times ? <Muted>{times}</Muted> : null}
           </span>
         )}
         {notes.length > 0 ? <span className="mt-0.5 block text-fg-normal">{notes.join(" · ")}</span> : null}

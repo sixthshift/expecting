@@ -1,3 +1,4 @@
+import { Body } from "@sixthshift/design-system/body";
 import { PartyPopper } from "lucide-react";
 import type { ISODate } from "../../../../../../lib/dates";
 import { type Card, type Standing, standing } from "../../../../../../lib/drawer/bingo";
@@ -24,10 +25,10 @@ export function Winner({ mine, theirs, other }: { mine: Card | null; theirs: Car
         <p className="font-display text-xl font-semibold text-fg-strong">
           {first === "you" ? "Bingo! You got there first." : first === "them" ? `Bingo! ${other} got there first.` : "Bingo, both of you, the same day!"}
         </p>
-        <p className="text-sm text-fg-normal">
+        <Body>
           {[myDay ? `You: ${dayMonth(myDay as ISODate)}` : null, theirDay ? `${other}: ${dayMonth(theirDay as ISODate)}` : null].filter(Boolean).join(" · ")}
           {me?.full ? " · You've a full house!" : them?.full ? ` · ${other} has a full house!` : " · Keep going for a full house."}
-        </p>
+        </Body>
       </div>
     </section>
   );

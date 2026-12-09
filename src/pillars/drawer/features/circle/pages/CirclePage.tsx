@@ -1,3 +1,4 @@
+import { Body } from "@sixthshift/design-system/body";
 import { ToggleGroup } from "@sixthshift/design-system/toggle-group";
 import { getRouteApi } from "@tanstack/react-router";
 import { useCircleQuery } from "../../../../../api/rpc/circle";
@@ -42,7 +43,7 @@ export function CirclePage() {
               options={views.map((v) => ({ value: v, label: viewLabel(v, circle) }))}
             />
           ) : null}
-          <p className="text-sm text-fg-normal">{ABOUT[view]}</p>
+          <Body>{ABOUT[view]}</Body>
           <ViewBody view={view} circle={circle} />
           <AddPerson />
         </div>

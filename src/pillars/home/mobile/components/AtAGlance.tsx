@@ -1,3 +1,4 @@
+import { Caption } from "@sixthshift/design-system/caption";
 import { cn } from "@sixthshift/design-system/utils";
 import { useRef, useState } from "react";
 import { useAppointmentsQuery } from "../../../../api/rpc/appointments";
@@ -176,9 +177,9 @@ function Hub({ label, count, sub, tone, onClick }: { label: string; count: numbe
             : "border-border-subtle bg-bg-normal"
       )}
     >
-      <span className="text-[0.625rem] font-semibold tracking-widest text-fg-subtle uppercase">{label}</span>
+      <span className="text-2xs font-semibold tracking-widest text-fg-subtle uppercase">{label}</span>
       <span className="font-display text-2xl leading-tight font-semibold text-fg-strong">{count}</span>
-      <span className="text-xs text-fg-subtle">{sub}</span>
+      <Caption>{sub}</Caption>
     </button>
   );
 }

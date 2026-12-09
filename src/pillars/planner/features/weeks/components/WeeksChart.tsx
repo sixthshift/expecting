@@ -1,3 +1,4 @@
+import { Caption } from "@sixthshift/design-system/caption";
 import { cn } from "@sixthshift/design-system/utils";
 import { useLayout } from "../../../../../app/hooks/useLayout";
 import { LANDMARKS } from "../../../../../lib/home/timelineWeeks";
@@ -39,9 +40,9 @@ export function WeeksChart({ chart, now, focus }: { chart: Chart; now: Week | nu
               className={cn("absolute inset-y-0 border-l border-border-subtle", t === 2 && "bg-bg-subtle/60")}
               style={{ left: x(from), width: width(from, to) }}
             >
-              <span className="block truncate px-1.5 pt-0.5 text-xs font-semibold tracking-widest text-fg-subtle uppercase desktop:px-2">
+              <Caption className="block truncate px-1.5 pt-0.5 font-semibold tracking-widest uppercase desktop:px-2">
                 {layout === "desktop" ? title : SHORT[t]}
-              </span>
+              </Caption>
             </div>
           ))}
           {focus ? (
@@ -73,16 +74,16 @@ export function WeeksChart({ chart, now, focus }: { chart: Chart; now: Week | nu
                 )}
                 style={{ left: mid(Number(w)) }}
               >
-                <span className="text-[0.625rem]">◆</span>
+                <span className="text-2xs">◆</span>
                 {/* A phone has room for the marks only. */}
                 {layout === "desktop" ? label : null}
               </span>
             );
           })}
           {WEEK_LIST.filter((w) => w === 1 || w % 4 === 0).map((w) => (
-            <span key={w} className="absolute bottom-0 -translate-x-1/2 text-xs text-fg-subtle tabular-nums" style={{ left: mid(w) }}>
+            <Caption key={w} className="absolute bottom-0 -translate-x-1/2 tabular-nums" style={{ left: mid(w) }}>
               {w}
-            </span>
+            </Caption>
           ))}
         </div>
 

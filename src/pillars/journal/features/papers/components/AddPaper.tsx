@@ -1,3 +1,5 @@
+import { Caption } from "@sixthshift/design-system/caption";
+import { Muted } from "@sixthshift/design-system/muted";
 // A result or a paper: photograph it (a page a photo) or choose it (a PDF, or
 // photos), say what it is, and keep it. On a phone the camera is one tap, and
 // "Another page" is the camera again; on a desktop a drop target. Every page is
@@ -123,9 +125,9 @@ export function AddPaper({ files: given, onAdded }: { files?: File[]; onAdded?: 
   }
 
   const status = readying ? (
-    <p className="flex min-h-12 items-center gap-2 text-sm text-fg-subtle" role="status">
+    <Muted as="p" className="flex min-h-12 items-center gap-2" role="status">
       <Spinner size="sm" /> Getting it ready…
-    </p>
+    </Muted>
   ) : null;
   const alert = problem ? (
     <p role="alert" className="text-sm text-fg-danger">
@@ -176,10 +178,10 @@ export function AddPaper({ files: given, onAdded }: { files?: File[]; onAdded?: 
                 className="flex h-28 w-20 flex-col items-center justify-center gap-1 rounded-md bg-bg-subtle p-1 text-fg-brand"
               >
                 <FileText aria-hidden size={24} />
-                <span aria-hidden className="w-full truncate text-center text-[10px] text-fg-normal">
+                <span aria-hidden className="w-full truncate text-center text-2xs text-fg-normal">
                   {page.name}
                 </span>
-                <span aria-hidden className="text-[10px] text-fg-subtle">
+                <span aria-hidden className="text-2xs text-fg-subtle">
                   {formatSize(page.size)}
                 </span>
               </span>
@@ -206,9 +208,7 @@ export function AddPaper({ files: given, onAdded }: { files?: File[]; onAdded?: 
           <Pick label="Add a file" icon={FilePlus} accept={ACCEPT} size="sm" onFiles={(files) => void ready(files)} />
         </div>
       ) : null}
-      {pages.length === 1 && pages[0]!.preview ? (
-        <p className="text-xs text-fg-subtle">More than one page? Add each: they're kept together, as one paper.</p>
-      ) : null}
+      {pages.length === 1 && pages[0]!.preview ? <Caption as="p">More than one page? Add each: they're kept together, as one paper.</Caption> : null}
       <PaperFields draft={draft} onChange={setDraft} quiet={quiet} />
       <FormActions
         primary={
@@ -222,9 +222,7 @@ export function AddPaper({ files: given, onAdded }: { files?: File[]; onAdded?: 
           </Button>
         }
       />
-      <p className="text-xs text-fg-subtle">
-        You both see every paper, so keep only what you're happy for both to see. Expecting keeps it for you; it doesn't read it.
-      </p>
+      <Caption as="p">You both see every paper, so keep only what you're happy for both to see. Expecting keeps it for you; it doesn't read it.</Caption>
     </form>
   );
 }

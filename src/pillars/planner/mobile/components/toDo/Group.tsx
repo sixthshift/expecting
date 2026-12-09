@@ -1,3 +1,5 @@
+import { Caption } from "@sixthshift/design-system/caption";
+import { Card } from "@sixthshift/design-system/card";
 import { ChevronDown } from "lucide-react";
 import { type ReactNode, useState } from "react";
 import type { Task } from "../../../../../content/schema";
@@ -33,7 +35,7 @@ export function Group({
       {title}
       <span className="font-normal text-fg-subtle">{tasks.length}</span>
       {folded ? <ChevronDown aria-hidden size={16} className={open ? "rotate-180 transition-transform" : "transition-transform"} /> : null}
-      {aside ? <span className="ml-auto text-xs font-normal text-fg-subtle">{aside}</span> : null}
+      {aside ? <Caption className="ml-auto font-normal">{aside}</Caption> : null}
     </>
   );
   return (
@@ -48,14 +50,14 @@ export function Group({
         )}
       </h3>
       {open ? (
-        <div className="flex flex-col divide-y divide-border-subtle overflow-hidden rounded-xl border border-border-subtle bg-bg-normal">
+        <Card className="flex flex-col divide-y divide-border-subtle overflow-hidden p-0">
           {tasks.map((task) => (
             <ToDoRow key={task.id} task={task} />
           ))}
           {offers.map((entry) => (
             <CouldAdd key={entry.item.id} entry={entry} />
           ))}
-        </div>
+        </Card>
       ) : null}
     </section>
   );

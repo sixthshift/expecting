@@ -1,3 +1,4 @@
+import { Muted } from "@sixthshift/design-system/muted";
 // The book, from the first visit, already begun: its cover (Our pregnancy,
 // your names, the month it's due) and its contents, a pregnancy's chapters,
 // each begun, now, still to come, or passed. It shows what the Journal could
@@ -59,7 +60,7 @@ export function BookLine({ lines }: { lines: readonly ChapterLine[] }) {
     >
       <span>
         <span className="font-display font-semibold text-fg-strong">Our pregnancy</span>
-        <span className="text-sm text-fg-subtle"> · {begun === 1 ? "1 chapter begun" : `${begun} chapters begun`}</span>
+        <Muted> · {begun === 1 ? "1 chapter begun" : `${begun} chapters begun`}</Muted>
       </span>
       <ChevronRight aria-hidden size={16} className="text-fg-subtle" />
     </Link>

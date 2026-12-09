@@ -1,3 +1,4 @@
+import { Muted } from "@sixthshift/design-system/muted";
 import { SearchInput } from "@sixthshift/design-system/search-input";
 import { Link } from "@tanstack/react-router";
 import { ChevronRight } from "lucide-react";
@@ -30,11 +31,11 @@ export function LookFor({ clues }: { clues: string }) {
       />
       {found.length > 0 ? (
         <>
-          <p className="text-sm text-fg-subtle">{words === clues ? "Maybe one of these:" : "Closest in the Library:"}</p>
+          <Muted as="p">{words === clues ? "Maybe one of these:" : "Closest in the Library:"}</Muted>
           <ItemList items={found} />
         </>
       ) : words.trim() !== "" ? (
-        <p className="text-sm text-fg-subtle">Nothing in the Library by that name.</p>
+        <Muted as="p">Nothing in the Library by that name.</Muted>
       ) : null}
       {words.trim() !== "" ? (
         <Link

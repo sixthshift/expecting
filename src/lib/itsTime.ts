@@ -5,7 +5,7 @@
 // judges the numbers: the birth suite does that.
 
 import type { Facts } from "../app/features/settings/model/facts";
-import { addDays, dayOf, formatTime, type ISODate, timeNow } from "./dates";
+import { addDays, dayOf, formatDate, formatTime, type ISODate, timeNow } from "./dates";
 import { capitalise } from "./labels";
 import type { Week } from "./timeline";
 
@@ -155,9 +155,8 @@ export function nightsOf(starts: readonly Start[]): Night[] {
 
 /** "Tue", or "Tue 3 Nov" when it's more than a week before `day`. */
 function shortDay(of: ISODate, day: ISODate): string {
-  const d = new Date(`${of}T12:00:00`);
   const week = of >= addDays(day, -6);
-  return d.toLocaleDateString("en-AU", week ? { weekday: "short" } : { weekday: "short", day: "numeric", month: "short" });
+  return formatDate(of, week ? { weekday: "short" } : { weekday: "short", day: "numeric", month: "short" });
 }
 
 /** The night's line in the story: its times only, each when it was kept. "Waters broke 2:14 am (clear) · timing from 2:30 am · left 3:05 am · there 3:40 am". */

@@ -1,3 +1,4 @@
+import { Muted } from "@sixthshift/design-system/muted";
 import { useAppetiteQuery } from "../../../../../../api/rpc/appetite";
 import { newestFirst } from "../../../../../../lib/journal/journal";
 import { useShowAll } from "../../../../hooks/useShowAll";
@@ -23,7 +24,7 @@ export function AppetiteCollection() {
       <h2 id="appetite" className="text-lg font-display font-semibold text-fg-strong">
         Sickness and cravings
       </h2>
-      <p className="text-sm text-fg-subtle">When it comes and what you crave, so you can answer “since when?”, and laugh about it later.</p>
+      <Muted as="p">When it comes and what you crave, so you can answer “since when?”, and laugh about it later.</Muted>
       <SicknessWeeks />
       <Cravings />
       {shown.map((entry) => (

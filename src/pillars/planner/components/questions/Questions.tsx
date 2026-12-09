@@ -1,3 +1,5 @@
+import { Caption } from "@sixthshift/design-system/caption";
+import { Muted } from "@sixthshift/design-system/muted";
 import type { ReactNode } from "react";
 import { useAppointmentsQuery } from "../../../../api/rpc/appointments";
 import { useQuestionsQuery } from "../../../../api/rpc/questions";
@@ -74,7 +76,7 @@ export function QuestionsSection() {
 
 /** What's still to ask at an appointment ahead, or that there's nothing yet. */
 function ToAsk({ questions }: { questions: readonly Question[] }) {
-  if (questions.length === 0) return <p className="text-sm text-fg-subtle">Nothing to ask yet. Add a question as it comes to you.</p>;
+  if (questions.length === 0) return <Muted as="p">Nothing to ask yet. Add a question as it comes to you.</Muted>;
   return questions.map((q) => <OpenQuestion key={q.id} question={q} />);
 }
 
@@ -83,7 +85,7 @@ function Group({ title, note, children }: { title: string; note?: string; childr
     <section aria-label={title} className="flex flex-col gap-3">
       <h3 className="flex flex-wrap items-baseline gap-x-2 border-b border-border-subtle pb-1.5">
         <span className="text-sm font-semibold text-fg-strong">{title}</span>
-        {note ? <span className="text-xs text-fg-subtle">{note}</span> : null}
+        {note ? <Caption>{note}</Caption> : null}
       </h3>
       {children}
     </section>

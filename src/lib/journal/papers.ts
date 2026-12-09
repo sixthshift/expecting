@@ -1,3 +1,4 @@
+import { LOCALE } from "../locale";
 // Results and papers: a blood test, a screening result, a referral letter, the
 // birth plan, the discharge summary, each photographed (a page a photo) or
 // kept as a PDF, kept by either of you and seen by both. Expecting keeps them
@@ -142,9 +143,9 @@ export function ordered<T extends Pick<Paper, "handy" | "day" | "createdAt">>(pa
 /** Whether a paper has every word of `query` in its name, kind, what it's about, or its words. An empty query matches all. */
 export function paperMatches(paper: Paper, query: string): boolean {
   const topic = paperTopic(paper.itemId);
-  const text = [paper.title, PAPER_KIND_LABEL[paper.kind], topic?.title, paper.note].filter(Boolean).join(" ").toLocaleLowerCase("en-AU");
+  const text = [paper.title, PAPER_KIND_LABEL[paper.kind], topic?.title, paper.note].filter(Boolean).join(" ").toLocaleLowerCase(LOCALE);
   return query
-    .toLocaleLowerCase("en-AU")
+    .toLocaleLowerCase(LOCALE)
     .split(/\s+/)
     .filter(Boolean)
     .every((word) => text.includes(word));

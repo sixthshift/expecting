@@ -1,4 +1,5 @@
 import { Button } from "@sixthshift/design-system/button";
+import { Muted } from "@sixthshift/design-system/muted";
 import { toast } from "@sixthshift/design-system/overlay";
 import { Textarea } from "@sixthshift/design-system/textarea";
 import { Share2 } from "lucide-react";
@@ -28,7 +29,7 @@ export function Announcement({ words, people }: { words: Words; people: readonly
       <h2 id="announcement" className="font-display font-semibold text-fg-strong">
         The words for the birth
       </h2>
-      <p className="text-sm text-fg-subtle">Write them now, while there's time. On the day, fill in the name and the time, and share them a round at a time.</p>
+      <Muted as="p">Write them now, while there's time. On the day, fill in the name and the time, and share them a round at a time.</Muted>
       <Textarea
         value={body}
         onChange={(e) => setBody(e.target.value)}

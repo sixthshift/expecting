@@ -1,3 +1,4 @@
+import { Muted } from "@sixthshift/design-system/muted";
 // The story, written like a diary: the day in the margin, the words running
 // as writing, photos large, a craving a small chip (the same one twice on a
 // day once, "twice"), sickness and feelings marks beside the words. No card
@@ -56,10 +57,10 @@ export function StoryList({
                 aria-label={`${label}, nothing kept`}
                 className="scroll-mt-24 border-t border-border-subtle py-1.5"
               >
-                <p className="flex items-baseline gap-2 text-sm text-fg-subtle opacity-70">
+                <Muted as="p" className="flex items-baseline gap-2 opacity-70">
                   <span className="shrink-0 tabular-nums">{label}</span>
                   {title ? <span className="truncate">{title}</span> : null}
-                </p>
+                </Muted>
               </li>
             );
           }
@@ -72,7 +73,7 @@ export function StoryList({
                 <h3 className="flex flex-wrap items-baseline gap-x-2">
                   <span className="font-display text-lg font-semibold text-fg-strong">{placeHeading(g.place, g.month)}</span>
                   {title ? <span className="font-display text-fg-normal">{title}</span> : null}
-                  {aside ? <span className="text-sm text-fg-subtle">{aside}</span> : null}
+                  {aside ? <Muted>{aside}</Muted> : null}
                 </h3>
                 <ol className="flex flex-col gap-4">
                   {g.days.map((d) => (

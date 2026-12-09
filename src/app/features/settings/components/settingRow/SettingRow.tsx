@@ -1,3 +1,4 @@
+import { Caption } from "@sixthshift/design-system/caption";
 import { cn } from "@sixthshift/design-system/utils";
 import { ChevronDown } from "lucide-react";
 import type { ReactNode } from "react";
@@ -37,7 +38,7 @@ export function SettingRow({
         <span className="grid min-w-0 flex-1 gap-1 sm:grid-cols-[1fr_auto] sm:items-center sm:gap-x-6">
           <span className="flex min-w-0 flex-col gap-0.5">
             <span className="text-sm font-medium text-fg-strong">{label}</span>
-            {meta ? <span className="text-xs text-fg-subtle">{meta}</span> : null}
+            {meta ? <Caption>{meta}</Caption> : null}
           </span>
           <span className="text-sm text-fg-normal sm:max-w-64 sm:text-right">{value}</span>
         </span>

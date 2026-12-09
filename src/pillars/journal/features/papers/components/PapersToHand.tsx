@@ -1,3 +1,6 @@
+import { Card } from "@sixthshift/design-system/card";
+import { Muted } from "@sixthshift/design-system/muted";
+import { SectionTitle } from "@sixthshift/design-system/section-title";
 import { Link } from "@tanstack/react-router";
 import { usePapersQuery } from "../../../../../api/rpc/papers";
 import { ordered } from "../../../../../lib/journal/papers";
@@ -12,21 +15,21 @@ export function PapersToHand() {
   const handy = ordered(papers.filter((p) => p.handy));
   return (
     <section aria-labelledby="emergency-papers" className="flex flex-col gap-3">
-      <h2 id="emergency-papers" className="text-sm font-semibold tracking-wide text-fg-subtle uppercase">
+      <SectionTitle as="h2" id="emergency-papers">
         Papers to hand
-      </h2>
+      </SectionTitle>
       {handy.length > 0 ? (
-        <div className="rounded-xl border border-border-subtle bg-bg-normal p-1">
+        <Card className="p-1">
           <PaperList papers={handy} label="Papers kept handy" />
-        </div>
+        </Card>
       ) : (
-        <p className="text-sm text-fg-subtle">
+        <Muted as="p">
           The birth plan, or a result you'll be asked for:{" "}
           <Link to="/journal/collections/$name" params={{ name: "papers" }} className="underline">
             keep it handy in the Journal
           </Link>{" "}
           and it's here, with no signal too.
-        </p>
+        </Muted>
       )}
     </section>
   );

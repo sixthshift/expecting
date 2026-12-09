@@ -1,3 +1,4 @@
+import { Body } from "@sixthshift/design-system/body";
 import { namesSaves } from "../../../../../../api/rpc/names";
 import { useSave } from "../../../../../../app/hooks/useSave";
 import type { NamesView } from "../../../../../../lib/drawer/names";
@@ -24,11 +25,11 @@ export function Shortlist({ view, other }: { view: NamesView; other: Person | nu
           ))}
         </ul>
       ) : (
-        <p className="text-sm text-fg-normal">
+        <Body>
           {view.together
             ? "A name goes on when you both like it, or when one of you superlikes it."
             : `Once ${other?.name ?? "your partner"} joins on their own phone, names you both like go on here. A superlike puts one on now.`}
-        </p>
+        </Body>
       )}
     </section>
   );

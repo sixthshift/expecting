@@ -1,4 +1,6 @@
+import { Body } from "@sixthshift/design-system/body";
 import { Button } from "@sixthshift/design-system/button";
+import { Caption } from "@sixthshift/design-system/caption";
 import { cn } from "@sixthshift/design-system/utils";
 import { useState } from "react";
 import { useAppetiteQuery } from "../../../../../../../api/rpc/appetite";
@@ -56,10 +58,10 @@ export function SicknessWeeks() {
 
   return (
     <div className="flex flex-col gap-3">
-      <p className="text-sm text-fg-normal">
+      <Body>
         <span className="font-medium text-fg-strong">Since {dayAndWeek(since.first, settings.dueDate)}.</span> Last:{" "}
         {lastSaid(when(since.last.day, since.last.time))}, {HOW_LABEL[since.last.how ?? "queasy"].toLowerCase()}.
-      </p>
+      </Body>
       {often ? (
         <div className="flex flex-col gap-2 rounded-lg bg-bg-subtle p-3 text-sm">
           <p className="text-fg-normal">
@@ -78,7 +80,7 @@ export function SicknessWeeks() {
         <ol className="flex flex-col gap-1">
           {shown.map((w) => (
             <li key={w.start} className="flex items-center gap-3">
-              <span className="w-24 shrink-0 text-xs text-fg-subtle">{weekName(w, today)}</span>
+              <Caption className="w-24 shrink-0">{weekName(w, today)}</Caption>
               <span className="sr-only">
                 {w.sickDays === 0
                   ? "none kept"
@@ -94,9 +96,7 @@ export function SicknessWeeks() {
                   </span>
                 ))}
               </span>
-              <span className="w-14 shrink-0 text-right text-xs text-fg-subtle">
-                {w.sickDays === 0 ? "–" : w.sickDays === 1 ? "1 day" : `${w.sickDays} days`}
-              </span>
+              <Caption className="w-14 shrink-0 text-right">{w.sickDays === 0 ? "–" : w.sickDays === 1 ? "1 day" : `${w.sickDays} days`}</Caption>
             </li>
           ))}
         </ol>

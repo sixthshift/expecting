@@ -39,15 +39,7 @@ export function DateForm({ label, description, value, submitLabel, onSave, clear
   return (
     <form onSubmit={submit} className="flex flex-col gap-3">
       <FormField label={label} description={description}>
-        <DatePicker
-          value={date}
-          onValueChange={(d) => setDate(d as ISODate | undefined)}
-          segmentOrder="dmy"
-          weekStartsOn={1}
-          clearable={clearable}
-          minDate={minDate}
-          maxDate={maxDate}
-        />
+        <DatePicker value={date} onValueChange={(d) => setDate(d as ISODate | undefined)} clearable={clearable} minDate={minDate} maxDate={maxDate} />
       </FormField>
       <Button
         type="submit"

@@ -1,3 +1,4 @@
+import { Caption } from "@sixthshift/design-system/caption";
 // What an open and an asked question share: where it came from, and the way to delete it.
 
 import { Button } from "@sixthshift/design-system/button";
@@ -21,7 +22,7 @@ export function Source({ question }: { question: Question }) {
   const whose = whoseBy(question.by, me, people);
   if (!item && !whose) return null;
   return (
-    <p className="mt-1 text-xs text-fg-subtle">
+    <Caption as="p" className="mt-1">
       {item ? (
         <>
           from{" "}
@@ -32,7 +33,7 @@ export function Source({ question }: { question: Question }) {
       ) : null}
       {item && whose ? " · " : null}
       {whose}
-    </p>
+    </Caption>
   );
 }
 

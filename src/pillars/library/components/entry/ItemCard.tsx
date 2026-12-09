@@ -1,5 +1,7 @@
 import { Badge } from "@sixthshift/design-system/badge";
+import { Caption } from "@sixthshift/design-system/caption";
 import { Card } from "@sixthshift/design-system/card";
+import { Muted } from "@sixthshift/design-system/muted";
 import { CalendarClock } from "lucide-react";
 import { TOPICS, TYPE_LABELS } from "../../../../content/schema";
 import { EntryToDo } from "../../../planner/features/tasks/components/track/EntryToDo";
@@ -39,12 +41,16 @@ export function ItemCard() {
               Nobody tells you
             </Badge>
           ) : null}
-          <span className="ml-auto text-xs text-fg-subtle">{rangeLabel(item)}</span>
+          <Caption className="ml-auto">{rangeLabel(item)}</Caption>
         </div>
         <div className="flex flex-col gap-1">
-          {item.ask ? <p className="text-sm text-fg-subtle italic">“{item.ask}”</p> : null}
+          {item.ask ? (
+            <Muted as="p" className="italic">
+              “{item.ask}”
+            </Muted>
+          ) : null}
           <Title className={`leading-snug font-display font-semibold text-fg-strong ${short ? "text-2xl" : "text-xl"}`}>{item.title}</Title>
-          {item.type === "term" && item.aliases.length > 0 ? <p className="text-sm text-fg-subtle">Also called {item.aliases.join(", ")}</p> : null}
+          {item.type === "term" && item.aliases.length > 0 ? <Muted as="p">Also called {item.aliases.join(", ")}</Muted> : null}
         </div>
         {item.verdict ? <Verdict verdict={item.verdict} /> : null}
         {item.decideBy !== null ? (

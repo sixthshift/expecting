@@ -1,3 +1,4 @@
+import { Body } from "@sixthshift/design-system/body";
 import { Card } from "@sixthshift/design-system/card";
 import { AddAppointment } from "../../appointments/components/AddAppointment";
 
@@ -5,7 +6,7 @@ import { AddAppointment } from "../../appointments/components/AddAppointment";
 export function NoneBooked({ onBooked }: { onBooked?: (appointmentId: string) => void }) {
   return (
     <Card size="sm" className="flex flex-col gap-3">
-      <p className="text-sm text-fg-normal">Questions are for an appointment, and none is booked. Add the next one, then what you want to ask there.</p>
+      <Body>Questions are for an appointment, and none is booked. Add the next one, then what you want to ask there.</Body>
       <AddAppointment onAdded={onBooked} />
     </Card>
   );

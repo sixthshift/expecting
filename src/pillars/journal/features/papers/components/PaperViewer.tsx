@@ -1,3 +1,5 @@
+import { Body } from "@sixthshift/design-system/body";
+import { Caption } from "@sixthshift/design-system/caption";
 // One paper, opened: what it is and when, what it's about (its Library entry),
 // its words, and its pages, a photographed one as big as the screen allows, a
 // PDF as a tile that opens in the phone's own viewer. Kept handy or not in one
@@ -64,14 +66,14 @@ export function PaperViewer({ id, onClose }: { id: string; onClose: () => void }
         <ChangePaper paper={paper} onDone={() => setChanging(false)} />
       ) : (
         <>
-          <p className="text-sm text-fg-normal">{paperLine(paper, settings.dueDate)}</p>
+          <Body>{paperLine(paper, settings.dueDate)}</Body>
           {item ? (
-            <p className="text-sm text-fg-normal">
+            <Body>
               About:{" "}
               <ItemLink itemId={item.id} className="font-medium text-fg-brand underline">
                 {item.title}
               </ItemLink>
-            </p>
+            </Body>
           ) : null}
           {paper.note ? <p className="whitespace-pre-wrap text-fg-normal">{paper.note}</p> : null}
           <Switch label="Keep handy" checked={paper.handy} onCheckedChange={(on) => edit(changeOf(paper, { handy: on }))} />
@@ -86,12 +88,12 @@ export function PaperViewer({ id, onClose }: { id: string; onClose: () => void }
               </li>
             ))}
           </ol>
-          <p className="text-xs text-fg-subtle">
+          <Caption as="p">
             {[name(paper.by), `kept ${when(paper.createdAt.slice(0, 10), null).replace(/^Today/, "today")}`, changedBy(paper, people.me, people.people)]
               .filter(Boolean)
               .join(" · ")}
-          </p>
-          {paper.pages.some((p) => isOnPhone(p.fileId)) ? <p className="text-xs text-fg-subtle">Still on this phone: it goes up as soon as it can.</p> : null}
+          </Caption>
+          {paper.pages.some((p) => isOnPhone(p.fileId)) ? <Caption as="p">Still on this phone: it goes up as soon as it can.</Caption> : null}
           <ChangeOrDelete
             asks="Delete this paper? Every page goes from both phones, and can't be put back."
             onChange={() => setChanging(true)}

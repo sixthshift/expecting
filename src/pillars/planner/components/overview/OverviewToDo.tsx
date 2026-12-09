@@ -1,3 +1,6 @@
+import { Button } from "@sixthshift/design-system/button";
+import { Card } from "@sixthshift/design-system/card";
+import { Muted } from "@sixthshift/design-system/muted";
 import { ProgressBar } from "@sixthshift/design-system/progress-bar";
 import { Link } from "@tanstack/react-router";
 import { ChevronRight } from "lucide-react";
@@ -32,10 +35,10 @@ export function OverviewToDo() {
       {left + done > 0 ? (
         <div className="flex max-w-md flex-col gap-1">
           <ProgressBar completed={done} total={left + done} showFraction={false} label="Done so far" />
-          <p className="text-sm text-fg-subtle">
+          <Muted as="p">
             {left} left · {done} done
             {behind > 0 ? <span className="font-medium text-fg-danger"> · {behind} behind</span> : null}
-          </p>
+          </Muted>
         </div>
       ) : null}
       {now === null ? (
@@ -46,17 +49,19 @@ export function OverviewToDo() {
         <p className="text-fg-normal">Nothing needs doing right now.</p>
       )}
       {also.length > 0 ? (
-        <div className="flex flex-col divide-y divide-border-subtle overflow-hidden rounded-xl border border-border-subtle bg-bg-normal">
+        <Card className="flex flex-col divide-y divide-border-subtle overflow-hidden p-0">
           {also.map(({ task }) => (
             <ToDoRow key={task.id} task={task} className="px-4 py-1" />
           ))}
-        </div>
+        </Card>
       ) : null}
       {coming > 0 ? (
-        <Link to="/planner/todo" className="flex min-h-11 w-fit items-center gap-1 text-sm font-medium text-fg-brand hover:underline">
-          {coming} more in the next {SOON_WEEKS} weeks, week by week
-          <ChevronRight aria-hidden size={16} />
-        </Link>
+        <Button asChild inline intent="brand" className="min-h-11 w-fit gap-1">
+          <Link to="/planner/todo">
+            {coming} more in the next {SOON_WEEKS} weeks, week by week
+            <ChevronRight aria-hidden size={16} />
+          </Link>
+        </Button>
       ) : null}
     </Part>
   );

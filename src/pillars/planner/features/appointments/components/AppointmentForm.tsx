@@ -49,16 +49,10 @@ export function AppointmentForm({
       </FormField>
       <div className="flex flex-wrap gap-3">
         <FormField label="Day">
-          <DatePicker
-            value={draft.day ?? undefined}
-            onValueChange={(d) => set({ day: (d as ISODate | undefined) ?? null })}
-            segmentOrder="dmy"
-            weekStartsOn={1}
-            clearable={false}
-          />
+          <DatePicker value={draft.day ?? undefined} onValueChange={(d) => set({ day: (d as ISODate | undefined) ?? null })} clearable={false} />
         </FormField>
         <FormField label="Time (if you know it)">
-          <TimePicker value={(draft.time ?? undefined) as ISOTime | undefined} onValueChange={(t) => set({ time: toTime(t) })} clockFormat="12h" />
+          <TimePicker value={(draft.time ?? undefined) as ISOTime | undefined} onValueChange={(t) => set({ time: toTime(t) })} />
         </FormField>
       </div>
       <FormField label="Where (if you want)">

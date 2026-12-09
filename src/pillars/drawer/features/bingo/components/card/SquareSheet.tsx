@@ -1,3 +1,4 @@
+import { Body } from "@sixthshift/design-system/body";
 import { Button } from "@sixthshift/design-system/button";
 import { DatePicker } from "@sixthshift/design-system/date-picker";
 import { FormField } from "@sixthshift/design-system/form-field";
@@ -49,20 +50,13 @@ export function SquareSheet({
       {own ? (
         <form onSubmit={submit} className="flex flex-col gap-4">
           <FormField label="When it happened">
-            <DatePicker
-              value={day}
-              onValueChange={(d) => setDay((d as ISODate | undefined) ?? today)}
-              segmentOrder="dmy"
-              weekStartsOn={1}
-              clearable={false}
-              maxDate={today}
-            />
+            <DatePicker value={day} onValueChange={(d) => setDay((d as ISODate | undefined) ?? today)} clearable={false} maxDate={today} />
           </FormField>
           <TextInput value={note} onChange={(e) => setNote(e.target.value)} placeholder="A few words: who, where" aria-label="A few words" maxLength={200} />
           {onTheirs ? (
-            <p className="text-sm text-fg-normal">
+            <Body>
               It's on {other.name}'s card too{theyMarked ? ", and they've marked it." : ": they can mark theirs."}
-            </p>
+            </Body>
           ) : null}
           <div className="flex flex-wrap gap-2">
             <Button type="submit" intent="brand">

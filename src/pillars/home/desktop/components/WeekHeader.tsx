@@ -1,3 +1,5 @@
+import { Caption } from "@sixthshift/design-system/caption";
+import { Muted } from "@sixthshift/design-system/muted";
 import { sizeLabel, sizeLine } from "../../../../content/weeks";
 import { formatDate } from "../../../../lib/dates";
 import { toGo, weekRange } from "../../../../lib/labels";
@@ -35,7 +37,7 @@ export function WeekHeader() {
   return (
     <header className="grid grid-cols-[minmax(0,1fr)_auto] items-start gap-x-3 gap-y-2 pt-10">
       <h1 className="col-start-1 row-start-1 flex flex-col text-fg-strong">
-        <span className="text-xs font-semibold tracking-widest text-fg-subtle uppercase">{weekFromNow(week, position.week)}</span>
+        <Caption className="font-semibold tracking-widest uppercase">{weekFromNow(week, position.week)}</Caption>
         <span className="text-5xl font-display font-semibold">{weekLabel(week)}</span>
       </h1>
       {/* Its place is kept on a week without one, so the header is the same height every week. */}
@@ -49,7 +51,7 @@ export function WeekHeader() {
         <div className="flex flex-wrap items-center justify-between gap-x-4">
           {peeking ? (
             range ? (
-              <p className="text-sm text-fg-subtle">{range}</p>
+              <Muted as="p">{range}</Muted>
             ) : (
               <span />
             )

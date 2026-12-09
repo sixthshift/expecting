@@ -1,4 +1,6 @@
+import { Body } from "@sixthshift/design-system/body";
 import { Button } from "@sixthshift/design-system/button";
+import { Muted } from "@sixthshift/design-system/muted";
 import { Star } from "lucide-react";
 import { useState } from "react";
 import { firstsSaves, useFirstsQuery } from "../../../../../api/rpc/firsts";
@@ -37,7 +39,7 @@ export function MarkFirst({ first, onAdded }: { first?: FirstKey; onAdded?: (key
     };
     return (
       <div className="flex flex-col gap-3">
-        <p className="text-sm text-fg-normal">Should Expecting use it? It would know from here on, and its colours change to match.</p>
+        <Body>Should Expecting use it? It would know from here on, and its colours change to match.</Body>
         <div className="flex flex-wrap gap-2">
           <Button intent="brand" onClick={() => use("boy")}>
             {BABY.boy}
@@ -84,7 +86,7 @@ export function MarkFirst({ first, onAdded }: { first?: FirstKey; onAdded?: (key
     );
   }
 
-  if (left.length === 0) return <p className="text-sm text-fg-subtle">Every first is marked.</p>;
+  if (left.length === 0) return <Muted as="p">Every first is marked.</Muted>;
   return (
     <ul className="flex flex-col gap-1" aria-label="Which first">
       {left.map((f) => (

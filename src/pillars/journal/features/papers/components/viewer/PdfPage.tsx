@@ -1,3 +1,5 @@
+import { Caption } from "@sixthshift/design-system/caption";
+import { Card } from "@sixthshift/design-system/card";
 // A paper's PDF page, as a tile that opens in the phone's own viewer.
 
 import { Button } from "@sixthshift/design-system/button";
@@ -13,13 +15,13 @@ export function PdfPage({ page, label }: { page: PaperPage; label: string }) {
   const src = useUploadSrc(page.fileId, "original");
   const waiting = isOnPhone(page.fileId);
   return (
-    <div className="flex items-center gap-3 rounded-lg border border-border-subtle bg-bg-normal p-3">
+    <Card size="sm" className="flex items-center gap-3">
       <FileText aria-hidden size={28} className="shrink-0 text-fg-brand" />
       <div className="flex min-w-0 flex-1 flex-col">
         <span className="truncate text-sm font-medium text-fg-strong">{page.name}</span>
-        <span className="text-xs text-fg-subtle">
+        <Caption>
           {label} · PDF, {formatSize(page.size)}
-        </span>
+        </Caption>
       </div>
       {src ? (
         <Button asChild variant="outline" size="sm">
@@ -35,6 +37,6 @@ export function PdfPage({ page, label }: { page: PaperPage; label: string }) {
           </a>
         </Button>
       )}
-    </div>
+    </Card>
   );
 }

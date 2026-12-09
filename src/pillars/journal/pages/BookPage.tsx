@@ -1,4 +1,6 @@
 import { Button } from "@sixthshift/design-system/button";
+import { Muted } from "@sixthshift/design-system/muted";
+import { SectionTitle } from "@sixthshift/design-system/section-title";
 import { Link } from "@tanstack/react-router";
 import { Printer } from "lucide-react";
 import { useNow, useSettingsQuery } from "../../../api/rpc/settings";
@@ -36,10 +38,10 @@ export function BookPage() {
         <header className="my-8 flex flex-col gap-2 rounded-xl bg-linear-to-br from-(--expecting-accent-soft-from) to-(--expecting-accent-soft-to) px-6 py-12 text-center">
           <Title className="font-display text-4xl font-semibold text-fg-strong">Our pregnancy</Title>
           {names ? <p className="text-fg-normal">{names}</p> : null}
-          {due ? <p className="text-sm text-fg-subtle">{due}</p> : null}
+          {due ? <Muted as="p">{due}</Muted> : null}
         </header>
         <div className="mb-10 flex flex-col gap-4">
-          <h2 className="text-sm font-semibold tracking-wide text-fg-subtle uppercase">Contents</h2>
+          <SectionTitle as="h2">Contents</SectionTitle>
           <Contents lines={chapters} />
           <Button variant="outline" size="sm" className="self-start print:hidden" onClick={() => window.print()}>
             <Printer aria-hidden size={16} /> Print or save as a PDF

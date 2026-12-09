@@ -1,3 +1,4 @@
+import { Caption } from "@sixthshift/design-system/caption";
 import { ExternalLink } from "lucide-react";
 import type { ISODate } from "../../../../lib/dates";
 import { fullDate } from "../../../../lib/labels";
@@ -8,7 +9,7 @@ export function Sources() {
   const { page } = useEntry();
   if (page.sources.length === 0) return null;
   return (
-    <div className="flex flex-col gap-1 border-t border-border-subtle pt-3 text-xs text-fg-subtle">
+    <Caption as="div" className="flex flex-col gap-1 border-t border-border-subtle pt-3">
       <h2 className="font-semibold tracking-wide uppercase">{page.sources.length === 1 ? "Source" : "Sources"}</h2>
       <ul className="flex flex-col gap-1">
         {page.sources.map((source) => (
@@ -21,6 +22,6 @@ export function Sources() {
         ))}
       </ul>
       {page.checked ? <p>Checked against them {fullDate(page.checked as ISODate)}</p> : null}
-    </div>
+    </Caption>
   );
 }

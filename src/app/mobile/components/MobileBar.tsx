@@ -10,7 +10,7 @@ import { MobileCorner } from "./MobileCorner";
  */
 export function MobileBar({ tabs, children }: { tabs?: ReactNode; children: ReactNode }) {
   return (
-    <header className="sticky top-0 z-20 -mx-4 mb-4 flex flex-col border-b border-border-subtle bg-bg-normal/95 pt-[env(safe-area-inset-top)] pl-4 backdrop-blur print:static">
+    <header className="sticky top-0 z-app-bar -mx-4 mb-4 flex flex-col border-b border-border-subtle bg-bg-normal/95 pt-[env(safe-area-inset-top)] pl-4 backdrop-blur print:static">
       <div className="flex min-h-14 items-center gap-2 pr-2">
         {children}
         <MobileCorner />

@@ -1,3 +1,4 @@
+import { Caption } from "@sixthshift/design-system/caption";
 import { ChevronRight } from "lucide-react";
 import { useReadsQuery } from "../../../../api/rpc/reads";
 import type { Item } from "../../../../content/schema";
@@ -41,7 +42,7 @@ export function ItemRow({ item, list, read, brief = false }: { item: Item; list:
       <span className="flex min-w-0 flex-1 flex-col gap-0.5">
         <span className="text-fg-strong">{item.title}</span>
         {item.summary && !brief ? <span className="text-sm text-fg-normal">{item.summary}</span> : null}
-        <span className="text-xs text-fg-subtle">{[DOOR_INFO[doorOf(item)].title, rangeLabel(item)].filter(Boolean).join(" · ")}</span>
+        <Caption>{[DOOR_INFO[doorOf(item)].title, rangeLabel(item)].filter(Boolean).join(" · ")}</Caption>
       </span>
       {read ? <ReadMark /> : null}
       <ChevronRight aria-hidden size={18} className="shrink-0 text-fg-subtle" />

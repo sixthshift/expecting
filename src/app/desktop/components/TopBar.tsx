@@ -28,7 +28,7 @@ const quiet = "text-fg-subtle hover:bg-bg-subtle-hovered hover:text-fg-normal";
  */
 export function TopBar({ onPillar }: { onPillar: boolean }) {
   return (
-    <header className="frame-top-bar sticky top-0 z-30 flex h-(--top-bar) items-center gap-3 border-b border-border-subtle bg-bg-normal/95 px-4 backdrop-blur print:hidden">
+    <header className="frame-top-bar sticky top-0 z-app-bar flex h-(--top-bar) items-center gap-3 border-b border-border-subtle bg-bg-normal/95 px-4 backdrop-blur print:hidden">
       <div className="flex flex-1 basis-0 items-center gap-2">
         <Link to="/" aria-label="Expecting, this week" className="flex min-h-10 shrink-0 items-center gap-2 rounded-md px-1.5 font-semibold text-fg-strong">
           <StorkMark height={22} />

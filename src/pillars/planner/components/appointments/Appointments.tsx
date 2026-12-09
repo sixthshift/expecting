@@ -1,3 +1,4 @@
+import { Muted } from "@sixthshift/design-system/muted";
 import { AppointmentCard } from "../../features/appointments/components/AppointmentCard";
 import { useAdding } from "../../features/appointments/hooks/useAdding";
 import { useAppointmentsAhead } from "../../hooks/useAppointmentsAhead";
@@ -21,11 +22,7 @@ export function Appointments({ quietHeading = false }: { quietHeading?: boolean 
         {button}
       </div>
       {form}
-      {next ? (
-        <AppointmentCard appointment={next} size="md" />
-      ) : adding ? null : (
-        <p className="text-sm text-fg-subtle">None coming up. Add one once it's booked.</p>
-      )}
+      {next ? <AppointmentCard appointment={next} size="md" /> : adding ? null : <Muted as="p">None coming up. Add one once it's booked.</Muted>}
       {later.map((a) => (
         <AppointmentCard key={a.id} appointment={a} />
       ))}

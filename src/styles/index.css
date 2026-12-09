@@ -6,6 +6,12 @@
 @import "../components/loading/loading.css";
 @source "../../node_modules/@sixthshift/design-system";
 
+/* The design system's phone line (`narrow:`, where a Modal becomes a bottom
+   sheet and a Sheet fills the screen) at Expecting's: the same 64rem as
+   DESKTOP_MEDIA (src/app/model/layout.ts), so a phone page never gets a
+   desktop dialog. */
+@custom-variant narrow (@media (width < 64rem));
+
 /*
  * The two experiences (src/app/model/layout.ts): `mobile:` and `desktop:`
  * follow <html data-layout>, which a boot script sets before the first paint
@@ -29,22 +35,4 @@
       @slot;
     }
   }
-}
-
-/*
- * A card inside a card (the Planner's overview, Home's cards) is part of the
- * one around it, not raised off it: flat, the subtle border, and the same
- * padding and corners whatever size it was drawn at, exactly as a plain box
- * inside a card (`rounded-xl border border-border-subtle p-4`) is. One
- * shadow and one strong edge a stack: the outer card's. Inside the outer
- * card, a part's heading is a label (`text-sm font-semibold
- * text-fg-normal`: Next up, Next appointment, To do now, Coming up) and a
- * box's own title is the display face at `text-lg`, so neither competes
- * with the card's title.
- */
-.card .card {
-  box-shadow: none;
-  border-color: var(--border-subtle);
-  padding: 1rem;
-  border-radius: 1rem;
 }

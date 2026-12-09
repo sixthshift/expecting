@@ -1,3 +1,4 @@
+import { Body } from "@sixthshift/design-system/body";
 import { Message } from "@sixthshift/design-system/message";
 import { type LucideIcon, RotateCcw } from "lucide-react";
 import { Alone } from "../../../../components/Alone";
@@ -43,7 +44,7 @@ export function Refused({ why }: { why: keyof typeof REFUSED }) {
   const { title, body, next, Icon } = REFUSED[why];
   return (
     <Alone title={title} subtitle="Nothing has been connected." className="flex flex-col gap-5">
-      <p className="text-sm text-fg-normal">{body}</p>
+      <Body>{body}</Body>
       <Message intent="brand" role="note" className="rounded-xl" icon={<Icon aria-hidden size={16} className="text-(--intent-fg)" />} title="What to do">
         {next}
       </Message>

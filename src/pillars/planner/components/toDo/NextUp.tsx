@@ -1,4 +1,6 @@
+import { Body } from "@sixthshift/design-system/body";
 import { Card } from "@sixthshift/design-system/card";
+import { Muted } from "@sixthshift/design-system/muted";
 import { ChevronRight } from "lucide-react";
 import { useChecklistQuery } from "../../../../api/rpc/checklist";
 import type { ToDo } from "../../../../lib/planner/todo";
@@ -25,11 +27,11 @@ export function NextUp({ entry, size = "lg" }: { entry: ToDo; size?: "md" | "lg"
         <div className="-my-2 flex flex-col gap-2">
           <TaskRow task={task} ticked={ticked} action={task.origin === "own" ? <DeleteOwnTask task={task} /> : <SkipButton task={task} />} />
           <div className="flex flex-col gap-2 pl-9">
-            <span className="flex flex-wrap items-center gap-x-2 text-sm text-fg-subtle">
+            <Muted className="flex flex-wrap items-center gap-x-2">
               <WhenNow entry={entry} />
               <Whose who={task.who} />
-            </span>
-            {item?.summary ? <p className="max-w-prose text-sm text-fg-normal">{item.summary}</p> : null}
+            </Muted>
+            {item?.summary ? <Body className="max-w-prose">{item.summary}</Body> : null}
             {item ? (
               <ItemLink
                 itemId={item.id}

@@ -1,3 +1,4 @@
+import { LOCALE } from "../../../../lib/locale";
 // A day of the story: the day in the margin, its photos, then its lines. In
 // the diary on a desktop, a margin on the right too, for the day's marks:
 // the bookkeeping beside the words, which keep the middle.
@@ -27,7 +28,7 @@ function dayLines(items: readonly StoryItem[]): ({ key: string; item: StoryItem 
       continue;
     }
     const e = item.entry;
-    const key = e.kind === "sick" ? "sick" : `${e.kind}:${(e.what ?? "").trim().toLocaleLowerCase("en-AU")}`;
+    const key = e.kind === "sick" ? "sick" : `${e.kind}:${(e.what ?? "").trim().toLocaleLowerCase(LOCALE)}`;
     const group = groups.get(key);
     if (group) group.push(e);
     else {

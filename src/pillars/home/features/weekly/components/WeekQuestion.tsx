@@ -1,4 +1,6 @@
 import { Button } from "@sixthshift/design-system/button";
+import { Caption } from "@sixthshift/design-system/caption";
+import { Muted } from "@sixthshift/design-system/muted";
 import { Textarea } from "@sixthshift/design-system/textarea";
 import { useState } from "react";
 import { weeklySaves } from "../../../../../api/rpc/weekly";
@@ -38,14 +40,14 @@ export function WeekQuestion({ week, other, heading }: { week: WeeklyWeek; other
                 Cancel
               </Button>
             ) : (
-              <span className="text-xs text-fg-subtle">{other} sees it once they've answered too.</span>
+              <Caption>{other} sees it once they've answered too.</Caption>
             )}
           </div>
         </>
       ) : (
         <>
           <Said body={week.mine.body} who="You" />
-          {week.theirs ? <Said body={week.theirs.body} who={other} /> : <p className="text-sm text-fg-subtle">Waiting for {other}.</p>}
+          {week.theirs ? <Said body={week.theirs.body} who={other} /> : <Muted as="p">Waiting for {other}.</Muted>}
           <Button variant="ghost" size="sm" className="w-fit" onClick={() => setEditing(true)}>
             Change my answer
           </Button>

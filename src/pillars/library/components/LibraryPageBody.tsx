@@ -1,3 +1,4 @@
+import { Muted } from "@sixthshift/design-system/muted";
 import { getRouteApi, Navigate, useNavigate } from "@tanstack/react-router";
 import { type ReactNode, useDeferredValue, useEffect } from "react";
 import { PillarLayout } from "../../../app/components/layout/PillarLayout";
@@ -87,7 +88,7 @@ export function LibraryPageBody({ home }: { home: ReactNode }) {
 function Found({ q, results }: { q: string; results: readonly Item[] }) {
   return (
     <section aria-label="Results" className="flex max-w-5xl flex-col gap-3">
-      <p className="text-sm text-fg-subtle">{results.length === 0 ? `Nothing about "${q}" yet.` : `${results.length} found`}</p>
+      <Muted as="p">{results.length === 0 ? `Nothing about "${q}" yet.` : `${results.length} found`}</Muted>
       {results.length > 0 ? <VirtualItemList items={results} /> : null}
     </section>
   );

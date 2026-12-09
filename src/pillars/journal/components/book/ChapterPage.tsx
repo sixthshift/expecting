@@ -1,3 +1,4 @@
+import { SectionTitle } from "@sixthshift/design-system/section-title";
 import type { Chapter } from "../../../../lib/journal/chapters";
 import { hasRecap, recapParts } from "../../../../lib/journal/recap";
 import type { StoryItem } from "../../../../lib/journal/story/items";
@@ -28,7 +29,7 @@ export function ChapterPage({ chapter, items, now }: { chapter: Chapter; items: 
           {recap && hasRecap(recap)
             ? recapParts(recap).map((part) => (
                 <section key={part} aria-label={PART_TITLE[part]} className="flex break-inside-avoid flex-col gap-3">
-                  <h3 className="text-sm font-semibold tracking-wide text-fg-subtle uppercase">{PART_TITLE[part]}</h3>
+                  <SectionTitle as="h3">{PART_TITLE[part]}</SectionTitle>
                   {/* The flipbook prints as its last frame. */}
                   <RecapPartView recap={recap} part={part} />
                 </section>

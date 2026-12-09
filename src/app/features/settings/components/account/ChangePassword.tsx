@@ -1,4 +1,5 @@
 import { Button } from "@sixthshift/design-system/button";
+import { Caption } from "@sixthshift/design-system/caption";
 import { FormField } from "@sixthshift/design-system/form-field";
 import { TextInput } from "@sixthshift/design-system/text-input";
 import { type FormEvent, useState } from "react";
@@ -27,7 +28,7 @@ export function ChangePassword() {
         <Button variant="outline" className="self-start" onClick={() => setOpen(true)}>
           Change your password
         </Button>
-        {done ? <p className="text-xs text-fg-subtle">Changed. Your other phones and computers will ask for it.</p> : null}
+        {done ? <Caption as="p">Changed. Your other phones and computers will ask for it.</Caption> : null}
       </div>
     );
 

@@ -1,4 +1,6 @@
+import { Body } from "@sixthshift/design-system/body";
 import { Button } from "@sixthshift/design-system/button";
+import { Caption } from "@sixthshift/design-system/caption";
 import { TextInput } from "@sixthshift/design-system/text-input";
 import { ToggleGroup } from "@sixthshift/design-system/toggle-group";
 import { type FormEvent, useState } from "react";
@@ -62,7 +64,7 @@ export function AddCraving({ onAdded }: { onAdded?: (id: string) => void }) {
           onAdded?.(notFoodKept.id);
         }}
       >
-        <p className="text-sm text-fg-normal">Kept: {notFoodKept.what}.</p>
+        <Body>Kept: {notFoodKept.what}.</Body>
         <NotFood what={notFoodKept.what} />
       </UntilDone>
     );
@@ -97,7 +99,7 @@ export function AddCraving({ onAdded }: { onAdded?: (id: string) => void }) {
       />
       {chips.length > 0 ? (
         <div className="flex flex-col gap-1">
-          <p className="text-xs text-fg-subtle">Again? One tap keeps it.</p>
+          <Caption as="p">Again? One tap keeps it.</Caption>
           <ul className="flex flex-wrap gap-2">
             {chips.map((chip) => (
               <li key={chip}>

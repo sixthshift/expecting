@@ -1,3 +1,4 @@
+import { Muted } from "@sixthshift/design-system/muted";
 import { Link } from "@tanstack/react-router";
 import { ChevronRight } from "lucide-react";
 import { behind, DOOR_INFO } from "../../../../lib/library/doors";
@@ -19,7 +20,7 @@ export function HardDoor() {
       <Icon aria-hidden size={20} className="shrink-0 text-fg-subtle" />
       <span className="flex min-w-0 flex-1 flex-col">
         <span className="font-medium text-fg-strong">{title}</span>
-        <span className="text-sm text-fg-subtle">{examples}</span>
+        <Muted>{examples}</Muted>
       </span>
       <ChevronRight aria-hidden size={18} className="shrink-0 text-fg-subtle" />
     </Link>

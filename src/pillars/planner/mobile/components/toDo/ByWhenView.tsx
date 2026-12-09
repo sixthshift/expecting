@@ -1,3 +1,4 @@
+import { Card } from "@sixthshift/design-system/card";
 import type { ByWhen } from "../../../../../lib/planner/views";
 import { whenFar, whenRange, whenTitle } from "../../../../../lib/planner/views";
 import { Fold } from "../../../components/Fold";
@@ -25,11 +26,11 @@ export function ByWhenView({ when }: { when: ByWhen }) {
       ))}
       {when.earlier.length > 0 ? (
         <Fold title="Missed earlier" count={when.earlier.length} folded>
-          <div className="flex flex-col divide-y divide-border-subtle overflow-hidden rounded-xl border border-border-subtle bg-bg-normal">
+          <Card className="flex flex-col divide-y divide-border-subtle overflow-hidden p-0">
             {when.earlier.map((task) => (
               <ToDoRow key={task.id} task={task} />
             ))}
-          </div>
+          </Card>
         </Fold>
       ) : null}
     </>

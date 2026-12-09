@@ -1,4 +1,5 @@
 import { Button } from "@sixthshift/design-system/button";
+import { Muted } from "@sixthshift/design-system/muted";
 import { useState } from "react";
 import { useSettingsQuery } from "../../../../../api/rpc/settings";
 import { formatDate, todayISO } from "../../../../../lib/dates";
@@ -24,9 +25,7 @@ export function ReadyStep() {
   return (
     <OnboardingLayout title="You're all set" lead={lead}>
       <div className="flex flex-col gap-4">
-        <p className="text-sm text-fg-subtle">
-          To share it, invite the other of you from Settings, under Account: they choose their own name and password, and go straight in.
-        </p>
+        <Muted as="p">To share it, invite the other of you from Settings, under Account: they choose their own name and password, and go straight in.</Muted>
         <Button
           intent="brand"
           size="xl"

@@ -1,4 +1,6 @@
+import { Caption } from "@sixthshift/design-system/caption";
 import { Card } from "@sixthshift/design-system/card";
+import { Muted } from "@sixthshift/design-system/muted";
 import { extra } from "../../../../../app/features/settings/model/extras";
 import type { Item } from "../../../../../content/schema";
 import type { ByTracking, Card as EntryCard, OnBecause } from "../../../../../lib/planner/views";
@@ -17,15 +19,15 @@ import { TrackButton } from "../../../features/tasks/components/track/TrackButto
 export function ByTrackingView({ tracking }: { tracking: ByTracking }) {
   return (
     <>
-      <p className="max-w-prose text-sm text-fg-subtle">
+      <Muted as="p" className="max-w-prose">
         To do starts with what costs you if it's missed, and each extra's part once it's on. Add what's for you; take off what isn't.
-      </p>
+      </Muted>
       <section aria-labelledby="todo-on" className="flex flex-col gap-2">
         <h3 id="todo-on" className="flex items-baseline gap-2 text-sm font-semibold text-fg-normal">
           On your To do <span className="font-normal text-fg-subtle">{tracking.on.length}</span>
-          <span className="ml-auto text-xs font-normal text-fg-subtle">by what's next</span>
+          <Caption className="ml-auto font-normal">by what's next</Caption>
         </h3>
-        {tracking.on.length === 0 ? <p className="text-sm text-fg-subtle">Nothing here is for just one of you yet.</p> : null}
+        {tracking.on.length === 0 ? <Muted as="p">Nothing here is for just one of you yet.</Muted> : null}
         <div className="flex flex-col gap-3">
           {tracking.on.map((card) => (
             <EntryCardView key={card.item.id} card={card} />
@@ -74,9 +76,9 @@ function EntryCardView({ card }: { card: EntryCard }) {
         </ItemLink>
         <TrackButton item={card.item} />
       </div>
-      <p className="px-3 text-xs text-fg-subtle">
+      <Caption as="p" className="px-3">
         {onBecause(card.because, card.item)} · {card.next === null ? "all done" : `next by week ${card.next}`}
-      </p>
+      </Caption>
       <div className="flex flex-col">
         {card.tasks.map((task) => (
           <ToDoRow key={task.id} task={task} />

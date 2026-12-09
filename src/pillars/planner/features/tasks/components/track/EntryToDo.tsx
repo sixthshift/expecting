@@ -1,3 +1,5 @@
+import { Caption } from "@sixthshift/design-system/caption";
+import { Muted } from "@sixthshift/design-system/muted";
 import { useChecklistQuery } from "../../../../../../api/rpc/checklist";
 import type { Item } from "../../../../../../content/schema";
 import { weekInSentence } from "../../../../../../lib/labels";
@@ -33,12 +35,12 @@ export function EntryToDo({ item }: { item: Item }) {
         shown.map((task) => <TaskRow key={task.id} task={task} ticked={Boolean(checklist.ticks[task.id])} action={<SkipButton task={task} />} />)
       ) : (
         <>
-          <p className="text-sm text-fg-subtle">Not on your To do. Add it and {tasks.length === 1 ? "this joins it" : "these join it"}, each in its week.</p>
+          <Muted as="p">Not on your To do. Add it and {tasks.length === 1 ? "this joins it" : "these join it"}, each in its week.</Muted>
           <ul className="flex flex-col">
             {tasks.map((task) => (
               <li key={task.id} className="flex min-h-11 items-center gap-3 text-fg-normal">
                 <span className="flex-1">{task.title}</span>
-                <span className="shrink-0 text-xs text-fg-subtle">{checklist.ticks[task.id] ? "done" : `by ${weekInSentence(task.due)}`}</span>
+                <Caption className="shrink-0">{checklist.ticks[task.id] ? "done" : `by ${weekInSentence(task.due)}`}</Caption>
               </li>
             ))}
           </ul>

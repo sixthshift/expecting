@@ -1,3 +1,4 @@
+import { Caption } from "@sixthshift/design-system/caption";
 import { cn } from "@sixthshift/design-system/utils";
 import { Link, type LinkProps } from "@tanstack/react-router";
 import type { LucideIcon } from "lucide-react";
@@ -56,7 +57,7 @@ export function RailLink({
       >
         {Icon ? <Icon aria-hidden size={17} className="shrink-0" /> : null}
         <span className="min-w-0 flex-1 truncate">{children}</span>
-        {count !== undefined ? <span className="text-xs text-fg-subtle tabular-nums">{count}</span> : null}
+        {count !== undefined ? <Caption className="tabular-nums">{count}</Caption> : null}
       </Link>
     </li>
   );

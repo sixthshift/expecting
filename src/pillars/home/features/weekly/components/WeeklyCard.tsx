@@ -1,3 +1,4 @@
+import { Muted } from "@sixthshift/design-system/muted";
 import { ChevronDown, ChevronRight } from "lucide-react";
 import { useState } from "react";
 import { useExtrasQuery } from "../../../../../api/rpc/extras";
@@ -34,7 +35,7 @@ export function WeeklyCard() {
       <h2 id="weekly" className="text-sm font-semibold text-fg-normal">
         This week's question
       </h2>
-      {asked ? <WeekQuestion week={weekOf(view, now)} other={other} /> : <p className="text-sm text-fg-subtle">No question this week.</p>}
+      {asked ? <WeekQuestion week={weekOf(view, now)} other={other} /> : <Muted as="p">No question this week.</Muted>}
       {before.length > 0 ? (
         <div className="flex flex-col gap-4">
           <button

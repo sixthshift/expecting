@@ -1,4 +1,6 @@
 import { Button } from "@sixthshift/design-system/button";
+import { DataList, DataListItem } from "@sixthshift/design-system/data-list";
+import { Muted } from "@sixthshift/design-system/muted";
 import { useState } from "react";
 import { itsTimeSaves } from "../../../../../api/rpc/itsTime";
 import { clock, lasted, type Night, WATERS_LABEL } from "../../../../../lib/itsTime";
@@ -20,20 +22,17 @@ export function NightDetail({ night, onDeleted }: { night: Night; onDeleted: () 
   ];
   return (
     <div className="flex flex-col gap-4">
-      <dl className="grid grid-cols-[auto_1fr] gap-x-4 gap-y-1">
+      <DataList>
         {times.flatMap(([label, value]) =>
-          value
-            ? [
-                <dt key={`${label}-t`} className="text-sm text-fg-subtle">
-                  {label}
-                </dt>,
-                <dd key={`${label}-d`} className="text-fg-strong">
-                  {value}
-                </dd>,
-              ]
-            : []
+          value ? (
+            <DataListItem key={label} label={label}>
+              {value}
+            </DataListItem>
+          ) : (
+            []
+          )
         )}
-      </dl>
+      </DataList>
       {start.contractions.length > 0 ? (
         <section aria-label="Contractions" className="flex flex-col gap-1">
           <h3 className="text-sm font-semibold text-fg-normal">Contractions</h3>
@@ -49,9 +48,7 @@ export function NightDetail({ night, onDeleted }: { night: Night; onDeleted: () 
         </section>
       ) : null}
       {falseStarts.length > 0 ? (
-        <p className="text-sm text-fg-subtle">
-          {falseStarts.length === 1 ? "A false start before it" : `${falseStarts.length} false starts before it`}, kept in It's time.
-        </p>
+        <Muted as="p">{falseStarts.length === 1 ? "A false start before it" : `${falseStarts.length} false starts before it`}, kept in It's time.</Muted>
       ) : null}
       {asking ? (
         <div className="flex flex-wrap items-center gap-2">

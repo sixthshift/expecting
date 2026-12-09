@@ -1,3 +1,4 @@
+import { LOCALE } from "../locale";
 // The names game's deck: the names given often enough across the
 // English-speaking West, from its registers of births (nameDeck.data.json,
 // made by `bun run names`), and the order each of you meets them in. Kept apart from names.ts so the deck is only loaded with
@@ -114,7 +115,7 @@ export function aboutName(d: DeckName | null): string | null {
   if (within(10).length > 0) return `Top 10 in ${listOf(within(10))}`;
   if (within(100).length > 0) return `Top 100 in ${listOf(within(100))}`;
   if (d.peak < 1990) return `Most given in the ${d.peak}s`;
-  if (d.perMillion >= 5) return `About 1 in ${roughly(1_000_000 / d.perMillion).toLocaleString("en-AU")} babies now`;
+  if (d.perMillion >= 5) return `About 1 in ${roughly(1_000_000 / d.perMillion).toLocaleString(LOCALE)} babies now`;
   return "Rare now";
 }
 

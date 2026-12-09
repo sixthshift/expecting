@@ -1,4 +1,5 @@
 import { Card } from "@sixthshift/design-system/card";
+import { Muted } from "@sixthshift/design-system/muted";
 import { Link } from "@tanstack/react-router";
 import { factsSaves, useAnswersQuery } from "../../../../../api/rpc/facts";
 import { usePeopleQuery } from "../../../../../api/rpc/people";
@@ -34,7 +35,7 @@ export function AskNow() {
       <h2 id="ask-now" className="text-lg font-display font-semibold text-fg-strong">
         Expecting needs to know
       </h2>
-      <p className="text-sm text-fg-subtle">Your answers decide what's on your plan, and when.</p>
+      <Muted as="p">Your answers decide what's on your plan, and when.</Muted>
       <div className="flex flex-col gap-3">
         {due.slice(0, SHOWN).map((a) => {
           const label = askedOf(a, people);

@@ -1,3 +1,4 @@
+import { Muted } from "@sixthshift/design-system/muted";
 import { X } from "lucide-react";
 import { type ReactNode, useEffect, useId, useRef } from "react";
 import { createPortal } from "react-dom";
@@ -62,14 +63,10 @@ export function SidePanel({
       <header
         ref={top}
         tabIndex={-1}
-        className="sticky top-0 z-10 flex items-center gap-2 border-b border-border-subtle bg-bg-normal/95 px-5 py-3 outline-none backdrop-blur"
+        className="sticky top-0 z-content-sticky flex items-center gap-2 border-b border-border-subtle bg-bg-normal/95 px-5 py-3 outline-none backdrop-blur"
       >
         <div className="min-w-0 flex-1">
-          {title ? (
-            <h2 className="truncate font-display text-lg font-semibold text-fg-strong">{title}</h2>
-          ) : (
-            <div className="text-sm text-fg-subtle">{kicker}</div>
-          )}
+          {title ? <h2 className="truncate font-display text-lg font-semibold text-fg-strong">{title}</h2> : <Muted as="div">{kicker}</Muted>}
         </div>
         {actions}
         <button

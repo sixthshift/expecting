@@ -12,14 +12,7 @@ export function DayField({ label = "Day", value, onChange }: { label?: string; v
   const today = todayISO();
   return (
     <FormField label={label}>
-      <DatePicker
-        value={value}
-        onValueChange={(d) => (d ? onChange(d as ISODate) : null)}
-        segmentOrder="dmy"
-        weekStartsOn={1}
-        clearable={false}
-        maxDate={today}
-      />
+      <DatePicker value={value} onValueChange={(d) => (d ? onChange(d as ISODate) : null)} clearable={false} maxDate={today} />
     </FormField>
   );
 }
@@ -42,7 +35,7 @@ export function WhenFields({
     <div className="flex flex-wrap gap-3">
       <DayField value={day} onChange={onDay} />
       <FormField label={timeLabel}>
-        <TimePicker value={(time ?? undefined) as ISOTime | undefined} onValueChange={(t) => onTime(toTime(t))} clockFormat="12h" />
+        <TimePicker value={(time ?? undefined) as ISOTime | undefined} onValueChange={(t) => onTime(toTime(t))} />
       </FormField>
     </div>
   );

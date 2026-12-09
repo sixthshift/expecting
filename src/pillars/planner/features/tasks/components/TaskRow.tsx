@@ -1,3 +1,4 @@
+import { Caption } from "@sixthshift/design-system/caption";
 import { Checkbox } from "@sixthshift/design-system/checkbox";
 import { cn } from "@sixthshift/design-system/utils";
 import type { ReactNode } from "react";
@@ -88,7 +89,7 @@ export function TaskRow({
         </span>
       ) : (
         <>
-          {meta ? <span className="ml-auto shrink-0 text-xs text-fg-subtle">{meta}</span> : null}
+          {meta ? <Caption className="ml-auto shrink-0">{meta}</Caption> : null}
           {actions}
         </>
       )}

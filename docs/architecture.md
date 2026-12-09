@@ -1002,6 +1002,15 @@ palette: `#9DC3E2` blue, `#9DD2D8` aqua, `#FADCE4` blush, `#FFB5CC` pink,
   both (a note, a movement, an appointment) is right in each.
 - **Colour comes in accents,** never as a fill, and never as a border on
   one side of a box: a card is outlined all round or not at all.
+- **A box is a `Card`,** flat and outlined in `border-subtle` (set once on
+  Card's own tokens in `src/styles/theme/index.css`); a list, section, link
+  or button that looks like one stays its own element, since Card is a
+  `div`. **Quiet text is `Muted`** (`text-sm`, subtle), small print
+  `Caption` (`text-xs`, subtle) and plain small text `Body`, from the design
+  system, rather than the same classes by hand; a section's small uppercase
+  label is `SectionTitle`. Text sizes are steps of the ramp, never
+  `text-[…]`: below `text-xs` is the theme's own `text-2xs`, only for a label
+  that must fit a small space (the tab bar, a thumbnail, a bingo square).
 - **Contrast is tested,** all six (`test/styles/theme/contrast.test.ts`):
   body text 4.5:1 on the page, surfaces and tints; the focus ring and
   meaningful marks 3:1. On a tint, quiet text is `fg-normal`, not

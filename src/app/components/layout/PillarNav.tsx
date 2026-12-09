@@ -28,7 +28,7 @@ export function PillarNav({ layout }: { layout: "tabs" | "bar" }) {
               inactiveProps={{ className: tabs ? "text-fg-subtle" : "text-fg-subtle hover:bg-bg-subtle-hovered hover:text-fg-normal" }}
               className={cn(
                 tabs
-                  ? "flex h-full flex-col items-center justify-center gap-0.5 text-[0.6875rem] font-medium"
+                  ? "flex h-full flex-col items-center justify-center gap-0.5 text-2xs font-medium"
                   : "flex min-h-10 items-center gap-2 rounded-full px-3.5 text-sm font-medium whitespace-nowrap"
               )}
             >

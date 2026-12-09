@@ -1,3 +1,4 @@
+import { Caption } from "@sixthshift/design-system/caption";
 import { useEffect, useState } from "react";
 import { WEEKS } from "../../../../lib/timeline";
 import { useContentContext } from "./context";
@@ -39,7 +40,7 @@ export function Window({ from, to }: { from: number; to: number }) {
           </span>
         ) : null}
       </div>
-      <div aria-hidden className="relative h-4 text-xs text-fg-subtle tabular-nums">
+      <Caption as="div" aria-hidden className="relative h-4 tabular-nums">
         <span className="absolute -translate-x-1/2" style={{ left: at(from) }}>
           {from}
         </span>
@@ -47,7 +48,7 @@ export function Window({ from, to }: { from: number; to: number }) {
           {to}
         </span>
         <span className="absolute right-0">{WEEKS.last}</span>
-      </div>
+      </Caption>
       <figcaption className="text-sm font-medium text-fg-strong">{status(from, to, now)}</figcaption>
     </figure>
   );

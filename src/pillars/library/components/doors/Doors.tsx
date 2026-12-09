@@ -1,3 +1,5 @@
+import { Caption } from "@sixthshift/design-system/caption";
+import { Muted } from "@sixthshift/design-system/muted";
 import { Link } from "@tanstack/react-router";
 import { behind, DOOR_INFO, DOORS } from "../../../../lib/library/doors";
 import { useItems } from "../../hooks/useItems";
@@ -29,11 +31,11 @@ export function Doors() {
               <span aria-hidden className="flex size-9 items-center justify-center rounded-full bg-bg-brand-subtle text-fg-brand">
                 <Icon className="size-5" />
               </span>
-              <span className="text-xs text-fg-subtle">{count}</span>
+              <Caption>{count}</Caption>
             </span>
             <span className="flex flex-col gap-0.5">
               <span className="leading-snug font-display font-semibold text-fg-strong sm:text-lg">{title}</span>
-              <span className="text-sm text-fg-subtle">{examples}</span>
+              <Muted>{examples}</Muted>
             </span>
           </Link>
         );

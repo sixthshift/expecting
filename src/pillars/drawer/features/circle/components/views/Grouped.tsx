@@ -1,4 +1,5 @@
 import { Card } from "@sixthshift/design-system/card";
+import { Muted } from "@sixthshift/design-system/muted";
 import type { CirclePerson, groupsOf, View } from "../../../../../../lib/drawer/circle";
 import { PersonRow } from "../person/PersonRow";
 
@@ -14,7 +15,7 @@ export function Grouped({
   view: View;
   meta?: (p: CirclePerson) => string;
 }) {
-  if (people.length === 0) return <p className="text-sm text-fg-subtle">Nobody yet. Add someone below.</p>;
+  if (people.length === 0) return <Muted as="p">Nobody yet. Add someone below.</Muted>;
   return (
     <div className="flex flex-col gap-4">
       {groups.map((g) => (
@@ -22,7 +23,7 @@ export function Grouped({
           <Card size="md" className="flex flex-col">
             <h2 className="mb-1 flex items-baseline gap-2 font-display text-lg font-semibold text-fg-strong">
               {g.title}
-              <span className="font-sans text-sm font-normal text-fg-subtle">{g.people.length}</span>
+              <Muted className="font-sans font-normal">{g.people.length}</Muted>
             </h2>
             {g.people.map((p) => (
               <PersonRow key={p.id} person={p} view={view} meta={meta?.(p)} />

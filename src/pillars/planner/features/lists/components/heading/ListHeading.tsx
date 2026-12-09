@@ -1,3 +1,4 @@
+import { Body } from "@sixthshift/design-system/body";
 import { ProgressBar } from "@sixthshift/design-system/progress-bar";
 import { Switch } from "@sixthshift/design-system/switch";
 import { listOf } from "../../../../../../lib/planner/lists/builtIn";
@@ -34,7 +35,7 @@ export function ListHeading({ summary }: { summary: ListSummary }) {
         </div>
       ) : null}
       <div className="flex flex-wrap items-center gap-x-8 gap-y-2">
-        <p className="text-sm text-fg-normal">{upToSaying(summary.id, summary)}</p>
+        <Body>{upToSaying(summary.id, summary)}</Body>
         {summary.got > 0 ? <Switch label="Just what's left" checked={leftOnly} onCheckedChange={setLeftOnly} /> : null}
       </div>
     </header>

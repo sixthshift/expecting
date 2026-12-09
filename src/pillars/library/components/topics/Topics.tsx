@@ -1,3 +1,4 @@
+import { Caption } from "@sixthshift/design-system/caption";
 import { Link } from "@tanstack/react-router";
 import { topicsIn } from "../../../../lib/library/doors";
 import { useItems } from "../../hooks/useItems";
@@ -16,7 +17,7 @@ export function Topics() {
           <li key={topic} className="bg-bg-normal shadow-[0_0_0_1px_var(--border-subtle)]">
             <Link to="/library" search={{ topic }} className="flex min-h-12 items-center justify-between gap-2 px-4 py-3 hover:bg-bg-normal-hovered">
               <span className="text-fg-strong">{title}</span>
-              <span className="text-xs text-fg-subtle">{count}</span>
+              <Caption>{count}</Caption>
             </Link>
           </li>
         ))}

@@ -1,3 +1,4 @@
+import { Muted } from "@sixthshift/design-system/muted";
 import { useJournalQuery } from "../../../../../../api/rpc/journal";
 import { newestFirst } from "../../../../../../lib/journal/journal";
 import { useShowAll } from "../../../../hooks/useShowAll";
@@ -22,9 +23,7 @@ export function MovementsCollection() {
       <h2 id="movements" className="text-lg font-display font-semibold text-fg-strong">
         Movements
       </h2>
-      <p className="text-sm text-fg-subtle">
-        Get to know your baby's own pattern. There's no number to reach: what matters is a change. Either of you can keep one.
-      </p>
+      <Muted as="p">Get to know your baby's own pattern. There's no number to reach: what matters is a change. Either of you can keep one.</Muted>
       <MovementPattern />
       {shown.map((entry) => (
         <Movement key={entry.id} entry={entry} />

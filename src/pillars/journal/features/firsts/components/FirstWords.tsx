@@ -1,4 +1,5 @@
 import { Button } from "@sixthshift/design-system/button";
+import { Muted } from "@sixthshift/design-system/muted";
 import { Textarea } from "@sixthshift/design-system/textarea";
 import { useState } from "react";
 import { firstsSaves } from "../../../../../api/rpc/firsts";
@@ -48,7 +49,7 @@ export function FirstWords({ mark, onDone }: { mark: FirstMark & { day: string }
           </div>
         </form>
       ) : (
-        <p className="text-sm text-fg-subtle">Say who's holding this phone, in Settings, to answer in your own words.</p>
+        <Muted as="p">Say who's holding this phone, in Settings, to answer in your own words.</Muted>
       )}
     </div>
   );

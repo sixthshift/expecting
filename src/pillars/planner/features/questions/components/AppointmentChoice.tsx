@@ -1,3 +1,4 @@
+import { Muted } from "@sixthshift/design-system/muted";
 import { Select } from "@sixthshift/design-system/select";
 import { todayISO } from "../../../../../lib/dates";
 import { type Appointment, appointmentName } from "../../../../../lib/planner/appointments";
@@ -24,5 +25,5 @@ export function AppointmentChoice({
 /** Which appointment a new question is for, `ahead` holding at least one: a choice while there's more than one, else that one by name. */
 export function ForAppointment({ ahead, value, onChange }: { ahead: readonly Appointment[]; value: string; onChange: (id: string) => void }) {
   if (ahead.length > 1) return <AppointmentChoice ahead={ahead} value={value} onChange={onChange} />;
-  return <span className="text-sm text-fg-subtle">For {appointmentName(ahead[0]!, todayISO())}</span>;
+  return <Muted>For {appointmentName(ahead[0]!, todayISO())}</Muted>;
 }

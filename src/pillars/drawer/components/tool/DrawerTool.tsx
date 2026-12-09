@@ -1,3 +1,4 @@
+import { Body } from "@sixthshift/design-system/body";
 import type { ReactNode } from "react";
 import { useExtrasQuery } from "../../../../api/rpc/extras";
 import { PillarLayout } from "../../../../app/components/layout/PillarLayout";
@@ -28,9 +29,9 @@ export function DrawerTool({
       {tool.extras.some((id) => on.has(id)) ? (
         children
       ) : (
-        <p className="text-sm text-fg-normal">
+        <Body>
           <ComesWith extras={tool.extras} />
-        </p>
+        </Body>
       )}
     </PillarLayout>
   );

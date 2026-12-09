@@ -13,11 +13,7 @@ export function PhotoThumbs({ photos, onOpen }: { photos: readonly Photo[]; onOp
     <ul className={cn("grid gap-2", photos.length > 1 && "grid-cols-2")}>
       {photos.map((photo) => (
         <li key={photo.id} className="flex flex-col gap-1">
-          <button
-            type="button"
-            onClick={() => onOpen(photo.id)}
-            className="relative block w-full overflow-hidden rounded-lg focus-visible:ring-2 focus-visible:ring-border-focus"
-          >
+          <button type="button" onClick={() => onOpen(photo.id)} className="relative block w-full overflow-hidden rounded-lg">
             <Picture
               fileId={photo.fileId}
               variant={photos.length > 1 ? "thumb" : "display"}

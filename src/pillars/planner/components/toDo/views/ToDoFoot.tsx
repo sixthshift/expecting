@@ -1,3 +1,4 @@
+import { Card } from "@sixthshift/design-system/card";
 import type { Task } from "../../../../../content/schema";
 import { AddTask } from "../../../features/tasks/components/addTask/AddTask";
 import { NotForUsRow } from "../../../features/tasks/components/track/NotForUs";
@@ -12,11 +13,11 @@ export function ToDoFoot({ done }: { done: readonly Task[] }) {
     <>
       {done.length > 0 ? (
         <Fold title="Done" count={done.length} folded>
-          <div className="flex flex-col divide-y divide-border-subtle overflow-hidden rounded-xl border border-border-subtle bg-bg-normal">
+          <Card className="flex flex-col divide-y divide-border-subtle overflow-hidden p-0">
             {done.map((task) => (
               <ToDoRow key={task.id} task={task} />
             ))}
-          </div>
+          </Card>
         </Fold>
       ) : null}
       {notForUs.length > 0 ? (

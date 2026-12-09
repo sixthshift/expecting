@@ -1,3 +1,4 @@
+import { Muted } from "@sixthshift/design-system/muted";
 // What every line of the story is made of: a line you open as a whole (no
 // buttons on it), the sheet it opens, and how it names who and when.
 
@@ -29,7 +30,7 @@ export function Opens({ label, onOpen, children }: { label: string; onOpen: () =
       type="button"
       onClick={onOpen}
       aria-label={label}
-      className="-mx-2 block w-[calc(100%+1rem)] rounded-md px-2 py-1 text-left hover:bg-bg-normal-hovered focus-visible:ring-2 focus-visible:ring-border-focus"
+      className="-mx-2 block w-[calc(100%+1rem)] rounded-md px-2 py-1 text-left hover:bg-bg-normal-hovered"
     >
       {children}
     </button>
@@ -38,12 +39,12 @@ export function Opens({ label, onOpen, children }: { label: string; onOpen: () =
 
 /** "— Sam", quietly after the words: only on a line that's someone's voice (a note, a letter, a feeling), never on her body's or the baby's. */
 export function By({ name }: { name: string | null }) {
-  return name ? <span className="text-sm text-fg-subtle"> — {name}</span> : null;
+  return name ? <Muted> — {name}</Muted> : null;
 }
 
 /** " · 9:40 pm". */
 export function At({ time }: { time: string | null }) {
-  return time ? <span className="text-sm text-fg-subtle"> · {formatTime(time)}</span> : null;
+  return time ? <Muted> · {formatTime(time)}</Muted> : null;
 }
 
 /** A person as a line names them: "You", their name, or "One of you" for someone no longer here. */

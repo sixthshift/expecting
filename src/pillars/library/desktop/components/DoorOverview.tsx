@@ -1,3 +1,6 @@
+import { Caption } from "@sixthshift/design-system/caption";
+import { DataList, DataListItem } from "@sixthshift/design-system/data-list";
+import { Muted } from "@sixthshift/design-system/muted";
 import { useNow } from "../../../../api/rpc/settings";
 import { TOPICS, VERDICTS } from "../../../../content/schema";
 import { DOOR_INFO } from "../../../../lib/library/doors";
@@ -45,13 +48,15 @@ export function DoorOverview({ narrowing }: { narrowing: Narrowing }) {
       className="sticky top-[calc(var(--top-bar)+1.5rem)] flex max-h-[calc(100dvh-var(--top-bar)-3rem)] flex-col gap-8 overflow-y-auto rounded-xl border border-border-subtle bg-bg-normal px-8 py-7"
     >
       <div className="flex flex-col gap-2">
-        <p className="text-xs font-semibold tracking-widest text-fg-subtle uppercase">{info ? "This door" : "This topic"}</p>
+        <Caption as="p" className="font-semibold tracking-widest uppercase">
+          {info ? "This door" : "This topic"}
+        </Caption>
         <p className="font-display text-2xl font-semibold text-fg-strong">
           {info?.title ?? (topic ? TOPICS[topic] : "Library")}
           {info && topic ? <span className="text-fg-subtle"> · {TOPICS[topic]}</span> : null}
         </p>
         <p className="max-w-prose text-fg-normal">{info?.lead ?? "Everything on it, by the question it answers."}</p>
-        <p className="text-sm text-fg-subtle">Choose one from the list and it opens here.</p>
+        <Muted as="p">Choose one from the list and it opens here.</Muted>
       </div>
 
       {door === "can-i" ? (
@@ -59,16 +64,13 @@ export function DoorOverview({ narrowing }: { narrowing: Narrowing }) {
           <h2 id="answers-mean" className="text-sm font-semibold text-fg-normal">
             What the answers mean
           </h2>
-          <dl className="grid grid-cols-[auto_minmax(0,1fr)] items-start gap-x-4 gap-y-3">
+          <DataList>
             {VERDICTS.map((v) => (
-              <div key={v} className="contents">
-                <dt>
-                  <Verdict verdict={v} size="sm" />
-                </dt>
-                <dd className="text-sm text-fg-normal">{VERDICT_MEANS[v]}</dd>
-              </div>
+              <DataListItem key={v} label={<Verdict verdict={v} size="sm" />}>
+                {VERDICT_MEANS[v]}
+              </DataListItem>
             ))}
-          </dl>
+          </DataList>
         </section>
       ) : null}
 
@@ -82,7 +84,7 @@ export function DoorOverview({ narrowing }: { narrowing: Narrowing }) {
               <li key={item.id}>
                 <ItemLink itemId={item.id} list={list} className="flex min-h-11 items-center gap-3 px-4 py-2.5 hover:bg-bg-normal-hovered">
                   <span className="min-w-0 flex-1 text-fg-strong">{item.title}</span>
-                  {item.verdict ? <Verdict verdict={item.verdict} size="sm" /> : <span className="text-xs text-fg-subtle">{rangeLabel(item)}</span>}
+                  {item.verdict ? <Verdict verdict={item.verdict} size="sm" /> : <Caption>{rangeLabel(item)}</Caption>}
                 </ItemLink>
               </li>
             ))}

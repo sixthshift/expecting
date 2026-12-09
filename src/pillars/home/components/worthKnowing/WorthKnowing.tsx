@@ -1,3 +1,4 @@
+import { Button } from "@sixthshift/design-system/button";
 import { useState } from "react";
 import { worthKnowing } from "../../../../lib/library/home";
 import { ItemList } from "../../../library/components/itemList/ItemList";
@@ -25,9 +26,9 @@ export function WorthKnowing({ brief = false }: { brief?: boolean }) {
       </h2>
       <ItemList items={shown} brief={brief} />
       {items.length > shown.length ? (
-        <button type="button" onClick={() => setAll(true)} className="flex min-h-11 w-fit items-center text-sm font-medium text-fg-brand hover:underline">
+        <Button inline intent="brand" onClick={() => setAll(true)} className="min-h-11 w-fit">
           Show all {items.length}
-        </button>
+        </Button>
       ) : null}
     </section>
   );

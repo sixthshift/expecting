@@ -1,3 +1,5 @@
+import { Body } from "@sixthshift/design-system/body";
+import { Card } from "@sixthshift/design-system/card";
 import { type Theme as Mode, useTheme } from "@sixthshift/design-system/hooks";
 import { ToggleGroup } from "@sixthshift/design-system/toggle-group";
 
@@ -12,8 +14,8 @@ const MODES: { value: Mode; label: string }[] = [
 export function Appearance() {
   const { theme: mode, setTheme: setMode } = useTheme();
   return (
-    <div className="flex flex-col gap-3 rounded-xl border border-border-subtle bg-bg-normal p-4">
-      <p className="text-sm text-fg-normal">Light or dark, on this phone only.</p>
+    <Card className="flex flex-col gap-3">
+      <Body>Light or dark, on this phone only.</Body>
       <ToggleGroup
         type="single"
         appearance="segmented"
@@ -26,6 +28,6 @@ export function Appearance() {
         onValueChange={(value) => setMode(value as Mode)}
         options={MODES}
       />
-    </div>
+    </Card>
   );
 }

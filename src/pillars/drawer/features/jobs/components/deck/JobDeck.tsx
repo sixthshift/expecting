@@ -1,3 +1,4 @@
+import { Body } from "@sixthshift/design-system/body";
 import { Button } from "@sixthshift/design-system/button";
 import { Undo2 } from "lucide-react";
 import { useState } from "react";
@@ -38,7 +39,7 @@ export function JobDeck({ deck, other }: { deck: readonly Job[]; other: string }
             {JOB_GROUPS[job.group]} · {JOBS.length - deck.length + 1} of {JOBS.length}
           </span>
           <h2 className="font-display text-2xl font-semibold text-fg-strong">{job.title}</h2>
-          <p className="text-sm text-fg-normal">Who'll do it?</p>
+          <Body>Who'll do it?</Body>
           <div className="grid grid-cols-3 gap-2">
             <Button intent="brand" variant="outline" onClick={() => answer("me")}>
               Me
@@ -52,7 +53,7 @@ export function JobDeck({ deck, other }: { deck: readonly Job[]; other: string }
           </div>
         </article>
       ) : (
-        <p className="text-sm text-fg-normal">You've answered every job. Change any of them below.</p>
+        <Body>You've answered every job. Change any of them below.</Body>
       )}
       {last ? (
         <Button variant="ghost" size="sm" className="w-fit" onClick={undo}>

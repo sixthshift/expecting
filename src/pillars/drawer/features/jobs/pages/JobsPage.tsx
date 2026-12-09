@@ -1,3 +1,4 @@
+import { Body } from "@sixthshift/design-system/body";
 import { useJobsQuery } from "../../../../../api/rpc/jobs";
 import { usePeopleQuery } from "../../../../../api/rpc/people";
 import { JOBS, results, toAnswer, waiting } from "../../../../../lib/drawer/jobs";
@@ -26,10 +27,10 @@ export function JobsPage() {
     <DrawerTool tool={TOOLS.jobs} lead={<JobsLead />}>
       <div className="flex flex-col gap-6">
         <JobDeck deck={deck} other={other} />
-        <p className="text-sm text-fg-normal">
+        <Body>
           {view.together ? `${other} has answered ${view.theirCount} of ${JOBS.length}.` : "Once the other of you has said who they are, they can answer too."}
           {waits > 0 && view.together ? ` ${waits === 1 ? "One of your answers waits" : `${waits} of your answers wait`} for theirs.` : ""}
-        </p>
+        </Body>
         <Results results={answered} other={other} />
       </div>
     </DrawerTool>

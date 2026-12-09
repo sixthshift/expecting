@@ -1,3 +1,4 @@
+import { Caption } from "@sixthshift/design-system/caption";
 import { Card } from "@sixthshift/design-system/card";
 import type { Section } from "../../../../../../lib/planner/lists/sections";
 import { useListPage } from "../../contexts/ListPageContext";
@@ -15,9 +16,9 @@ export function SectionCard({ section, total }: { section: Section; total: numbe
           <h2 className="mb-1 flex items-center gap-2 text-sm font-semibold text-fg-strong">
             {Icon ? <Icon aria-hidden size={16} className="text-fg-brand" /> : null}
             <span className="flex-1">{section.title}</span>
-            <span className="text-xs font-normal text-fg-subtle">
+            <Caption className="font-normal">
               {section.got} of {total}
-            </span>
+            </Caption>
           </h2>
         ) : null}
         {section.lines.map((line) => (

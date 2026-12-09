@@ -1,3 +1,4 @@
+import { Caption } from "@sixthshift/design-system/caption";
 import { useReadsQuery } from "../../../../api/rpc/reads";
 import type { Item } from "../../../../content/schema";
 import { rangeLabel } from "../../model/labels";
@@ -19,10 +20,10 @@ export function Cards({ items }: { items: readonly Item[] }) {
           >
             <span className="font-medium text-fg-strong">{item.title}</span>
             {item.summary ? <span className="text-sm text-fg-normal">{item.summary}</span> : null}
-            <span className="mt-auto flex items-center justify-between gap-2 text-xs text-fg-subtle">
+            <Caption className="mt-auto flex items-center justify-between gap-2">
               <span>{rangeLabel(item)}</span>
               {reads[item.id] ? <ReadMark /> : null}
-            </span>
+            </Caption>
           </ItemLink>
         </li>
       ))}

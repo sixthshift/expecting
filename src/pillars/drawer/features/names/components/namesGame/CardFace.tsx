@@ -1,3 +1,5 @@
+import { Caption } from "@sixthshift/design-system/caption";
+import { Muted } from "@sixthshift/design-system/muted";
 import type { HTMLAttributes } from "react";
 import { aboutName, type DeckCard, SEX_LABEL } from "../../../../../../lib/drawer/nameDeck";
 
@@ -20,9 +22,9 @@ export function CardFace({
       className={`relative flex min-h-[min(55vh,26rem)] select-none flex-col items-center justify-center gap-2 rounded-xl border border-border-subtle bg-bg-normal px-6 py-8 text-center [grid-area:1/1] ${className ?? ""}`}
     >
       {children}
-      {showSex && card.deck ? <span className="text-xs tracking-wide text-fg-subtle uppercase">{SEX_LABEL[card.deck.sex]}</span> : null}
+      {showSex && card.deck ? <Caption className="tracking-wide uppercase">{SEX_LABEL[card.deck.sex]}</Caption> : null}
       <p className="font-display text-5xl font-semibold break-words text-fg-strong">{card.name}</p>
-      {about ? <p className="text-sm text-fg-subtle">{about}</p> : null}
+      {about ? <Muted as="p">{about}</Muted> : null}
     </article>
   );
 }

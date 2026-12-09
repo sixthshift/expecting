@@ -1,3 +1,5 @@
+import { Caption } from "@sixthshift/design-system/caption";
+import { Muted } from "@sixthshift/design-system/muted";
 import { useChecklistQuery } from "../../../../../../api/rpc/checklist";
 import { usePeopleQuery } from "../../../../../../api/rpc/people";
 import { useNow } from "../../../../../../api/rpc/settings";
@@ -32,13 +34,13 @@ export function ComingUp() {
         {list.map(({ task, week, deadline }) => {
           const row = (
             <>
-              <span className="w-16 shrink-0 text-sm text-fg-subtle tabular-nums">{weekLabel(week)}</span>
+              <Muted className="w-16 shrink-0 tabular-nums">{weekLabel(week)}</Muted>
               <span className="flex flex-1 flex-col">
                 <span className="text-fg-normal">{task.title}</span>
-                <span className="text-xs text-fg-subtle">
+                <Caption>
                   {deadline ? "deadline" : "best done by then"}
                   {task.who === "together" ? null : ` · ${whose(task.who, me, people)}`}
-                </span>
+                </Caption>
               </span>
             </>
           );

@@ -1,4 +1,5 @@
 import { Button } from "@sixthshift/design-system/button";
+import { Caption } from "@sixthshift/design-system/caption";
 import { Heart, Star, X } from "lucide-react";
 import { type PointerEvent, useRef, useState } from "react";
 import type { DeckCard } from "../../../../../../lib/drawer/nameDeck";
@@ -128,9 +129,9 @@ export function SwipeDeck({
           </span>
         </CardFace>
       </div>
-      <p id="swipe-how" className="text-xs text-fg-subtle">
+      <Caption as="p" id="swipe-how">
         Swipe right to like, left to pass. A superlike puts it on the shortlist straight away: one a day.
-      </p>
+      </Caption>
       <div className="flex items-center gap-3">
         <Button variant="outline" size="lg" onClick={() => toss("pass")} aria-label={`Pass on ${card.name}`}>
           <X aria-hidden size={18} /> Pass

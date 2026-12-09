@@ -1,4 +1,6 @@
+import { Body } from "@sixthshift/design-system/body";
 import { Button } from "@sixthshift/design-system/button";
+import { Muted } from "@sixthshift/design-system/muted";
 import { Popover } from "@sixthshift/design-system/popover";
 import { Link } from "@tanstack/react-router";
 import { Suspense, useState } from "react";
@@ -25,9 +27,9 @@ export function You() {
         {me.name.slice(0, 1).toUpperCase()}
       </Popover.Trigger>
       <Popover.Body aria-label="You" className="flex w-72 flex-col gap-3 p-4">
-        <p className="text-sm text-fg-subtle">
+        <Muted as="p">
           Logged in as <span className="font-semibold text-fg-strong">{me.name}</span>
-        </p>
+        </Muted>
         {leaving ? (
           <Suspense fallback={null}>
             <Leave onCancel={() => setLeaving(false)} />
@@ -56,7 +58,7 @@ export function You() {
 function Leave({ onCancel }: { onCancel: () => void }) {
   return (
     <div className="flex flex-col gap-3">
-      <p className="text-sm text-fg-normal">Log out on this computer? Coming back takes your password. Nothing is lost.</p>
+      <Body>Log out on this computer? Coming back takes your password. Nothing is lost.</Body>
       <div className="flex flex-wrap gap-2">
         <Button intent="danger" onClick={() => logOut(logout)}>
           Yes, log out

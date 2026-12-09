@@ -1,3 +1,6 @@
+import { Caption } from "@sixthshift/design-system/caption";
+import { Muted } from "@sixthshift/design-system/muted";
+import { SectionTitle } from "@sixthshift/design-system/section-title";
 // A recap, given back: a trimester, or the whole pregnancy, built from what's
 // there, a part only when it has something. Stepped through a card at a
 // time, or (the whole pregnancy) as a book to print. See src/lib/journal/recap.ts.
@@ -56,7 +59,7 @@ export function RecapPartView({ recap, part }: { recap: Recap; part: RecapPart }
             <li key={f.key} className="flex items-center gap-3">
               <Star aria-hidden size={16} className="shrink-0 fill-current text-fg-brand" />
               <span className="flex-1 text-fg-strong">{firstOf(f.key).title}</span>
-              <span className="text-sm text-fg-subtle">{week(f.day)}</span>
+              <Muted>{week(f.day)}</Muted>
             </li>
           ))}
         </ol>
@@ -69,7 +72,7 @@ export function RecapPartView({ recap, part }: { recap: Recap; part: RecapPart }
           {recap.scans.map((p) => (
             <li key={p.id} className="flex flex-col gap-1">
               <Picture fileId={p.fileId} variant="display" alt={describePhoto(p, settings.dueDate)} className="aspect-square w-full rounded-md object-cover" />
-              <span className="text-xs text-fg-subtle">{p.caption ?? week(p.day)}</span>
+              <Caption>{p.caption ?? week(p.day)}</Caption>
             </li>
           ))}
         </ul>
@@ -104,7 +107,9 @@ export function RecapPartView({ recap, part }: { recap: Recap; part: RecapPart }
           {recap.letters.map((l) => (
             <li key={l.id}>
               <p className="whitespace-pre-wrap font-display text-fg-normal">{l.body}</p>
-              <p className="mt-1 text-xs text-fg-subtle">{[l.fromBoth ? "Both of you" : name(l.by), week(l.day)].filter(Boolean).join(", ")}</p>
+              <Caption as="p" className="mt-1">
+                {[l.fromBoth ? "Both of you" : name(l.by), week(l.day)].filter(Boolean).join(", ")}
+              </Caption>
             </li>
           ))}
         </ol>
@@ -132,7 +137,7 @@ export function RecapViewer({ recap, onClose }: { recap: Recap; onClose: () => v
     <TitledModal title={`${recap.span.title}, kept`} size="md" align="top" onClose={onClose} className="flex flex-col gap-4">
       {part ? (
         <section aria-label={RECAP_PART_TITLE[part]} className="flex min-h-64 flex-col gap-3">
-          <h3 className="text-sm font-semibold tracking-wide text-fg-subtle uppercase">{RECAP_PART_TITLE[part]}</h3>
+          <SectionTitle as="h3">{RECAP_PART_TITLE[part]}</SectionTitle>
           <RecapPartView recap={recap} part={part} />
         </section>
       ) : (

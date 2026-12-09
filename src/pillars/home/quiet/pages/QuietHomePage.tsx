@@ -1,3 +1,4 @@
+import { Muted } from "@sixthshift/design-system/muted";
 import { Link } from "@tanstack/react-router";
 import { ChevronRight } from "lucide-react";
 import { Suspense } from "react";
@@ -34,7 +35,7 @@ export function QuietHomePage() {
       <div className="max-w-3xl">
         <div className="flex flex-col gap-8">
           {guide ? (
-            <Suspense fallback={<SkeletonText lines={6} />}>
+            <Suspense fallback={<SkeletonText lines={6} label="Loading" />}>
               <Guide item={guide} quiet={quiet} />
             </Suspense>
           ) : null}
@@ -45,7 +46,7 @@ export function QuietHomePage() {
                 <h2 id="when-ready" className="text-lg font-display font-semibold text-fg-strong">
                   When you're ready
                 </h2>
-                <p className="text-sm text-fg-subtle">One at a time, whenever you want them. None of it has to be now.</p>
+                <Muted as="p">One at a time, whenever you want them. None of it has to be now.</Muted>
               </div>
               <ItemList items={steps} />
             </section>

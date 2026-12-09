@@ -1,3 +1,4 @@
+import { Body } from "@sixthshift/design-system/body";
 // What's already happened that can still be kept: the firsts whose weeks
 // are past, each kept on the day it was.
 
@@ -16,7 +17,7 @@ export function AlreadyHappened({ firsts, week }: { firsts: readonly FirstDef[];
       <h3 id="already" className="text-sm font-semibold text-fg-strong">
         Already happened
       </h3>
-      <p className="text-sm text-fg-normal">Some of this has already happened. You can still keep it, on the day it was.</p>
+      <Body>Some of this has already happened. You can still keep it, on the day it was.</Body>
       {open ? (
         <ul className="flex flex-col gap-3">
           {firsts.map((f) => (

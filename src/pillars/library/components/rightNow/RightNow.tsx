@@ -1,4 +1,5 @@
 import { Badge } from "@sixthshift/design-system/badge";
+import { Button } from "@sixthshift/design-system/button";
 import { useState } from "react";
 import { useReadsQuery } from "../../../../api/rpc/reads";
 import { rightNow, type Standing, standingLabel } from "../../../../lib/library/rightNow";
@@ -52,9 +53,9 @@ export function RightNow({ now }: { now: Week }) {
         ))}
       </ul>
       {open.length > shown.length ? (
-        <button type="button" onClick={() => setAll(true)} className="flex min-h-11 w-fit items-center text-sm font-medium text-fg-brand hover:underline">
+        <Button inline intent="brand" onClick={() => setAll(true)} className="min-h-11 w-fit">
           Show all {open.length}
-        </button>
+        </Button>
       ) : null}
     </section>
   );

@@ -1,3 +1,4 @@
+import { Card } from "@sixthshift/design-system/card";
 // The collections, all at once: everything kept, grouped by what it is, each
 // said as a short answer and the lines behind it (`src/lib/journal/summaries/`),
 // and opened in full. What's going on now first, what's over under Earlier;
@@ -59,9 +60,9 @@ export function Collections() {
       {handy.length > 0 ? (
         <section aria-label="To hand" className="flex flex-col gap-3">
           <h2 className="font-display text-lg font-semibold text-fg-strong">To hand</h2>
-          <div className="rounded-xl border border-border-subtle bg-bg-normal p-1">
+          <Card className="p-1">
             <PaperList papers={handy} label="Papers kept handy" />
-          </div>
+          </Card>
         </section>
       ) : null}
 

@@ -1,3 +1,4 @@
+import { Caption } from "@sixthshift/design-system/caption";
 import { journalSaves } from "../../../../../api/rpc/journal";
 import { useSave } from "../../../../../app/hooks/useSave";
 import { newId } from "../../../../../lib/outbox";
@@ -18,7 +19,7 @@ export function AddNote({ text, letter, onAdded }: { text?: string; letter?: boo
           onAdded?.(id);
         }}
       />
-      <p className="text-xs text-fg-subtle">You both see every note.</p>
+      <Caption as="p">You both see every note.</Caption>
     </div>
   );
 }

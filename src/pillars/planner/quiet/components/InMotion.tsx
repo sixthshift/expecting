@@ -1,3 +1,4 @@
+import { Muted } from "@sixthshift/design-system/muted";
 import { ChevronRight } from "lucide-react";
 import type { Task } from "../../../../content/schema";
 import { ItemLink } from "../../../library/components/itemLink/ItemLink";
@@ -22,7 +23,7 @@ export function InMotion({
         <h3 id={id} className="text-sm font-semibold text-fg-normal">
           {title}
         </h3>
-        <p className="text-sm text-fg-subtle">{lead}</p>
+        <Muted as="p">{lead}</Muted>
       </div>
       <ul className="flex flex-col divide-y divide-border-subtle overflow-hidden rounded-xl border border-border-subtle bg-bg-normal">
         {tasks.map((task) => (

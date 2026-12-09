@@ -32,7 +32,7 @@ export function PregnancyStrip({ now, at, named = false }: { now: Week; at: Week
   const due = useMemo(() => new Set(tasks.filter((t) => !checklist.ticks[t.id]).map((t) => t.due)), [tasks, checklist.ticks]);
   return (
     <div aria-hidden className="flex w-full flex-col gap-1.5">
-      <div className="grid h-4 gap-1 text-[0.625rem] font-medium text-fg-brand" style={COLUMNS}>
+      <div className="grid h-4 gap-1 text-2xs font-medium text-fg-brand" style={COLUMNS}>
         {TRIMESTERS.map((t) => (
           <div key={t.n} className="relative">
             {Object.entries(LANDMARKS)
@@ -82,7 +82,7 @@ export function PregnancyStrip({ now, at, named = false }: { now: Week; at: Week
           </div>
         ))}
       </div>
-      <div className="mt-1 grid gap-2 text-[0.625rem] font-semibold tracking-widest text-fg-subtle uppercase" style={COLUMNS}>
+      <div className="mt-1 grid gap-2 text-2xs font-semibold tracking-widest text-fg-subtle uppercase" style={COLUMNS}>
         {TRIMESTERS.map((t) => (
           <span key={t.n}>{SHORT[t.n]}</span>
         ))}

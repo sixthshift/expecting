@@ -1,3 +1,4 @@
+import { Caption } from "@sixthshift/design-system/caption";
 import { cn } from "@sixthshift/design-system/utils";
 import { useJournalQuery } from "../../../../../../api/rpc/journal";
 import { formatTime, todayISO } from "../../../../../../lib/dates";
@@ -21,7 +22,7 @@ export function MovementPattern() {
       <ol className="flex flex-col gap-1">
         {days.map((d) => (
           <li key={d.day} className="flex items-center gap-3">
-            <span className="w-24 shrink-0 text-xs text-fg-subtle">{weekdayDate(d.day, today)}</span>
+            <Caption className="w-24 shrink-0">{weekdayDate(d.day, today)}</Caption>
             <span className="sr-only">{d.moved.map((m) => formatTime(m.time) + (m.different ? ", slower, weaker or stopped" : "")).join("; ")}</span>
             <span aria-hidden className="relative h-4 flex-1 rounded-full bg-bg-subtle">
               {d.moved.map((m) => (
@@ -38,14 +39,14 @@ export function MovementPattern() {
           </li>
         ))}
       </ol>
-      <div aria-hidden className="flex gap-3 text-xs text-fg-subtle">
+      <Caption as="div" aria-hidden className="flex gap-3">
         <span className="w-24 shrink-0" />
         <span className="flex flex-1 justify-between">
           <span>Midnight</span>
           <span>Midday</span>
           <span>Midnight</span>
         </span>
-      </div>
+      </Caption>
     </figure>
   );
 }

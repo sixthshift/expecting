@@ -1,4 +1,5 @@
 import { Badge } from "@sixthshift/design-system/badge";
+import { Caption } from "@sixthshift/design-system/caption";
 import { useExtrasQuery } from "../../../../../api/rpc/extras";
 import { factsSaves } from "../../../../../api/rpc/facts";
 import { usePeopleQuery } from "../../../../../api/rpc/people";
@@ -74,7 +75,7 @@ export function QuestionRow({ a }: { a: Ask }) {
             Clear answer
           </button>
         ) : (
-          <p className="text-xs text-fg-subtle">Until it's answered, you see everything this question decides.</p>
+          <Caption as="p">Until it's answered, you see everything this question decides.</Caption>
         )}
         {uses.length > 0 ? (
           <div className="flex flex-col gap-1.5">

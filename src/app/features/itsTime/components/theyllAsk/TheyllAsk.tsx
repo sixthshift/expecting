@@ -1,3 +1,6 @@
+import { Body } from "@sixthshift/design-system/body";
+import { Card } from "@sixthshift/design-system/card";
+import { DataList, DataListItem } from "@sixthshift/design-system/data-list";
 import { useEmergencyQuery } from "../../../../../api/rpc/emergency";
 import { useAnswersQuery } from "../../../../../api/rpc/facts";
 import { useSettingsQuery } from "../../../../../api/rpc/settings";
@@ -29,18 +32,19 @@ export function TheyllAsk() {
   const hospitalSaid = start ? undefined : values.hospitalSaid;
   return (
     <Part id="theyll-ask" title="When you ring, they'll ask">
-      <dl className="grid grid-cols-[auto_1fr] gap-x-4 rounded-xl border border-border-subtle bg-bg-normal px-4 py-1">
-        {rows.map((r) => (
-          <div key={r.key} className="col-span-2 grid grid-cols-subgrid border-border-subtle border-b py-2 last:border-b-0">
-            <dt className="text-sm text-fg-subtle">{r.label}</dt>
-            <dd className={r.key === "moving" ? "text-fg-subtle italic" : "whitespace-pre-line text-fg-strong"}>{r.value}</dd>
-          </div>
-        ))}
-      </dl>
+      <Card>
+        <DataList dividers>
+          {rows.map((r) => (
+            <DataListItem key={r.key} label={r.label}>
+              <span className={r.key === "moving" ? "text-fg-subtle italic" : "whitespace-pre-line"}>{r.value}</span>
+            </DataListItem>
+          ))}
+        </DataList>
+      </Card>
       {hospitalSaid ? (
-        <p className="text-sm text-fg-normal">
+        <Body>
           {home ? "Your midwife" : "Your hospital"} said: <span className="whitespace-pre-line">“{hospitalSaid}”</span>
-        </p>
+        </Body>
       ) : null}
       <PapersToHand />
     </Part>

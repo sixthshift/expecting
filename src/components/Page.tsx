@@ -1,4 +1,5 @@
 import { Heading } from "@sixthshift/design-system/heading";
+import { SectionTitle } from "@sixthshift/design-system/section-title";
 import { cn } from "@sixthshift/design-system/utils";
 import type { ReactNode } from "react";
 
@@ -24,7 +25,7 @@ export function Page({ title, subtitle, children }: { title: string; subtitle?: 
 export function Section({ id, title, className, children }: { id?: string; title: string; className?: string; children: ReactNode }) {
   return (
     <section id={id} aria-label={id ? title : undefined} className={cn("flex flex-col gap-3", className)}>
-      <h2 className="text-sm font-semibold tracking-wide text-fg-subtle uppercase">{title}</h2>
+      <SectionTitle as="h2">{title}</SectionTitle>
       {children}
     </section>
   );

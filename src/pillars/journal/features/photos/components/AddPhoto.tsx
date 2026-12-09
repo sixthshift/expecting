@@ -1,3 +1,6 @@
+import { Body } from "@sixthshift/design-system/body";
+import { Caption } from "@sixthshift/design-system/caption";
+import { Muted } from "@sixthshift/design-system/muted";
 // A photo or scan: take it or choose it, say what it is, and keep it. On a
 // phone the camera is one tap (the rear one, straight away) and the phone's
 // own picker is beside it; on a desktop a drop target. It's made ready on the
@@ -146,9 +149,9 @@ export function AddPhoto({
     return (
       <div className="flex flex-col gap-3">
         {readying ? (
-          <p className="flex min-h-12 items-center gap-2 text-sm text-fg-subtle" role="status">
+          <Muted as="p" className="flex min-h-12 items-center gap-2" role="status">
             <Spinner size="sm" /> Getting it ready…
-          </p>
+          </Muted>
         ) : layout === "mobile" ? (
           // A phone: the camera, one tap, and the phone's own picker beside it.
           <div className="grid grid-cols-2 gap-2">
@@ -192,7 +195,7 @@ export function AddPhoto({
           </li>
         ))}
       </ul>
-      {problem ? <p className="text-sm text-fg-normal">{problem}</p> : null}
+      {problem ? <Body>{problem}</Body> : null}
       {preset ? null : (
         <div className="flex flex-col gap-1">
           <p id="photo-kind" className="text-sm font-medium text-fg-strong">
@@ -247,7 +250,7 @@ export function AddPhoto({
           </Button>
         }
       />
-      <p className="text-xs text-fg-subtle">You both see every photo.</p>
+      <Caption as="p">You both see every photo.</Caption>
     </form>
   );
 }

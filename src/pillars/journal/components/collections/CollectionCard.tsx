@@ -1,3 +1,4 @@
+import { Button } from "@sixthshift/design-system/button";
 import { Card } from "@sixthshift/design-system/card";
 import { Link } from "@tanstack/react-router";
 import { ChevronRight } from "lucide-react";
@@ -24,14 +25,12 @@ export function CollectionCard({ shown }: { shown: Shown }) {
           </ul>
         ) : null}
         {key === "movements" && summary.lately ? <MovementPattern /> : null}
-        <Link
-          to="/journal/collections/$name"
-          params={{ name: collection }}
-          className="flex min-h-10 items-center gap-1 self-start text-sm font-medium text-fg-brand hover:underline"
-        >
-          {more}
-          <ChevronRight aria-hidden size={16} />
-        </Link>
+        <Button asChild inline intent="brand" className="min-h-10 gap-1 self-start">
+          <Link to="/journal/collections/$name" params={{ name: collection }}>
+            {more}
+            <ChevronRight aria-hidden size={16} />
+          </Link>
+        </Button>
       </section>
     </Card>
   );

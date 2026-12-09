@@ -32,7 +32,7 @@ export function BingoGrid({ card, owner, own, other }: { card: Card; owner: stri
               className="flex aspect-square flex-col items-center justify-center gap-0.5 rounded-md bg-bg-brand-strong p-1 text-center text-fg-on-brand-strong"
             >
               <Heart aria-hidden size={18} className="fill-current" />
-              <span className="text-[10px] font-semibold uppercase desktop:text-xs">Free</span>
+              <span className="text-2xs font-semibold uppercase desktop:text-xs">Free</span>
             </li>
           ) : (
             <li key={id}>
@@ -42,7 +42,7 @@ export function BingoGrid({ card, owner, own, other }: { card: Card; owner: stri
                 aria-label={`${squareOf(id)?.text ?? id}${marked.has(id) ? ", marked" : ""}`}
                 aria-pressed={marked.has(id)}
                 className={cn(
-                  "relative flex aspect-square w-full items-center justify-center overflow-hidden rounded-md border p-1 text-center text-[10px] leading-tight hyphens-auto sm:text-xs desktop:p-2 desktop:text-sm",
+                  "relative flex aspect-square w-full items-center justify-center overflow-hidden rounded-md border p-1 text-center text-2xs leading-tight hyphens-auto sm:text-xs desktop:p-2 desktop:text-sm",
                   marked.has(id)
                     ? "border-border-brand bg-bg-brand-subtle text-fg-on-brand-subtle"
                     : "border-border-subtle bg-bg-normal text-fg-normal hover:bg-bg-normal-hovered",

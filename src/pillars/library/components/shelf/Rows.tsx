@@ -1,3 +1,4 @@
+import { Caption } from "@sixthshift/design-system/caption";
 import { ChevronRight } from "lucide-react";
 import { useReadsQuery } from "../../../../api/rpc/reads";
 import type { Item } from "../../../../content/schema";
@@ -9,8 +10,8 @@ import { ReadMark } from "../ReadMark";
 /** What a row says on its right, by type: a can-i's verdict, a decision's week, when a moment or payment comes. */
 function Meta({ item }: { item: Item }) {
   if (item.verdict) return <Verdict verdict={item.verdict} size="sm" />;
-  if (item.decideBy !== null) return <span className="text-xs text-fg-subtle">By week {item.decideBy}</span>;
-  if (item.type === "moment" || item.type === "payment") return <span className="text-xs text-fg-subtle">{rangeLabel(item)}</span>;
+  if (item.decideBy !== null) return <Caption>By week {item.decideBy}</Caption>;
+  if (item.type === "moment" || item.type === "payment") return <Caption>{rangeLabel(item)}</Caption>;
   return null;
 }
 

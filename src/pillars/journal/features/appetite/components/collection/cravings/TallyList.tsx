@@ -1,6 +1,7 @@
 import { type ISODate, todayISO } from "../../../../../../../lib/dates";
 import type { Tally } from "../../../../../../../lib/journal/appetite";
 import { shortDate } from "../../../../../../../lib/labels";
+import { LOCALE } from "../../../../../../../lib/locale";
 import { placeOf, weekLabel } from "../../../../../../../lib/timeline";
 
 /** "Pickles · 14 times · from week 14". */
@@ -16,7 +17,7 @@ export function TallyList({ title, tallies, dueDate, times }: { title: string; t
       <h3 className="text-sm font-semibold text-fg-strong">{title}</h3>
       <ul className="flex flex-col">
         {tallies.map((t) => (
-          <li key={t.what.trim().toLocaleLowerCase("en-AU")} className="flex items-baseline gap-2 py-1 text-sm">
+          <li key={t.what.trim().toLocaleLowerCase(LOCALE)} className="flex items-baseline gap-2 py-1 text-sm">
             <span className="font-medium text-fg-strong">{t.what.trim()}</span>
             <span className="text-fg-subtle">{[times ? (t.times === 1 ? "once" : `${t.times} times`) : null, from(t.first)].filter(Boolean).join(" · ")}</span>
           </li>

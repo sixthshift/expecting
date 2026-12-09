@@ -1,4 +1,6 @@
+import { Body } from "@sixthshift/design-system/body";
 import { Card } from "@sixthshift/design-system/card";
+import { Muted } from "@sixthshift/design-system/muted";
 import { Link } from "@tanstack/react-router";
 import { CalendarClock, ChevronRight, MapPin } from "lucide-react";
 import { useAppointmentsQuery } from "../../../../../api/rpc/appointments";
@@ -31,15 +33,15 @@ export function NextAppointment() {
           <CalendarClock aria-hidden size={18} className="shrink-0 text-fg-brand" />
           {next.title}
         </p>
-        <p className="pl-6.5 text-sm text-fg-normal">
+        <Body className="pl-6.5">
           {soon === "Today" || soon === "Tomorrow" ? `${soon} · ` : null}
           {when(next.day, next.time, today, APPOINTMENT_WHEN)}
-        </p>
+        </Body>
         {next.place ? (
-          <p className="flex items-center gap-1 pl-6.5 text-sm text-fg-subtle">
+          <Muted as="p" className="flex items-center gap-1 pl-6.5">
             <MapPin aria-hidden size={14} className="shrink-0" />
             {next.place}
-          </p>
+          </Muted>
         ) : null}
         <Link to="/planner/questions" className="-mb-2 flex min-h-11 items-center gap-1 pl-6.5 text-sm text-fg-subtle hover:text-fg-normal">
           {waiting === 0 ? "No questions for it yet" : waiting === 1 ? "1 question to ask" : `${waiting} questions to ask`}

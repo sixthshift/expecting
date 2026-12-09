@@ -1,3 +1,4 @@
+import { Muted } from "@sixthshift/design-system/muted";
 import { cn } from "@sixthshift/design-system/utils";
 import { ChevronDown } from "lucide-react";
 import { type ReactNode, type Ref, useId, useState } from "react";
@@ -41,7 +42,7 @@ export function CollapsibleCard({
         <button type="button" aria-expanded={open} onClick={onToggle} className="flex min-h-12 w-full items-center gap-2 px-4 py-3 text-left">
           <span className="min-w-0 flex-1 truncate">
             <span className="font-semibold text-fg-strong">{title}</span>
-            {summary ? <span className="text-sm text-fg-subtle"> {summary}</span> : null}
+            {summary ? <Muted> {summary}</Muted> : null}
           </span>
           <ChevronDown aria-hidden size={18} className={cn("shrink-0 text-fg-subtle transition-transform duration-200", open && "rotate-180")} />
         </button>

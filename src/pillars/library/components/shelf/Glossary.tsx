@@ -1,3 +1,5 @@
+import { Muted } from "@sixthshift/design-system/muted";
+import { SectionTitle } from "@sixthshift/design-system/section-title";
 import { ChevronDown } from "lucide-react";
 import { useReadsQuery } from "../../../../api/rpc/reads";
 import type { Group } from "../../../../lib/library/doors";
@@ -29,7 +31,7 @@ export function Glossary({ groups }: { groups: readonly Group[] }) {
       </nav>
       {groups.map((g) => (
         <section key={g.key} id={letterId(g.key)} aria-label={g.title} className="flex scroll-mt-6 flex-col gap-2">
-          <h2 className="text-sm font-semibold tracking-wide text-fg-subtle uppercase">{g.title}</h2>
+          <SectionTitle as="h2">{g.title}</SectionTitle>
           <ul className="flex flex-col divide-y divide-border-subtle overflow-hidden rounded-xl border border-border-subtle bg-bg-normal">
             {g.items.map((item) => (
               <li key={item.id}>
@@ -40,7 +42,7 @@ export function Glossary({ groups }: { groups: readonly Group[] }) {
                     <ChevronDown aria-hidden size={16} className="shrink-0 text-fg-subtle transition-transform group-open:rotate-180" />
                   </summary>
                   <div className="flex flex-col gap-2 px-4 pb-4">
-                    {item.aliases.length > 0 ? <p className="text-sm text-fg-subtle">Also called {item.aliases.join(", ")}</p> : null}
+                    {item.aliases.length > 0 ? <Muted as="p">Also called {item.aliases.join(", ")}</Muted> : null}
                     {item.summary ? <p className="text-fg-normal">{item.summary}</p> : null}
                     <ItemLink itemId={item.id} list={list} className="w-fit text-sm font-medium text-fg-brand underline">
                       Read more about {item.title}

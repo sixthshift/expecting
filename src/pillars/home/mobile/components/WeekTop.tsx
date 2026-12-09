@@ -1,3 +1,5 @@
+import { Body } from "@sixthshift/design-system/body";
+import { Muted } from "@sixthshift/design-system/muted";
 import { MobileBar } from "../../../../app/mobile/components/MobileBar";
 import { sizeLabel, sizeLine } from "../../../../content/weeks";
 import { toGo, weekRange } from "../../../../lib/labels";
@@ -40,13 +42,13 @@ export function WeekTop() {
             <span className={peeking ? "mr-1.5 text-sm text-fg-subtle" : "sr-only"}>{weekFromNow(week, position.week)}</span>{" "}
             <span className="font-display text-xl font-semibold">{weekLabel(week)}</span>
           </h1>
-          {peeking ? null : <span className="text-sm text-fg-subtle"> · {gestationLabel(position.gestationDays)}</span>}
+          {peeking ? null : <Muted> · {gestationLabel(position.gestationDays)}</Muted>}
         </div>
       </MobileBar>
       <div className="flex items-center gap-3">
-        <p className="min-w-0 flex-1 truncate text-sm text-fg-normal" title={size ? sizeLabel(size) : undefined}>
+        <Body className="min-w-0 flex-1 truncate" title={size ? sizeLabel(size) : undefined}>
           {line}
-        </p>
+        </Body>
         <div className="size-8 shrink-0">{size?.like ? <SizeIcon like={size.like} className="size-full" /> : null}</div>
       </div>
       <PregnancyStrip now={position.week} at={week} />

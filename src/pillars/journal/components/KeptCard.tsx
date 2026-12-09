@@ -1,4 +1,5 @@
 import { Button } from "@sixthshift/design-system/button";
+import { Caption } from "@sixthshift/design-system/caption";
 import { Card } from "@sixthshift/design-system/card";
 import { Pencil, Trash2 } from "lucide-react";
 import type { ReactNode } from "react";
@@ -24,7 +25,7 @@ export function KeptCard({
   return (
     <Card size="sm">
       {children}
-      <div className="mt-2 flex items-center gap-1 text-xs text-fg-subtle">
+      <Caption as="div" className="mt-2 flex items-center gap-1">
         <span className="flex-1">{meta}</span>
         <Button variant="ghost" size="sm" iconOnly aria-label={`Change ${what}`} onClick={onChange}>
           <Pencil aria-hidden size={16} />
@@ -32,7 +33,7 @@ export function KeptCard({
         <Button variant="ghost" size="sm" iconOnly aria-label={`Delete ${what}`} onClick={onDelete}>
           <Trash2 aria-hidden size={16} />
         </Button>
-      </div>
+      </Caption>
     </Card>
   );
 }

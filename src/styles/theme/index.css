@@ -25,6 +25,12 @@
 @theme {
   --font-display: "Fraunces Variable", Georgia, serif;
   --font-display--font-variation-settings: "SOFT" 100;
+
+  /* A step below the ramp's smallest (text-xs), for labels that must fit a
+     small space: the tab bar, a thumbnail's file type, a bingo square, the
+     strip's marks. No leading of its own: it keeps the line's. Requested of
+     the library (docs/design-system/type-ramp.md). */
+  --text-2xs: 0.625rem;
 }
 
 /* Type: Figtree in place of Linen's Inter. Corners: softer than Linen's
@@ -38,4 +44,33 @@
   --border-radius-md: 0.5rem;
   --border-radius-lg: 0.75rem;
   --border-radius-xl: 1rem;
+}
+
+/* Re-wiring a component, by its own tokens, in the theme's last layer (the
+   design system's rule for one component's look). Cards are outlined in the
+   quiet line every box in Expecting uses, a step stronger under the pointer;
+   a label-and-value list's values are strong text, as everywhere else. */
+@layer overrides {
+  .card {
+    --card-border: var(--border-subtle);
+    --card-border-hovered: var(--border-normal);
+  }
+
+  /* A card inside a card (the Planner's overview, Home's cards) is part of
+     the one around it, not raised off it: flat, and the same padding and
+     corners whatever size it was drawn at (Card's `md`), exactly as a plain
+     box inside a card is. One shadow a stack: the outer card's. Padding and
+     corners aren't Card tokens, so they're set here. Inside the outer card,
+     a part's heading is a label (`text-sm font-semibold text-fg-normal`)
+     and a box's own title is the display face at `text-lg`, so neither
+     competes with the card's title. */
+  .card .card {
+    box-shadow: none;
+    padding: 1rem;
+    border-radius: var(--border-radius-xl);
+  }
+
+  .data-list {
+    --data-list-value-fg: var(--fg-strong);
+  }
 }

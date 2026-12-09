@@ -1,3 +1,4 @@
+import { Muted } from "@sixthshift/design-system/muted";
 import { Star } from "lucide-react";
 import { useState } from "react";
 import { firstOf } from "../../../../lib/journal/firsts";
@@ -21,11 +22,11 @@ export function FirstLine({ item }: { item: Extract<StoryItem, { kind: "first" }
           item.mark.words.map((w) => (
             <span key={w.by} className="mt-1 block border-l-2 border-border-brand pl-3 text-fg-normal">
               {w.body}
-              <span className="text-sm text-fg-subtle"> — {name(w.by)}</span>
+              <Muted> — {name(w.by)}</Muted>
             </span>
           ))
         ) : (
-          <span className="mt-0.5 block text-sm text-fg-subtle">{question}</span>
+          <Muted className="mt-0.5 block">{question}</Muted>
         )}
       </Opens>
       {open ? <FirstSheet mark={item.mark} onClose={() => setOpen(false)} /> : null}

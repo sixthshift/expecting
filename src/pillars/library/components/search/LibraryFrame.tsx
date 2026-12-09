@@ -21,7 +21,7 @@ export function LibraryFrame() {
     <LibrarySearchProvider>
       {desktop ? (
         <Railed rail={<LibraryRail />}>
-          <div className="sticky top-(--top-bar) z-20 bg-(--expecting-page) print:hidden">
+          <div className="sticky top-(--top-bar) z-app-bar bg-(--expecting-page) print:hidden">
             <div className="mx-auto flex h-20 w-full max-w-[110rem] items-end px-8 pb-2">
               <Box />
             </div>
@@ -32,7 +32,7 @@ export function LibraryFrame() {
         </Railed>
       ) : (
         <>
-          <header className="sticky top-0 z-20 flex min-h-14 items-center gap-2 border-b border-border-subtle bg-bg-normal/95 pt-[env(safe-area-inset-top)] pr-2 pl-4 backdrop-blur print:hidden">
+          <header className="sticky top-0 z-app-bar flex min-h-14 items-center gap-2 border-b border-border-subtle bg-bg-normal/95 pt-[env(safe-area-inset-top)] pr-2 pl-4 backdrop-blur print:hidden">
             <Box />
             <MobileCorner />
           </header>

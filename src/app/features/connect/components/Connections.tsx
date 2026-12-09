@@ -1,4 +1,7 @@
+import { Body } from "@sixthshift/design-system/body";
 import { Button } from "@sixthshift/design-system/button";
+import { Caption } from "@sixthshift/design-system/caption";
+import { Card } from "@sixthshift/design-system/card";
 import { connectionsSaves, useConnectionsQuery, useMcpAddressQuery } from "../../../../api/rpc/connections";
 import { CopyLine } from "../../../../components/CopyLine";
 import { formatDate, type ISODate } from "../../../../lib/dates";
@@ -11,13 +14,13 @@ export function Connections() {
   const { data: address } = useMcpAddressQuery();
 
   return (
-    <div className="flex flex-col gap-4 rounded-xl border border-border-subtle bg-bg-normal p-4">
-      <p className="text-sm text-fg-normal">
+    <Card className="flex flex-col gap-4">
+      <Body>
         Claude can work in Expecting as one of you: read the weeks, the Library and the Journal, and keep what the + keeps. In Claude, add a custom connector at
         this address, then allow it here.
-      </p>
+      </Body>
       <CopyLine text={address} className="bg-bg-subtle" />
-      <p className="text-xs text-fg-subtle">The Claude app and claude.ai reach Expecting from the internet, so it needs a public HTTPS address.</p>
+      <Caption as="p">The Claude app and claude.ai reach Expecting from the internet, so it needs a public HTTPS address.</Caption>
       {connections.length > 0 ? (
         <ul className="flex flex-col divide-y divide-border-subtle">
           {connections.map((c) => (
@@ -26,7 +29,7 @@ export function Connections() {
                 <span className="text-sm font-medium text-fg-strong">
                   {c.clientName}, as {c.personName}
                 </span>
-                <span className="text-xs text-fg-subtle">Last used {formatDate(c.lastUsedAt.slice(0, 10) as ISODate)}</span>
+                <Caption>Last used {formatDate(c.lastUsedAt.slice(0, 10) as ISODate)}</Caption>
               </div>
               <Button size="sm" variant="outline" onClick={() => disconnect({ id: c.id })}>
                 Disconnect
@@ -35,6 +38,6 @@ export function Connections() {
           ))}
         </ul>
       ) : null}
-    </div>
+    </Card>
   );
 }

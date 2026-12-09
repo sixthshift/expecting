@@ -1,3 +1,4 @@
+import { Muted } from "@sixthshift/design-system/muted";
 import { TitledModal } from "../../../../../components/TitledModal";
 import { AddAppointment } from "../../appointments/components/AddAppointment";
 
@@ -8,10 +9,10 @@ import { AddAppointment } from "../../appointments/components/AddAppointment";
 export function BookFirst({ question, onBooked, onClose }: { question?: string; onBooked: (appointmentId: string) => void; onClose: () => void }) {
   return (
     <TitledModal title="Which appointment is it for?" align="top" onClose={onClose} className="flex flex-col gap-4">
-      <p className="text-sm text-fg-subtle">
+      <Muted as="p">
         {question ? <>“{question}” waits for an appointment. </> : null}
         Nothing's booked yet: add the next one, and the question goes with it.
-      </p>
+      </Muted>
       <AddAppointment
         onAdded={(id) => {
           onBooked(id);

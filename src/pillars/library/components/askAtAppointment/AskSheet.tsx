@@ -1,5 +1,7 @@
 import { Button } from "@sixthshift/design-system/button";
+import { Caption } from "@sixthshift/design-system/caption";
 import { Card } from "@sixthshift/design-system/card";
+import { Muted } from "@sixthshift/design-system/muted";
 import { toast } from "@sixthshift/design-system/overlay";
 import { Textarea } from "@sixthshift/design-system/textarea";
 import { Check } from "lucide-react";
@@ -43,7 +45,9 @@ export function AskSheet({ onClose }: { onClose: () => void }) {
       <form onSubmit={submit} className="flex flex-col gap-4">
         {suggestions.length > 0 ? (
           <div className="flex flex-col gap-2">
-            <p className="text-sm font-medium text-fg-subtle">Suggested</p>
+            <Muted as="p" className="font-medium">
+              Suggested
+            </Muted>
             <ul className="flex flex-col gap-2">
               {suggestions.map((s) => (
                 <li key={s}>
@@ -79,7 +83,7 @@ export function AskSheet({ onClose }: { onClose: () => void }) {
           rows={2}
           maxLength={1000}
         />
-        {onList ? <p className="text-xs text-fg-subtle">That one's already on your list.</p> : null}
+        {onList ? <Caption as="p">That one's already on your list.</Caption> : null}
         {forIt === null ? null : (
           <FormActions
             primary={

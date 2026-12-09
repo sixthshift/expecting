@@ -1,4 +1,5 @@
 import { Button } from "@sixthshift/design-system/button";
+import { Caption } from "@sixthshift/design-system/caption";
 import { cn } from "@sixthshift/design-system/utils";
 import { ChevronLeft, ChevronRight } from "lucide-react";
 import { type ReactNode, useCallback, useEffect, useRef, useState } from "react";
@@ -105,7 +106,7 @@ export function Column({
           {title}
           <span className="font-normal text-fg-subtle">{count}</span>
         </h3>
-        {aside ? <span className="text-xs text-fg-subtle">{aside}</span> : null}
+        {aside ? <Caption>{aside}</Caption> : null}
       </div>
       {children}
     </section>

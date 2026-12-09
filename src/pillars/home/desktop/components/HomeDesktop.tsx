@@ -1,4 +1,6 @@
+import { Caption } from "@sixthshift/design-system/caption";
 import { Card } from "@sixthshift/design-system/card";
+import { Muted } from "@sixthshift/design-system/muted";
 import { Link } from "@tanstack/react-router";
 import { ChevronRight } from "lucide-react";
 import type { ReactNode } from "react";
@@ -88,7 +90,7 @@ export function HomeDesktop() {
             ) : (
               <>
                 <p className="flex flex-col">
-                  <span className="text-xs font-semibold tracking-widest text-fg-subtle uppercase">Now</span>
+                  <Caption className="font-semibold tracking-widest uppercase">Now</Caption>
                   <span className="text-3xl font-display font-semibold text-fg-strong">
                     {formatDate(today, { weekday: "long", day: "numeric", month: "long" })}
                   </span>
@@ -151,7 +153,7 @@ function Group({ label, from, to, children }: { label: string; from: string; to:
         <div className="-mt-1 flex items-baseline justify-between gap-4">
           <p className="flex items-baseline gap-2">
             <span className="font-display text-lg font-semibold text-fg-strong">{label}</span>
-            <span className="text-sm text-fg-subtle">{from}</span>
+            <Muted>{from}</Muted>
           </p>
           <Link to={to} className="flex items-center gap-0.5 text-sm text-fg-subtle hover:text-fg-normal">
             {to === "/planner" ? "Planner" : to === "/journal" ? "Journal" : "Library"}

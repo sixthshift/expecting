@@ -1,3 +1,4 @@
+import { Muted } from "@sixthshift/design-system/muted";
 import { SearchInput } from "@sixthshift/design-system/search-input";
 import { ToggleGroup } from "@sixthshift/design-system/toggle-group";
 import { useState } from "react";
@@ -35,10 +36,10 @@ export function PapersCollection({ quiet }: { quiet: QuietKind | null }) {
       <h2 id="papers" className="text-lg font-display font-semibold text-fg-strong">
         Results and papers
       </h2>
-      <p className="text-sm text-fg-subtle">
+      <Muted as="p">
         {(quiet && QUIET_PAPERS[quiet].lead) ??
           "Results, letters, the birth plan, the discharge summary: photographed or saved as a PDF, kept for you both and found in a moment. Expecting keeps them; it doesn't read them."}
-      </p>
+      </Muted>
       {papers.length >= SEARCH_FROM ? (
         // Words held on the page, not in the address.
         <SearchInput value={words} onValueChange={setWords} placeholder="Look through your papers" aria-label="Search your papers" />

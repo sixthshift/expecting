@@ -1,3 +1,4 @@
+import { LOCALE } from "../locale";
 // Your people (docs/product/drawer.md): the people you know, each with
 // something about them, kept by either of you. One list, and a view of it
 // for each extra turned on: who visits, who hears first, who helps (and the
@@ -58,7 +59,7 @@ export function viewsOn(on: ReadonlySet<string>): View[] {
 
 /** People by name, ignoring case. */
 export function byName(people: readonly CirclePerson[]): CirclePerson[] {
-  return [...people].sort((a, b) => a.name.localeCompare(b.name, "en-AU", { sensitivity: "base" }));
+  return [...people].sort((a, b) => a.name.localeCompare(b.name, LOCALE, { sensitivity: "base" }));
 }
 
 /** A view's groups: each value's people, then those not yet decided (`undecided`, its title), leaving out empty groups. */

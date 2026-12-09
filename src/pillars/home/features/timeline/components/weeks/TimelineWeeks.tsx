@@ -4,6 +4,7 @@ import { Fragment } from "react";
 import type { TimelineWeek } from "../../../../../../lib/home/timelineWeeks";
 import { weekPaperWords } from "../../../../../../lib/journal/papers";
 import { weekPhotoWords } from "../../../../../../lib/journal/photos";
+import { LOCALE } from "../../../../../../lib/locale";
 import type { Week } from "../../../../../../lib/timeline";
 import { TRIMESTERS, trimester } from "../../../../../../lib/timeline";
 import { Felt } from "./Felt";
@@ -20,7 +21,7 @@ function line(w: TimelineWeek): { text: string; warn: boolean }[] {
   if (w.kept > 0) parts.push({ text: w.kept === 1 ? "1 note" : `${w.kept} notes`, warn: false });
   if (w.moved) parts.push({ text: "felt moving", warn: false });
   if (w.sick > 0) parts.push({ text: w.sick === 1 ? "sick 1 day" : `sick ${w.sick} days`, warn: false });
-  if (w.craved) parts.push({ text: `craved ${w.craved.trim().toLocaleLowerCase("en-AU")}`, warn: false });
+  if (w.craved) parts.push({ text: `craved ${w.craved.trim().toLocaleLowerCase(LOCALE)}`, warn: false });
   for (const text of weekPhotoWords(w.photos)) parts.push({ text, warn: false });
   for (const text of weekPaperWords(w.papers)) parts.push({ text, warn: false });
   return parts;

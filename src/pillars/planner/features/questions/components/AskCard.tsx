@@ -1,4 +1,7 @@
+import { Body } from "@sixthshift/design-system/body";
 import { Button } from "@sixthshift/design-system/button";
+import { Caption } from "@sixthshift/design-system/caption";
+import { Card } from "@sixthshift/design-system/card";
 import { cn } from "@sixthshift/design-system/utils";
 import { Check, MessageCircleQuestion, Plus } from "lucide-react";
 import { useContentContext } from "../../../../library/components/content/context";
@@ -14,19 +17,19 @@ export function AskCard({ text, itemId, className }: { text: string; itemId?: st
   const { ask, sheet } = useAsk();
 
   return (
-    <div className={cn("flex items-start gap-3 rounded-lg border border-border-subtle bg-bg-normal p-3", className)}>
+    <Card size="sm" className={cn("flex items-start gap-3", className)}>
       <MessageCircleQuestion aria-hidden size={18} className="mt-0.5 shrink-0 text-fg-brand" />
-      <p className="flex-1 text-sm text-fg-normal">{text}</p>
+      <Body className="flex-1">{text}</Body>
       {openQuestions.includes(text) ? (
-        <span className="flex shrink-0 items-center gap-1 text-xs text-fg-subtle">
+        <Caption className="flex shrink-0 items-center gap-1">
           <Check aria-hidden size={14} /> On your list
-        </span>
+        </Caption>
       ) : (
         <Button variant="outline" size="sm" onClick={() => ask(text, itemId)} aria-label={`Add to your questions: ${text}`}>
           <Plus aria-hidden size={14} /> Ask
         </Button>
       )}
       {sheet}
-    </div>
+    </Card>
   );
 }

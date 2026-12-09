@@ -27,7 +27,7 @@ export function MobileLayout({ onPillar }: { onPillar: boolean }) {
 
       <SharedIn />
 
-      <div className="frame-tab-bar fixed inset-x-0 bottom-0 z-30 print:hidden border-t border-border-subtle bg-bg-normal/95 pb-[env(safe-area-inset-bottom)] backdrop-blur">
+      <div className="frame-tab-bar fixed inset-x-0 bottom-0 z-app-bar print:hidden border-t border-border-subtle bg-bg-normal/95 pb-[env(safe-area-inset-bottom)] backdrop-blur">
         <PillarNav layout="tabs" />
       </div>
     </div>

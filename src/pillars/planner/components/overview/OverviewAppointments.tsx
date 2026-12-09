@@ -1,3 +1,5 @@
+import { Button } from "@sixthshift/design-system/button";
+import { Muted } from "@sixthshift/design-system/muted";
 import { Link } from "@tanstack/react-router";
 import { ChevronRight } from "lucide-react";
 import { useQuestionsQuery } from "../../../../api/rpc/questions";
@@ -31,14 +33,14 @@ export function OverviewAppointments() {
           <QuestionsWaiting appointmentId={next.id} />
         </>
       ) : adding ? null : (
-        <p className="text-sm text-fg-subtle">None coming up. Add one once it's booked.</p>
+        <Muted as="p">None coming up. Add one once it's booked.</Muted>
       )}
       {later.length > 0 ? (
         <ul aria-label="After that" className="flex flex-col divide-y divide-border-subtle">
           {later.slice(0, AFTER).map((a) => (
             <li key={a.id} className="flex flex-col py-2 first:pt-0">
               <span className="font-medium text-fg-strong">{a.title}</span>
-              <span className="text-sm text-fg-subtle">{when(a.day, a.time, today, APPOINTMENT_WHEN)}</span>
+              <Muted>{when(a.day, a.time, today, APPOINTMENT_WHEN)}</Muted>
             </li>
           ))}
           {later.length > AFTER ? <li className="py-2 text-sm text-fg-subtle">and {later.length - AFTER} more</li> : null}
@@ -52,9 +54,11 @@ export function OverviewAppointments() {
 function QuestionsWaiting({ appointmentId }: { appointmentId: string }) {
   const { data: waiting } = useQuestionsQuery({ select: (questions) => openFor(questions, appointmentId).length });
   return (
-    <Link to="/planner/questions" className="-mt-1 flex min-h-11 w-fit items-center gap-1 text-sm font-medium text-fg-brand hover:underline">
-      {waiting === 0 ? "Nothing to ask yet: add a question" : waiting === 1 ? "1 question to ask" : `${waiting} questions to ask`}
-      <ChevronRight aria-hidden size={16} />
-    </Link>
+    <Button asChild inline intent="brand" className="-mt-1 min-h-11 w-fit gap-1">
+      <Link to="/planner/questions">
+        {waiting === 0 ? "Nothing to ask yet: add a question" : waiting === 1 ? "1 question to ask" : `${waiting} questions to ask`}
+        <ChevronRight aria-hidden size={16} />
+      </Link>
+    </Button>
   );
 }

@@ -1,4 +1,7 @@
+import { Body } from "@sixthshift/design-system/body";
 import { Button } from "@sixthshift/design-system/button";
+import { Card } from "@sixthshift/design-system/card";
+import { Muted } from "@sixthshift/design-system/muted";
 import { cn } from "@sixthshift/design-system/utils";
 import { useState } from "react";
 import { usePeopleQuery } from "../../../../../api/rpc/people";
@@ -27,18 +30,18 @@ export function QuietSwitch() {
     const by = people.find((p) => p.id === quiet.setBy)?.name;
     const since = formatDate(dayOf(quiet.setAt), { day: "numeric", month: "long" });
     return (
-      <div className="flex flex-col gap-4 rounded-xl border border-border-subtle bg-bg-normal p-4">
-        <p className="text-sm text-fg-normal">
+      <Card className="flex flex-col gap-4">
+        <Body>
           Expecting has been quiet since {since}
           {by ? `, when ${by} said ${quiet.kind === "loss" ? "you'd lost the baby" : "you'd had hard news"}` : null}. It stays this way until you choose.
-        </p>
+        </Body>
         {leaving ? (
           <div className="flex flex-col gap-3 rounded-lg bg-bg-subtle p-3">
-            <p className="text-sm text-fg-normal">
+            <Body>
               {quiet.kind === "news"
                 ? "Bring the weeks back? The week, the countdown and the tasks return for both of you, as they were."
                 : "Bring Expecting back as it was? The weeks, the countdown and the tasks return for both of you."}
-            </p>
+            </Body>
             <div className="flex flex-wrap gap-2">
               <Button
                 intent="brand"
@@ -66,33 +69,33 @@ export function QuietSwitch() {
             </Button>
           </div>
         )}
-      </div>
+      </Card>
     );
   }
 
   if (!choosing) {
     return (
-      <div className="flex flex-col gap-3 rounded-xl border border-border-subtle bg-bg-normal p-4">
-        <p className="text-sm text-fg-normal">
+      <Card className="flex flex-col gap-3">
+        <Body>
           If you've lost your baby, or had news that changes everything, Expecting can go quiet for both of you: the weeks, the countdown and the tasks put away
           until you choose, and support in their place.
-        </p>
+        </Body>
         <Button variant="outline" className="self-start" onClick={() => setChoosing(true)}>
           Something has happened
         </Button>
-      </div>
+      </Card>
     );
   }
 
   return (
-    <div className="flex flex-col gap-3 rounded-xl border border-border-subtle bg-bg-normal p-4">
+    <Card className="flex flex-col gap-3">
       <p className="text-sm font-medium text-fg-strong">We're so sorry. What has happened?</p>
       <div role="radiogroup" aria-label="What has happened?" className="flex flex-col gap-2">
         {QUIET_KINDS.map((k) => (
           <label
             key={k}
             className={cn(
-              "relative flex min-h-14 cursor-pointer flex-col justify-center gap-0.5 rounded-lg border px-4 py-3 has-focus-visible:outline-2 has-focus-visible:outline-offset-2 has-focus-visible:outline-focus-ring",
+              "relative flex min-h-14 cursor-pointer flex-col justify-center gap-0.5 rounded-lg border px-4 py-3 has-focus-visible:focus-ring",
               kind === k ? "border-border-brand ring-1 ring-border-brand" : "border-border-subtle hover:border-border-normal"
             )}
           >
@@ -106,7 +109,7 @@ export function QuietSwitch() {
               className="absolute inset-0 cursor-pointer appearance-none opacity-0"
             />
             <span className="font-medium text-fg-strong">{QUIET_LABELS[k].choose}</span>
-            <span className="text-sm text-fg-subtle">{QUIET_LABELS[k].detail}</span>
+            <Muted>{QUIET_LABELS[k].detail}</Muted>
           </label>
         ))}
       </div>
@@ -132,6 +135,6 @@ export function QuietSwitch() {
           Cancel
         </Button>
       </div>
-    </div>
+    </Card>
   );
 }

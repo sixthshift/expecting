@@ -1,3 +1,4 @@
+import { Caption } from "@sixthshift/design-system/caption";
 // The story zoomed out to the whole pregnancy: weeks 1–42 as one line, the
 // firsts as its landmarks, and where you are. A week opens the story at it.
 
@@ -34,7 +35,7 @@ export function PregnancyView({ items, withFirsts }: { items: readonly StoryItem
               onClick={() => onOpen(week)}
               aria-label={`Open ${weekLabel(week).toLowerCase()}`}
               style={{ left: at(week) }}
-              className="absolute top-3 size-3 -translate-x-1/2 rounded-full border-2 border-bg-normal bg-fg-brand focus-visible:ring-2 focus-visible:ring-border-focus"
+              className="absolute top-3 size-3 -translate-x-1/2 rounded-full border-2 border-bg-normal bg-fg-brand"
             />
           ) : null
         )}
@@ -43,12 +44,12 @@ export function PregnancyView({ items, withFirsts }: { items: readonly StoryItem
             You are here
           </span>
         ) : null}
-        <span aria-hidden className="absolute -top-2 left-0 text-xs text-fg-subtle">
+        <Caption aria-hidden className="absolute -top-2 left-0">
           1
-        </span>
-        <span aria-hidden className="absolute -top-2 right-0 text-xs text-fg-subtle">
+        </Caption>
+        <Caption aria-hidden className="absolute -top-2 right-0">
           42
-        </span>
+        </Caption>
       </div>
       {landmarks.length > 0 ? (
         <ol aria-label="Your firsts" className="flex flex-col gap-1">
@@ -60,7 +61,7 @@ export function PregnancyView({ items, withFirsts }: { items: readonly StoryItem
                 className="flex w-full items-center gap-3 rounded-md px-2 py-1.5 text-left hover:bg-bg-normal-hovered"
               >
                 <Star aria-hidden size={16} className="shrink-0 fill-current text-fg-brand" />
-                <span className="w-16 shrink-0 text-xs text-fg-subtle">{weekLabel(week)}</span>
+                <Caption className="w-16 shrink-0">{weekLabel(week)}</Caption>
                 <span className="text-fg-strong">{firstOf(mark.key).title}</span>
               </button>
             </li>

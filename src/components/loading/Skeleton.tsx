@@ -1,19 +1,24 @@
+import { Card } from "@sixthshift/design-system/card";
+import { Skeleton } from "@sixthshift/design-system/skeleton";
 import { cn } from "@sixthshift/design-system/utils";
 
-/**
- * A shape standing in for what's on its way: a soft block where words or a
- * card will be, breathing gently. For a page whose layout is known, so it
- * opens in its own shape instead of on a blank; the stork (Loading) is for
- * the app's first start, when there's no page yet to stand in for.
+/*
+ * Shapes standing in for what's on their way, built of the library's
+ * `Skeleton` (a step stronger than a card's fill, so it shows on one). For a
+ * page whose layout is known, so it opens in its own shape instead of on a
+ * blank; the stork (Loading) is for the app's first start, when there's no
+ * page yet to stand in for.
  */
-export function Skeleton({ className }: { className?: string }) {
-  return <div aria-hidden className={cn("animate-pulse rounded-md bg-bg-subtle motion-reduce:animate-none", className)} />;
-}
 
-/** Lines of text still to come: full width, the last one short, as a paragraph ends. */
-export function SkeletonText({ lines = 3, className }: { lines?: number; className?: string }) {
+/**
+ * Lines of text still to come: full width, the last one short, as a paragraph
+ * ends. With a `label`, it is the region still loading, said once to a screen
+ * reader ("Loading when to call"); without, it is part of a bigger one.
+ */
+export function SkeletonText({ lines = 3, label, className }: { lines?: number; label?: string; className?: string }) {
+  const region = label ? { role: "status", "aria-busy": true, "aria-label": label } : { "aria-hidden": true };
   return (
-    <div aria-hidden className={cn("flex flex-col gap-2", className)}>
+    <div {...region} className={cn("flex flex-col gap-2", className)}>
       {Array.from({ length: lines }, (_, i) => (
         // biome-ignore lint/suspicious/noArrayIndexKey: fixed placeholders, never reordered
         <Skeleton key={i} className={cn("h-3.5", i === lines - 1 && lines > 1 ? "w-3/5" : "w-full")} />
@@ -29,7 +34,7 @@ export function SkeletonText({ lines = 3, className }: { lines?: number; classNa
  */
 export function PageSkeleton() {
   return (
-    <div role="status" aria-label="Loading" className="mx-auto w-full max-w-6xl px-4 desktop:px-8">
+    <div role="status" aria-busy aria-label="Loading" className="mx-auto w-full max-w-6xl px-4 desktop:px-8">
       <div className="flex flex-col gap-3 pt-[max(1.5rem,env(safe-area-inset-top))] pb-6 desktop:pt-10 desktop:pb-8">
         <Skeleton className="h-8 w-40" />
         <Skeleton className="h-4 w-72 max-w-full" />
@@ -37,14 +42,14 @@ export function PageSkeleton() {
       <div className="grid gap-6 desktop:grid-cols-[minmax(0,3fr)_minmax(0,2fr)] desktop:gap-10">
         <div className="flex flex-col gap-4">
           <Skeleton className="h-5 w-32" />
-          <div className="flex flex-col gap-4 rounded-xl border border-border-subtle p-4">
+          <Card className="flex flex-col gap-4">
             <Skeleton className="h-5 w-1/2" />
             <SkeletonText lines={4} />
-          </div>
-          <div className="flex flex-col gap-4 rounded-xl border border-border-subtle p-4">
+          </Card>
+          <Card className="flex flex-col gap-4">
             <Skeleton className="h-5 w-2/5" />
             <SkeletonText lines={2} />
-          </div>
+          </Card>
         </div>
         <div className="hidden flex-col gap-3 desktop:flex">
           <Skeleton className="h-5 w-28" />

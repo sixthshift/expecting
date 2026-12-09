@@ -28,7 +28,7 @@ export function Pick({
   }
   return (
     <Button asChild intent={primary ? "brand" : undefined} variant={primary ? undefined : "outline"} size={size}>
-      <label className="cursor-pointer focus-within:ring-2 focus-within:ring-border-focus">
+      <label className="cursor-pointer has-focus-visible:focus-ring">
         <Icon aria-hidden size={size === "lg" ? 20 : 16} />
         {label}
         <input

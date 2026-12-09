@@ -1,3 +1,4 @@
+import { Body } from "@sixthshift/design-system/body";
 import { Button } from "@sixthshift/design-system/button";
 import { useState } from "react";
 import { logOutEverywhere } from "../../../../../api/rpc/people";
@@ -13,11 +14,11 @@ export function LogOut() {
   if (leaving)
     return (
       <div className="flex flex-col gap-3 rounded-lg bg-bg-subtle p-3">
-        <p className="text-sm text-fg-normal">
+        <Body>
           {leaving === "everywhere"
             ? "Log out on every phone and computer logged in as you, this one too? Each will ask for your password. Nothing is lost."
             : "Log out on this phone? Coming back takes your password. Nothing is lost."}
-        </p>
+        </Body>
         <div className="flex flex-wrap gap-2">
           <Button intent="danger" onClick={leave}>
             Yes, log out

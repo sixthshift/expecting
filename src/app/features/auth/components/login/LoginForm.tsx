@@ -1,4 +1,5 @@
 import { Button } from "@sixthshift/design-system/button";
+import { Caption } from "@sixthshift/design-system/caption";
 import { FormField } from "@sixthshift/design-system/form-field";
 import { TextInput } from "@sixthshift/design-system/text-input";
 import { getRouteApi } from "@tanstack/react-router";
@@ -81,7 +82,7 @@ export function LoginForm() {
           <Button type="submit" intent="brand" className="self-start" loading={pending}>
             Log in
           </Button>
-          <p className="text-xs text-fg-subtle">Forgotten it? The other of you can make you a link to choose a new one, in Settings.</p>
+          <Caption as="p">Forgotten it? The other of you can make you a link to choose a new one, in Settings.</Caption>
         </>
       ) : null}
     </form>

@@ -1,3 +1,4 @@
+import { Body } from "@sixthshift/design-system/body";
 import { Button } from "@sixthshift/design-system/button";
 import { ProgressBar } from "../../../../../components/ProgressBar";
 import { useSettingsPage } from "../../contexts/SettingsPageContext";
@@ -11,7 +12,7 @@ export function AnswersProgress() {
         <p className="font-display text-lg font-semibold text-fg-strong">
           {answered === total ? "Every question answered" : `${answered} of ${total} answered`}
         </p>
-        <p className="text-sm text-fg-normal">Each answer tailors what Expecting tells you to do, and when. Change any of them here.</p>
+        <Body>Each answer tailors what Expecting tells you to do, and when. Change any of them here.</Body>
         {/* On a surface, so it shows on the tint. */}
         <ProgressBar label="Questions answered" value={answered} max={total} className="mt-1 h-1.5 bg-bg-normal" />
       </div>

@@ -1,3 +1,4 @@
+import { Caption } from "@sixthshift/design-system/caption";
 import { useQuestionsQuery } from "../../../../../api/rpc/questions";
 
 /**
@@ -18,9 +19,7 @@ export function AppointmentRecord({ appointmentId }: { appointmentId: string }) 
         </div>
       ))}
       {unasked > 0 ? (
-        <p className="text-xs text-fg-subtle">
-          {unasked === 1 ? "1 question not asked: it's in Questions." : `${unasked} questions not asked: they're in Questions.`}
-        </p>
+        <Caption as="p">{unasked === 1 ? "1 question not asked: it's in Questions." : `${unasked} questions not asked: they're in Questions.`}</Caption>
       ) : null}
     </section>
   );

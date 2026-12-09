@@ -1,3 +1,5 @@
+import { Body } from "@sixthshift/design-system/body";
+import { Muted } from "@sixthshift/design-system/muted";
 import { ChevronRight } from "lucide-react";
 import { useEmergencyQuery } from "../../../../../api/rpc/emergency";
 import { itsTimeSaves } from "../../../../../api/rpc/itsTime";
@@ -38,8 +40,8 @@ export function Timer({ start }: { start: Start }) {
         onClick={() => (running ? end({ id: running.id, startId: start.id, startedAt: running.startedAt }) : begin({ id: newId(), startId: start.id }))}
         className={
           running
-            ? "flex min-h-24 flex-col items-center justify-center rounded-2xl border-2 border-border-brand bg-bg-brand-subtle text-fg-on-brand-subtle"
-            : "flex min-h-24 flex-col items-center justify-center rounded-2xl bg-bg-brand-strong text-fg-on-brand-strong hover:bg-bg-brand-strong-hovered"
+            ? "flex min-h-24 flex-col items-center justify-center rounded-xl border-2 border-border-brand bg-bg-brand-subtle text-fg-on-brand-subtle"
+            : "flex min-h-24 flex-col items-center justify-center rounded-xl bg-bg-brand-strong text-fg-on-brand-strong hover:bg-bg-brand-strong-hovered"
         }
       >
         <span className="text-xl font-semibold">{running ? "It's ended" : "One's started"}</span>
@@ -53,11 +55,11 @@ export function Timer({ start }: { start: Start }) {
         </p>
       ) : null}
       {hospitalSaid ? (
-        <p className="text-sm text-fg-normal">
+        <Body>
           Your hospital said: <span className="whitespace-pre-line">“{hospitalSaid}”</span>
-        </p>
+        </Body>
       ) : (
-        <p className="text-sm text-fg-subtle">There's no single rule: your hospital's advice comes first. If you're not sure, ring them.</p>
+        <Muted as="p">There's no single rule: your hospital's advice comes first. If you're not sure, ring them.</Muted>
       )}
 
       {last.length > 0 ? (

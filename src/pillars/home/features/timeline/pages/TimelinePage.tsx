@@ -105,7 +105,7 @@ export function TimelinePage() {
           onClick={() => scrollToWeek(now, true)}
           // Out of the way while the page scrolls down, as the "+" is; back on the way up.
           className={cn(
-            "fixed bottom-[calc(var(--tab-bar)+1rem)] left-1/2 z-10 -translate-x-1/2 shadow-sm transition-[translate,opacity] duration-(--motion-base)",
+            "fixed bottom-[calc(var(--tab-bar)+1rem)] left-1/2 z-content-sticky -translate-x-1/2 shadow-sm transition-[translate,opacity] duration-(--motion-base)",
             away ? "pointer-events-none translate-y-[calc(100%+1.5rem)] opacity-0 ease-(--ease-exit)" : "ease-(--ease-enter)"
           )}
         >

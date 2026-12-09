@@ -1,3 +1,4 @@
+import { Caption } from "@sixthshift/design-system/caption";
 import { cn } from "@sixthshift/design-system/utils";
 import { inWeeks } from "../../../../../lib/labels";
 import type { BarGroup } from "../../../../../lib/planner/weeks";
@@ -15,10 +16,10 @@ export function StageGroup({ group, focused, now }: { group: BarGroup; focused: 
       >
         <span>{group.title}</span>
         {group.key === "now" ? null : (
-          <span className="text-xs font-normal text-fg-subtle">
+          <Caption className="font-normal">
             {weekLabel(group.end)}
             {left === null ? null : ` · ${inWeeks(left)}`}
-          </span>
+          </Caption>
         )}
       </h2>
       <Bars bars={group.bars} />

@@ -1,4 +1,6 @@
+import { Body } from "@sixthshift/design-system/body";
 import { Button } from "@sixthshift/design-system/button";
+import { Muted } from "@sixthshift/design-system/muted";
 import { ToggleGroup } from "@sixthshift/design-system/toggle-group";
 import { getRouteApi } from "@tanstack/react-router";
 import { Shuffle } from "lucide-react";
@@ -35,7 +37,7 @@ export function BingoPage() {
   return (
     <DrawerTool tool={TOOLS.bingo}>
       {!me ? (
-        <p className="text-sm text-fg-normal">Say who's holding this phone, and you'll be dealt a card.</p>
+        <Body>Say who's holding this phone, and you'll be dealt a card.</Body>
       ) : (
         <div className="flex flex-col gap-5">
           <Winner mine={mine} theirs={theirs} other={other} />
@@ -69,7 +71,7 @@ export function BingoPage() {
               ) : null}
             </>
           ) : showing === "theirs" ? (
-            <p className="text-sm text-fg-subtle">{other} hasn't been dealt a card yet. They deal theirs when they open bingo on their phone.</p>
+            <Muted as="p">{other} hasn't been dealt a card yet. They deal theirs when they open bingo on their phone.</Muted>
           ) : (
             <Button intent="brand" className="w-fit" onClick={() => dealCard({ squares: deal() })}>
               <Shuffle aria-hidden size={16} /> Deal my card

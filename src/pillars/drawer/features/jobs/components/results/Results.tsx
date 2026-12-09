@@ -1,5 +1,7 @@
 import { Button } from "@sixthshift/design-system/button";
+import { Caption } from "@sixthshift/design-system/caption";
 import { Card } from "@sixthshift/design-system/card";
+import { Muted } from "@sixthshift/design-system/muted";
 import { jobsSaves } from "../../../../../../api/rpc/jobs";
 import { useSave } from "../../../../../../app/hooks/useSave";
 import { type Outcome, type Pick, type results, said } from "../../../../../../lib/drawer/jobs";
@@ -30,15 +32,15 @@ export function Results({ results: { toTalk, settled }, other }: { results: Retu
           <Card size="md" className="flex flex-col">
             <h2 className="mb-1 flex items-baseline gap-2 font-display text-lg font-semibold text-fg-strong">
               To talk about
-              <span className="font-sans text-sm font-normal text-fg-subtle">{toTalk.length}</span>
+              <Muted className="font-sans font-normal">{toTalk.length}</Muted>
             </h2>
             {toTalk.map((o) => (
               <div key={o.job.id} className="flex min-h-11 items-center gap-3 border-b border-border-subtle py-1 last:border-b-0">
                 <span className="flex min-w-0 flex-1 flex-col">
                   <span className="text-fg-strong">{o.job.title}</span>
-                  <span className="text-xs text-fg-subtle">
+                  <Caption>
                     You said {inLine(o.mine, other)}; {other} said {inLine(o.theirs, other)}
-                  </span>
+                  </Caption>
                 </span>
                 {change(o)}
               </div>
@@ -51,7 +53,7 @@ export function Results({ results: { toTalk, settled }, other }: { results: Retu
           <Card size="md" className="flex flex-col">
             <h2 className="mb-1 flex items-baseline gap-2 font-display text-lg font-semibold text-fg-strong">
               Settled
-              <span className="font-sans text-sm font-normal text-fg-subtle">{settled.length}</span>
+              <Muted className="font-sans font-normal">{settled.length}</Muted>
             </h2>
             {settled.map((o) => (
               <div key={o.job.id} className="flex min-h-11 items-center gap-3 border-b border-border-subtle py-1 last:border-b-0">

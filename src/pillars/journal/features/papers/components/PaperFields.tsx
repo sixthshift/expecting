@@ -1,3 +1,4 @@
+import { Caption } from "@sixthshift/design-system/caption";
 // What a paper is, its name, what it's about, its date, its words and whether
 // it's handy: the same fields to keep a new one and to change one. Never what
 // it says.
@@ -103,7 +104,7 @@ export function PaperFields({ draft, onChange, quiet }: { draft: PaperDraft; onC
           onValueChange={(value) => (value ? chooseKind(value as PaperKind) : null)}
           options={PAPER_KINDS.map((k) => ({ value: k, label: PAPER_KIND_LABEL[k] }))}
         />
-        {draft.kind ? <p className="text-xs text-fg-subtle">{PAPER_KIND_HINT[draft.kind]}</p> : null}
+        {draft.kind ? <Caption as="p">{PAPER_KIND_HINT[draft.kind]}</Caption> : null}
       </div>
       {offered.length > 0 ? (
         <FormField label="What it's about" description="Links it to its page in the Library. None of these is fine too.">
@@ -143,7 +144,7 @@ export function PaperFields({ draft, onChange, quiet }: { draft: PaperDraft; onC
       />
       <div className="flex flex-col gap-1">
         <Switch label="Keep handy" checked={handyOf(draft, quiet)} onCheckedChange={(on) => set({ handy: on })} />
-        <p className="text-xs text-fg-subtle">On top here and on Emergency info, and kept on each phone for when there's no signal.</p>
+        <Caption as="p">On top here and on Emergency info, and kept on each phone for when there's no signal.</Caption>
       </div>
     </>
   );

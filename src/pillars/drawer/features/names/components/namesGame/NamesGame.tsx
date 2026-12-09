@@ -1,4 +1,6 @@
 import { Button } from "@sixthshift/design-system/button";
+import { Caption } from "@sixthshift/design-system/caption";
+import { Muted } from "@sixthshift/design-system/muted";
 import { ToggleGroup } from "@sixthshift/design-system/toggle-group";
 import { Undo2 } from "lucide-react";
 import { useMemo, useState } from "react";
@@ -85,7 +87,9 @@ export function NamesGame({
         {next ? (
           <SwipeDeck key={next.name} card={next} under={cards[1]} showSex={filter === "all"} superLeft={superLeft} onVote={(how) => vote(next, how)} />
         ) : (
-          <p className="py-16 text-sm text-fg-subtle">You've voted on every name. Add some more.</p>
+          <Muted as="p" className="py-16">
+            You've voted on every name. Add some more.
+          </Muted>
         )}
         {/* Kept in its place when there's nothing to undo, so the page doesn't jump. */}
         <Button variant="ghost" size="sm" onClick={undo} aria-label={last ? `Undo ${last}` : "Undo"} className={last ? "" : "invisible"}>
@@ -97,9 +101,9 @@ export function NamesGame({
 
       <AddName />
 
-      <p className="text-xs text-fg-subtle">
+      <Caption as="p">
         Names from the registers of births of {DECK_PLACES.map((p) => p.place).join(", ")}: {DECK_CREDIT}.
-      </p>
+      </Caption>
     </div>
   );
 }

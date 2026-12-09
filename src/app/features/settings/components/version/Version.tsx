@@ -1,3 +1,4 @@
+import { Caption } from "@sixthshift/design-system/caption";
 import { useState } from "react";
 import { compareVersions, releases } from "../../../../../content/releases";
 import { COMMIT, VERSION } from "../../../../../lib/version";
@@ -9,7 +10,7 @@ export function Version() {
   const shown = releases.filter((r) => compareVersions(r.version, VERSION) <= 0);
 
   return (
-    <div className="flex flex-wrap items-center gap-x-2 text-xs text-fg-subtle">
+    <Caption as="div" className="flex flex-wrap items-center gap-x-2">
       <span>
         Expecting {VERSION}
         {COMMIT ? ` · ${COMMIT}` : ""}
@@ -27,6 +28,6 @@ export function Version() {
         </>
       ) : null}
       {open ? <ReleaseNotes title="What's changed in Expecting" shown={shown} onClose={() => setOpen(false)} /> : null}
-    </div>
+    </Caption>
   );
 }

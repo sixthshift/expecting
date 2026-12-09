@@ -1,3 +1,4 @@
+import { Muted } from "@sixthshift/design-system/muted";
 import { Link } from "@tanstack/react-router";
 import { inWeeks } from "../../../../lib/labels";
 import { weekLabel } from "../../../../lib/timeline";
@@ -28,9 +29,9 @@ export function RunUp() {
             >
               <span className="flex flex-wrap items-baseline justify-between gap-x-3">
                 <span className="font-medium text-fg-strong group-hover:underline">{stage.title}</span>
-                <span className="text-sm text-fg-subtle">
+                <Muted>
                   {now === null ? weekLabel(stage.end) : inWeeks(stage.end - now)} · {stage.ahead.length} left
-                </span>
+                </Muted>
               </span>
               {total > 0 ? (
                 <span role="img" aria-label={`${stage.done.length} of ${total} done`} className="flex h-1.5 overflow-hidden rounded-full bg-bg-subtle">

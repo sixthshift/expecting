@@ -1,4 +1,5 @@
 import { Button } from "@sixthshift/design-system/button";
+import { Caption } from "@sixthshift/design-system/caption";
 import { Card } from "@sixthshift/design-system/card";
 import { toast } from "@sixthshift/design-system/overlay";
 import { useState } from "react";
@@ -52,7 +53,7 @@ export function AskedQuestion({ question, where = false }: { question: Question;
       </div>
       <Source question={question} />
       {question.answer ? <p className="mt-1 whitespace-pre-wrap text-fg-normal">{question.answer}</p> : null}
-      <div className="mt-2 flex flex-wrap items-center justify-between gap-2 text-xs text-fg-subtle">
+      <Caption as="div" className="mt-2 flex flex-wrap items-center justify-between gap-2">
         <span>Asked {at ? `at ${appointmentName(at, today)}` : fullDate(dayOf(question.askedAt!))}</span>
         {again ? (
           <span>Asking again, {appointmentName(again, today)}</span>
@@ -68,7 +69,7 @@ export function AskedQuestion({ question, where = false }: { question: Question;
             Ask again
           </Button>
         )}
-      </div>
+      </Caption>
       {booking ? <BookFirst question={question.text} onBooked={askAt} onClose={() => setBooking(false)} /> : null}
     </Card>
   );

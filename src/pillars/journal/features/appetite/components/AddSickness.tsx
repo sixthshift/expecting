@@ -1,4 +1,5 @@
 import { Button } from "@sixthshift/design-system/button";
+import { Muted } from "@sixthshift/design-system/muted";
 import { TextInput } from "@sixthshift/design-system/text-input";
 import { useState } from "react";
 import { appetiteSaves, useAppetiteQuery } from "../../../../../api/rpc/appetite";
@@ -75,7 +76,7 @@ export function AddSickness({ onAdded }: { onAdded?: (id: string) => void }) {
       <HowPicker value={made?.how ?? null} onChoose={choose} />
       {made ? (
         <>
-          <p className="text-sm text-fg-subtle">Kept. Anything else, if you want.</p>
+          <Muted as="p">Kept. Anything else, if you want.</Muted>
           <MoreAboutIt
             key={made.id}
             entry={made}

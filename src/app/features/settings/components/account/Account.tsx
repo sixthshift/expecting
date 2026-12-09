@@ -1,3 +1,5 @@
+import { Body } from "@sixthshift/design-system/body";
+import { Card } from "@sixthshift/design-system/card";
 import { usePeopleQuery } from "../../../../../api/rpc/people";
 import { otherOf, ROLE_NAMES } from "../../../../../lib/people";
 import { ChangePassword } from "./ChangePassword";
@@ -15,19 +17,19 @@ export function Account() {
   const other = otherOf(people.people, people.me);
 
   return (
-    <div className="flex flex-col gap-4 rounded-xl border border-border-subtle bg-bg-normal p-4">
-      <p className="text-sm text-fg-normal">
+    <Card className="flex flex-col gap-4">
+      <Body>
         {people.me ? (
           <>
             Logged in as <span className="font-semibold">{people.me.name}</span>.
           </>
         ) : null}{" "}
         {other ? `Expecting is shared with ${other.name}.` : null}
-      </p>
+      </Body>
       {people.openRole ? <Invite who={ROLE_NAMES[people.openRole]} /> : null}
       {other ? <Reset name={other.name} /> : null}
       <ChangePassword />
       <LogOut />
-    </div>
+    </Card>
   );
 }

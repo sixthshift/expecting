@@ -1,3 +1,4 @@
+import { Caption } from "@sixthshift/design-system/caption";
 import { Card } from "@sixthshift/design-system/card";
 import type { DayRead } from "../../../../content/days";
 import { ItemBody } from "../../../library/components/content/ItemBody";
@@ -8,7 +9,7 @@ export function Read({ read, label, titles }: { read: DayRead; label: string; ti
   return (
     <Card className="w-full">
       <article className="flex flex-col gap-2">
-        <span className="text-xs font-semibold tracking-widest text-fg-subtle uppercase">{label}</span>
+        <Caption className="font-semibold tracking-widest uppercase">{label}</Caption>
         <h3 className="text-lg leading-snug font-display font-semibold text-fg-strong">{read.title}</h3>
         <ItemBody doc={read.body} className="max-w-prose" />
         {links.length > 0 ? (

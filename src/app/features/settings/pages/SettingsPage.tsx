@@ -1,3 +1,4 @@
+import { Muted } from "@sixthshift/design-system/muted";
 import { useQuietQuery } from "../../../../api/rpc/quiet";
 import { Section } from "../../../../components/Page";
 import { PillarLayout } from "../../../components/layout/PillarLayout";
@@ -61,7 +62,7 @@ function SectionBody() {
     case "extras":
       return (
         <Section id="settings-extras" title="Extras">
-          <p className="text-sm text-fg-subtle">The parts of Expecting you choose. Each is off until one of you turns it on, and off means gone.</p>
+          <Muted as="p">The parts of Expecting you choose. Each is off until one of you turns it on, and off means gone.</Muted>
           <ExtrasList />
         </Section>
       );

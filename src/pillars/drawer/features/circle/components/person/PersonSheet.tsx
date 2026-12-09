@@ -1,3 +1,4 @@
+import { Body } from "@sixthshift/design-system/body";
 import { Button } from "@sixthshift/design-system/button";
 import { DatePicker } from "@sixthshift/design-system/date-picker";
 import { FormField } from "@sixthshift/design-system/form-field";
@@ -67,19 +68,13 @@ export function PersonSheet({ person, view, onClose }: { person: CirclePerson; v
               maxLength={200}
             />
             <FormField label="Their day on the meal train">
-              <DatePicker
-                value={mealDay ?? undefined}
-                onValueChange={(d) => setMealDay((d as ISODate | undefined) ?? null)}
-                segmentOrder="dmy"
-                weekStartsOn={1}
-                clearable
-              />
+              <DatePicker value={mealDay ?? undefined} onValueChange={(d) => setMealDay((d as ISODate | undefined) ?? null)} clearable />
             </FormField>
           </>
         ) : null}
         {confirming ? (
           <div className="flex flex-col gap-2 rounded-md border border-border-subtle p-3">
-            <p className="text-sm text-fg-normal">Delete {person.name}? What they gave goes too.</p>
+            <Body>Delete {person.name}? What they gave goes too.</Body>
             <div className="flex gap-2">
               <Button
                 type="button"

@@ -1,3 +1,4 @@
+import { LOCALE } from "./locale";
 // Calendar dates as ISO strings ("2026-10-27"), with the arithmetic the
 // timeline needs, and times of day as kept ("09:30"). Days are counted in UTC
 // so daylight saving never makes a day 23 or 25 hours long; "today" is the
@@ -46,7 +47,7 @@ export function dayOf(at: string): ISODate {
 
 /** "Tue, 27 Oct 2026", en-AU. */
 export function formatDate(date: ISODate, opts: Intl.DateTimeFormatOptions = { weekday: "short", day: "numeric", month: "short", year: "numeric" }): string {
-  return new Intl.DateTimeFormat("en-AU", { ...opts, timeZone: "UTC" }).format(new Date(toUTC(date)));
+  return new Intl.DateTimeFormat(LOCALE, { ...opts, timeZone: "UTC" }).format(new Date(toUTC(date)));
 }
 
 /** A time as kept: HH:MM, from "09:30" or the time picker's "09:30:00". */
@@ -66,4 +67,10 @@ export function timeNow(now: Date = new Date()): string {
 export function formatTime(time: string): string {
   const [h, m] = time.split(":").map(Number) as [number, number];
   return `${h % 12 || 12}:${String(m).padStart(2, "0")} ${h < 12 ? "am" : "pm"}`;
+}
+
+/** A moment (an ISO time) on this phone's clock: "Thursday 10 December at 2:15 pm". */
+export function formatMoment(at: string): string {
+  const when = new Date(at);
+  return `${formatDate(dayOf(at), { weekday: "long", day: "numeric", month: "long" })} at ${formatTime(timeNow(when))}`;
 }

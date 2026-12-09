@@ -1,3 +1,4 @@
+import { Body } from "@sixthshift/design-system/body";
 // After a hard couple of weeks, a quiet suggestion to talk to someone, shown
 // only to the person it's about (hardFortnight in src/lib/journal/feelings.ts). It
 // never names a condition. Dismissed, it stays away for a fortnight, on this
@@ -53,7 +54,7 @@ export function HardFortnight() {
           <h2 id="hard-fortnight" className="font-display font-semibold text-fg-strong">
             It's been a hard couple of weeks
           </h2>
-          <p className="text-sm text-fg-normal">Low or anxious feelings that last more than two weeks are worth talking about with your GP or midwife.</p>
+          <Body>Low or anxious feelings that last more than two weeks are worth talking about with your GP or midwife.</Body>
         </div>
       </div>
       <Support itemId={supportItem(me.role)} />

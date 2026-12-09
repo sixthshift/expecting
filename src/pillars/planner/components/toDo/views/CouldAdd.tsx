@@ -1,3 +1,4 @@
+import { Caption } from "@sixthshift/design-system/caption";
 import { cn } from "@sixthshift/design-system/utils";
 import { Plus } from "lucide-react";
 import type { Trackable } from "../../../../../lib/planner/tracking";
@@ -21,10 +22,10 @@ export function CouldAdd({ entry, card = false }: { entry: Trackable; card?: boo
         <ItemLink itemId={entry.item.id} className={cn("text-fg-normal hover:underline", card && "text-sm font-medium")}>
           {entry.item.title}
         </ItemLink>
-        <span className="text-xs text-fg-subtle">
+        <Caption>
           Not on your To do · {n === 1 ? entry.tasks[0]!.title : `${n} things`}
           {entry.until !== null ? `, by week ${entry.until}` : ""}
-        </span>
+        </Caption>
       </div>
       <span className={card ? "ml-8 basis-full pb-1" : undefined}>
         <TrackButton item={entry.item} short />

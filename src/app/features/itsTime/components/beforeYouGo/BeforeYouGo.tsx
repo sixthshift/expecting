@@ -1,5 +1,6 @@
 import { Button } from "@sixthshift/design-system/button";
 import { Checkbox } from "@sixthshift/design-system/checkbox";
+import { Muted } from "@sixthshift/design-system/muted";
 import { Link } from "@tanstack/react-router";
 import { ChevronRight } from "lucide-react";
 import { useChecklistQuery } from "../../../../../api/rpc/checklist";
@@ -69,10 +70,10 @@ export function BeforeYouGo() {
               The bag
               <ChevronRight aria-hidden size={16} />
             </Link>
-            <span className="text-sm text-fg-subtle">
+            <Muted>
               {bag.total === 0 ? "Nothing on it yet." : bag.packed >= bag.total ? "Packed." : `${bag.packed} of ${bag.total} packed: take what's ready.`} Then
               the last things:
-            </span>
+            </Muted>
             <ul className="flex flex-col pl-2">{bag.lastThings.map((l) => box(l.id, l.title))}</ul>
           </li>
         )}

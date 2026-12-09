@@ -1,3 +1,4 @@
+import { Muted } from "@sixthshift/design-system/muted";
 import { Phone } from "lucide-react";
 import { telHref } from "../../../../../lib/emergency";
 
@@ -7,7 +8,7 @@ export function CallRow({ label, about, phone }: { label: string; about?: string
     <li className="flex items-center justify-between gap-3 px-4 py-3">
       <div className="flex min-w-0 flex-col">
         <span className="font-medium text-fg-strong">{label}</span>
-        {about ? <span className="whitespace-pre-line text-sm text-fg-subtle">{about}</span> : null}
+        {about ? <Muted className="whitespace-pre-line">{about}</Muted> : null}
       </div>
       {phone ? (
         <a

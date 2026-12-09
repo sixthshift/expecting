@@ -1,4 +1,5 @@
 import { Button } from "@sixthshift/design-system/button";
+import { Caption } from "@sixthshift/design-system/caption";
 import { Textarea } from "@sixthshift/design-system/textarea";
 import { ToggleGroup } from "@sixthshift/design-system/toggle-group";
 import { useState } from "react";
@@ -51,7 +52,7 @@ export function MoreWords({ feeling, onDone }: { feeling: OwnFeeling; onDone: (m
             Done
           </Button>
         }
-        extra={<p className="text-xs text-fg-subtle">{other ? `${other.name} sees how you are, not these words.` : "Only you see these words."}</p>}
+        extra={<Caption as="p">{other ? `${other.name} sees how you are, not these words.` : "Only you see these words."}</Caption>}
       />
     </form>
   );

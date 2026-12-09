@@ -22,7 +22,7 @@ export function WarningSigns() {
       <h3 id="when-to-call" className="font-semibold text-fg-strong">
         When to call
       </h3>
-      <Suspense fallback={<SkeletonText lines={6} className="py-2" />}>
+      <Suspense fallback={<SkeletonText lines={6} label="Loading when to call" className="py-2" />}>
         <Signs item={guide} />
       </Suspense>
       <ItemLink itemId={guide.id} className="flex min-h-11 w-fit items-center gap-1 text-sm text-fg-subtle hover:text-fg-normal">

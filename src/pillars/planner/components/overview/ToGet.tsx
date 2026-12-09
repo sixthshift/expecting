@@ -1,3 +1,4 @@
+import { Muted } from "@sixthshift/design-system/muted";
 import { Link } from "@tanstack/react-router";
 import { inPlanner, leftSaying } from "../../../../lib/planner/lists/summaries";
 import { listIcon } from "../../features/lists/components/icons";
@@ -25,14 +26,14 @@ export function ToGet() {
                   <Icon aria-hidden size={16} className="text-fg-brand" />
                   {list.title}
                 </span>
-                <span className="text-sm text-fg-subtle">{leftSaying(list.id, list)}</span>
+                <Muted>{leftSaying(list.id, list)}</Muted>
               </span>
               {list.total > 0 ? <Bar got={list.got} arranged={list.arranged} total={list.total} /> : null}
               {list.next.length > 0 ? (
-                <span className="text-sm text-fg-subtle">
+                <Muted>
                   {list.next.join(" · ")}
                   {list.left > list.next.length ? ` · and ${list.left - list.next.length} more` : ""}
-                </span>
+                </Muted>
               ) : null}
             </Link>
           );

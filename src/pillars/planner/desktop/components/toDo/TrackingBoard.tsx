@@ -1,4 +1,6 @@
+import { Caption } from "@sixthshift/design-system/caption";
 import { Card } from "@sixthshift/design-system/card";
+import { Muted } from "@sixthshift/design-system/muted";
 import { useChecklistQuery } from "../../../../../api/rpc/checklist";
 import { extra } from "../../../../../app/features/settings/model/extras";
 import type { ByTracking, Card as EntryCard, OnBecause } from "../../../../../lib/planner/views";
@@ -25,9 +27,9 @@ const COLUMNS: { because: OnBecause; title: string }[] = [
 export function TrackingBoard({ tracking }: { tracking: ByTracking }) {
   return (
     <>
-      <p className="max-w-prose text-sm text-fg-subtle">
+      <Muted as="p" className="max-w-prose">
         To do starts with what costs you if it's missed, and each extra's part once it's on. Add what's for you; take off what isn't.
-      </p>
+      </Muted>
       <Board label="What's on To do, and why">
         {COLUMNS.map(({ because, title }) => {
           const cards = tracking.on.filter((c) => c.because === because);
@@ -40,7 +42,11 @@ export function TrackingBoard({ tracking }: { tracking: ByTracking }) {
           );
         })}
         <Column id="todo-offers" title="You could add" count={tracking.offers.length}>
-          {tracking.offers.length === 0 ? <p className="px-1 text-sm text-fg-subtle">Nothing else for now.</p> : null}
+          {tracking.offers.length === 0 ? (
+            <Muted as="p" className="px-1">
+              Nothing else for now.
+            </Muted>
+          ) : null}
           {tracking.offers.map((entry) => (
             <CouldAdd key={entry.item.id} entry={entry} card />
           ))}
@@ -73,11 +79,11 @@ function EntryCardView({ card }: { card: EntryCard }) {
         </ItemLink>
         <TrackButton item={card.item} />
       </div>
-      <p className="px-3 text-xs text-fg-subtle">
+      <Caption as="p" className="px-3">
         {from}
         {card.next === null ? "all done" : `next by week ${card.next}`}
         {done > 0 && left.length > 0 ? ` · ${done} done` : ""}
-      </p>
+      </Caption>
       {left.map((task) => (
         <ToDoRow key={task.id} task={task} narrow />
       ))}

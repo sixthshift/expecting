@@ -1,6 +1,8 @@
 import { Badge } from "@sixthshift/design-system/badge";
+import { Body } from "@sixthshift/design-system/body";
 import { Button } from "@sixthshift/design-system/button";
 import { Card } from "@sixthshift/design-system/card";
+import { Muted } from "@sixthshift/design-system/muted";
 import { toast } from "@sixthshift/design-system/overlay";
 import { CalendarPlus, MapPin, Pencil, Trash2 } from "lucide-react";
 import { useState } from "react";
@@ -73,19 +75,19 @@ export function AppointmentCard({ appointment, size = "sm" }: { appointment: App
       <div className="flex items-start gap-2">
         <div className="flex flex-1 flex-col gap-0.5">
           <p className={size === "md" ? "font-display text-lg font-semibold text-fg-strong" : "font-medium text-fg-strong"}>{appointment.title}</p>
-          <p className="flex flex-wrap items-center gap-x-2 text-sm text-fg-normal">
+          <Body className="flex flex-wrap items-center gap-x-2">
             {when(appointment.day, appointment.time, today, APPOINTMENT_WHEN)}
             {soon ? (
               <Badge size="sm" variant="soft" intent={soon === "Today" ? "brand" : "neutral"}>
                 {soon}
               </Badge>
             ) : null}
-          </p>
+          </Body>
           {appointment.place ? (
-            <p className="flex items-center gap-1 text-sm text-fg-subtle">
+            <Muted as="p" className="flex items-center gap-1">
               <MapPin aria-hidden size={14} className="shrink-0" />
               {appointment.place}
-            </p>
+            </Muted>
           ) : null}
         </div>
         <Button variant="ghost" size="sm" iconOnly aria-label={`Change "${appointment.title}"`} onClick={() => setEditing(true)}>
@@ -95,7 +97,7 @@ export function AppointmentCard({ appointment, size = "sm" }: { appointment: App
           <Trash2 aria-hidden size={16} />
         </Button>
       </div>
-      {appointment.notes ? <p className="mt-2 whitespace-pre-wrap text-sm text-fg-normal">{appointment.notes}</p> : null}
+      {appointment.notes ? <Body className="mt-2 whitespace-pre-wrap">{appointment.notes}</Body> : null}
       {appointment.day < today ? <AppointmentRecord appointmentId={appointment.id} /> : null}
       {appointment.day >= today ? (
         <a

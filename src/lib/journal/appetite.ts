@@ -1,3 +1,4 @@
+import { LOCALE } from "../locale";
 // Sickness and cravings: being sick, a craving, or something gone off, kept
 // by either of you on its day. Shown back so you can answer the midwife's
 // "since when? how often? getting better?", and for fun later ("pickles, 14
@@ -164,7 +165,7 @@ export type Tally = { what: string; times: number; first: ISODate; last: ISODate
 
 /** How a craving is matched: "Pickles" and " pickles " are the same. */
 function keyOf(what: string): string {
-  return what.trim().toLocaleLowerCase("en-AU").replace(/\s+/g, " ");
+  return what.trim().toLocaleLowerCase(LOCALE).replace(/\s+/g, " ");
 }
 
 /** Everything craved (or gone off), most times first, then most recent: "pickles, 14 times". */

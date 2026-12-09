@@ -1,3 +1,4 @@
+import { Caption } from "@sixthshift/design-system/caption";
 import { cn } from "@sixthshift/design-system/utils";
 import { ChevronDown } from "lucide-react";
 import { type ReactNode, useId, useState } from "react";
@@ -53,10 +54,10 @@ export function ExtraPitch({
 /** "Adds 2 to-dos · 1 already past due", the note a warning when it's late. */
 function Line({ line }: { line: AddsLine }) {
   return (
-    <span className="text-xs text-fg-subtle">
+    <Caption>
       {line.text}
       {line.note ? <span className={cn(line.late && "font-medium text-fg-warning")}> · {line.note}</span> : null}
-    </span>
+    </Caption>
   );
 }
 

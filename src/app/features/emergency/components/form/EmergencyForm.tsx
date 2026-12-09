@@ -1,6 +1,7 @@
 import { Button } from "@sixthshift/design-system/button";
 import { Checkbox } from "@sixthshift/design-system/checkbox";
 import { FormField } from "@sixthshift/design-system/form-field";
+import { SectionTitle } from "@sixthshift/design-system/section-title";
 import { TextInput } from "@sixthshift/design-system/text-input";
 import { Textarea } from "@sixthshift/design-system/textarea";
 import { type FormEvent, useState } from "react";
@@ -24,7 +25,9 @@ export function EmergencyForm({ emergency, done }: { emergency: EmergencyInfo; d
     <form onSubmit={submit} className="flex flex-col gap-6">
       {EMERGENCY.map((group) => (
         <fieldset key={group.id} className="flex flex-col gap-4">
-          <legend className="mb-3 text-sm font-semibold tracking-wide text-fg-subtle uppercase">{group.title}</legend>
+          <legend className="mb-3">
+            <SectionTitle>{group.title}</SectionTitle>
+          </legend>
           {group.fields.map((field) =>
             field.kind === "tick" ? (
               <Checkbox

@@ -37,8 +37,6 @@ export function AddTask({ text, onAdded }: { text?: string; onAdded?: () => void
         <DatePicker
           value={dueOn}
           onValueChange={(d) => (d ? setDueOn(d as ISODate) : null)}
-          segmentOrder="dmy"
-          weekStartsOn={1}
           clearable={false}
           minDate={today}
           maxDate={last && last > today ? last : undefined}

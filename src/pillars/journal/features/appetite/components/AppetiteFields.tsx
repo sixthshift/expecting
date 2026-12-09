@@ -1,3 +1,4 @@
+import { Caption } from "@sixthshift/design-system/caption";
 import { cn } from "@sixthshift/design-system/utils";
 import { useId } from "react";
 import { HOW_LABEL, HOWS, type How } from "../../../../../lib/journal/appetite";
@@ -17,13 +18,13 @@ export function HowPicker({ value, onChoose }: { value: How | null; onChoose: (h
           <label
             key={how}
             className={cn(
-              "flex min-h-16 cursor-pointer flex-col items-center justify-center gap-0.5 rounded-lg border px-2 py-2 text-center text-sm transition-colors has-focus-visible:outline-2 has-focus-visible:outline-focus-ring",
+              "flex min-h-16 cursor-pointer flex-col items-center justify-center gap-0.5 rounded-lg border px-2 py-2 text-center text-sm transition-colors has-focus-visible:focus-ring",
               chosen ? "border-border-brand bg-bg-brand-subtle font-medium text-fg-on-brand-subtle" : "border-border-subtle text-fg-normal hover:bg-bg-subtle"
             )}
           >
             <input type="radio" name={name} value={how} checked={chosen} onChange={() => onChoose(how)} className="sr-only" />
             <span>{HOW_LABEL[how]}</span>
-            <span className="text-xs font-normal text-fg-subtle">{HOW_HINT[how]}</span>
+            <Caption className="font-normal">{HOW_HINT[how]}</Caption>
           </label>
         );
       })}

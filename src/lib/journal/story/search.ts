@@ -1,3 +1,4 @@
+import { LOCALE } from "../../locale";
 // Looking through the story: the words each line can be found by.
 
 import { nightLine } from "../../itsTime";
@@ -41,14 +42,14 @@ function storyText(item: StoryItem, name: Namer = () => null): string {
         return [item.moment.kind === "full" ? "full house" : "bingo", "bingo"];
     }
   })();
-  return [...words, name(item.by)].filter(Boolean).join(" ").toLocaleLowerCase("en-AU");
+  return [...words, name(item.by)].filter(Boolean).join(" ").toLocaleLowerCase(LOCALE);
 }
 
 /** Whether a line has every word of `query`, in any case. An empty query matches all. */
 export function storyMatches(item: StoryItem, query: string, name?: Namer): boolean {
   const text = storyText(item, name);
   return query
-    .toLocaleLowerCase("en-AU")
+    .toLocaleLowerCase(LOCALE)
     .split(/\s+/)
     .filter(Boolean)
     .every((w) => text.includes(w));

@@ -1,3 +1,4 @@
+import { SectionTitle } from "@sixthshift/design-system/section-title";
 import { Link } from "@tanstack/react-router";
 import { ArrowLeft } from "lucide-react";
 import { TOPICS, VERDICTS } from "../../../../content/schema";
@@ -92,7 +93,7 @@ export function Shelf({ narrowing }: { narrowing: Narrowing }) {
         <div className="flex flex-col gap-8">
           {groups.map((g) => (
             <section key={g.key} aria-label={g.title} className="flex flex-col gap-3">
-              <h2 className="text-sm font-semibold tracking-wide text-fg-subtle uppercase">{g.title}</h2>
+              <SectionTitle as="h2">{g.title}</SectionTitle>
               <Rows items={g.items} list={list} />
             </section>
           ))}

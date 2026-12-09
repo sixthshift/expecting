@@ -1,5 +1,7 @@
 import { Badge } from "@sixthshift/design-system/badge";
 import { Button } from "@sixthshift/design-system/button";
+import { Caption } from "@sixthshift/design-system/caption";
+import { Muted } from "@sixthshift/design-system/muted";
 import { toast } from "@sixthshift/design-system/overlay";
 import { checklistSaves } from "../../../../api/rpc/checklist";
 import { useSave } from "../../../../app/hooks/useSave";
@@ -23,7 +25,11 @@ export function TheOneThing({ thing, after }: { thing: OneThing; after: OneThing
   return (
     <div className="flex flex-col gap-2">
       <Shown thing={thing} />
-      {after && after.kind !== "read" ? <p className="px-1 text-sm text-fg-subtle">Then: {thenLabel(after)}</p> : null}
+      {after && after.kind !== "read" ? (
+        <Muted as="p" className="px-1">
+          Then: {thenLabel(after)}
+        </Muted>
+      ) : null}
     </div>
   );
 }
@@ -53,7 +59,7 @@ function TaskFirst({ toDo, now }: { toDo: ToDo; now: Week }) {
   }
   return (
     <section aria-labelledby="one-thing" className="flex flex-col gap-3 rounded-xl border border-border-brand bg-bg-normal p-5 shadow-sm">
-      <p className="flex flex-wrap items-center gap-2 text-xs font-semibold tracking-widest text-fg-subtle uppercase">
+      <Caption as="p" className="flex flex-wrap items-center gap-2 font-semibold tracking-widest uppercase">
         Next
         {late ? (
           <Badge size="sm" variant="soft" intent="warning">
@@ -63,7 +69,7 @@ function TaskFirst({ toDo, now }: { toDo: ToDo; now: Week }) {
           <span className="font-normal tracking-normal normal-case">· {whenToDo(toDo, now)}</span>
         )}
         <Whose who={task.who} />
-      </p>
+      </Caption>
       <h2 id="one-thing" className="font-display text-2xl font-semibold text-fg-strong">
         {task.title}
       </h2>

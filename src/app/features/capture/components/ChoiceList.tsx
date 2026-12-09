@@ -1,3 +1,4 @@
+import { Caption } from "@sixthshift/design-system/caption";
 import {
   CalendarClock,
   Camera,
@@ -48,9 +49,7 @@ export function ChoiceList({ choices, onChoose }: { choices: readonly Capture[];
               <Icon aria-hidden size={20} className="shrink-0 text-fg-brand" />
               <span className="flex flex-col">
                 <span data-choice>{label}</span>
-                <span id={`becomes-${c}`} className="text-xs text-fg-subtle">
-                  {becomes}
-                </span>
+                <Caption id={`becomes-${c}`}>{becomes}</Caption>
               </span>
             </button>
           </li>

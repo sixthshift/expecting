@@ -1,5 +1,7 @@
 import { Button } from "@sixthshift/design-system/button";
+import { Caption } from "@sixthshift/design-system/caption";
 import { Modal } from "@sixthshift/design-system/modal";
+import { Muted } from "@sixthshift/design-system/muted";
 import { Star } from "lucide-react";
 import { useState } from "react";
 import { useFirstsQuery } from "../../../../../../api/rpc/firsts";
@@ -15,19 +17,11 @@ function FirstLine({ mark }: { mark: FirstMark & { day: string } }) {
   const words = mark.words[0]?.body;
   return (
     <>
-      <button
-        type="button"
-        onClick={() => setOpen(true)}
-        className="flex w-full items-start gap-3 rounded-md px-2 py-2 text-left hover:bg-bg-normal-hovered focus-visible:ring-2 focus-visible:ring-border-focus"
-      >
+      <button type="button" onClick={() => setOpen(true)} className="flex w-full items-start gap-3 rounded-md px-2 py-2 text-left hover:bg-bg-normal-hovered">
         <Star aria-hidden size={18} className="mt-0.5 shrink-0 fill-current text-fg-brand" />
         <span className="flex flex-col">
           <span className="font-medium text-fg-strong">{firstOf(mark.key).title}</span>
-          {words ? (
-            <span className="line-clamp-2 text-sm text-fg-normal">{words}</span>
-          ) : (
-            <span className="text-sm text-fg-subtle">{firstOf(mark.key).question}</span>
-          )}
+          {words ? <span className="line-clamp-2 text-sm text-fg-normal">{words}</span> : <Muted>{firstOf(mark.key).question}</Muted>}
         </span>
       </button>
       {open ? <FirstSheet mark={mark} onClose={() => setOpen(false)} /> : null}
@@ -53,7 +47,7 @@ export function FirstsCollection() {
       <ol className="flex flex-col">
         {marked.map((m) => (
           <li key={m.key} className="flex items-start gap-3">
-            <span className="w-20 shrink-0 pt-2 text-xs text-fg-subtle">{weekdayDate(m.day as ISODate)}</span>
+            <Caption className="w-20 shrink-0 pt-2">{weekdayDate(m.day as ISODate)}</Caption>
             <span className="flex-1">
               <FirstLine mark={m} />
             </span>

@@ -1,4 +1,5 @@
 import { Card } from "@sixthshift/design-system/card";
+import { Muted } from "@sixthshift/design-system/muted";
 import { ProgressBar } from "@sixthshift/design-system/progress-bar";
 import { Link } from "@tanstack/react-router";
 import { ChevronRight } from "lucide-react";
@@ -10,12 +11,7 @@ export function ListCard({ list }: { list: ListSummary }) {
   const Icon = listIcon(list.id);
   const more = list.left - list.next.length;
   return (
-    <Link
-      to="/planner/lists/$listId"
-      params={{ listId: list.id }}
-      aria-label={list.title}
-      className="block h-full rounded-xl focus-visible:ring-2 focus-visible:ring-border-focus"
-    >
+    <Link to="/planner/lists/$listId" params={{ listId: list.id }} aria-label={list.title} className="block h-full rounded-xl">
       <Card size="md" className="flex h-full flex-col gap-3 hover:bg-bg-normal-hovered">
         <span className="flex items-start gap-3">
           <span aria-hidden className="flex size-10 shrink-0 items-center justify-center rounded-full bg-bg-brand-subtle text-fg-brand">
@@ -23,7 +19,7 @@ export function ListCard({ list }: { list: ListSummary }) {
           </span>
           <span className="flex min-w-0 flex-1 flex-col">
             <span className="font-display text-lg font-semibold text-fg-strong">{list.title}</span>
-            {list.about ? <span className="text-sm text-fg-subtle">{list.about}</span> : null}
+            {list.about ? <Muted>{list.about}</Muted> : null}
           </span>
           <ChevronRight aria-hidden size={18} className="mt-1 shrink-0 text-fg-subtle" />
         </span>

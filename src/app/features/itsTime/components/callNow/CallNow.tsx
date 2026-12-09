@@ -1,3 +1,4 @@
+import { Muted } from "@sixthshift/design-system/muted";
 import { ChevronDown, ChevronRight } from "lucide-react";
 import { useState } from "react";
 import { useAnswersQuery } from "../../../../../api/rpc/facts";
@@ -41,7 +42,7 @@ export function CallNow() {
               <li key={f.key}>{f.text}</li>
             ))}
           </ul>
-          {home ? <p className="text-sm text-fg-subtle">Your midwife is the first call; the birth suite is there too if you can't reach them.</p> : null}
+          {home ? <Muted as="p">Your midwife is the first call; the birth suite is there too if you can't reach them.</Muted> : null}
           <ItemLink itemId="when-to-go-to-hospital" className="flex min-h-11 w-fit items-center gap-1 text-sm text-fg-subtle hover:text-fg-normal">
             When to go in, in full
             <ChevronRight aria-hidden size={16} />

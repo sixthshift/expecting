@@ -1,3 +1,8 @@
+import { Body } from "@sixthshift/design-system/body";
+import { Card } from "@sixthshift/design-system/card";
+import { DataList, DataListItem } from "@sixthshift/design-system/data-list";
+import { Muted } from "@sixthshift/design-system/muted";
+import { SectionTitle } from "@sixthshift/design-system/section-title";
 import { TriangleAlert } from "lucide-react";
 import { useAnswersQuery } from "../../../../../api/rpc/facts";
 import { usePeopleQuery } from "../../../../../api/rpc/people";
@@ -51,25 +56,27 @@ export function EmergencyView({ emergency }: { emergency: EmergencyInfo }) {
             {h.name ?? "Pregnant"}
             {h.born ? <span className="font-normal text-fg-normal">, {h.born.age}</span> : null}
           </p>
-          {h.born ? <p className="text-sm text-fg-normal">Born {formatDate(h.born.date, { day: "numeric", month: "short", year: "numeric" })}</p> : null}
+          {h.born ? <Body>Born {formatDate(h.born.date, { day: "numeric", month: "short", year: "numeric" })}</Body> : null}
           {h.pregnancy ? <p className="font-medium text-fg-strong">{h.pregnancy}</p> : null}
         </header>
         {h.rows.length > 0 ? (
-          <dl className="grid grid-cols-[auto_1fr] gap-x-4 px-4 py-1 sm:px-6">
+          <DataList dividers className="px-4 py-3 sm:px-6">
             {h.rows.map((r) => (
-              <div
+              <DataListItem
                 key={r.id}
-                className={
-                  r.alert
-                    ? "-mx-4 col-span-2 grid grid-cols-subgrid border-border-danger border-y bg-bg-danger-subtle px-4 py-2 sm:-mx-6 sm:px-6"
-                    : "col-span-2 grid grid-cols-subgrid border-border-subtle border-b py-2 last:border-b-0"
+                className={r.alert ? "-mx-4 border-border-danger! border-y bg-bg-danger-subtle px-4 py-2! sm:-mx-6 sm:px-6" : undefined}
+                label={
+                  r.alert ? (
+                    <span className="flex items-start gap-1 font-semibold text-fg-danger">
+                      <TriangleAlert aria-hidden size={14} className="mt-0.5" />
+                      {r.label}
+                    </span>
+                  ) : (
+                    r.label
+                  )
                 }
               >
-                <dt className={r.alert ? "flex items-start gap-1 text-sm font-semibold text-fg-danger" : "text-sm text-fg-subtle"}>
-                  {r.alert ? <TriangleAlert aria-hidden size={14} className="mt-0.5" /> : null}
-                  {r.label}
-                </dt>
-                <dd className={r.alert ? "whitespace-pre-line font-semibold text-fg-strong" : "whitespace-pre-line text-fg-strong"}>
+                <span className={r.alert ? "whitespace-pre-line font-semibold" : "whitespace-pre-line"}>
                   {r.value}
                   {r.phone ? (
                     <>
@@ -79,13 +86,15 @@ export function EmergencyView({ emergency }: { emergency: EmergencyInfo }) {
                       </a>
                     </>
                   ) : null}
-                </dd>
-              </div>
+                </span>
+              </DataListItem>
             ))}
-          </dl>
+          </DataList>
         ) : null}
         {h.missing.length > 0 ? (
-          <p className="border-border-subtle border-t bg-bg-subtle px-4 py-2 text-sm text-fg-subtle sm:px-6">Still blank: {h.missing.join(", ")}.</p>
+          <Muted as="p" className="border-border-subtle border-t bg-bg-subtle px-4 py-2 sm:px-6">
+            Still blank: {h.missing.join(", ")}.
+          </Muted>
         ) : null}
       </section>
 
@@ -96,9 +105,9 @@ export function EmergencyView({ emergency }: { emergency: EmergencyInfo }) {
       <WarningSigns />
 
       <section aria-labelledby="emergency-others" className="flex flex-col gap-3">
-        <h2 id="emergency-others" className="text-sm font-semibold tracking-wide text-fg-subtle uppercase">
+        <SectionTitle as="h2" id="emergency-others">
           Everyone else to call
-        </h2>
+        </SectionTitle>
         <ul className="flex flex-col divide-y divide-border-subtle rounded-xl border border-border-subtle bg-bg-normal">
           {values.partnerPhone ? <CallRow label={partner?.name ?? "The other parent"} phone={values.partnerPhone} /> : null}
           {values.gp || values.gpPhone ? <CallRow label="GP" about={values.gp} phone={values.gpPhone} /> : null}
@@ -115,31 +124,32 @@ export function EmergencyView({ emergency }: { emergency: EmergencyInfo }) {
 
       {values.medicare || values.healthFund ? (
         <section aria-labelledby="emergency-desk" className="flex flex-col gap-3">
-          <h2 id="emergency-desk" className="text-sm font-semibold tracking-wide text-fg-subtle uppercase">
+          <SectionTitle as="h2" id="emergency-desk">
             For the front desk
-          </h2>
-          <dl className="grid grid-cols-[auto_1fr] gap-x-4 rounded-xl border border-border-subtle bg-bg-normal px-4 py-1">
-            {[
-              ["Medicare", values.medicare],
-              ["Health fund", values.healthFund],
-            ].flatMap(([label, value]) =>
-              value ? (
-                <div key={label} className="col-span-2 grid grid-cols-subgrid border-border-subtle border-b py-2 last:border-b-0">
-                  <dt className="text-sm text-fg-subtle">{label}</dt>
-                  <dd className="text-fg-strong">{value}</dd>
-                </div>
-              ) : (
-                []
-              )
-            )}
-          </dl>
+          </SectionTitle>
+          <Card>
+            <DataList dividers>
+              {[
+                ["Medicare", values.medicare],
+                ["Health fund", values.healthFund],
+              ].flatMap(([label, value]) =>
+                value ? (
+                  <DataListItem key={label} label={label}>
+                    {value}
+                  </DataListItem>
+                ) : (
+                  []
+                )
+              )}
+            </DataList>
+          </Card>
         </section>
       ) : null}
 
       {changedOn && isISODate(changedOn) ? (
-        <p className="text-sm text-fg-subtle">
+        <Muted as="p">
           Last changed {changedBy ? `by ${changedBy} ` : ""}on {formatDate(changedOn)}.
-        </p>
+        </Muted>
       ) : null}
     </>
   );

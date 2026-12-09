@@ -1,3 +1,4 @@
+import { Body } from "@sixthshift/design-system/body";
 import { Button } from "@sixthshift/design-system/button";
 import { FormField } from "@sixthshift/design-system/form-field";
 import { TextInput } from "@sixthshift/design-system/text-input";
@@ -29,9 +30,9 @@ export function JoinForm({ code, role, by }: { code: string; role: Role; by: str
 
   return (
     <form onSubmit={submit} className="flex flex-col gap-6">
-      <p className="text-sm text-fg-normal">
+      <Body>
         {by} has invited you to share Expecting, as {ROLE_NAMES[role]}.
-      </p>
+      </Body>
       <FormField label="Your name">
         <TextInput value={name} onChange={(e) => setName(e.target.value)} required autoComplete="given-name" maxLength={60} />
       </FormField>

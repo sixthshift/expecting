@@ -29,7 +29,7 @@ export function Tile({ tile, now, onOpen }: { tile: WeekTile; now: Week | null; 
         onClick={() => onOpen(tile.week)}
         aria-label={`${weekLabel(tile.week)}${tile.empty ? ", nothing kept" : `: ${tile.collections.map((l) => COLLECTION_LABEL[l].toLowerCase()).join(", ")}`}`}
         className={cn(
-          "flex w-full flex-col gap-1 rounded-lg border p-1.5 text-left focus-visible:ring-2 focus-visible:ring-border-focus",
+          "flex w-full flex-col gap-1 rounded-lg border p-1.5 text-left",
           tile.empty ? "border-border-subtle opacity-50" : "border-border-normal hover:bg-bg-normal-hovered",
           tile.week === now && "border-border-brand"
         )}

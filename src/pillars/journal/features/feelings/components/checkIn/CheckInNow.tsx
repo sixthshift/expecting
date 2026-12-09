@@ -1,3 +1,4 @@
+import { Body } from "@sixthshift/design-system/body";
 // A check-in at any time, not only today's: the Journal's, and the capture
 // sheet's. A tap keeps a new feeling; its words are offered until done, and
 // Rough adds someone to talk to. For whoever is holding the phone.
@@ -34,7 +35,7 @@ export function CheckInNow({ me, onKept, onDone }: { me: Person; onKept?: () => 
 
   return (
     <div className="flex flex-col gap-3">
-      <p className="text-sm text-fg-normal">{mine.length > 0 ? "Check in again, as often as you like." : "How are you right now?"}</p>
+      <Body>{mine.length > 0 ? "Check in again, as often as you like." : "How are you right now?"}</Body>
       <StepPicker label="How are you right now?" value={made?.step ?? null} onChoose={checkIn} />
       {made ? (
         <MoreWords

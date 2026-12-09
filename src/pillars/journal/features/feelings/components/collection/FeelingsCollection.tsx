@@ -1,3 +1,6 @@
+import { Body } from "@sixthshift/design-system/body";
+import { Caption } from "@sixthshift/design-system/caption";
+import { Muted } from "@sixthshift/design-system/muted";
 // How you're feeling, kept: the Journal's feelings collection. Check in through the
 // "+" (and Home) at any time; here, the last four weeks as rows of dots, a row each, the dot's strength
 // the step (no line chart: a line going down reads as a grade); under your own
@@ -48,7 +51,7 @@ export function FeelingsCollection() {
 
       {feelings.length > 0 ? (
         <div className="flex flex-col gap-4">
-          <p className="text-sm text-fg-subtle">The last four weeks, a dot a day, fuller on better days. Tap a day to see it.</p>
+          <Muted as="p">The last four weeks, a dot a day, fuller on better days. Tap a day to see it.</Muted>
           {rows.map((person) => {
             const steps = stepsByDay(feelings, person.id, today, DAYS);
             const own = person.id === me?.id;
@@ -74,7 +77,7 @@ export function FeelingsCollection() {
                   ))}
                 </fieldset>
                 {own && words.length > 0 ? (
-                  <p className="text-xs text-fg-subtle">Your words: {words.map((w) => `${w.word}, ${w.days} ${w.days === 1 ? "day" : "days"}`).join(" · ")}</p>
+                  <Caption as="p">Your words: {words.map((w) => `${w.word}, ${w.days} ${w.days === 1 ? "day" : "days"}`).join(" · ")}</Caption>
                 ) : null}
               </div>
             );
@@ -84,7 +87,7 @@ export function FeelingsCollection() {
             <h3 id="feelings-day" className="text-sm font-semibold text-fg-strong">
               {weekdayDate(day, today)}
             </h3>
-            {onDay.length === 0 ? <p className="text-sm text-fg-subtle">No check-ins that day.</p> : null}
+            {onDay.length === 0 ? <Muted as="p">No check-ins that day.</Muted> : null}
             {feelingsOf(onDay, me?.id ?? "")
               .concat(onDay.filter((f) => f.by !== me?.id))
               .map((f) => (
@@ -114,7 +117,7 @@ function CheckedIn({ feeling }: { feeling: Feeling | OwnFeeling }) {
           <Face step={feeling.step} size={20} />
         </span>
         <span className="font-medium">{STEP_LABEL[feeling.step]}</span>
-        <span className="text-xs text-fg-subtle">{line}</span>
+        <Caption>{line}</Caption>
       </div>
     );
   }
@@ -153,7 +156,7 @@ function CheckedIn({ feeling }: { feeling: Feeling | OwnFeeling }) {
           <Face step={feeling.step} size={20} />
         </span>
         <span className="font-medium">{STEP_LABEL[feeling.step]}</span>
-        <span className="flex-1 text-xs text-fg-subtle">{line}</span>
+        <Caption className="flex-1">{line}</Caption>
         <Button variant="ghost" size="sm" iconOnly aria-label="Change this check-in" onClick={() => setEditing(true)}>
           <Pencil aria-hidden size={16} />
         </Button>
@@ -161,8 +164,8 @@ function CheckedIn({ feeling }: { feeling: Feeling | OwnFeeling }) {
           <Trash2 aria-hidden size={16} />
         </Button>
       </div>
-      {feeling.words.length > 0 ? <p className="mt-1 text-sm text-fg-normal">{feeling.words.join(", ")}</p> : null}
-      {feeling.note ? <p className="mt-1 whitespace-pre-wrap text-sm text-fg-normal">{feeling.note}</p> : null}
+      {feeling.words.length > 0 ? <Body className="mt-1">{feeling.words.join(", ")}</Body> : null}
+      {feeling.note ? <Body className="mt-1 whitespace-pre-wrap">{feeling.note}</Body> : null}
     </Card>
   );
 }
