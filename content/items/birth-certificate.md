@@ -5,37 +5,60 @@ type: payment
 topic: paperwork
 core: true
 ask: Do we need to order a birth certificate, and what does it cost?
-aliases: [birth certificate, commemorative certificate, digital birth certificate, order certificate]
+aliases: [birth certificate, commemorative certificate, digital birth certificate, order certificate, birth certificate fee]
 weeks: [36, 42]
 stakes: medium
-summary: "Registering the birth is the law; the certificate is optional and a paper one costs extra, but it's your baby's proof of identity for Medicare, childcare, school, a bank account and a passport, and you can order it when you register."
+summary: "Yes, order one: it's the baby's proof of identity for childcare, school, a bank account and a passport. It isn't sent automatically, it costs about $53 to $72 depending on the state (2026–27), and the easy time to order is when you register the birth."
 sources:
   - title: NSW Government — Register the birth of your baby
     url: https://www.nsw.gov.au/family-and-relationships/births/register-a-birth
   - title: Births, Deaths and Marriages Victoria — Register a birth
     url: https://www.bdm.vic.gov.au/register-birth
+  - title: Births, Deaths and Marriages Victoria — Fees
+    url: https://www.bdm.vic.gov.au/fees
+  - title: Queensland Government — Register a birth
+    url: https://www.qld.gov.au/family/births/births-and-registrations/register-birth
+  - title: Queensland Government — Get a birth certificate
+    url: https://www.qld.gov.au/family/births/births-and-registrations/get-birth-certificate
+  - title: WA Government — Birth registration and certificates
+    url: https://www.wa.gov.au/service/justice/civil-law/birth-registration-and-certificates
+  - title: SA.GOV.AU — Register a birth
+    url: https://www.sa.gov.au/topics/family-and-community/births-deaths-and-marriages/register-a-birth
+  - title: SA.GOV.AU — Birth certificates
+    url: https://www.sa.gov.au/topics/family-and-community/births-deaths-and-marriages/certificates/birth-certificates
   - title: Access Canberra — Apply for a birth certificate
     url: https://www.accesscanberra.act.gov.au/births-relationships-and-deaths/births/apply-for-a-birth-certificate
-related: [registering-the-birth, baby-passport, proof-of-birth]
-checked: 2026-10-29
+  - title: Access Canberra — Births, relationships and deaths related forms and fees
+    url: https://www.accesscanberra.act.gov.au/births-relationships-and-deaths/births-relationships-and-deaths-related-forms-and-fees
+  - title: Access Canberra — Birth registration
+    url: https://www.accesscanberra.act.gov.au/births-relationships-and-deaths/births/birth-registration
+related: [registering-the-birth, baby-passport, proof-of-birth, medicare-enrol-baby, naming-and-registering-the-baby]
+checked: 2026-12-12
 tasks:
   - id: order-birth-certificate
     title: Order the baby's birth certificate
     due: 42
 ---
-[Registering the birth](registering-the-birth) and getting a birth certificate are two different things. The law says the birth must be registered, and Victoria says there's no fee to register. The certificate is optional, and you can't get one until the birth is registered.
+Yes, order one, and do it in the same sitting as you [register the birth](registering-the-birth). Registering is the law and is free; the certificate is a separate, optional order with a fee, and it doesn't arrive unless you ask for it. You can't get one until the birth is registered.
 
-## Why you'll want one
+## What you'll use it for
 
-The certificate presents the registration in an official document you can keep, and it's often needed as a primary form of ID. NSW lists what it makes easier: Medicare, enrolling in childcare and school, organised sport, opening a bank account, a driver licence or [passport](baby-passport), and government benefits like parental leave.
+It's the baby's main identity document: enrolling in childcare and school, sport, opening a bank account, and a [passport](baby-passport), which needs the full certificate. You don't need it for the first round of paperwork. Parental Leave Pay, Family Tax Benefit and [Medicare](medicare-enrol-baby) take the hospital's signed [Newborn Child Declaration](proof-of-birth) as proof of the birth; the certificate is only the fallback if that form is lost.
 
-## How to get it
+## What it costs, where the baby is born
 
-You don't get a certificate automatically when you register. You can order one with the registration or separately later. Paper certificates have a fee, set by each state and territory's registry, so check yours.
+The fee for one standard certificate, as each registry lists it in 2026–27:
 
-- **Victoria** sends a free digital birth certificate once the birth is registered, unless you opt out, through the Service Victoria app. It has the same legal standing as paper, but the registry still recommends a paper one, since some businesses and other governments may not accept a digital one yet. Registration and a certificate take up to 4 weeks there.
-- **The ACT** processes certificate applications within 15 business days of getting all the documents, plus postage.
+- **NSW:** $70, postage included, when you order it with the registration. Online, registration and certificate take up to 3 weeks, plus delivery.
+- **Victoria:** $59.10 for a paper certificate. A digital certificate is free and comes automatically once the birth is registered, in the Service Victoria app, unless you opt out. It has the same legal standing, but order the paper one too: some businesses and other governments don't accept the digital one yet. Up to 4 weeks.
+- **Queensland:** $58.10, plus $8.10 for registered post. Up to 10 business days once the registry has everything.
+- **WA:** $60. Allow 30 business days for the birth to be registered.
+- **SA:** $72.
+- **ACT:** $53. Registration and the certificate usually take 15 business days, plus the post.
+- **Tasmania and the NT:** each registry sets its own fee, shown when you apply.
+
+In NSW, Victoria, Queensland, SA and the ACT you can order the certificate inside the registration form, which is the least work. Everywhere, you can also order it afterwards from the registry.
 
 ## Commemorative certificates
 
-These are decorative keepsakes, for display. As Victoria's registry puts it, they're not legal documents and can't be used for official purposes such as proving identity. If you want one, order it as well as, not instead of, the real certificate.
+These are decorative keepsakes. They aren't legal documents and can't be used to prove identity, so buy one as well as the standard certificate, never instead of it. Several registries sell the two as a package.

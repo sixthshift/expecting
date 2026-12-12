@@ -7,15 +7,17 @@ ask: "Is that rhythmic twitch the baby hiccupping?"
 aliases: [baby hiccups, hiccups in the womb, rhythmic twitching]
 weeks: [18, 42]
 stakes: low
-summary: "From about 18 weeks your baby can yawn and hiccup; hiccups are caused by the diaphragm contracting, and it's normal."
+summary: "A run of small, jerky movements at an even beat that isn't a kick is the baby hiccupping; they can do it from about 18 weeks, and it's normal."
 sources:
   - title: Pregnancy, Birth and Baby — Pregnancy at week 18
     url: https://www.pregnancybirthbaby.org.au/pregnancy/pregnancy-stages/pregnancy-at-week-18
   - title: Pregnancy, Birth and Baby — Pregnancy at week 28
     url: https://www.pregnancybirthbaby.org.au/pregnancy/pregnancy-stages/pregnancy-at-week-28
-related: [how-your-baby-develops, baby-movements]
-checked: 2026-10-29
+  - title: Pregnancy, Birth and Baby — Hiccups
+    url: https://www.pregnancybirthbaby.org.au/babies/daily-care/hiccups
+related: [babys-hiccups, baby-movements, how-your-baby-develops]
+checked: 2026-12-12
 ---
-By week 18 your baby can yawn and hiccup. Hiccups are caused by the diaphragm contracting, and it's normal if this happens.
+Probably, yes. Hiccups don't feel like a kick or a roll: they're a run of small, jerky movements at an even beat, and once you've noticed them you'll know them again.
 
-From week 18 you might notice little "flutters" in your abdomen, known as quickening, and their movements become more distinct as the pregnancy goes on.
+A baby can hiccup from about 18 weeks. It's the diaphragm contracting, the same as yours, and nobody is quite sure why babies do it; it may be part of the lungs and diaphragm developing. It's normal and nothing needs doing: [The baby's hiccups](babys-hiccups).

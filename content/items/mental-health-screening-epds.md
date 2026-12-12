@@ -4,53 +4,65 @@ title: The mood questions at your appointments
 type: guide
 topic: mental-health
 ask: "Why is the midwife asking me how I'm feeling with a questionnaire?"
-aliases: [EPDS, Edinburgh Postnatal Depression Scale, Edinburgh scale, mental health screening, psychosocial assessment, mood questionnaire]
+aliases: [EPDS, Edinburgh Postnatal Depression Scale, Edinburgh scale, mental health screening, psychosocial assessment, Antenatal Risk Questionnaire, mood questionnaire]
 weeks: [8, 42]
 stakes: medium
-summary: "Most pregnant parents in Australia are screened for depression in pregnancy and again after the birth, usually with a short set questionnaire, the Edinburgh Postnatal Depression Scale (EPDS); it's there because depression often goes unrecognised and early treatment works best."
+summary: "Because everyone is asked: a short set questionnaire, usually the Edinburgh Postnatal Depression Scale (EPDS), in pregnancy and again after the birth. It can't diagnose anything; it starts a conversation, and if you're struggling it is a way into help."
 sources:
   - title: The Royal Women's Hospital — Mental health & pregnancy
     url: https://www.thewomens.org.au/health-information/pregnancy-and-birth/mental-health-pregnancy
   - title: The Royal Women's Hospital — Depression & pregnancy
     url: https://www.thewomens.org.au/health-information/pregnancy-and-birth/mental-health-pregnancy/depression-pregnancy
+  - title: Pregnancy, Birth and Baby — Depression and pregnancy
+    url: https://www.pregnancybirthbaby.org.au/womens-health/mental-health/depression-and-pregnancy
+  - title: Pregnancy, Birth and Baby — Postnatal depression
+    url: https://www.pregnancybirthbaby.org.au/womens-health/mental-health/postnatal-depression
+  - title: Pregnancy, Birth and Baby — Anxiety and pregnancy
+    url: https://www.pregnancybirthbaby.org.au/womens-health/mental-health/anxiety-and-pregnancy
   - title: Gidget Foundation — Screening and assessment for PNDA
     url: https://www.gidgetfoundation.org.au/health-professionals/screening-and-assessment-for-pnda
   - title: Gidget Foundation — Emotional wellbeing screening program
     url: https://www.gidgetfoundation.org.au/support/emotional-wellbeing-screening-progam
   - title: Australian Pregnancy Care Guidelines — Screening for depression
     url: https://app.magicapp.org/#/guideline/jm83RE/section/jbz6eG
-related: [antenatal-depression, antenatal-anxiety, partner-perinatal-depression]
+related: [card-you-will-be-asked-about-your-mood, antenatal-depression, antenatal-anxiety, after-the-birth-mood-heads-up, your-rights-in-pregnancy-care, partner-perinatal-depression, perinatal-mental-health-help]
 appointment:
   - Can we go through my answers to the mood questions?
 discreet: true
-checked: 2026-11-01
+checked: 2026-12-12
 ---
-During pregnancy and again after the birth, most people in Australia are screened for depression, using a questionnaire that asks a number of set questions about how you are feeling. The national pregnancy care guidelines say to do it as early as practical in pregnancy and at least once more later on.
+Because everyone is asked. It isn't something about you that prompted it. Checking on your mood is a routine part of pregnancy care in Australia, as routine as your blood pressure, and it is done whether or not you seem low.
 
-## What it is
+## What happens
 
-The questionnaire asks a set of questions about how you're feeling, and your answers tell the health professional whether or not you have symptoms of depression. The tool commonly used, in pregnancy as well as after, is the **Edinburgh Postnatal Depression Scale (EPDS)**, which has a standard scoring guide. One of its questions, question 10, is about self-harm.
+At one of your early appointments you'll be given a short set of questions about how you've been feeling. The one most used is the Edinburgh Postnatal Depression Scale (EPDS); despite the name it is used in pregnancy too. Some services use a second questionnaire as well, the Antenatal Risk Questionnaire. The national guidelines recommend a routine mental health check-up for everyone who is pregnant, and it happens again after the birth.
 
-## Why they ask
+One question asks about thoughts of harming yourself. It is on everybody's form.
 
-The Royal Women's Hospital gives three reasons:
+Then you talk. The questionnaire can't diagnose depression or anything else; only a health professional can, by listening to you. It is best filled in with your midwife or doctor there, so that what you put turns straight into a conversation about how things are and what, if anything, would help.
 
-- people with depression may not recognise it, especially if they've never had it before
-- depression can have serious consequences for you and your baby
-- early treatment is the most effective, and screening can pick up symptoms early
+## Why it's done
 
-About 15 per cent of pregnant people have depression or anxiety in pregnancy, and more after the birth. Having it in pregnancy makes postnatal depression more likely, so it's important to get help during pregnancy rather than waiting until the baby arrives.
+- Depression is hard to recognise in yourself, the more so if you've never had it.
+- It is common: between 10 and 15 in every 100 people are diagnosed with depression during pregnancy or after the birth.
+- It is easier to treat early, and anxiety in pregnancy makes postnatal depression more likely, so it is better found now than later.
 
-## Answering it
+## If you say you're struggling
 
-Your answers let the health professional know whether or not you have symptoms of depression. If you have symptoms, the first step is usually your GP, who can tailor a plan to how severe it is: psychological treatment and more support for milder depression, and for some, antidepressants, some of which are quite safe in pregnancy and while breastfeeding.
+Nothing is taken out of your hands. The usual next step is your GP, who may run blood tests to rule out things that look like depression, such as low iron or a thyroid problem, and then makes a plan with you to fit how you are: more support and talking therapy for mild to moderate depression, and for some people an antidepressant. [Depression during pregnancy](antenatal-depression) and [Seeing a psychologist](seeing-a-psychologist) have what that involves.
 
-Some private hospitals include a one-on-one appointment with a specially trained midwife, about emotional wellbeing, as a routine part of antenatal care, through the Gidget Foundation's Emotional Wellbeing Screening Program.
+It is your form, and like any part of your care you can ask what it's for, take your time, or decline ([your rights](your-rights-in-pregnancy-care)). But this is one of the few moments someone asks directly, with the time to hear the answer.
+
+## Public and private
+
+In the public system the check is part of standard care. Private care is less uniform; a few private hospitals (three in Sydney and one in Melbourne so far) build in a one-on-one appointment with a specially trained midwife about your emotional wellbeing, through Gidget Foundation's Emotional Wellbeing Screening Program. If nobody has asked you, raise it yourself.
 
 ## Partners too
 
-Since 2023 the national perinatal mental health guideline has included screening and psychosocial assessment for fathers and non-birthing partners, according to the Gidget Foundation.
+Since 2023 the national perinatal mental health guideline has included screening for fathers and non-birthing partners. In practice a partner may not be asked, so if you're the partner and not doing well, don't wait for a form: see [Depression and anxiety in dads and partners](partner-perinatal-depression).
 
 ## When to get help
 
-Don't wait for the questionnaire. If you've been feeling depressed or miserable consistently for most of the day and most days of the week, or have thoughts of harming yourself, those are listed by the Royal Women's as symptoms of depression, and it says that if you think you may have symptoms, visit your GP. If you require urgent care, the Royal Women's says to go to the nearest emergency department.
+Don't wait for the questionnaire. If you've felt miserable for most of the day, on most days, see your GP or midwife.
+
+**If you're having thoughts of suicide or of harming yourself, call Lifeline on 13 11 14 now, at any hour, or call 000. If you need urgent care, go to the nearest emergency department; if you or anyone is in immediate danger, call 000.** [Where to get help](perinatal-mental-health-help) has the other numbers.

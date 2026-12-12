@@ -10,7 +10,7 @@ summary: "Montgomery glands are the small bumps on the areola that may become mo
 sources:
   - title: "Pregnancy, Birth and Baby — Changes to your body during pregnancy"
     url: https://www.pregnancybirthbaby.org.au/pregnancy/body-changes-and-anatomy/changes-to-your-body-during-pregnancy
-related: [term-areola, feeding-plan]
+related: [term-areola, sore-breasts, feeding-plan]
 checked: 2026-10-29
 ---
-Montgomery glands are the small bumps on the areola that may become more noticeable in pregnancy. They produce an oily substance that helps protect your nipples.
+They are Montgomery glands: small bumps on the [areola](term-areola) that may become more noticeable in pregnancy. They produce an oily substance that helps protect your nipples. They are one of the ways your breasts change as they prepare to make milk.

@@ -4,11 +4,11 @@ title: The uterus and how it grows
 type: guide
 topic: body
 ask: How big does my uterus get?
-aliases: [womb, uterus, fundus, fundal height, bump size, measuring the bump]
+aliases: [womb, uterus, fundus, fundal height, bump size, measuring the bump, how high is my uterus, afterbirth pains]
 weeks: [1, 42]
 who: carrying
 stakes: low
-summary: "Your uterus greatly increases in size, reaching about your belly button at 20 weeks and your ribcage by 36, and your midwife measures it from 24 weeks."
+summary: "From a pear-shaped organ tucked in your pelvis, the top of your uterus rises to about your belly button at 20 weeks and to your ribcage by 36; from about week 20 your midwife may track it with a tape measure."
 sources:
   - title: Pregnancy, Birth and Baby — Anatomy of pregnancy and birth, uterus
     url: https://www.pregnancybirthbaby.org.au/pregnancy/body-changes-and-anatomy/anatomy-of-pregnancy-and-birth-uterus
@@ -16,27 +16,27 @@ sources:
     url: https://www.pregnancybirthbaby.org.au/pregnancy/pregnancy-stages/pregnancy-at-week-20
   - title: Pregnancy, Birth and Baby — Pregnancy at week 36
     url: https://www.pregnancybirthbaby.org.au/pregnancy/pregnancy-stages/pregnancy-at-week-36
-related: [term-fundal-height, term-fundus, the-cervix-in-pregnancy, braxton-hicks-contractions, baby-size-and-growth]
+related: [term-fundal-height, term-fundus, fundal-height, the-cervix-in-pregnancy, braxton-hicks-contractions, baby-size-and-growth, small-for-dates, large-for-dates, amniotic-fluid, uterine-differences, term-uterus]
 appointment:
   - Is my bump measuring as expected for my weeks?
-checked: 2026-10-29
+checked: 2026-12-12
 ---
-Your uterus (womb) sits in the middle of your pelvis, behind your bladder and in front of your rectum, held in place by ligaments. It's pear-shaped, with four parts: the fundus (the top), the corpus (the main body), the isthmus (the section between the body and the cervix) and the cervix (the lower part, which connects to your vagina). Its wall has three layers: an inner layer (the endometrium), a middle layer of muscle and a thin outer layer.
+Big enough to reach your ribs. Before pregnancy your uterus is a pear-shaped organ sitting in the middle of your pelvis, behind your bladder. Through pregnancy it greatly increases in size. The Australian information for parents doesn't give a figure for how big; it's tracked by how high the top of it has climbed.
 
-## How it grows
+## The landmarks
 
-During pregnancy your uterus greatly increases in size. At 20 weeks the fundus is usually roughly level with your belly button, and by 36 weeks the uterus reaches all the way up to your ribcage. If your baby then engages in your pelvis, your bump may move down slightly.
+- **About 20 weeks:** the top of the uterus (the [fundus](term-fundus)) is roughly level with your belly button.
+- **By 36 weeks:** it reaches all the way up to your ribcage.
+- **After that:** if your baby's head settles down into your pelvis, the bump may drop a little.
 
-## Fundal height
+## Measuring it
 
-Fundal height is the distance from your pubic bone to the top of your uterus. Your doctor, obstetrician or midwife may measure it at each antenatal visit from 24 weeks. The measurement in centimetres should be about the same as the number of weeks you're pregnant: at 20 weeks, about 20 cm.
+From about week 20 your midwife or doctor may run a tape measure from your pubic bone to the top of the uterus at each visit. This is the [fundal height](fundal-height), and in centimetres it should come out close to the number of weeks you are.
 
-It can differ if you're carrying more than one baby, or living with overweight or obesity or certain health conditions. A smaller than expected measurement could be a sign that your baby is growing slowly or that there's too little amniotic fluid; a larger one could mean the baby is larger than average. In either case your doctor will monitor you and your baby carefully, and may recommend ultrasound scans.
+It can read differently if you're carrying more than one baby, are living with overweight or obesity, or have certain health conditions. A measurement smaller than expected can be a sign the baby is [growing slowly](small-for-dates) or that there's [less fluid](amniotic-fluid) than usual; a larger one can mean [a bigger baby](large-for-dates). Either way it's a prompt for a closer look, which may include an ultrasound, not an answer in itself.
 
-## Practice contractions
+## What the muscle is doing
 
-Your uterus rehearses with Braxton Hicks contractions: a weak or uncomfortable tightening or ache around the bump lasting 20 to 90 seconds. They don't dilate your cervix, you may not feel them until the second trimester, and they can become more intense or frequent towards the end. They disappear when you change position or activity, unlike labour contractions, which get stronger, more regular and more frequent.
+The wall of the uterus is muscle, and it practises. The tightenings you may feel from the second trimester on are [Braxton Hicks](braxton-hicks-contractions).
 
-## In labour and after
-
-In labour the uterine muscles contract in waves from the top down to the cervix, opening it and moving your baby down the birth canal. After the birth the uterus keeps contracting, which can feel like period pain ("afterbirth pains") and helps it shrink; you may feel them when you breastfeed.
+In labour the same muscle contracts to open the cervix and move your baby down. After the birth it keeps contracting, whether the birth was vaginal or a caesarean. These afterbirth pains feel like period pain, you may notice them when you breastfeed, and they're how the uterus shrinks back down.

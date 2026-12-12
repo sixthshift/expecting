@@ -12,7 +12,7 @@ sources:
     url: https://www.pregnancybirthbaby.org.au/glossary-of-pregnancy-and-labour
   - title: AIHW — Mothers and babies glossary
     url: https://www.aihw.gov.au/reports-data/population-groups/mothers-babies/glossary
-related: [term-nicu]
+related: [term-nicu, special-care-nursery, newborn-checks, baby-first-days]
 checked: 2026-10-29
 ---
-A neonate (also called a newborn) is a baby from birth to 28 days of age. Neonatal means that period, which is why a neonatal intensive care unit (NICU) is the hospital area for premature and sick newborns.
+A neonate is a newborn: a baby from birth to 28 days of age. Neonatal means to do with that time, which is why the neonatal intensive care unit ([NICU](term-nicu)) is the part of a hospital for premature and sick newborns. [The baby's first days](baby-first-days) has what the first of those 28 days are usually like, and [The newborn checks](newborn-checks) what gets looked at.

@@ -4,10 +4,10 @@ title: How big is the baby, and how growth is checked
 type: guide
 topic: baby
 ask: How big is the baby now, and how do they know it's growing well?
-aliases: [baby size, fruit size, how big, birth weight, growth scan, small baby, big baby, SGA, LGA, growth restriction, FGR, IUGR, fundal height]
+aliases: [baby size, fruit size, how big, birth weight, growth scan, small baby, big baby, measuring small, measuring big, SGA, LGA, growth restriction, FGR, IUGR, fundal height]
 weeks: [5, 42]
 stakes: medium
-summary: "Your baby grows from about 21 cm long at 20 weeks to about 51 cm at 40, and a well-grown term baby can weigh anything from 2.9 to 4.2 kg; growth is checked by measuring your bump from 24 weeks and, when needed, by ultrasound."
+summary: "About 21 cm long at 20 weeks and 51 cm at 40, and anything from 2.9 to 4.2 kg at term; growth is followed with a tape measure over your bump at each visit, and a measurement that's off means a scan, not a diagnosis."
 sources:
   - title: Better Health Channel — Pregnancy, week by week
     url: https://www.betterhealth.vic.gov.au/health/healthyliving/pregnancy-week-by-week
@@ -23,49 +23,41 @@ sources:
     url: https://www.pregnancybirthbaby.org.au/pregnancy/health-conditions-and-complications/placental-insufficiency
   - title: Australian Institute of Health and Welfare — Mothers and babies glossary
     url: https://www.aihw.gov.au/reports-data/population-groups/mothers-babies/glossary
-related: [the-uterus-in-pregnancy, term-fundal-height, term-crown-rump-length, term-sga, term-lga, term-fgr, term-low-birthweight, the-placenta]
+related: [fundal-height, growth-scans, small-for-dates, large-for-dates, dating-scan, morphology-scan, the-uterus-in-pregnancy, the-placenta, baby-moving-less, card-fundal-height-matches-weeks, term-fundal-height, term-crown-rump-length, term-sga, term-lga, term-fgr, term-low-birthweight, term-efw]
 appointment:
   - Is the baby growing as expected for my weeks?
   - Would I need an ultrasound to check the baby's growth?
-checked: 2026-10-29
+checked: 2026-12-12
 ---
-Every baby grows at their own pace, so any size for a given week is a rough average. Babies are born in all different shapes and sizes.
+Roughly: 1.3 cm long at 8 weeks, 14 cm at 16, 21 cm at 20, about 1 kg at 28, 46 cm at 36 and 51 cm at 40. At term a well-grown baby can weigh anything from 2.9 kg to 4.2 kg. Every baby grows at their own pace, so a size for a week is an average, not a target.
 
-## Rough sizes
+The size in each week's note on Home comes from a different table, so the two won't match exactly. Neither is a measurement of your baby, and the fruit is a picture.
 
-From the Better Health Channel:
+Nobody weighs a baby before birth. Growth is followed in two ways, and what matters in both is the trend from visit to visit.
 
-| Week | About |
-|---|---|
-| 6 | 3 mm long |
-| 8 | 1.3 cm |
-| 16 | 14 cm |
-| 20 | 21 cm |
-| 24 | 33 cm |
-| 28 | 1 kg; 25 cm crown to rump, 37 cm crown to toe |
-| 36 | 46 cm |
-| 40 | 51 cm |
+## On a scan
 
-At 40 weeks, a well-grown term baby can weigh anything from 2.9 kg to 4.2 kg. The fruit comparisons in each week's note are a picture, not a measurement.
+At [the dating scan](dating-scan), usually before 13 weeks, the sonographer measures your baby from head to bottom ([the crown–rump length](term-crown-rump-length)) and compares it with population data to date the pregnancy. Later, at [the morphology scan](morphology-scan) and any scan after it, they measure the head, the thigh bone and the abdomen to estimate the baby's size.
 
-## How size is measured
+Between scans, growth is followed with a tape measure, and another scan ([a growth scan](growth-scans)) is added if there's a reason.
 
-**On an ultrasound.** Early in pregnancy, usually before 13 weeks, the sonographer measures from your baby's head to bottom: the crown–rump length. It's compared with population data to date your pregnancy. Later, they measure your baby's head, thigh bone and abdomen to estimate size.
+## With a tape measure
 
-**By measuring your bump.** Fundal height is the distance from your pubic bone to the top of your uterus. Your doctor or midwife may measure it at each visit from 24 weeks. In centimetres it should be about the number of weeks you're pregnant: at 20 weeks, about 20 cm. Smaller than expected could mean your baby is growing slowly or there's too little amniotic fluid; larger could mean your baby is larger than average. Either way, your doctor will monitor you and your baby carefully.
+[Fundal height](fundal-height) is the distance from your pubic bone to the top of your uterus. Your doctor or midwife measures it at your visits through the second half of pregnancy and writes it in your record. In centimetres it should be about the number of weeks you are: about 20 at 20 weeks.
 
-## When growth is slow
+It's a rough guide. The number can read differently if you're carrying more than one baby, living with overweight or obesity, or have certain health conditions.
 
-The placenta delivers oxygen and nutrients to your baby. If it doesn't work properly (placental insufficiency, uncommon but serious), your baby may not grow as expected: fetal growth restriction. It's often picked up at routine visits or on a routine ultrasound. Your doctor will then watch your baby closely, which might mean extra scans, including a Doppler check of blood flow in the umbilical cord.
+## If you're told you're measuring small or big
 
-You might notice your tummy isn't growing as expected, or is smaller than in a previous pregnancy. If you're worried, speak with your doctor or midwife.
+That's the tape, not yet the baby. The next step is usually an ultrasound, [a growth scan](growth-scans), which measures the baby directly.
 
-## Birthweight words
+- **Measuring small** could mean your baby is growing slowly, or that there's too little [amniotic fluid](amniotic-fluid). One cause of slow growth is [the placenta](the-placenta) not working properly, which is uncommon but serious: you'd be watched closely, with extra scans and a check of the blood flow in the cord. [A small baby or slow growth](small-for-dates) has what happens next, and what SGA and FGR mean on your notes.
+- **Measuring big** could mean your baby is larger than average. [A big baby](large-for-dates) has what a scan can and can't tell you, and what it might change about the birth.
 
-- **Low birthweight:** under 2,500 g.
-- **Healthy birthweight:** 2,500 to 4,499 g.
-- **High birthweight:** 4,500 g or more.
+Either way your doctor will monitor you and your baby carefully. You might also notice for yourself that your tummy isn't growing as you'd expect, or is smaller than in a previous pregnancy. If you're worried, speak with your doctor or midwife.
+
+Under 2,500 g at birth is called a [low birthweight](term-low-birthweight), and 4,500 g or more a high one.
 
 ## When to get help
 
-If you're concerned about your baby's movement pattern or notice a decrease in their movements, contact your midwife or doctor immediately. Don't wait until the next day. See [The baby is moving less](baby-moving-less).
+A baby who isn't growing well may move less. If you're concerned about your baby's movement pattern or notice a decrease in their movements, contact your midwife or doctor immediately. Don't wait until the next day. See [The baby is moving less](baby-moving-less).

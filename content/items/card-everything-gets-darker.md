@@ -4,18 +4,22 @@ title: "Nipples, moles, armpits and the line down your belly all darken"
 type: card
 topic: body
 ask: "Why is my skin getting darker in places?"
-aliases: [darker nipples, linea nigra, pigmentation, dark patches]
+aliases: [darker nipples, linea nigra, pigmentation, dark patches, chloasma]
 weeks: [8, 42]
 stakes: low
-summary: "Pigmented skin can darken in pregnancy, including moles, freckles, the areola, armpits, and sometimes a dark line down your belly."
+summary: "Skin that already has pigment gets darker in pregnancy: moles, freckles, nipples, armpits, inner thighs, sometimes a line down your belly. It usually fades after the birth."
 sources:
   - title: Pregnancy, Birth and Baby — Changes to your body during pregnancy
     url: https://www.pregnancybirthbaby.org.au/pregnancy/body-changes-and-anatomy/changes-to-your-body-during-pregnancy
   - title: Pregnancy, Birth and Baby — Pregnancy at week 7
     url: https://www.pregnancybirthbaby.org.au/pregnancy/pregnancy-stages/pregnancy-at-week-7
-related: [skin-in-pregnancy, term-linea-nigra]
+  - title: Pregnancy, Birth and Baby — Melasma (chloasma)
+    url: https://www.pregnancybirthbaby.org.au/pregnancy/body-changes-and-anatomy/skin-changes-during-pregnancy-melasma
+related: [skin-darkening, linea-nigra, term-melasma, skin-in-pregnancy, sunscreen]
 checked: 2026-10-29
 ---
-Areas of your skin that are pigmented may become even darker, such as moles, freckles, the areola of the breasts, the vulva, inner thighs and armpits. The areola may already be darker by around week 7.
+Wherever your skin already has colour, pregnancy turns it up. Moles and freckles darken. So do the areolas around your nipples, sometimes as early as week 7, and the places nobody warns you about: your armpits, your inner thighs, your vulva.
 
-You may develop a dark line down the middle of your abdomen, called a linea nigra, which is not dangerous and will usually go away. Chloasma, pigmentation over your nose, cheeks and neck, may also happen. After your baby is born the darkened skin will usually fade and disappear with time.
+Two changes have names. A dark line can appear down the middle of your belly, the [linea nigra](linea-nigra), which isn't dangerous. And brown patches can come up over your nose, cheeks and neck: [melasma](term-melasma), also called chloasma, which sunlight helps bring on, so it's a reason for [sunscreen](sunscreen).
+
+After the baby is born the darkened skin usually fades with time. More in [skin darkening](skin-darkening).

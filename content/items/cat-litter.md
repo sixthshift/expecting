@@ -16,8 +16,8 @@ sources:
     url: https://www.healthdirect.gov.au/conditions/parasite-and-fungal-infections/toxoplasmosis
   - title: Pregnancy, Birth and Baby — Common myths about pregnancy
     url: https://www.pregnancybirthbaby.org.au/pregnancy/nutrition-and-lifestyle/common-myths-about-pregnancy
-related: [gardening, pets-and-health, farm-animals-and-lambing]
-checked: 2026-10-29
+related: [gardening, pets-and-health, farm-animals-and-lambing, rare-meat, fruit-and-vegetables]
+checked: 2026-12-12
 ---
 There's no need to give away your cat. But avoid changing the litter yourself while you're pregnant: ask someone else to do it. If you have to, wear gloves and wash your hands well with soap afterwards.
 
@@ -29,8 +29,9 @@ Cat faeces can carry the parasite that causes toxoplasmosis, a common infection 
 
 - **Pass on the litter tray.** Make sure it's emptied daily and disinfected with boiling water regularly.
 - **Feed your cat store-bought or cooked food,** and discourage it from hunting; a bell on its collar can help.
-- **Wear gloves for gardening** and wash your hands with soap after touching soil. Cover sandpits when they're not in use.
+- **Wear gloves for [gardening](gardening)** and wash your hands with soap after touching soil. Cover sandpits when they're not in use.
+- **The other ways in are food:** cook meat through and wash fruit and vegetables. See [rare meat](rare-meat) and [fruit and vegetables](fruit-and-vegetables).
 - **Contact your doctor or midwife** if you've been in direct contact with cat faeces, raw meat, or contaminated soil or water. A blood test can show whether you've been infected.
-- **Flu-like symptoms** (fever, headache, aching muscles, swollen glands, tiredness)? See your doctor or midwife. healthdirect says that if you're pregnant and think you may have toxoplasmosis, see your doctor immediately.
+- **Flu-like symptoms** (fever, headache, aching muscles, swollen glands, tiredness) and you think it could be toxoplasmosis? See your doctor immediately.
 
 **For the partner:** the litter tray is yours until after the birth.

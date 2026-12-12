@@ -1,19 +1,21 @@
 ---
 id: card-red-nose-24-7
-title: There is a 24-hour line for anyone affected by pregnancy loss, stillbirth or the death of a baby
+title: Someone answers at 3am
 type: card
 topic: loss
 ask: Who can I call at 3am after a loss?
-aliases: [Red Nose 1300 308 307, grief line]
+aliases: [Red Nose 1300 308 307, grief line, 24 hour loss line, someone to talk to after miscarriage]
 weeks: [1, 42]
 stakes: high
-summary: "Red Nose Grief and Loss answers 1300 308 307, 24 hours a day, 7 days a week, for people affected by pregnancy loss, stillbirth, or the death of a baby or child."
+summary: "Red Nose Grief and Loss answers 1300 308 307, 24 hours a day, 7 days a week, for anyone affected by a pregnancy loss, a stillbirth, or the death of a baby or child."
 sources:
-  - title: Pregnancy, Birth and Baby — Miscarriage and pregnancy loss support services
+  - title: Pregnancy, Birth and Baby — Pregnancy loss and miscarriage support services
     url: https://www.pregnancybirthbaby.org.au/pregnancy-and-infant-loss/pregnancy-loss-and-miscarriage/miscarriage-and-pregnancy-loss-support-services
-related: [loss-support-services]
-checked: 2026-10-29
+  - title: Pregnancy, Birth and Baby — Ectopic pregnancy (Red Nose support line)
+    url: https://www.pregnancybirthbaby.org.au/pregnancy-and-infant-loss/pregnancy-loss-and-miscarriage/ectopic-pregnancy
+related: [loss-support-services, partner-after-a-loss, something-has-happened]
+checked: 2026-12-12
 ---
-Red Nose Grief and Loss answers **1300 308 307**, 24 hours a day, 7 days a week, and it's free.
+Red Nose Grief and Loss answers **1300 308 307**, 24 hours a day, 7 days a week.
 
-It's for people affected by pregnancy loss, stillbirth, or the death of a baby or child. It isn't only for the parent who carried the baby: Pregnancy, Birth and Baby says Red Nose also runs support groups for non-birthing parents.
+It is for anyone affected by a pregnancy loss, a stillbirth, or the death of a baby or child. That means the partner as much as the one who was pregnant: Red Nose has counselling, peer support and support groups, including for parents who didn't carry the baby. [Who to call after a loss](loss-support-services) has the other services, and what each is for.

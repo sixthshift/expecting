@@ -8,22 +8,21 @@ aliases: [stomach sleeping, front sleeping, tummy sleeping, sleeping position fi
 weeks: [1, 20]
 who: carrying
 stakes: low
-summary: "The sources don't give a rule on sleeping on your stomach; what they do say is to sleep on your side from 28 weeks."
+summary: "No Australian source says anything for or against sleeping on your stomach. The one rule about sleep position is for later: go to sleep on your side from 28 weeks."
 verdict: ask
 sources:
   - title: Pregnancy, Birth and Baby — Sleep during pregnancy
     url: https://www.pregnancybirthbaby.org.au/pregnancy/nutrition-and-lifestyle/sleep-during-pregnancy
-related: [sleeping-on-your-back]
+related: [sleeping-on-your-back, sleep-in-pregnancy, sore-breasts]
 checked: 2026-10-29
 ---
-The Australian pages we checked don't say whether sleeping on your stomach is safe or unsafe, so there is no guidance to give you either way. If you're worried, ask your doctor or midwife.
+No Australian source says anything about sleeping on your stomach, for or against. There is no rule to follow early in pregnancy.
 
 ## Why
 
-Pregnancy, Birth and Baby's advice is about the other end of pregnancy: from 28 weeks until your baby is born, doctors recommend that you sleep on your side, at night and when you nap. Lying on your back later in pregnancy puts pressure on your major blood vessels, which can reduce blood flow to your uterus and your baby's oxygen supply, and research suggests this raises the risk of stillbirth.
+The only advice on sleep position is about the last trimester and about your back: from 28 weeks, go to sleep on your side. See [sleeping on your back](sleeping-on-your-back). Nothing is said about lying on your front at any stage.
 
 ## What to do
 
-- **From 28 weeks, sleep on your side,** on either or both sides. Don't worry if you wake up on your back: roll over and keep sleeping.
-- **To make side-sleeping easier,** bend your knees and put a pillow between them. You can also put a pillow under your belly for support.
-- **A pregnancy pillow** can help improve the quality of your sleep. They come in many shapes and sizes.
+- **Sleep how you're comfortable** for now. If it's on your mind, ask your midwife or doctor at your next visit.
+- **A pillow between your knees,** or under your belly as it grows, makes side sleeping easier when you get there.

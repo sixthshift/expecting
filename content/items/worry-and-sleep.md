@@ -4,45 +4,51 @@ title: Lying awake worrying
 type: symptom
 topic: mental-health
 ask: "I can't sleep because my mind won't stop. What helps?"
-aliases: [insomnia, can't sleep, 3am worry, racing mind, sleep and anxiety]
+aliases: [can't sleep, 3am worry, awake at 3am, racing mind, sleep and anxiety, overthinking at night]
 weeks: [1, 42]
 stakes: medium
-summary: "Lying awake with worry is common in pregnancy; a wind-down routine, less screen time before bed and dealing with worries earlier in the day can help, but a low or worried mood for 2 weeks or more is a reason to see your doctor or midwife."
+summary: "Deal with the worries earlier in the day, on paper, so they're not waiting for you at bedtime, and if you're awake in the night get up and do something quiet until you're sleepy; a low or worried mood for 2 weeks or more is a reason to see your doctor or midwife."
 sources:
   - title: Pregnancy, Birth and Baby — Mental wellbeing during pregnancy
     url: https://www.pregnancybirthbaby.org.au/womens-health/mental-health/mental-wellbeing-during-pregnancy
   - title: Pregnancy, Birth and Baby — Insomnia in pregnancy and breastfeeding
     url: https://www.pregnancybirthbaby.org.au/pregnancy/health-conditions-and-complications/insomnia-in-pregnancy-and-breastfeeding
+  - title: Pregnancy, Birth and Baby — Anxiety and pregnancy
+    url: https://www.pregnancybirthbaby.org.au/womens-health/mental-health/anxiety-and-pregnancy
   - title: Gidget Foundation — Tips for managing anxiety and stress for new and expectant parents
     url: https://www.gidgetfoundation.org.au/fact-sheets/tips-for-managing-anxiety-and-stress-for-new-and-expectant-parents
-related: [antenatal-anxiety, stress-in-pregnancy, insomnia]
+related: [insomnia, antenatal-anxiety, stress-in-pregnancy, intrusive-thoughts, perinatal-mental-health-help]
 discreet: true
-checked: 2026-10-29
+checked: 2026-12-12
 ---
 ## What's usual
 
-It's normal to feel some anxiety when you're pregnant. Common worries are your baby's health, labour and birth, how life will change with a baby, how your relationship will change, and your work or studies. Short-term insomnia can come with stress, such as emotional pressure or money worries, and usually gets better once the stress passes.
+A mind that starts up the moment the light goes off is very common in pregnancy. There's a lot to turn over: whether the baby is all right, the birth, money, work, how the two of you will change. At 3am there is nothing you can do about any of it, which is exactly why it goes round.
 
-What can help with the worry side:
+What helps is aimed at the thoughts, not only at the sleep:
 
-- **Wind down.** Do something relaxing before bed, and if you can't sleep, go to another room and do something calm, like reading, until you feel sleepy.
-- **Less screen time.** Keep screens out of the bedroom and try not to use them for an hour before bed. Low lighting and a regular bedtime help too.
-- **Rest when you can,** and don't expect too much of yourself.
-- **Breathing exercises,** done regularly.
-- **Stay connected** to people, and ask for help.
+- **Give the worries a time earlier in the day.** Deal with what's on your mind in daylight, not at bedtime. Write the worries down. On paper they tend to show a pattern, and some turn out to have a next step ("ring the hospital about the car park", "ask the midwife on Tuesday") that you can write beside them.
+- **If you're awake, get up.** Don't lie there arguing with yourself. Go to another room and do something quiet, such as reading, until you feel sleepy, then try again. The same goes for waking in the small hours.
+- **Slow your breathing.** Practise breathing exercises regularly, in the day as well, so they're there when you need them.
+- **Wind down before bed.** Something calm in the last hour, lights low, screens away, and a regular bedtime. Go easy on caffeine after midday.
+- **Say it to someone in the daytime.** Talking a worry through with your partner or a friend can take some of the churn out of it.
 
-The physical side of pregnancy sleep is in [Insomnia](insomnia).
+For the body's side of sleep in pregnancy, see [Insomnia](insomnia).
+
+Sleeplessness that comes with a stretch of stress usually eases when the stress does. When it doesn't, or the worry is there all day too, that's worth a conversation.
+
+**If you're the partner:** you can't make them sleep. You can hear the list at dinner so it isn't saved for midnight, and take the items that are yours.
 
 ## Call 000 or go to emergency
 
-If you, or someone you know, is having suicidal thoughts and is in immediate danger, call triple zero (000). For help and support call Lifeline on 13 11 14.
+If you're having thoughts of suicide or of harming yourself, call Lifeline on 13 11 14 now, at any hour, or call 000. If you or anyone is in immediate danger, call 000.
 
 ## See your doctor or midwife
 
-Sleep problems and constant worrying can be signs of perinatal anxiety and depression. See your doctor or midwife if you have:
+See your doctor or midwife if:
 
-- a low, sad or worried mood for 2 weeks or longer
-- negative thoughts and feelings that affect your ability to function normally
-- problems with insomnia (Pregnancy, Birth and Baby says to seek medical advice and treatment)
+- you've tried these and still can't sleep
+- you've had a low, sad or worried mood for 2 weeks or longer
+- the thoughts and feelings are getting in the way of ordinary days
 
-The Perinatal Anxiety & Depression Australia (PANDA) helpline is 1300 726 306.
+Poor sleep and constant worry can be signs of [anxiety](antenatal-anxiety) or depression in pregnancy, both of which are treatable. Don't take a sleeping tablet or a herbal remedy without asking your doctor or pharmacist first. To talk it over, the Perinatal Anxiety & Depression Australia (PANDA) helpline is 1300 726 306 (weekdays 9am to 7.30pm, weekends 9am to 4pm).

@@ -7,7 +7,7 @@ ask: Can I hold my baby straight after a caesarean?
 aliases: [skin to skin caesarean, holding baby in theatre, bonding after c-section]
 weeks: [34, 42]
 stakes: low
-summary: Unless you've had a general anaesthetic, skin-to-skin is encouraged straight after a caesarean; if it has to pause, another adult can hold your baby skin-to-skin.
+summary: "Yes, usually on the operating table, but ask for it beforehand and have your partner remind the team on the day; if it has to wait, your partner can hold the baby skin to skin instead."
 sources:
   - title: The Royal Women's Hospital — Caesarean birth
     url: https://www.thewomens.org.au/health-information/pregnancy-and-birth/labour-birth/caesarean-birth
@@ -15,7 +15,9 @@ sources:
     url: https://www.breastfeeding.asn.au/resources/breastfeeding-after-caesarean
   - title: Australian Breastfeeding Association — Skin-to-skin contact and your baby's first feed
     url: https://www.breastfeeding.asn.au/resources/skin-to-skin-first-feed
-related: [skin-to-skin, caesarean-what-happens]
+related: [skin-to-skin, caesarean-what-happens, partner-at-a-caesarean, breastfeeding-after-caesarean, general-anaesthetic-for-a-caesarean]
 checked: 2026-10-29
 ---
-The Royal Women's Hospital says that unless you've had a general anaesthetic, skin-to-skin contact with your baby is encouraged immediately after a caesarean birth; otherwise you're likely to have it as soon as you're able. The Australian Breastfeeding Association suggests asking for your baby to be placed on your chest as soon as they've been checked, even in the operating room, or in recovery if that isn't possible, and says your partner or support person can remind the team. If skin-to-skin needs to pause for medical care, your baby can have it with another adult until you're ready.
+Ask for it before the day, and give your partner the job of asking again in theatre. Unless you've had a general anaesthetic, skin to skin is encouraged straight after a caesarean: the baby can be put on your chest as soon as they've been checked, while you're still on the operating table, or in recovery if that isn't possible. It happens more reliably when the team has been told you want it.
+
+If it has to pause or wait for medical care, the baby can have skin to skin with another adult until you're ready, and that adult is your partner. [Skin to skin](skin-to-skin) has why it's worth the asking.

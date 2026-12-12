@@ -7,7 +7,7 @@ ask: Can I eat enoki mushrooms?
 aliases: [enoki, enokitake, golden needle mushroom, hot pot mushrooms, raw mushrooms]
 who: carrying
 stakes: high
-summary: "Never raw or lightly cooked: listeria has been found in imported enoki. Cook them until steaming hot; Food Standards Australia New Zealand (FSANZ) recommends boiling them for at least 2 minutes."
+summary: "Never raw or lightly cooked: listeria has been found in imported enoki. Cooked until steaming hot (boiled for at least 2 minutes) they're fine."
 verdict: avoid
 sources:
   - title: Food Standards Australia New Zealand — Food safety for vulnerable people
@@ -16,19 +16,24 @@ sources:
     url: https://www.foodstandards.gov.au/consumer/prevention-of-foodborne-illness/listeria-monocytogenes-and-imported-fresh-enoki-mushrooms
   - title: NSW Food Authority — Foods to eat or avoid when pregnant
     url: https://www.foodauthority.nsw.gov.au/consumer/food-risk-you/pregnancy/foods-to-eat-or-avoid-when-pregnant
-related: [sprouts, fruit-and-vegetables]
-checked: 2026-10-29
+  - title: Food Standards Australia New Zealand — Listeria in food
+    url: https://www.foodstandards.gov.au/consumer/prevention-of-foodborne-illness/bacteria-foodborne-illness/listeria
+related: [sprouts, fruit-and-vegetables, listeria-foods, pies-pizza-kebabs-and-yum-cha]
+checked: 2026-12-12
 ---
-Only thoroughly cooked. Food Standards Australia New Zealand (FSANZ) advises everyone not to eat enoki mushrooms raw, and the NSW Food Authority calls raw or lightly cooked enoki "do not eat (high risk)" in pregnancy.
+Only thoroughly cooked. Nobody, pregnant or not, should eat enoki raw, and in pregnancy lightly cooked isn't enough either.
 
 ## Why
 
-Listeria has been found in some imported fresh enoki, and those products were recalled. Six cases of listeriosis in Australia, notified between 2017 and 2020, were linked by genetic testing to an overseas outbreak strain linked to enoki. Pregnant people and their unborn babies are among those most at risk: in pregnancy listeriosis can cause miscarriage, premature birth or stillbirth.
+Listeria has been found in imported fresh enoki, and batches have been recalled in Australia because of it. Pregnant people and their unborn babies are among those most at risk from [listeria](listeria-foods): it can cause miscarriage, premature birth or stillbirth.
+
+Enoki are the only mushroom singled out. Other mushrooms are treated like any vegetable: washed well, raw or cooked.
 
 ## What to do
 
-- **Cook them until steaming hot.** FSANZ recommends boiling them for at least 2 minutes.
-- **Don't use raw enoki** in salads or as a garnish.
-- **Store them in the fridge**, at 5 °C or colder, away from ready-to-eat food.
-- **Check for recalls.** Don't eat recalled enoki: return it for a refund or throw it out, and clean anything it touched.
-- **Worried about your health** after eating some? Seek medical advice.
+- **Cook them until steaming hot.** Boiling for at least 2 minutes is the recommendation, so in a hot pot or a soup they go in early, not as a last-second garnish.
+- **No raw enoki** in salads or on top of a dish.
+- **Store them in the fridge,** at 5 °C or colder, away from ready-to-eat food.
+- **Check for recalls.** Recalled enoki goes back to the shop for a refund or in the bin, and anything it touched gets a thorough clean.
+
+If you've eaten some raw or barely cooked and you're concerned about your health, seek medical advice. The symptoms of listeria can look like a mild flu (fever, headache, tiredness, aches), and in pregnancy they are a reason to seek medical attention immediately: see [listeria](listeria-foods).

@@ -18,20 +18,30 @@ sources:
     url: https://www.seslhd.health.nsw.gov.au/sites/default/files/groups/Pain%20in%20Pregnancy.pdf
   - title: KEMH — Commonly used medicines and safety in pregnancy
     url: https://kemh.health.wa.gov.au/Pregnancy-and-Birth/After-your-pregnancy/Pharmacy/Medicines-in-pregnancy
-related: [paracetamol, anti-inflammatory-gels, aspirin, medicines-before-you-knew]
-checked: 2026-10-29
+  - title: TGA — Prescribing medicines in pregnancy database
+    url: https://www.tga.gov.au/products/medicines/find-information-about-medicine/prescribing-medicines-pregnancy-database
+related: [paracetamol, anti-inflammatory-gels, aspirin, medicines-before-you-knew, headaches, back-pain]
+checked: 2026-12-12
 ---
-Avoid them unless your doctor tells you otherwise. Non-steroidal anti-inflammatory medicines (NSAIDs), such as ibuprofen (Nurofen), naproxen, diclofenac and indomethacin, are no longer recommended in pregnancy and should only be used under medical supervision.
+Avoid it unless your doctor tells you otherwise. Ibuprofen (Nurofen, Advil) and the other anti-inflammatories, naproxen, diclofenac (Voltaren), indomethacin and aspirin at pain-relief doses, aren't recommended in pregnancy and should only be used under medical supervision. Use [paracetamol](paracetamol) instead.
+
+If you've already taken some, you can generally be reassured: see below.
 
 ## Why
 
-There are different reasons to avoid NSAIDs at different stages of pregnancy. King Edward Memorial Hospital (KEMH) says they're not recommended in pregnancy, especially in the third trimester, and that includes creams and gels. Topical anti-inflammatories shouldn't be used in the last 3 months of pregnancy unless your doctor specifically directs you to.
+Anti-inflammatories block the body's prostaglandins, which may affect the pregnancy. The clearest harm is in the later part of pregnancy, when they can:
 
-If you're still trying to conceive: taking NSAIDs regularly or over a long time may stop an egg being released in some people. It reverses once regular use stops.
+- close a blood vessel near the baby's heart (the ductus arteriosus) that is meant to stay open until birth
+- affect the baby's kidneys
+- affect blood clotting
+- delay labour and the birth
+
+That is why the last trimester is the firmest "no", and why gels and creams are included: they shouldn't be used in the last 3 months unless your doctor directs it. There are reasons to avoid them at the earlier stages too, so the advice is the same throughout.
 
 ## What to do
 
-- **Use paracetamol instead** for aches, pains and fever. It's considered the safest choice.
-- **Took one before you thought about it?** If you've accidentally used an anti-inflammatory, you can generally be reassured.
-- **If you think you need one,** talk to your doctor or midwife about whether you can take it. They should only be used under medical supervision.
+- **Use paracetamol** for aches, pains and fever. It's considered the safest choice.
+- **Took one before you thought about it?** People who have taken an anti-inflammatory by accident can generally be reassured. Don't take more, and tell your doctor or midwife if you're worried. See [medicines taken before you knew](medicines-before-you-knew).
+- **If you think you need one,** or you were prescribed one before the pregnancy, talk to your doctor or midwife before the next dose.
+- **Prescribed low-dose aspirin is different:** see [aspirin](aspirin). For gels, see [Voltaren gel](anti-inflammatory-gels).
 - **After the birth, the answer changes.** Ibuprofen is generally safe while breastfeeding, as only small amounts pass into breast milk. Check with your doctor, pharmacist or child health nurse first.

@@ -14,9 +14,11 @@ sources:
     url: https://www.thewomens.org.au/health-information/pregnancy-and-birth/labour-birth/preparing-for-labour
   - title: Pregnancy, Birth and Baby — The role of a birth support partner
     url: https://www.pregnancybirthbaby.org.au/labour-and-birth/preparing-for-birth/being-a-birth-support-partner
-related: [support-person-role, birth-preferences]
+related: [birth-support-person, support-person-role, birth-preferences, antenatal-classes]
 checked: 2026-10-29
 ---
 Somewhere in labour, your partner may not be able to say what they want. You may need to speak up on their behalf: tell the maternity team their needs and wishes, talk through what the team advises, keep them told what's happening, and help them make decisions.
 
-The Royal Women's Hospital says a birth plan you prepared together leaves you more empowered to advocate for your partner. So write it with them: how much pain relief, which kinds they'd prefer, who they want there, and what if it's an induction or a caesarean. Come to the antenatal classes too.
+You can only say what they want if you know it. So write [the birth plan](birth-preferences) with them: how much pain relief, which kinds they'd prefer, who they want there, and what if it's an induction or a caesarean. Come to [the antenatal classes](antenatal-classes) too.
+
+Then ask, tonight: "When do you want me to speak for you, and what do I say?" [Agreeing the support person's job](support-person-role) has the rest of that conversation.

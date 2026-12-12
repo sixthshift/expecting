@@ -7,36 +7,44 @@ ask: Which skincare ingredients do I need to stop using?
 aliases: [retinol, retinoids, vitamin A cream, tretinoin, Retin-A, salicylic acid, glycolic acid, AHA, BHA, hyaluronic acid, niacinamide, vitamin C serum, hydroquinone, skin lightening, chemical peel, skincare routine]
 who: carrying
 stakes: medium
-summary: "Most over-the-counter skincare is fine. Pause retinol products, stop prescription tretinoin, hydroquinone and salicylic acid peels, and skip products you can't verify; retinol you've already used isn't a concern."
+summary: "Most over-the-counter skincare is fine. Stop tretinoin, minoxidil, hydroquinone and salicylic acid peels; on over-the-counter retinol the sources differ, and what you've already used isn't a concern."
 verdict: limit
 sources:
   - title: Pregnancy, Birth and Baby — Cosmetic procedures during pregnancy and breastfeeding
     url: https://www.pregnancybirthbaby.org.au/pregnancy/nutrition-and-lifestyle/cosmetic-procedures-during-pregnancy-and-breastfeeding
   - title: MotherSafe (Royal Hospital for Women) — Skin care, hair care and cosmetic treatments in pregnancy and breastfeeding
     url: https://www.seslhd.health.nsw.gov.au/sites/default/files/groups/Royal_Hospital_for_Women/Mothersafe/documents/skinhaircareandcosmetictreatmentsapril2021.pdf
-related: [acne-treatments, sunscreen, botox-and-fillers, isotretinoin]
-checked: 2026-10-29
+  - title: Pregnancy, Birth and Baby — Changes to your skin during pregnancy
+    url: https://www.pregnancybirthbaby.org.au/pregnancy/body-changes-and-anatomy/changes-to-your-skin-during-pregnancy
+related: [acne-treatments, isotretinoin, sunscreen, beauty-salon-treatments, botox-and-fillers, deodorant-and-perfume]
+checked: 2026-12-12
 ---
-Most of your routine can stay. Over-the-counter cosmetics and skin products are unlikely to be harmful, because they sit on the skin rather than being swallowed.
-
-## Why
-
-What matters is whether an ingredient is unsafe and whether enough of it gets through your skin to reach the baby.
-
-**Fine to keep:**
-
-- benzoyl peroxide, salicylic acid spot treatments and glycolic acid
-- sunscreen: little is absorbed, and avoiding sunburn matters as much as ever.
+Most of your routine can stay. Hold your shelf against these two lists.
 
 **Stop:**
 
-- **tretinoin** for acne and **minoxidil** for hair growth (both prescription)
-- **retinol products** (vitamin A), over the counter or prescription. Over-the-counter retinol is minimally absorbed, so if you've already been using it there's no need to worry, but it's best paused until after the birth
-- **hydroquinone** (skin bleaching): large amounts are absorbed through the skin
-- **salicylic acid peels**.
+- **tretinoin** (prescription vitamin A for acne) and any compounded or prescription-strength retinol
+- **minoxidil** for hair growth
+- **hydroquinone**, the skin-lightening ingredient: a large amount of it is absorbed through the skin
+- **salicylic acid peels.**
+
+**Fine to keep:**
+
+- benzoyl peroxide, glycolic acid, and salicylic acid as a spot treatment
+- moisturisers, cleansers and make-up
+- [sunscreen](sunscreen).
+
+**Retinol you buy over the counter** is where the sources differ. The medicines-in-pregnancy service at the Royal Hospital for Women, and Pregnancy, Birth and Baby's page on cosmetic treatments, say the low concentrations in cosmetics are minimally absorbed and can be used. Pregnancy, Birth and Baby's page on skin changes says it's best to avoid products with vitamin A, and to stop and check with your doctor. If you'd rather not think about it, it is an easy one to put away until after the birth. Either way, retinol you've already used isn't a cause for concern.
+
+## Why
+
+Two things have to be true for a skin product to matter: an ingredient has to be harmful, and enough of it has to get through your skin to reach the baby. Most cosmetics fail the second test, because what sits on the surface of the skin is absorbed only in small amounts. The stop list is the ingredients that are either absorbed in quantity or are harmful as medicines.
+
+No Australian source names niacinamide, vitamin C serums or hyaluronic acid, for or against. They fall under the general position that over-the-counter skin products are unlikely to be harmful.
 
 ## What to do
 
-- **Skip unbranded products** and online buys where you can't be sure of the ingredients, and don't borrow products without checking with a pharmacist.
-- **Salicylic acid in other products,** such as pain rubs or wart treatments, may be absorbed in larger amounts; MotherSafe says to confirm those with them or your healthcare provider.
-- **Ask your pharmacist** when unsure, and tell them you're pregnant. Pregnancy, Birth and Baby's general rule is to skip products that aren't essential or proven safe in pregnancy.
+- **Check the label** of each active product against the lists, and ask your pharmacist about anything you can't place. Tell them you're pregnant.
+- **Skip products you can't verify:** unbranded ones, and online buys where the ingredients can't be checked.
+- **Salicylic acid in other products,** such as pain rubs or wart treatments, can be absorbed in larger amounts. Check those with your pharmacist or the [medicines information line](medicines-information-lines) for your state before using them.
+- **For breakouts,** see [pregnancy acne](acne-treatments). For peels and facials, see [salon treatments](beauty-salon-treatments).

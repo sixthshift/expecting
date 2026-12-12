@@ -4,18 +4,18 @@ title: Both of you can take compassionate leave for a miscarriage
 type: card
 topic: loss
 ask: Can my partner take leave for my miscarriage?
-aliases: [bereavement leave, compassionate leave, 2 days leave, miscarriage leave]
+aliases: [bereavement leave, compassionate leave, 2 days leave, miscarriage leave, partner leave miscarriage]
 weeks: [4, 20]
 stakes: medium
-summary: "Under the National Employment Standards, an employee gets 2 days' compassionate leave if they or their spouse or de facto partner has a miscarriage; it's paid, except for casuals."
+summary: "Yes: after a miscarriage or a stillbirth each of you gets 2 days' compassionate leave from your own employer, paid unless you're a casual."
 sources:
   - title: Fair Work Ombudsman — Compassionate and bereavement leave
     url: https://www.fairwork.gov.au/leave/compassionate-and-bereavement-leave
   - title: Miscarriage Australia — Taking time off work
     url: https://miscarriageaustralia.com.au/after-a-miscarriage/ive-just-miscarried-what-happens-now/taking-time-off-work/
-related: [loss-and-work, leave-after-loss]
-checked: 2026-10-29
+related: [leave-after-loss, loss-and-work, partner-after-a-loss]
+checked: 2026-12-12
 ---
-If you have a miscarriage, or your spouse or de facto partner does, you're entitled to 2 days' compassionate leave each time, under the National Employment Standards. It's paid leave, except for casual employees, who get it unpaid. You can take it as 2 days together, 2 separate days, or as your employer agrees.
+Yes. The leave belongs to each of you: if you have a miscarriage, your spouse or de facto partner gets 2 days' compassionate leave from their employer, and so do you from yours. It is paid, unless you're a casual, and it is the same 2 days when a baby is stillborn. Tell your employer as soon as you can, which can be after you've already stayed home.
 
-Some employers offer more, so ask your employer or HR about their policies. For many people 2 days won't feel like enough; talk to your doctor and your employer about other leave you could take.
+Two days is not long, and some employers give more, so ask. [Leave from work after a loss](leave-after-loss) has everything else you can take, and [Time off work after a loss](loss-and-work) has how to tell work and how to go back.

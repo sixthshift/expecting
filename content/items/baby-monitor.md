@@ -8,32 +8,33 @@ aliases: [baby camera, wifi baby monitor, video monitor, breathing monitor, move
 weeks: [28, 38]
 who: together
 stakes: medium
-summary: "No monitor prevents sudden infant death syndrome (SIDS), and room-sharing does more; if you get a wifi or camera monitor, choose one that meets Australia's smart device rules, set your own password and keep it updated."
+summary: "You don't need one: no monitor prevents sudden unexpected death in infancy (SUDI), and sharing your room does more. If you get a wifi or camera monitor, choose one with no default password and a stated update period, set a strong password and keep it updated."
 sources:
   - title: Red Nose — Monitors are not needed for healthy babies and toddlers
     url: https://rednose.org.au/safe-sleep-and-safer-pregnancy/newborn-to-1-year/home-monitors/
-  - title: Australian Cyber Security Centre — Internet of Things devices
-    url: https://www.cyber.gov.au/protect-yourself/securing-your-devices/how-secure-your-devices/internet-things-devices
-related: [what-you-need-for-the-baby, second-hand-baby-gear, bassinet, baby-first-aid-course]
-checked: 2026-11-02
+  - title: Australian Cyber Security Centre — Secure your devices
+    url: https://www.cyber.gov.au/publication/personal-cyber-security-handbook/secure-your-devices
+related: [what-you-need-for-the-baby, safe-sleep, second-hand-baby-gear, bassinet, baby-first-aid-course]
+checked: 2026-12-12
 ---
-A monitor is a convenience, not a safety device. If you get one, a camera or wifi monitor is a small computer in the baby's room, so choose and set it up like one.
+No, you don't need one, and not at first in any case: the baby sleeps in your room. A monitor is a convenience for later, when they nap down the hall. It is not a safety device. If you do get one with a camera or wifi, it's a small computer in the baby's room, so choose it and set it up like one.
 
 ## Not a safety device
 
-Red Nose says there is no scientific evidence that any type of baby monitor prevents Sudden Unexpected Death in Infancy (SUDI). Monitors are only alarms: they do not save lives. Red Nose says room-sharing (not bed-sharing) for the first 6 months remains the most effective way to reduce the risk of SUDI; other safe sleep guidance says 6 to 12 months (see [Bassinet](bassinet)).
+There is no scientific evidence that any kind of baby monitor prevents sudden unexpected death in infancy (SUDI). A monitor is an alarm; it doesn't save lives. What lowers the risk is [how the baby sleeps](safe-sleep), above all sharing your room (not your bed) for at least the first 6 months, and up to 12.
 
-Mat and movement monitors can't detect obstructed breathing, so they don't prevent SUDI. Home monitors are only recommended under medical advice, for example after a serious event that needed resuscitation, or for babies with a diagnosed sleep-related breathing disorder. If a monitor is used, Red Nose says parents and carers should be trained in infant cardiopulmonary resuscitation (CPR) (see [A baby first aid course](baby-first-aid-course)) and have a care plan. Commercial baby monitors sold in stores don't have to meet safety standards, and some may present strangulation or entrapment risks if they have leads.
+Mats and clip-on movement monitors can't detect a blocked airway, and the ones that track breathing, heart rate or oxygen give false alarms and haven't been shown to prevent SUDI either. For some families they add worry instead of easing it. Monitoring at home is recommended only on medical advice, for example after a serious event that needed resuscitation or for a baby with a diagnosed sleep-related breathing disorder; then you need a clear care plan and training in infant CPR ([a baby first aid course](baby-first-aid-course) teaches it), and so does anyone else who minds the baby.
+
+Shop-bought monitors don't have to meet a safety standard, and one with a lead can be a strangulation or entrapment risk.
 
 ## Choosing a wifi or camera monitor
 
-The Australian Cyber Security Centre says to research a device before you buy, because manufacturers provide different levels of security:
+Makers differ a lot in how seriously they take security, so look before you buy:
 
-- **Bought on or after 4 March 2026?** Check it meets the Cyber Security (Security Standards for Smart Devices) Rules 2025. They require no default passwords, a clear way to report security issues, and a defined period of security updates.
+- **The three things the law now requires.** Since 4 March 2026 most smart devices sold in Australia must have no default password, a stated period for which the maker will provide security updates, and a clear way to report a security fault. Look for each on the box or the maker's website, or ask the shop. If you can't find them, choose another.
 - **The password.** Check you can change it, and use a strong one.
-- **Updates.** Check the manufacturer provides security updates.
-- **Your data.** Check what it collects, where it's stored (sometimes overseas) and who it's shared with, and turn off data sharing or features you don't need.
-- **The maker.** Choose products from trusted manufacturers, sold by well-known stores.
+- **Your data.** Check what it collects, where that is stored (sometimes overseas) and who it's shared with, and turn off sharing and features you don't need.
+- **The maker and the shop.** A manufacturer you've heard of, from a well-known store.
 
 ## Keeping it secure
 

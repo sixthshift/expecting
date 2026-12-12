@@ -17,30 +17,35 @@ sources:
   - title: ARPANSA — Flying and health
     url: https://www.arpansa.gov.au/understanding-radiation/radiation-sources/more-radiation-sources/flying-and-health
   - title: RANZCOG — Travelling during pregnancy
-    url: https://ranzcog.edu.au/womens-health/patient-information-resources/travelling-during-pregnancy
+    url: https://ranzcog.edu.au/wp-content/uploads/Travelling-During-Pregnancy.pdf
   - title: MotherSafe (Royal Hospital for Women) — Travel in pregnancy
     url: https://www.seslhd.health.nsw.gov.au/sites/default/files/groups/Royal_Hospital_for_Women/Mothersafe/documents/Factsheets/TravelInPregFeb23.pdf
-  - title: Smartraveller — Pregnant travellers
-    url: https://www.smartraveller.gov.au/before-you-go/health/pregnancy
-related: [airline-pregnancy-limits, dvt-and-compression-stockings, airport-scanners, travel-insurance, scuba-diving]
+  - title: Virgin Australia — Flying while pregnant
+    url: https://www.virginaustralia.com/au/en/travel-info/specific-travel/specific-needs-assistance/flying-while-pregnant/
+related: [airline-pregnancy-limits, dvt-and-compression-stockings, airport-scanners, travel-insurance, scuba-diving, travel-in-pregnancy, radiation-at-work, seatbelt-position]
 appointment:
   - Is it safe for me to fly at this stage of my pregnancy?
   - Do I need medicine against blood clots for a long flight?
   - Can you write a letter for the airline with my due date and any complications?
-checked: 2026-10-31
+checked: 2026-12-12
 ---
-Yes. Flying is generally safe for you and your baby. Talk over any health concerns or complications with your midwife or doctor before you plan the trip.
+Yes. Flying is generally safe for you and the baby. Talk it over with your midwife or doctor before you book, more so late in pregnancy or if you have any complications.
 
 ## Why
 
-**Week limits.** Airlines set their own, and some won't take you beyond 28 weeks; limits are often earlier for international flights than domestic ones. Flying beyond 36 weeks isn't recommended (Royal Australian and New Zealand College of Obstetricians and Gynaecologists, RANZCOG). Diabetes, twins or more, high blood pressure and a history of premature labour all make complications while travelling more likely (MotherSafe), so talk to your doctor before you book.
+The flight itself isn't the risk. Three things come with it:
 
-**Radiation.** Less than 1 mSv above background won't significantly raise the risk to an unborn baby. A Melbourne–Singapore–London flight is about 0.065 mSv.
+- **Blood clots.** Sitting still for hours raises the chance of a clot in the leg, and pregnancy has already raised it. This is the one that needs you to do something: [blood clots on long journeys](dvt-and-compression-stockings).
+- **Being a long way from care.** Diabetes, twins or more, high blood pressure and a history of premature labour all make problems while travelling more likely, and a plane is a poor place for one. Flying beyond 36 weeks isn't recommended for anyone.
+- **Radiation, which isn't one.** You get a little more cosmic radiation at altitude. A dose under 1 millisievert above background won't significantly raise the risk to an unborn baby, and Melbourne to London via Singapore is about 0.065, so it would take around 15 such flights to get there. If you fly for a living, see [radiation at work](radiation-at-work).
 
-**Clots.** Long-haul flights raise the risk of a blood clot in the leg, and pregnancy already does.
+The [security scanner](airport-scanners) is safe too.
 
 ## What to do
 
-- Check the airline's rules before you book; it may want a letter or certificate with your due date and any complications.
-- Ask your doctor whether you need medicine against clots. Drink plenty of water, wear fitted knee-high compression stockings, and walk around the cabin or do leg exercises often.
-- Short of breath or unwell? Ask the crew for help.
+- **Before you book,** check [your airline's week limit and whether you need a letter](airline-pregnancy-limits): from 28 weeks you will.
+- **Ask your doctor** whether you need medicine against clots, if the flight is long.
+- **On the plane:** drink plenty of water, wear fitted knee-high compression stockings on a long flight, and walk the aisle or do calf and ankle exercises often. An aisle seat makes that, and the toilet, easier.
+- **Wear the seatbelt** [low, under the bump](seatbelt-position), whenever you're seated.
+- **If you feel short of breath or unwell,** tell the crew.
+- **After you land,** the higher chance of a clot lasts up to two weeks. See a doctor immediately for pain, swelling or redness in a calf or thigh, and call 000 for chest pain or trouble breathing.

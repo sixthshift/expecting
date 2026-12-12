@@ -17,18 +17,20 @@ sources:
     url: https://www.pregnancybirthbaby.org.au/pregnancy/nutrition-and-lifestyle/vitamins-and-supplements-during-pregnancy
   - title: Australian Pregnancy Care Guidelines — Omega-3
     url: https://app.magicapp.org/#/guideline/jm83RE/section/jNxggg
-related: [safe-fish, liver, pregnancy-multivitamins]
+related: [safe-fish, vitamin-a-supplements, vitamin-b12, liver, pregnancy-multivitamins]
 appointment:
   - Do I need a fish oil supplement, given what I eat?
-checked: 2026-11-01
+checked: 2026-12-12
 ---
-Yes, if you don't eat enough omega-3 from food. If your diet already has enough, MotherSafe says taking a supplement has no demonstrated benefit for you or your baby.
+Yes, if you don't get enough omega-3 from food. If your diet already has enough, a supplement has no demonstrated benefit for you or the baby.
 
 ## Why
 
 Omega-3 fats, docosahexaenoic acid (DHA) and eicosapentaenoic acid (EPA), support your baby's brain, nerve and eye development. Your body can't make them, and fatty fish such as sardines, salmon, mackerel, herring and trout are the best source. Flaxseed and canola oil contain some omega-3, but not DHA or EPA.
 
-Enough omega-3 in pregnancy is linked with fewer premature births when you're carrying one baby, so a supplement is likely to lower that risk if your diet is short. A recent review found no benefit for the baby's IQ or development.
+Enough omega-3 in pregnancy is linked with fewer premature births when you're carrying one baby, so a supplement is likely to lower that risk if your diet is short. A review of the studies found no benefit for the baby's IQ or development.
+
+No Australian source puts a number on "enough from food". Fish is the food that counts, and two to three serves a week of most fish is also the limit for mercury: see [safe fish](safe-fish). If you rarely or never eat fish, ask.
 
 Some data suggest too much omega-3 may increase the risk of a premature birth.
 
@@ -36,8 +38,8 @@ The national pregnancy care guidelines take the same line: a draft recommendatio
 
 ## What to do
 
-- **If you need a supplement,** the recommended dose is 1000 mg a day in total, from before 20 weeks. You can stop at the birth.
+- **If you need a supplement,** the recommended dose is 1000 mg of omega-3 a day in total, from before 20 weeks. You can stop at the birth. A blood test can check your omega-3 level, but it isn't routinely available.
 - **Vegetarian?** Oil from algae is a plant source of DHA and EPA.
-- **Not cod liver oil.** It also contains vitamin A, so it should be avoided in pregnancy.
+- **Not cod liver oil.** It also contains [vitamin A](vitamin-a-supplements), so it should be avoided in pregnancy.
 - **Check the label.** Fish oil isn't a major source of mercury, but make sure the one you take is low in mercury and other contaminants.
 - **Not sure?** Your midwife or doctor may suggest omega-3 if you're low.

@@ -7,7 +7,7 @@ ask: What's active labour, and what happens in the birth suite?
 aliases: [established labour, first stage, active phase, 4 cm, 6 cm]
 weeks: [37, 42]
 stakes: medium
-summary: "Active labour is when contractions become strong and regular and the cervix opens steadily to 10 cm; it's usually when you go in, and the midwife checks you and the baby and talks through pain relief."
+summary: "Active labour runs from about 4 cm to fully open at 10 cm, with strong contractions every 3 to 4 minutes; it's when most people are in the birth suite, where the midwife checks you and the baby on arrival and then every few hours, and you can ask for pain relief at any time."
 sources:
   - title: Pregnancy, Birth and Baby — First stage of labour
     url: https://www.pregnancybirthbaby.org.au/labour-and-birth/labour/giving-birth-first-stage-of-labour
@@ -17,45 +17,55 @@ sources:
     url: https://ranzcog.edu.au/wp-content/uploads/Care-Labour-Absence-Pregnancy-Complications.pdf
   - title: Pregnancy, Birth and Baby — Slow progress in labour
     url: https://www.pregnancybirthbaby.org.au/labour-and-birth/labour-complications/slow-progress-in-labour
-related: [stages-of-labour, vaginal-examinations, monitoring-in-labour, positions-for-labour, pain-relief, slow-progress, term-transition]
-appointment:
-  - When should I come in once labour starts, given my pregnancy?
-checked: 2026-10-29
+  - title: Pregnancy, Birth and Baby — Giving birth, second stage of labour
+    url: https://www.pregnancybirthbaby.org.au/labour-and-birth/labour/giving-birth-second-stage-of-labour
+related: [stages-of-labour, early-labour, labour-has-started, vaginal-examinations, monitoring-in-labour, positions-for-labour, pain-relief, length-of-labour, slow-progress, term-transition, second-stage, birth-support-person, card-vomiting-and-shaking-in-labour]
+checked: 2026-12-12
 ---
-Active labour is the second part of the first stage. Contractions get stronger, more painful and more regular, and the cervix opens steadily until it's fully dilated at 10 cm, ready for pushing.
-
-## When it starts
-
-Contractions become regular and painful, every 3 to 4 minutes and lasting around 60 seconds, and the cervix, now fully thinned, starts opening more quickly.
-
-If your pregnancy has been normal and uncomplicated, contact your birth unit when your contractions are regular and about 5 minutes apart, or you can no longer manage at home.
+Active labour is the working part of the first stage: the cervix, now fully thinned, opens from about 4 cm to 10 cm. Contractions are strong and regular, about every 3 to 4 minutes, lasting around 60 seconds, getting closer and stronger. By the time you've called and come in, you're likely to be somewhere between 4 and 6 cm.
 
 ## When you arrive
 
-At the hospital or birth centre, the midwife may:
+The midwife will:
 
-- feel your tummy to check the baby's position, and ask about the strength and frequency of your contractions
-- listen to the baby's heartbeat with a hand-held doppler or a continuous monitor
-- ask about your pregnancy, health, medicines and any previous births
+- feel your tummy for the baby's position, and ask how strong and how often the contractions are
+- listen to the baby's heartbeat, with a hand-held doppler or a monitor ([Monitoring the baby in labour](monitoring-in-labour))
+- ask about your pregnancy, your health, your medicines and any earlier births
 - check your blood pressure and pulse, and ask for a urine sample
-- with your consent, do a vaginal examination to see how open your cervix is, or a speculum examination to check whether your waters have broken or you're bleeding
-- put a cannula in your arm and take bloods, if needed
+- offer a [vaginal examination](vaginal-examinations) to see how open the cervix is, or a speculum examination to check whether your waters have broken or you're bleeding. Both need your consent
+- put a cannula in your arm and take blood, if it's needed
 
-A folder with your important medical information helps, and so does sharing your birth preferences.
+Hand over your folder of notes and your [birth preferences](birth-preferences) now, while there's time to talk.
 
-## How long it takes
+## How they tell it's progressing
 
-Your midwife or doctor checks progress by how far the cervix has opened and thinned, how far the baby's head has moved down into your pelvis, and the strength, frequency and length of your contractions. The Royal Australian and New Zealand College of Obstetricians and Gynaecologists (RANZCOG) says the active first stage (from 5 cm) usually lasts no more than 18 hours in a first labour and 12 hours in later ones. Its guideline says vaginal examinations shouldn't routinely be planned more often than every four hours in the first stage.
+By how far the cervix has opened and thinned, how far the baby's head has come down, and how strong, long and frequent the contractions are. An examination isn't planned more often than every four hours unless there's a concern or you ask for one.
 
-## Coping
+## How long
 
-Standing and moving about can help with pain and help labour progress. Empty your bladder regularly, so it's easier to change position. You can ask for pain relief at any time, and your midwife will guide you on what suits each stage.
+Usually no more than 18 hours for a first baby and 12 if you've had one before. The figures, stage by stage, are in [How long labour takes](length-of-labour); what happens if it stalls is in [Slow progress](slow-progress).
 
-## When it doesn't go to plan
+## What helps
 
-Your team may suggest extra monitoring or medical help if contractions slow or labour isn't progressing, the baby's heart rate drops, there's heavy bleeding or signs of infection, or there's meconium in the waters. They'll explain what's happening and involve you in the decisions.
+- **Stay upright and keep moving** if you can: it helps with the pain and helps labour along ([Positions for labour](positions-for-labour)).
+- **Empty your bladder often.** It makes changing position easier.
+- **Drink,** and eat lightly if you feel like it ([Eating and drinking in labour](eating-and-drinking-in-labour)).
+- **Ask for pain relief whenever you want it.** Your midwife will say what suits each stage ([Pain relief in labour](pain-relief)).
 
-## When to get help
+## For the partner
 
-- **Call 000** if you have heavy bleeding from the vagina, a severe headache or blurred vision, or you think you won't make it to your place of birth before the baby is born.
-- **Call your birth unit** if your waters break, you're bleeding from the vagina, or you're worried about the baby's movements. If the baby is moving less, don't wait: see [The baby is moving less](baby-moving-less).
+Dim the lights and put the music on. Offer water often. Be the thing to lean on through contractions, and help with heat packs, massage and breathing. Ask what's wanted, and expect the answer to change. When the midwife or doctor explains something, make sure you both understand it, and say what your partner wants if they can't ([Being the birth support person](birth-support-person)).
+
+## Near the end: transition
+
+At about 8 to 10 cm, contractions come faster and harder. You may shake, feel sick, find it hard to talk, feel pressure in your bottom or an urge to push, or feel you "can't do it anymore". It's a sign the [second stage](second-stage) is close ([Transition](term-transition)).
+
+## If something changes
+
+Your team may suggest closer monitoring or medical help if contractions slow or labour isn't progressing, the baby's heart rate drops, there's heavy bleeding or signs of infection, or there's meconium in the waters. They'll explain what's happening and what your options are, and the decisions are made with you.
+
+## If you're still at home
+
+Contact your birth unit or midwife when contractions are painful and regular, 2 or more in 10 minutes (about 5 minutes apart), or when you can no longer manage at home. Your hospital may give you its own rule: follow theirs. Call straight away if your waters break, you're bleeding from your vagina, or the baby is moving less or differently ([The baby is moving less](baby-moving-less)).
+
+**Call 000** and ask for an ambulance if you think you may not make it to your planned place of birth before the baby is born, or you have heavy bleeding from your vagina, a severe headache or blurred vision. The whole list, in order, is in [Labour has started](labour-has-started).

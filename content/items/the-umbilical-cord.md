@@ -4,32 +4,50 @@ title: The umbilical cord
 type: guide
 topic: baby
 ask: What does the cord do, and what happens to it after birth?
-aliases: [umbilical cord, cord, cord blood, cord clamping, belly button, two vessel cord, single umbilical artery]
+aliases: [umbilical cord, cord, cord clamping, cutting the cord, cord stump, belly button, cord around the neck, two vessel cord, single umbilical artery]
 weeks: [6, 42]
 stakes: low
-summary: "The cord connects your baby to the placenta, carrying nutrients and oxygen in and waste out; after the birth it's clamped and cut, and the stump falls off to form the belly button."
+summary: "The cord carries oxygen and nutrients from the placenta to your baby and waste back; after the birth it's clamped about a minute later, once it stops pulsating, and cut, and the stump falls off in 1 to 2 weeks to leave the belly button."
 sources:
   - title: Pregnancy, Birth and Baby — Glossary of pregnancy and labour
     url: https://www.pregnancybirthbaby.org.au/glossary-of-pregnancy-and-labour
-  - title: Safer Care Victoria — Single umbilical artery
-    url: https://www.safercare.vic.gov.au/clinical-guidance/neonatal/single-umbilical-artery
-  - title: Pregnancy, Birth and Baby — Umbilical cord prolapse
-    url: https://www.pregnancybirthbaby.org.au/labour-and-birth/labour-complications/umbilical-cord-prolapse
+  - title: Pregnancy, Birth and Baby — Pregnancy at week 16
+    url: https://www.pregnancybirthbaby.org.au/pregnancy/pregnancy-stages/pregnancy-at-week-16
+  - title: Pregnancy, Birth and Baby — Giving birth, third stage of labour
+    url: https://www.pregnancybirthbaby.org.au/labour-and-birth/labour/giving-birth-third-stage-of-labour
+  - title: Pregnancy, Birth and Baby — Baby's first 24 hours
+    url: https://www.pregnancybirthbaby.org.au/labour-and-birth/after-birth/babys-first-24-hours
+  - title: Pregnancy, Birth and Baby — Your baby in the first few days
+    url: https://www.pregnancybirthbaby.org.au/labour-and-birth/after-birth/your-baby-in-the-first-few-days
   - title: Pregnancy, Birth and Baby — Cord blood banking
     url: https://www.pregnancybirthbaby.org.au/labour-and-birth/after-birth/cord-blood-banking
-related: [the-placenta, term-umbilical-cord, term-single-umbilical-artery, term-cord-prolapse]
-checked: 2026-10-29
+  - title: Pregnancy, Birth and Baby — Umbilical cord prolapse
+    url: https://www.pregnancybirthbaby.org.au/labour-and-birth/labour-complications/umbilical-cord-prolapse
+  - title: Pregnancy, Birth and Baby — Breech pregnancy
+    url: https://www.pregnancybirthbaby.org.au/labour-and-birth/labour-complications/breech-pregnancy
+related: [the-placenta, delayed-cord-clamping, cord-blood-banking, cord-blood, cord-prolapse, third-stage-placenta, baby-first-days, term-umbilical-cord, term-single-umbilical-artery, term-cord-prolapse]
+checked: 2026-12-12
 ---
-The umbilical cord is attached to the placenta and to your baby. It gives your baby the nutrients and oxygen they need to grow, and takes waste products away. After the birth the cord is clamped and cut, leaving a stump, which eventually falls off and heals to form the umbilicus (belly button).
+The cord joins your baby to [the placenta](the-placenta). It brings your baby the oxygen and nutrients they need to grow, and carries their waste away. By about 16 weeks it's fully formed, with two arteries and one vein, and your baby may grip hold of it now and then.
 
-## A single umbilical artery
+## After the birth
 
-Safer Care Victoria's clinical guidance says the cord normally has two arteries, and in a single umbilical artery (sometimes called a two-vessel cord) there is only one. It may be associated with other birth defects. It can be seen on a scan, though your baby's position can make it harder to see. The guidance says that when it's found before birth, management includes a thorough scan and a scan of the baby's heart, and may include chromosome testing. If it's the only finding, it says there should be close follow-up of the baby's growth with repeat ultrasounds as clinically indicated. After the birth, babies with a single artery and no other problems should have a routine postnatal examination. Note this is clinical guidance for health professionals, first published in December 2017 with a review due by December 2020, so it is dated.
+- **It's clamped, usually about a minute after the birth,** once it has stopped pulsating. Until then your baby is still getting blood from the placenta, which may lower their chance of iron deficiency later. If you or your baby is unwell at the birth, it may need to be cut straight away. Waiting is the usual practice, so you only need to speak up if you want something different: [Delayed cord clamping](delayed-cord-clamping).
+- **It's cut.** This doesn't hurt you or your baby. Your support person may be asked if they'd like to cut it, and you can do it yourself. If your partner wants to, tell your midwife beforehand and put it in your [birth preferences](birth-preferences).
+- **The placenta follows.** That's the [third stage](third-stage-placenta), and you'll be asked how you want it managed.
+- **A stump is left** on your baby's tummy. Keep it clean and dry; it falls off by itself after 1 to 2 weeks and heals into the belly button. [The first days](baby-first-days) has the care.
 
 ## Cord blood
 
-Cord blood is the blood left in the cord and placenta after the birth. It's normally thrown away, but it can be collected, which takes about 3 minutes after the cord is cut and doesn't hurt you or your baby. In Australia you can donate to an AusCord public cord blood bank, which is free, or store it in a private bank, which charges fees. You need to arrange it before the birth, and for donation you need to give birth in a participating hospital. Deciding to bank cord blood makes no difference to your birth plan.
+The blood left in the cord and placenta is normally thrown away. It can be collected instead, for a public bank (free, and only at some hospitals) or a private one (which charges fees). Collecting it takes about 3 minutes after the cord is cut and doesn't hurt either of you, but it has to be arranged before the birth, and you can't have it and the wait before clamping: the cord has to be clamped early. [Cord blood banking](cord-blood-banking) is the decision; [Cord blood](cord-blood) is how to arrange it.
+
+## Things you may hear at a scan
+
+- **A single umbilical artery, or two-vessel cord:** the cord has one artery instead of the usual two. [Single umbilical artery](term-single-umbilical-artery) has what it can mean.
+- **The cord around the baby's neck.** If it's mentioned at a scan, ask your midwife or doctor what it means for your birth.
 
 ## When to get help
 
-A cord prolapse is rare (about 1 in 600 births) but an emergency, because it can reduce your baby's oxygen. It's when the cord moves in front of the baby after your waters have broken. If your waters have broken and you feel the cord in your vagina, **call 000 and ask for an ambulance**. You may be asked to bring your knees to your chest with your head down while you wait. If your baby is not head down and your waters break, **call 000**. If you think you're going into labour, go to hospital urgently.
+**If your waters have broken and you can feel the cord in your vagina, call 000 and ask for an ambulance.** This is a [cord prolapse](cord-prolapse): the cord has come down in front of the baby and can be squashed, which cuts the baby's oxygen. It's rare, about 1 in 600 births. That entry has what to do while you wait.
+
+**If you've been told your baby isn't head first and your waters break, call 000 and ask for an ambulance:** a prolapse is more likely. If you think labour is starting, go to hospital urgently: it is safest to give birth at one with staff experienced in breech births and facilities for an emergency caesarean.

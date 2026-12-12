@@ -7,7 +7,7 @@ ask: How often will I be examined, and can I say no?
 aliases: [VE, internal examination, how dilated am I, cervical check, centimetres dilated]
 weeks: [37, 42]
 stakes: medium
-summary: "A vaginal examination checks how open and thin your cervix is and how far down the baby is; it's offered and needs your consent, and the Royal Australian and New Zealand College of Obstetricians and Gynaecologists (RANZCOG) says not to plan them more often than every four hours in the first stage."
+summary: "Usually when you arrive and then no more than about every four hours in the first stage, and only if you agree: you can say no, or ask them to stop."
 sources:
   - title: RANZCOG — Care in Labour in the Absence of Pregnancy Complications (C-Obs 31)
     url: https://ranzcog.edu.au/wp-content/uploads/Care-Labour-Absence-Pregnancy-Complications.pdf
@@ -21,30 +21,37 @@ sources:
     url: https://www.pregnancybirthbaby.org.au/labour-and-birth/labour-complications/slow-progress-in-labour
   - title: Pregnancy, Birth and Baby — What happens to your body in childbirth
     url: https://www.pregnancybirthbaby.org.au/labour-and-birth/preparing-for-birth/what-happens-to-your-body-in-childbirth
-related: [term-dilated, term-effaced, active-labour, slow-progress, stages-of-labour]
-checked: 2026-10-29
+  - title: Pregnancy, Birth and Baby — Going to hospital or birthing centre
+    url: https://www.pregnancybirthbaby.org.au/labour-and-birth/preparing-for-birth/going-to-hospital
+  - title: Pregnancy, Birth and Baby — Stretch and sweep
+    url: https://www.pregnancybirthbaby.org.au/labour-and-birth/labour-complications/stretch-and-sweep
+related: [term-dilation, term-effacement, term-dilated, term-effaced, active-labour, slow-progress, stages-of-labour, membrane-sweep, breaking-the-waters, birth-preferences, term-station]
+checked: 2026-12-12
 ---
-In a vaginal examination (VE), the midwife or doctor feels inside your vagina to check your cervix: how far it has opened (dilation) and how thin it has become (effacement). It can also show how far the baby's head has come down into your pelvis.
+Yes, you can say no. A vaginal examination (a VE, or "internal") is offered, not required, and your midwife or doctor has to ask for your consent every time. You can agree, decline, or ask them to stop part-way, and they should.
 
-## When it's offered
+How often: usually once when you arrive, then no more often than every four hours through the first stage, unless there's a concern about you or the baby or you ask for one yourself.
 
-- **Before labour is clear:** your midwife can tell whether you're having Braxton Hicks or are in labour by doing a VE.
-- **When you arrive:** with your consent, a VE to measure how open your cervix is.
-- **In the first stage:** Safer Care Victoria's guideline has staff offer one about every 4 hours to check progress. The Royal Australian and New Zealand College of Obstetricians and Gynaecologists (RANZCOG) guideline says they shouldn't plan to offer VEs more often than every four hours in the first stage; more may be recommended if there are concerns about you or the baby, or if you ask.
-- **At other times:** before an opioid (narcotic) pain reliever or an epidural, or to confirm you're fully dilated if in doubt.
+## What it's for
 
-Safer Care Victoria notes that VEs more often than every four hours could increase the risk of infection for you and the baby.
+With gloves and lubricant, the midwife or doctor feels inside your vagina for the cervix: how far it has opened ([dilation](term-dilation)), how thin it has become ([effacement](term-effacement)), and how far down the baby's head is. It can be uncomfortable, and for some people it's painful or confronting. Say so beforehand if that's you, and put it in your [birth preferences](birth-preferences).
 
-## Your consent
+Having them more often than every four hours may raise the chance of infection for you and the baby, which is one reason they're spaced out.
 
-Consent, written or spoken, must be obtained before any examination. Safer Care Victoria reminds staff that a VE can be painful and confronting, and to keep your dignity and privacy.
+## When you'll be offered one
 
-In the second stage, there are signs your midwife and doctor can assess to know you may be in the second stage, and some of them don't involve a VE.
+- **If it isn't clear whether it's labour:** an examination can tell practice contractions from the real thing.
+- **When you arrive** at the birth suite.
+- **About every four hours** in the first stage, to see how things are moving.
+- **Before an opioid injection or an epidural.**
+- **To check you're fully open,** if there's doubt before you push. There are other signs your midwife can go by (the urge to push, the way you sound and move, the baby's head showing), so you can talk about how you'd rather be assessed.
+- A [stretch and sweep](membrane-sweep) and [breaking the waters](breaking-the-waters) are done during one too.
 
-## What the numbers mean
+## What the number means
 
-- **Up to 4 cm** is the latent (early) phase, in RANZCOG's guideline.
-- **From about 4 to 5 cm** is active labour.
-- **10 cm** is fully dilated: the start of the second stage.
+- **Up to about 4 cm:** early (latent) labour.
+- **From about 4 cm:** active labour.
+- **About 8 to 10 cm:** transition.
+- **10 cm:** fully dilated, and the start of the second stage.
 
-Progress isn't judged on the cervix alone: your midwife or doctor also looks at your contractions, how far the baby has moved down, your wellbeing and your birth preferences. RANZCOG's guideline counts labour as slow when the cervix opens less than 2 cm in four hours from 5 cm.
+The number is one piece of it. Your team also goes by your contractions, how far the baby has come down, and how you are. As a rough guide, opening less than 2 cm in four hours in active labour is counted as [slow progress](slow-progress).

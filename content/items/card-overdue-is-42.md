@@ -7,13 +7,17 @@ ask: When am I actually overdue?
 aliases: [due date passed, 40 weeks and nothing, overdue meaning]
 weeks: [38, 42]
 stakes: low
-summary: You're considered overdue only if labour hasn't started by 42 weeks; around 5 in 100 babies are.
+summary: "You're overdue only once you reach 42 weeks, which around 5 in 100 babies do; the closer checks start earlier, about a week past your due date."
 sources:
   - title: Pregnancy, Birth and Baby — Overdue
     url: https://www.pregnancybirthbaby.org.au/labour-and-birth/labour/overdue
   - title: Better Health Channel — Baby due date
     url: https://www.betterhealth.vic.gov.au/health/healthyliving/baby-due-date
-related: [overdue, induction]
-checked: 2026-10-29
+  - title: Pregnancy, Birth and Baby — Induction of labour
+    url: https://www.pregnancybirthbaby.org.au/labour-and-birth/labour-complications/induced-labour
+related: [overdue, term-overdue, induction, membrane-sweep]
+checked: 2026-12-12
 ---
-Pregnancy normally lasts about 40 weeks, and Pregnancy, Birth and Baby says your pregnancy is considered full term at 37 weeks and that if labour hasn't started by 42 weeks you're overdue. Better Health Channel says a baby is considered full term if born between 37 and 42 weeks, and that around 5 out of every 100 babies will be overdue. Every baby is different. If you do go overdue, your doctor or midwife will recommend regular checks and explain your options, which include monitoring, a membrane sweep and induction, and it's your choice whether to have treatment.
+Not until 42 weeks. A birth anywhere from 37 to 42 weeks is full term, so at 40 weeks and a few days with nothing happening you are past a date, not overdue. Around 5 in every 100 babies are.
+
+The attention starts before the word does, though. If you've gone a week past your due date with no sign of labour, you'll be offered closer checks on you and the baby, and a [membrane sweep](membrane-sweep) or an [induction](induction) may be offered too, the induction usually somewhere between 41 and 42 weeks. Whether you take any of it up is your choice. [Going past the due date](overdue) has what each one involves and what to ask.

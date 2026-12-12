@@ -8,7 +8,7 @@ aliases: [maternal request caesarean, elective caesarean by choice, caesarean fo
 weeks: [20, 36]
 who: carrying
 stakes: high
-summary: "You can ask: the Royal Australian and New Zealand College of Obstetricians and Gynaecologists (RANZCOG) guideline says that if, after a full discussion over time, you still want a caesarean, your obstetrician may agree to do it or refer you to a second obstetrician; the risks differ for you, the baby and future pregnancies either way."
+summary: "Yes, you can ask, and the request is to be taken seriously: after talking it through over more than one visit, your obstetrician may agree, or send you to a second obstetrician. They can also say no, and then you can ask for a second opinion."
 sources:
   - title: RANZCOG — Caesarean Birth on Maternal Request (C-Obs 39)
     url: https://ranzcog.edu.au/wp-content/uploads/Caesarean-Birth-Maternal-Request.pdf
@@ -16,43 +16,57 @@ sources:
     url: https://www.pregnancybirthbaby.org.au/labour-and-birth/caesarean/planned-or-elective-caesarean
   - title: RANZCOG — Caesarean Section (patient information)
     url: https://ranzcog.edu.au/wp-content/uploads/Caesarean-Section.pdf
-related: [planned-caesarean, caesarean-what-happens, vbac]
+related: [planned-caesarean, tokophobia, pregnancy-after-birth-trauma, caesarean-what-happens, caesarean-recovery, vbac, your-rights-in-pregnancy-care]
 appointment:
   - Can we talk about a planned caesarean and a vaginal birth, and the risks of each for me?
   - How does my hospital handle a request for a caesarean?
-checked: 2026-10-29
+checked: 2026-12-12
 ---
-Some people would rather have a caesarean than a vaginal birth, for reasons that aren't medical: a previous birth, fear of pain, labour or birth, or other life experiences. It's called a caesarean on maternal request. You can ask, and your doctor or midwife will explain the benefits and risks of every option so you can make an informed choice.
+Yes, you can ask. Some people would rather have a caesarean than a vaginal birth for reasons that aren't medical: a previous birth, fear of pain, of labour or of the birth itself, or other things that have happened in their lives. Your request is meant to be treated as a valid one, and you have the right to make the decision together with your doctor.
+
+## What happens when you ask
+
+Raise it with your midwife or doctor, and ask to talk it through with an obstetrician. Expect more than one conversation. The obstetrician should:
+
+- ask about your reasons, and take them seriously. If fear is behind it, talking that through properly is part of the care, and for some people it changes what they want ([Fear of giving birth](tokophobia); after a hard birth last time, [Pregnant again after a traumatic birth](pregnancy-after-birth-trauma))
+- go through the benefits and harms of a planned caesarean and of a planned vaginal birth, for you, the baby and later pregnancies
+- ask how many children you hope to have, because some risks only show in later pregnancies.
+
+If, after that, you still want a caesarean, the obstetrician may agree to do it, or refer you to a second obstetrician to talk it through and reach a decision. An obstetrician can also decline, if they think the risks outweigh the benefits for you. Then either of you can seek a second opinion, and you can ask who else you can see.
+
+How easy this is depends on where you're booked. Hospitals differ in how much room they have for caesareans without a medical reason, and each follows its own policy, so ask yours early how it handles a request. If you have a private obstetrician, ask them directly, at an early visit.
 
 ## The options
 
-- **A planned vaginal birth**, with the chance of needing forceps, a vacuum or an emergency caesarean along the way.
-- **A planned caesarean**, booked ahead. The Royal Australian and New Zealand College of Obstetricians and Gynaecologists (RANZCOG) says one without other risks shouldn't be done before 39 weeks.
-
-RANZCOG's guideline for obstetricians (2023) says that if, after a full discussion over time of the benefits and harms of both, you still ask for a caesarean, the obstetrician may agree to do it, or refer you to a second obstetrician to talk it through and reach a decision. They should respect your request as valid and explore the reasons for it; a thorough talk about fears of pain, labour or birth may ease them. An obstetrician can also decline if they think the risks outweigh the benefits for you, and then either of you can seek a second opinion.
+- **A planned vaginal birth**, knowing it may end in forceps or a vacuum, or an emergency caesarean.
+- **A planned caesarean**, booked ahead, not before 39 weeks unless there's another reason ([A planned caesarean](planned-caesarean)).
 
 ## Things to weigh
 
-RANZCOG's guideline compares planned caesarean with planned vaginal birth. The evidence is low or very low quality, and shows links rather than proven causes; the extra risks are often small in absolute terms.
+These figures compare people who planned a caesarean with people who planned a vaginal birth. They come from large overseas studies, the evidence is rated low or very low quality, and they show links, not proven causes. Most of the differences are small in absolute terms. They're here so you can see the sizes for yourself.
 
-**A planned caesarean may increase:**
+| | Planned caesarean | Planned vaginal birth |
+|---|---|---|
+| Wound infection | about 18 in 100 | about 7 in 100 |
+| Infection in the uterus | about 18 in 100 | about 16 in 100 |
+| Hysterectomy around the birth | 1 in 625 | 1 in 1,250 |
+| Your death | 1 in 4,300 | 1 in 25,000 |
+| The baby's death in the first 28 days | 1 in 2,000 | 1 in 3,333 |
+| Baby in hospital with breathing problems in the first year | 1 in 19 | 1 in 31 |
+| Baby in hospital with a gut infection in the first year | 1 in 23 | 1 in 27 |
+| Asthma in childhood | 1 in 15 | 1 in 18 |
+| Injury to the anal sphincter | none | about 1 in 26 in a first birth without instruments, 1 in 20 with them |
+| Leaking urine more than a year later | about 1 in 5 | about 1 in 2 after a birth without instruments |
+| Surgery for prolapse within 25 years | 1 in 333 | 1 in 53 |
+| Surgery for adhesions (internal scarring) | 1 in 100 | 1 in 250 |
+| Surgery for a hernia in the abdominal wall within 25 years | 1 in 62 | 1 in 167 |
 
-- wound infection and uterine infection, both common
-- rarer events: a hysterectomy around the birth, or the death of the birthing parent or baby
-- in future pregnancies, the risk of the uterus tearing (rupture) in labour and of placenta accreta, a placenta that grows too deep; these rise with each caesarean
-- later surgery for adhesions or an abdominal hernia
-- for the child, hospital stays for chest or gut infections in the first year, and asthma
+**Later pregnancies.** After a caesarean, the uterus is more likely to tear (rupture) if you labour next time: about 1 in 100, against 1 in 2,500. A placenta that grows too deeply into the wall of the uterus ([placenta accreta](term-placenta-accreta)) is also more likely, about 1 in 1,000 against 1 in 2,500, and that risk rises with each caesarean. So the size of the family you want is part of this decision.
 
-**A planned caesarean may lower:**
+**Recovery.** A caesarean is major surgery, with a slower recovery than most vaginal births ([The first days after a caesarean](caesarean-recovery)).
 
-- anal sphincter injury, which comes with vaginal birth (more with forceps or a vacuum)
-- urinary incontinence a year on, and faecal incontinence compared with an assisted birth
-- prolapse and surgery for prolapse or stress incontinence many years later
-
-RANZCOG's patient leaflet adds that some risks may not show until later pregnancies, so think about the size of the family you want. A caesarean is major surgery with a slower recovery.
-
-**Access varies.** The guideline notes that services differ in their capacity to offer it, and decisions take local policies into account. Ask your hospital early how it handles requests.
+**Not known either way.** Studies disagree on heavy bleeding, on blood clots in the lung and on whether babies need intensive care more often. Postnatal depression is no more or less likely.
 
 ## When to decide
 
-No source gives a cut-off week. RANZCOG describes the discussion as one that happens over time, and a planned caesarean is usually booked for 39 weeks or later, so raise it early in your care to leave room for the conversation, a second opinion if you want one, and booking.
+No source gives a cut-off week. The conversation is meant to happen over time, and a planned caesarean is usually booked for 39 weeks or later, so raise it early in your care: that leaves room for the talking, a second opinion if you want one, and the booking.

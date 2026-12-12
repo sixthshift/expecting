@@ -3,11 +3,11 @@ id: preparing-an-older-child
 title: Preparing your child for the baby
 type: guide
 topic: relationships
-ask: "How do we get our toddler ready for a new baby?"
+ask: "How do we get our child ready for a new baby?"
 aliases: [siblings, toddler and new baby, big brother, big sister, jealousy, regression, second child]
 weeks: [16, 42]
 stakes: low
-summary: Talk about "our baby", plan for the hospital stay and expect some jealousy or regression, which is common.
+summary: "Tell them once the bump shows, talk about 'our baby', make room and routine changes early, plan who minds them during the birth, and expect some jealousy or going backwards, which is common."
 sources:
   - title: Pregnancy, Birth and Baby — Toddler and the new baby
     url: https://www.pregnancybirthbaby.org.au/children/behaviours-and-emotions/toddler-and-the-new-baby
@@ -17,14 +17,18 @@ sources:
     url: https://www.pregnancybirthbaby.org.au/labour-and-birth/preparing-for-birth/going-to-hospital
   - title: Pregnancy, Birth and Baby — Bonding with your baby during pregnancy
     url: https://www.pregnancybirthbaby.org.au/pregnancy/nutrition-and-lifestyle/bonding-with-your-baby-during-pregnancy
-related: [second-pregnancy-feels-different]
-checked: 2026-10-29
+  - title: Pregnancy, Birth and Baby — When to tell people you are pregnant
+    url: https://www.pregnancybirthbaby.org.au/pregnancy/nutrition-and-lifestyle/when-to-tell-people-you-are-pregnant
+related: [siblings, card-older-child-regresses, second-pregnancy-feels-different, when-to-tell-people, getting-to-hospital]
+checked: 2026-12-12
 ---
-Pregnancy, Birth and Baby says it's important to prepare a toddler for a new baby, because it supports their sense of security and helps them adjust. From their point of view everything has changed, and their parents may seem busier or less available.
+Tell them in good time, talk about "our baby", make the big changes early, and plan who looks after them during the birth. Preparing a child supports their sense of security and helps them adjust: from where they stand everything is about to change, and their parents will seem busier and less available.
+
+Most of this is about toddlers, because that's who the Australian advice is written for. For a school-aged child the same things hold: let them feel the baby move, show them where the baby will sleep, and let them choose something for the baby.
 
 ## What to expect
 
-It's common for toddlers to feel left out or to blame the baby for the changes in their routine. They might also feel pressure to act like a "big kid" before they're ready, or regress: forgetting how to use the potty or feed themselves, or crying more. Pregnancy, Birth and Baby says this happens because they may be trying to show you they're still small and still need your attention. Toddlers differ, so try not to compare yours to others.
+It's common for toddlers to feel left out or to blame the baby for the changes in their routine. They might also feel pressure to act like a "big kid" before they're ready, or regress: forgetting how to use the potty or feed themselves, or crying more. They may be trying to show you they're still small and still need your attention ([Your toddler may go backwards](card-older-child-regresses) has what to do). Toddlers differ, so try not to compare yours to others.
 
 ## During the pregnancy
 
@@ -37,6 +41,10 @@ It's common for toddlers to feel left out or to blame the baby for the changes i
 
 ## Around the birth
 
-Plan your older children's care for when you go to hospital, with a few stand-by alternatives. Pregnancy, Birth and Baby says arranging for your toddler to visit you and the new baby in hospital is a good idea. It also helps if the parent who isn't caring for the newborn can focus on the toddler.
+Plan your older children's care for when you go to hospital, with a few stand-by alternatives, since labour can start at any hour. Arrange for your toddler to visit you and the new baby in hospital. A small gift to open in the car or at home afterwards makes the goodbye easier.
 
-When you come home, make sure your toddler gets lots of attention, ask someone else to carry the newborn so you can give your toddler a big hug, and ask visitors to greet your toddler first.
+**If you're the partner,** it helps when the parent who isn't caring for the newborn can focus on the older child.
+
+When you come home, make sure your toddler gets lots of attention, ask someone else to carry the newborn so you can give your toddler a big hug, and ask visitors to greet your toddler first. If they're not enthusiastic about the baby, remember they may be feeling hurt, replaced or jealous.
+
+[Getting an older child ready](siblings) has the same ground as a checklist, with the infections a child can bring home in pregnancy.

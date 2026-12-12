@@ -3,12 +3,12 @@ id: getting-to-hospital
 title: Getting to the hospital
 type: guide
 topic: labour
-ask: What's the partner's plan for getting us there?
-aliases: [the drive, parking at the hospital, after-hours entrance, birth on the way]
+ask: How do we get to the hospital when labour starts?
+aliases: [the drive, parking at the hospital, after-hours entrance, birth on the way, who drives in labour, practice run]
 weeks: [36, 42]
 who: partner
 stakes: high
-summary: "Plan the route and a backup, keep the car fuelled with the car seat fitted, know where to park, and save the numbers in both phones; if you think you won't make it in time, call 000."
+summary: "The partner owns this: work out the route and a backup, do a practice run, find out where to park and which entrance to use at night, keep fuel in the car and the numbers in both phones. If the baby is coming on the way, call 000."
 sources:
   - title: Pregnancy, Birth and Baby — Breech pregnancy
     url: https://www.pregnancybirthbaby.org.au/labour-and-birth/labour-complications/breech-pregnancy
@@ -18,34 +18,43 @@ sources:
     url: https://www.pregnancybirthbaby.org.au/labour-and-birth/preparing-for-birth/being-a-birth-support-partner
   - title: Pregnancy, Birth and Baby — Giving birth, early signs of labour
     url: https://www.pregnancybirthbaby.org.au/labour-and-birth/labour/giving-birth-early-signs-of-labour
-related: [when-to-go-to-hospital, hospital-bag, car-seat, hospital-tour]
-checked: 2026-10-29
+  - title: Townsville Hospital and Health Service — Labouring at home
+    url: https://cdn.townsville.health.qld.gov.au/tgh/listingforms/page274/labouring_at_home.pdf
+related: [when-to-go-to-hospital, labour-has-started, baby-coming-now, hospital-bag, car-seat, hospital-tour, numbers-to-save, rural-and-remote, card-sent-home, long-drives]
+tasks:
+  - id: plan-the-trip-to-hospital
+    title: Plan the trip to the hospital and do a practice run
+    who: partner
+    due: 37
+checked: 2026-12-12
 ---
-Labour often starts unexpectedly. Having a plan for the trip, and knowing where you're going, will help you both feel organised. This one is yours to own: the person in labour will be concentrating on other things, and the advice is that they plan not to drive themselves.
+This one is the partner's. The person in labour shouldn't plan to drive, and won't be in any state to navigate, so the trip is yours to have worked out before the day.
 
 ## Before the day
 
-- **The route.** Talk through the way you'll go, and whether it changes with traffic or the time of day. Ideally, do a practice run in the third trimester.
-- **A backup.** Make an alternative plan for transport in case you need it.
-- **Fuel.** Keep the car topped up.
-- **The car seat.** Fit it now, following all the manufacturer's recommendations for safe installation, and practise so you know how it works.
-- **Parking.** Be clear where you can park. A tour of the maternity unit helps you know what to expect.
-- **The numbers.** Keep the hospital's or birth centre's contact numbers in the pregnant parent's phone and make sure you have them in yours too.
-- **The bags and the paperwork.** Bags packed for both of them, and the essential paperwork: Medicare card, insurance details, birth plan and hospital paperwork.
-- **Home.** Plan care for any older children, with a few stand-by alternatives, and for pets.
+- **The route.** Agree on the way you'll go, and how it changes with peak hour or the time of night. Do a practice run in the third trimester.
+- **A backup.** Who drives, or what you'll do, if you're not there or the car isn't.
+- **Parking and the door.** Find out where you can park, and which entrance to use, especially at night: some hospitals bring you in through the emergency department when the birth is close, with the car left in the drop-off zone. A [tour of the unit](hospital-tour) answers this, or ask at a visit.
+- **Fuel.** Keep the car topped up from now on.
+- **The car seat.** Fitted to the manufacturer's instructions, and practised with, before you need it ([The car seat](car-seat)).
+- **The numbers.** The birth unit's number in both phones ([Numbers to save](numbers-to-save)).
+- **The bag and the paperwork.** The [hospital bag](hospital-bag) by the door, with the Medicare card, health fund details, birth plan and hospital paperwork in it.
+- **Home.** Someone lined up for older children, with a stand-by or two, and for the pets.
 
 ## On the day
 
-Be guided by your midwife or doctor about the right time to go. It's a good idea to ring the hospital to let them know you're on your way, even if things seem to be going well: it helps them plan.
+Go when the birth unit says to ([When to go to hospital](when-to-go-to-hospital)). Ring them to say you're on your way, even if everything's going smoothly: it helps them get ready.
 
-Allow for how long the trip takes and the time of day, including peak-hour traffic. Sitting in the car without being able to move around is hard if the trip is long. First labours are often the longest; if there's been a baby before, this labour may be quicker.
+Allow for the time of day. A long drive is hard for someone who can't move around in a contraction, so leave earlier if you live far out, and earlier again if this isn't the first baby, since later labours tend to be quicker.
 
-If you're checked at the hospital in early labour, you may be advised to go home for a while. That's common practice, so try not to be disappointed.
+You may be checked, found to be in early labour and sent home for a while. That's common, not a wasted trip ([You may be sent home](card-sent-home)).
 
-You can ring the hospital for support and guidance any time either of you feels concerned or worried.
+## If the baby is coming on the way
+
+**Call 000** and ask for an ambulance if you think you won't make it before the baby is born. The call-taker stays on the line until the ambulance arrives ([The baby is coming now](baby-coming-now)).
 
 ## When to get help
 
-**If your waters break and you've been told the baby isn't head-first, call triple zero (000)** and ask for an ambulance: there's a higher risk of cord prolapse.
+**If the waters break and you've been told the baby isn't head-first, call 000** and ask for an ambulance: there's a higher risk of cord prolapse.
 
-Call triple zero (000) and ask for an ambulance if you think you may not make it to your planned place of birth before the baby is born, or if there is heavy bleeding from the vagina, a severe headache or blurred vision.
+**Call 000** too for heavy bleeding from the vagina, a severe headache or blurred vision.

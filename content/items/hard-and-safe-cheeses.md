@@ -7,7 +7,7 @@ ask: Which cheeses are fine?
 aliases: [cheddar, tasty cheese, parmesan, cream cheese, cottage cheese, haloumi, halloumi, mozzarella, bocconcini, paneer, processed cheese, cheese slices, cheese spread]
 who: carrying
 stakes: medium
-summary: "Yes: hard cheeses such as cheddar and parmesan are fine; pasteurised cream cheese, cottage cheese, cheese spreads and processed cheese are 'eat with caution': keep them in the fridge and eat them within 2 days of opening; mozzarella only cooked to at least 75 °C."
+summary: "Hard cheeses such as cheddar and parmesan are fine; cream cheese, cottage cheese and cheese slices are fine within 2 days of opening; mozzarella is a soft cheese, so only cooked until steaming hot."
 verdict: yes
 sources:
   - title: Food Standards Australia New Zealand — Food safety for vulnerable people
@@ -18,22 +18,24 @@ sources:
     url: https://www.pregnancybirthbaby.org.au/pregnancy/nutrition-and-lifestyle/foods-to-avoid-when-pregnant
   - title: Pregnancy, Birth and Baby — Guide to food and drink during pregnancy
     url: https://www.pregnancybirthbaby.org.au/pregnancy/nutrition-and-lifestyle/guide-to-food-and-drink-during-pregnancy
-related: [soft-cheese, listeria-foods]
-checked: 2026-10-29
+related: [soft-cheese, listeria-foods, milk-and-yoghurt, raw-milk]
+checked: 2026-12-12
 ---
-Yes, most everyday cheeses are fine. Hard cheeses such as cheddar, tasty, parmesan and edam are okay to eat. Pasteurised cream cheese, plain cottage cheese, cheese spreads and processed cheese need a little care, below.
+Most everyday cheese is fine. The ones to leave are the soft, semi-soft and mould-ripened cheeses, which have [their own entry](soft-cheese).
 
 ## Why
 
-The worry with cheese in pregnancy is listeria, bacteria that can grow even in the fridge and, if your baby is infected, can lead to miscarriage, stillbirth or premature labour. Soft and semi-soft cheeses such as brie, camembert, ricotta, feta and blue are the higher-risk ones. Hard cheeses are a safer alternative.
-
-**Mozzarella.** Food Standards Australia New Zealand (FSANZ) lists mozzarella, pre-packaged or from the deli, among the higher-risk soft and semi-soft cheeses. Eat it only when it's cooked to at least 75 °C and eaten straight away, as on a hot pizza.
-
-**Haloumi and paneer.** Made from pasteurised milk and cooked until hot, the way they're usually eaten, they're fine.
+The worry with cheese is [listeria](listeria-foods), which can get into soft cheese as it's made and keeps growing in the fridge. Hard cheeses are the safer alternative. Whatever the cheese, it should be made from pasteurised milk.
 
 ## What to do
 
-- **Only eat cheese made from pasteurised milk.**
-- **Hard cheeses:** keep them in the fridge.
-- **Cream cheese, cottage cheese, cheese spreads, processed cheese:** eat with caution. Only pasteurised, kept in the fridge and eaten within 2 days of opening.
-- **Buy cheese packaged by the manufacturer** rather than cut at a deli counter, and keep it in the fridge (FSANZ).
+By cheese:
+
+- **Cheddar, tasty, parmesan, edam and other hard cheeses:** yes. Keep them in the fridge.
+- **Cream cheese, plain cottage cheese, cheese spreads and processed cheese slices:** yes, pasteurised, kept in the fridge and eaten within 2 days of opening.
+- **Haloumi and paneer:** yes, when they're made from pasteurised milk.
+- **Mozzarella and bocconcini:** these are soft cheeses. Leave them cold (a caprese salad, torn over a finished dish) and have them cooked until steaming hot, to 75 °C, and eaten straight away: melted on a pizza or a parmigiana. Sources differ here, and Pregnancy, Birth and Baby's chart lists pasteurised mozzarella as fine. The national food regulator groups it with brie, feta and ricotta, and that is the line taken here.
+- **Brie, camembert, feta, ricotta and blue:** see [soft cheese](soft-cheese). Cooked until steaming hot they're fine too.
+- **Any cheese made from [raw milk](raw-milk):** no.
+
+Where you can, buy cheese packaged by the maker rather than cut and wrapped at a deli counter.

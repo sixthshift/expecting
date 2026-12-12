@@ -14,11 +14,11 @@ sources:
     url: https://www.betterhealth.vic.gov.au/health/servicesandsupport/medical-terms-and-definitions-during-pregnancy-and-birth
   - title: "Australian Institute of Health and Welfare — Mothers and babies glossary"
     url: https://www.aihw.gov.au/reports-data/population-groups/mothers-babies/glossary
-related: [term-gestational-age]
+related: [term-gestational-age, antenatal-classes, perinatal-mental-health-help]
 checked: 2026-10-29
 ---
-Antenatal and prenatal both mean before birth (so does antepartum). Pregnancy, Birth and Baby describes antenatal as the time from conception and during pregnancy, as in "antenatal appointments".
+Antenatal and prenatal both mean before the birth (so does antepartum): antenatal appointments, the antenatal clinic, [antenatal classes](antenatal-classes).
 
-Postnatal and postpartum mean after birth. Pregnancy, Birth and Baby gives it as immediately after birth until about 6 to 8 weeks.
+Postnatal and postpartum mean after the birth, usually the time from straight after it until about 6 to 8 weeks: the postnatal ward, the postnatal check. Postpartum is mostly said of you, not the baby.
 
-Perinatal means the time from conception and pregnancy through to the first year after birth, as in perinatal anxiety and depression.
+Perinatal takes in both sides: from conception, through pregnancy, to the end of the first year after the birth, as in perinatal anxiety and depression ([where to get help](perinatal-mental-health-help)). In statistics it is narrower, the time shortly before and after a birth.

@@ -1,60 +1,45 @@
 ---
 id: support-person-role
-title: The support person's job in labour
+title: Agreeing the support person's job
 type: guide
 topic: partner
-ask: What am I actually meant to do during labour?
-aliases: [birth partner role, what the partner does, supporting her in labour, advocate]
+ask: What should we sort out before the birth about my part in it?
+aliases: [birth partner role, what the partner does, supporting her in labour, advocate, before labour talk, can I say no to being at the birth, backup support person]
 weeks: [34, 42]
 who: partner
 stakes: medium
-summary: "Stay with them, time contractions, offer drinks, snacks, massage and a cool cloth, speak to the team for them when they can't, keep the room calm, and look after yourself too."
+summary: "Before the day, agree what your partner wants from you in labour: how to help, when to speak for them, who else is there, and what happens if you can't be there, or can't do it."
 sources:
   - title: Pregnancy, Birth and Baby — The role of a birth support partner
     url: https://www.pregnancybirthbaby.org.au/labour-and-birth/preparing-for-birth/being-a-birth-support-partner
   - title: The Royal Women's Hospital — Preparing for labour
     url: https://www.thewomens.org.au/health-information/pregnancy-and-birth/labour-birth/preparing-for-labour
-  - title: Pregnancy, Birth and Baby — First stage of labour
-    url: https://www.pregnancybirthbaby.org.au/labour-and-birth/labour/giving-birth-first-stage-of-labour
-  - title: Pregnancy, Birth and Baby — Second stage of labour
-    url: https://www.pregnancybirthbaby.org.au/labour-and-birth/labour/giving-birth-second-stage-of-labour
   - title: Pregnancy, Birth and Baby — Non-medical pain relief during labour
     url: https://www.pregnancybirthbaby.org.au/labour-and-birth/pain-relief/non-medical-pain-relief-during-labour
-related: [birth-preferences, timing-contractions, getting-to-hospital, massage-heat-and-movement, emergency-caesarean, support-person]
-checked: 2026-10-29
+  - title: Pregnancy, Birth and Baby — Supporting your partner during their pregnancy
+    url: https://www.pregnancybirthbaby.org.au/parenting-and-family/partners/supporting-your-partner-during-pregnancy
+related: [birth-support-person, support-person, birth-preferences, card-partner-speaks, antenatal-classes, hospital-tour, timing-contractions, getting-to-hospital]
+checked: 2026-12-12
 ---
-Your job is to stay with them through labour and the birth and give emotional and physical support. You're there to help, not just to watch. Having the right support person can lower the need for pain relief and lower the chance of an assisted birth or caesarean.
+Sit down together well before the due date and agree what your partner wants from you in labour. What you do on the day is in [Being the birth support person](birth-support-person); this is the conversation that makes it possible. Who is in the room is your partner's choice ([Who will be at the birth](support-person)).
 
-## Before the day
+## What to agree
 
-- Go to antenatal classes together, and know the birth plan, including what to do if things don't go to plan.
-- Ask how they'd like you to support them, including when and how they want you to speak to staff for them.
-- Tour the birth suite and ask questions.
-- If you don't think you can give the support they need, say so beforehand.
+- **How they want to be supported.** Talking or quiet, touch or no touch, the lights, the music. Massage may feel good one moment and irritating the next, so agree now that it's fine to be told to stop.
+- **When you speak for them.** Ask how and when they want you to speak to the staff on their behalf, and what you should say. Know [the birth preferences](birth-preferences) well enough to say them without the page: how much pain relief and which kinds, who's there, and what they'd want if it's an induction or a caesarean.
+- **What if it doesn't go to plan.** Talk it through now. Preferences can change in labour, and the plan has to bend.
+- **Who else is there.** Check with the hospital or birth centre how many support people are allowed. Agree who gets updates, and who sends them.
+- **That they can send you out.** They need to feel free to say what they need, even if that's telling you to leave the room.
+- **The practical jobs.** Who [times the contractions](timing-contractions), who rings the birth unit, and [the trip in](getting-to-hospital).
 
-## Early labour
+## If you're not sure you can do it
 
-Stay with them so they're not alone. Go for a walk together, encourage eating and drinking, time the contractions, give a massage, and help them rest. Dim the lights, put on calming music, and help with hot or cold packs and breathing.
+Say so now, not on the day. If you don't think you can give the support they need, physically or mentally, it's best talked about beforehand. They might choose someone else, ask you to be there for part of the labour, or have a second person as well.
 
-## As labour goes on
+## A backup
 
-- Encourage and comfort them, and guide their breathing.
-- Help them into positions, and into a bath or shower.
-- Massage, hold their hand, wipe their face, and put a cool compress on their forehead. Massage may feel good one moment and irritating the next; talk about this before labour.
-- Offer snacks, drinks, ice, and sips of water while they push.
+You might be unwell, away, or needed at home with other children when labour starts. Agree on a backup person, and make sure they've heard the same things you have.
 
-## Speaking for them
+## Get ready together
 
-You may need to tell the maternity team their needs and wishes, talk through with them what the team advises, keep them told what's happening, help them make decisions, and update family if they want.
-
-## Keep the room calm
-
-There are times they'll need peace and quiet, so it may be best not to have too many people around. They need to feel free to say what they need, even if that means telling you to leave the room.
-
-## Look after yourself
-
-It can be exhausting. Take breaks when you can, and bring your own snacks and drinks, and swimwear if you might get into a pool or shower with them.
-
-## After the birth
-
-You may be there while they learn to breastfeed or bottle-feed the baby.
+Go to [the antenatal classes](antenatal-classes), [tour the birth unit](hospital-tour) and ask your questions there. Talking to someone who has been a support person at a birth helps as well.

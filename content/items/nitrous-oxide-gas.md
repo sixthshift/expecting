@@ -13,10 +13,10 @@ sources:
     url: https://www.pregnancybirthbaby.org.au/labour-and-birth/pain-relief/gas-entonox
   - title: RANZCOG — Pain Relief in Labour and Childbirth (patient information)
     url: https://ranzcog.edu.au/wp-content/uploads/Pain-Relief-Labour-Childbirth.pdf
-related: [pain-relief, morphine-and-opioids, epidural]
+related: [pain-relief, morphine-and-opioids, epidural, breathing-and-relaxation, positions-for-labour, card-gas-side-effects]
 checked: 2026-10-29
 ---
-Nitrous oxide gas mixed with oxygen, also called Entonox, laughing gas or just "gas", is breathed in through a mouthpiece or mask connected by a tube to a gas supply.
+Nitrous oxide gas mixed with oxygen, also called Entonox, laughing gas or just "gas", is breathed in through a mouthpiece or mask you hold yourself. It takes the edge off a contraction and eases anxiety; it doesn't take the pain away. Against the other medical options, an [opioid injection](morphine-and-opioids) or an [epidural](epidural), it does less, but it's out of your body within minutes, you can keep moving, and you can stop whenever you like.
 
 ## How you use it
 
@@ -26,15 +26,13 @@ Only you should hold the mouthpiece or mask, so you can stop straight away when 
 
 ## What it does
 
-It can reduce pain intensity and anxiety, and help you relax. The Royal Australian and New Zealand College of Obstetricians and Gynaecologists (RANZCOG) says it helps take the edge off the pain. It's only partly effective for some people and may only dull the pain, and it doesn't work for everyone. It's fine to stop and try something else.
+It can reduce pain intensity and anxiety, and help you relax. It's only partly effective for some people and may only dull the pain, and it doesn't work for everyone. It's fine to stop and try something else.
 
-- You control the amount, and it can be used at any stage of labour.
-- It can be used with some other forms of pain relief, and you can move and change position between contractions.
-- It quickly clears out of your body within a few minutes.
+You control the amount, and you can use it at any stage of labour and with some other forms of [pain relief](pain-relief). Between contractions you can move and change position. It clears from your body within a few minutes.
 
 ## Baby and side effects
 
-Pregnancy, Birth and Baby says nitrous oxide has no known harmful effects on your baby and doesn't affect breastfeeding, so skin-to-skin and feeding can happen straight away. Side effects for you can include dizziness, light-headedness, nausea and vomiting. Breathing in too much can make you drowsy or briefly unconscious, but you usually recover quickly once you stop. Your midwife checks on you while you use it.
+Nitrous oxide has no known harmful effects on your baby and doesn't affect breastfeeding, so skin-to-skin and feeding can happen straight away. Side effects for you can include dizziness, light-headedness, nausea and vomiting. Breathing in too much can make you drowsy or briefly unconscious, but you usually recover quickly once you stop. Your midwife checks on you while you use it.
 
 ## Who can't use it
 

@@ -4,7 +4,7 @@ title: Flake, swordfish and other high-mercury fish
 type: can-i
 topic: food
 ask: Can I eat flake from the fish and chip shop?
-aliases: [flake, shark, swordfish, broadbill, marlin, orange roughy, deep sea perch, catfish, billfish, mercury, fish and chips, gemfish]
+aliases: [flake, shark, swordfish, broadbill, marlin, orange roughy, deep sea perch, catfish, billfish, mercury, fish and chips]
 who: carrying
 stakes: high
 summary: "Limit flake (shark), swordfish, broadbill and marlin to one 150 g portion a fortnight, and orange roughy or catfish to one a week, with no other fish in that time."
@@ -17,7 +17,7 @@ sources:
   - title: NSW Food Authority — Mercury and fish
     url: https://www.foodauthority.nsw.gov.au/consumer/food-risk-you/pregnancy/mercury-and-fish
 related: [safe-fish, canned-fish, fish-oil]
-checked: 2026-10-29
+checked: 2026-12-12
 ---
 ## Why
 
@@ -32,4 +32,4 @@ If you're pregnant or planning a pregnancy, a portion is 150 g, and:
 
 Cooking, canning and freezing don't reduce mercury. If you're not sure what the fish is, at the shop, a restaurant or the takeaway, ask.
 
-Keep eating fish, though: there's no need for anyone, pregnant or not, to stop altogether. Most fish in Australian waters is low in mercury, and the NSW Food Authority's guidance is 2–3 serves a week of other fish and seafood, such as salmon, canned tuna, sardines, snapper or prawns.
+Keep eating fish, though: there's no need for anyone, pregnant or not, to stop altogether. Most fish in Australian waters is low in mercury, and the guidance is 2 to 3 serves a week of [other fish and seafood](safe-fish), such as salmon, [canned tuna](canned-fish), sardines, snapper or prawns.

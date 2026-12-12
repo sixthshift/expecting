@@ -7,34 +7,37 @@ ask: Can I surf or go wakeboarding while pregnant?
 aliases: [surfing, surf, bodyboarding, wakeboarding, water skiing, jet ski, kayaking, paddle boarding, SUP, kitesurfing]
 who: carrying
 stakes: medium
-summary: "Water skiing is on the Australian avoid lists. None of the sources listed here names surfing, wakeboarding or jet skis, so ask your doctor or midwife; the general rules about falls and knocks to the bump apply."
+summary: "Water skiing is on the avoid lists. No Australian source names surfing, wakeboarding, jet skis or paddling, so ask your doctor or midwife about yours; what decides it is how hard and how fast you'd hit the water or the board."
 verdict: ask
 sources:
   - title: The Royal Women's Hospital — Active pregnancy
     url: https://www.thewomens.org.au/health-information/pregnancy-and-birth/a-healthy-pregnancy/active-pregnancy
+  - title: Better Health Channel — Pregnancy and travel
+    url: https://www.betterhealth.vic.gov.au/health/healthyliving/pregnancy-and-travel
   - title: Pregnancy, Birth and Baby — Playing sport during pregnancy
     url: https://www.pregnancybirthbaby.org.au/pregnancy/nutrition-and-lifestyle/playing-sport-during-pregnancy
   - title: Pregnancy, Birth and Baby — Exercising during pregnancy
     url: https://www.pregnancybirthbaby.org.au/pregnancy/nutrition-and-lifestyle/exercising-during-pregnancy
-related: [swimming, boats-and-ferries, falls-and-knocks]
-checked: 2026-10-31
+related: [swimming, scuba-diving, boats-and-ferries, falls-and-knocks, exercise-in-pregnancy]
+appointment:
+  - Is it all right for me to keep surfing or paddling, and until when?
+checked: 2026-12-12
 ---
-**Water skiing: avoid.** The Royal Women's Hospital lists it among activities to avoid.
+**Water skiing: avoid.** It's named on the lists, and one reason given is that coming off the skis at speed can force water into the vagina.
 
-**Surfing, wakeboarding, jet skis, paddle boarding:** none of the sources listed here names these, so ask your doctor or midwife.
+**Everything else here: ask.** No Australian source names surfing, bodyboarding, wakeboarding, kitesurfing, jet skis, kayaking or paddle boarding, for or against. What follows is the general rules applied to each, to take to your doctor or midwife.
 
 ## Why
 
-The general rules from Pregnancy, Birth and Baby are to avoid sports that:
+The rules are to avoid sports that could cause you to fall, could hit the baby, or involve sudden movements and changes of direction. From the second trimester the baby is no longer protected by your pelvis, and your centre of gravity moves, so you fall more easily.
 
-- could cause you to fall
-- could hit your baby
-- involve sudden movements or changes in direction.
-
-From the second trimester your baby is no longer protected by your pelvis, so avoid high-impact sports that could hit the bump. Your centre of gravity also moves, which raises the chance of a fall.
+- **Towed and powered** (wakeboarding, kitesurfing, jet skis): the falls are at speed, the same as water skiing. These sit closest to the avoid list.
+- **Surf** (surfing, bodyboarding): the risks are the board or the bottom hitting the bump in a wipeout, and lying on your tummy on the board, which gets harder as the bump grows.
+- **Flat water** (kayaking, stand-up paddle boarding on a calm day): no speed and nothing to hit, which puts it nearest to swimming.
 
 ## What to do
 
-- **Talk to your doctor or midwife** about the sport you do before you go out.
-- **Swim instead.** Swimming and water aerobics support your weight and are among the exercises Pregnancy, Birth and Baby suggests.
-- **Stop if you feel unsteady** or uncomfortable.
+- **Ask your doctor or midwife** about the one you do, and say how often and in what conditions.
+- **Stop when you feel unsteady or uncomfortable,** whatever the week.
+- **Swim instead** when in doubt: see [swimming](swimming).
+- **Hit hard by the board or the water?** A knock to your abdomen needs checking: see [a fall or a knock to the bump](falls-and-knocks).

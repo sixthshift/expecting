@@ -11,7 +11,7 @@ summary: "About 1 in 200 babies born in Australian hospitals has a birth injury;
 sources:
   - title: Pregnancy, Birth and Baby — Birth injury to the baby
     url: https://www.pregnancybirthbaby.org.au/labour-and-birth/labour-complications/birth-injury-to-the-baby
-related: [assisted-birth, shoulder-dystocia, newborn-checks, birth-trauma]
+related: [assisted-birth, shoulder-dystocia, newborn-checks, birth-trauma, large-for-dates, breech-birth, newborn-warning-signs, six-week-check]
 appointment:
   - Is there anything about the baby's size or position you'd want to watch for at the birth?
 checked: 2026-10-29
@@ -20,7 +20,7 @@ Having a baby in Australia is very safe, but about 1 in every 200 babies born in
 
 ## What makes them more likely
 
-The baby not getting enough oxygen in labour (fetal distress), a vacuum or forceps birth, the baby in an unusual position, or a shoulder getting stuck (shoulder dystocia), especially with a large baby. Sometimes an injury comes from a life-saving procedure.
+The baby not getting enough oxygen in labour (fetal distress), a [vacuum or forceps birth](assisted-birth), the baby in an unusual position, or a shoulder getting stuck ([shoulder dystocia](shoulder-dystocia)), especially with a large baby. Sometimes an injury comes from a life-saving procedure.
 
 ## The kinds
 
@@ -32,8 +32,10 @@ The baby not getting enough oxygen in labour (fetal distress), a vacuum or force
 
 ## What's checked and done
 
-A routine check usually picks up nerve problems while you're still in hospital, and the team watches the baby's movement improve over time, sometimes with physiotherapy. Soft-tissue injuries normally need no treatment beyond watching. A broken bone may need an x-ray, and the arm or leg held still with supports or splints.
+A [routine check](newborn-checks) usually picks up nerve problems while you're still in hospital, and the team watches the baby's movement improve over time, sometimes with physiotherapy. Soft-tissue injuries normally need no treatment beyond watching. A broken bone may need an x-ray, and the arm or leg held still with supports or splints.
+
+Before you go home, ask what to look for with your baby's injury and who to ring about it. The general signs that a newborn needs to be seen are in [When to call about the baby](newborn-warning-signs).
 
 ## For you
 
-It can be very distressing to watch your baby recover, and birth can feel traumatic for either parent. If yours did, it was. Ask your doctor or midwife for a debrief to understand what happened; some hospitals offer one formally. If you're worried about how you're coping, it's never too late to ask your doctor, midwife or child health nurse for help.
+It can be very distressing to watch your baby recover, and birth can feel traumatic for either parent. If yours did, it was ([When the birth was traumatic](birth-trauma)). Ask your doctor or midwife for a debrief to understand what happened; some hospitals offer one formally. If you're worried about how you're coping, it's never too late to ask your doctor, midwife or child health nurse for help.

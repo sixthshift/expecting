@@ -4,11 +4,11 @@ title: Acupuncture and acupressure
 type: can-i
 topic: care
 ask: Can I have acupuncture for nausea or back pain?
-aliases: [acupuncture, acupressure, Sea-Bands, dry needling, Chinese medicine, TCM, forbidden points, moxibustion]
+aliases: [acupuncture, acupressure, dry needling, Chinese medicine, TCM, Chinese herbs]
 who: carrying
 stakes: low
-summary: "Yes, from a qualified professional who knows you're pregnant; healthdirect says to speak to your doctor first because there may be a chance of miscarriage in the first trimester."
-verdict: yes
+summary: "Ask your doctor or midwife first, above all in the first trimester; after that it's generally safe from a qualified practitioner who knows you're pregnant, and there's some evidence it eases nausea and back and pelvic pain."
+verdict: ask
 sources:
   - title: Pregnancy, Birth and Baby — Complementary therapy during pregnancy
     url: https://www.pregnancybirthbaby.org.au/pregnancy/nutrition-and-lifestyle/complementary-therapy-during-pregnancy
@@ -16,18 +16,25 @@ sources:
     url: https://www.healthdirect.gov.au/treatments-and-self-care/acupuncture
   - title: Pregnancy, Birth and Baby — Things to avoid during pregnancy
     url: https://www.pregnancybirthbaby.org.au/pregnancy/nutrition-and-lifestyle/things-to-avoid-during-pregnancy
-related: [massage, chiropractic-and-osteopathy, essential-oils]
+related: [massage, chiropractic-and-osteopathy, other-complementary-therapies, morning-sickness, back-pain, pelvic-girdle-pain, herbal-supplements]
 appointment:
   - Is acupuncture okay for me at this stage?
-checked: 2026-10-29
+checked: 2026-12-12
 ---
-Yes, if it's done by a qualified professional. Pregnancy, Birth and Baby says acupuncture is generally safe during pregnancy, and that only a trained person should perform it. Tell your acupuncturist you are pregnant, as some acupuncture points are not safe to use during pregnancy.
+Ask your doctor or midwife before you book, and above all in the first trimester. With their go-ahead, acupuncture from a qualified practitioner is generally safe in pregnancy.
 
 ## Why
 
-Pregnancy, Birth and Baby says there is some evidence that acupuncture during pregnancy and birth might help reduce nausea, back and pelvic pain, and labour pain. If it is used appropriately, very few side effects are associated with it, and mild pain or bruising from the needles is the most common.
+The sources pull two ways, so we take the more careful one. Acupuncture done by a trained person is generally safe in pregnancy and has very few side effects, mostly mild pain or bruising where the needles go. But there may be a chance of miscarriage in the first trimester, and some acupuncture points aren't safe to use in pregnancy at all. That's why the doctor's word comes first, and why the practitioner must know you're pregnant.
+
+There's some evidence it helps with [nausea](morning-sickness), with [back](back-pain) and [pelvic pain](pelvic-girdle-pain), and with pain in labour.
 
 ## What to do
 
-- **Speak to your doctor first.** healthdirect says it's important to speak to your doctor before getting acupuncture if you are pregnant, and that there may be a chance of miscarriage in the first trimester.
-- **Chinese herbal medicine** is a different question. Pregnancy, Birth and Baby says there is limited research on its safety and benefits in pregnancy, and to ask your doctor or midwife before using Chinese medicine practices.
+- **Ask your doctor or midwife first,** and ask who they'd recommend.
+- **Tell the acupuncturist you're pregnant** before they start, and how many weeks.
+- **Check they're registered.** Acupuncturists are registered with the Australian Health Practitioner Regulation Agency (AHPRA); look them up on its website.
+- **Acupressure** uses the same points without needles. Ask about it if you'd like to avoid needles.
+- **Dry needling,** which physiotherapists, osteopaths and chiropractors do for tight muscles, also punctures the skin. No Australian source for parents says whether it's safe in pregnancy, so ask your doctor or midwife, and tell the therapist you're pregnant.
+- **Chinese herbal medicine** is a separate question: there's little research on its safety in pregnancy. Ask your doctor or midwife before taking any: see [Herbal medicines and supplements](herbal-supplements).
+- **For labour:** not every hospital has an acupuncturist, so if you want it then, ask your hospital and plan to arrange your own.

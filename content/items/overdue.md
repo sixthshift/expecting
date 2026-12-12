@@ -19,7 +19,7 @@ sources:
     url: https://www.pregnancybirthbaby.org.au/labour-and-birth/labour-complications/induced-labour
   - title: The Royal Women's Hospital — Induction of labour
     url: https://www.thewomens.org.au/health-information/pregnancy-and-birth/labour-birth/induction-of-labour
-related: [induction, membrane-sweep, monitoring-in-labour, baby-movements]
+related: [induction, membrane-sweep, term-overdue, card-overdue-is-42, baby-movements, baby-moving-less, ctg-monitoring, stillbirth, pineapple-dates-and-labour, past-your-due-date-appointment, card-babies-dont-slow-down]
 appointment:
   - Is there anything about my pregnancy that changes the risks of going past my due date?
   - How would you check on me and the baby if I go past my due date?
@@ -36,21 +36,14 @@ If a pregnancy goes overdue, there's a risk the placenta won't supply the baby w
 
 Your midwife or doctor should explain each option, with its risks and benefits, and you work out together what's best. It's your choice whether to have any of it.
 
-- **Monitoring.** If you've gone a week past your due date with no signs of labour, your doctor will want to monitor you closely. Checks may include an ultrasound and a cardiotocograph (CTG) of the baby's heartbeat, perhaps twice a week. They tell you how the baby is at that moment; they can't predict whether that might change. If the baby is well and so are you, you might choose to wait and see whether labour starts.
-- **A membrane sweep** (a "stretch and sweep"): during a vaginal examination, your midwife or doctor sweeps a finger around the inside of your cervix, which can trigger hormones that start labour.
-- **An induction**, if labour doesn't start on its own, or if the checks show the baby's health is at risk. It's usually offered somewhere between 41 and 42 weeks; ask your own hospital what it does.
+- **Monitoring.** If you've gone a week past your due date with no signs of labour, your doctor will want to monitor you closely. Checks may include an ultrasound and a [CTG](ctg-monitoring) of the baby's heartbeat, perhaps twice a week. They tell you how the baby is at that moment; they can't predict whether that might change. If the baby is well and so are you, you might choose to wait and see whether labour starts.
+- **A [membrane sweep](membrane-sweep)** (a "stretch and sweep"): during a vaginal examination, your midwife or doctor sweeps a finger around the inside of your cervix, which can trigger hormones that start labour.
+- **An [induction](induction)**, if labour doesn't start on its own, or if the checks show the baby's health is at risk. It's usually offered somewhere between 41 and 42 weeks; ask your own hospital what it does. It's reasonable to ask for the options in writing, and how long you can take to think.
 
 ## The things people suggest
 
 Nipple stimulation, castor oil, walking, sex, spicy food, hypnosis and acupuncture have all been linked to bringing on labour. The evidence is anecdotal: there isn't enough to show they work. Talk to your doctor or midwife before trying any of them.
 
-## Questions to ask
-
-- Are there any risks to me or the baby if I'm overdue?
-- When, where and how would my labour be induced, and are there alternatives?
-- Can I have written information on the options?
-- How long can I take to think about it?
-
 ## When to get help
 
-Pay close attention to the baby's movements. Tell your midwife or doctor straight away if you notice any change: movements that suddenly speed up, slow down or stop.
+Pay close attention to the baby's movements. Tell your midwife or doctor straight away if you notice any change: movements that suddenly speed up, slow down or stop. Don't wait for the next check ([The baby is moving less](baby-moving-less)).

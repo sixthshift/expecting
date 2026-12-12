@@ -4,36 +4,28 @@ title: Sterile water injections
 type: guide
 topic: labour
 ask: What are sterile water injections?
-aliases: [water injections for back pain, intradermal water injections, injections in the lower back]
+aliases: [water injections for back pain, intradermal water injections, injections in the lower back, back labour]
 weeks: [36, 42]
 stakes: low
-summary: "Four small injections of sterile water under the skin of your lower back, for back pain in labour: a strong sting, then up to two hours of relief, though there's not enough evidence they reduce the need for other pain relief."
+summary: "Small injections of sterile water just under the skin of your lower back, given by a midwife for back pain in labour: a sharp sting for about 30 seconds, then one and a half to two hours of relief for your back, with no known side effects."
 sources:
   - title: The Royal Women's Hospital — Managing pain in labour
     url: https://www.thewomens.org.au/health-information/pregnancy-and-birth/labour-birth/managing-pain-in-labour
   - title: RANZCOG — Pain Relief in Labour and Childbirth (patient information)
     url: https://ranzcog.edu.au/wp-content/uploads/Pain-Relief-Labour-Childbirth.pdf
-related: [term-posterior, pain-relief, tens-machine]
-checked: 2026-10-29
+  - title: Pregnancy, Birth and Baby — Non-medical pain relief during labour
+    url: https://www.pregnancybirthbaby.org.au/labour-and-birth/pain-relief/non-medical-pain-relief-during-labour
+related: [card-sterile-water, term-posterior, pain-relief, massage-heat-and-movement, tens-machine]
+checked: 2026-12-12
 ---
-Many people have lower back pain that persists throughout labour. Midwives can use a technique with sterile water injections for this. Usually four injections are given in different places in your lower back, just beneath the skin.
+They're for the lower back pain that, for many people, doesn't let up between contractions. A midwife injects a little sterile water just under the skin of your lower back, usually in four places (sometimes two) at once. There's no medicine in it.
 
 ## What it feels like
 
-The Royal Women's Hospital says the injections cause a strong stinging sensation, like a bee sting, that lasts for up to 30 seconds before disappearing along with the back pain. They can bring up to two hours of pain relief to your lower back, but you'll still feel the contractions. The Royal Australian and New Zealand College of Obstetricians and Gynaecologists (RANZCOG) describes it as a short bee sting sensation that may help your lower back pain.
+A strong sting, like a bee sting, for up to 30 seconds. As the sting fades, so does the back pain, straight away, and the relief lasts about 90 minutes to two hours. You'll still feel the contractions, and you can use it with any other [pain relief](pain-relief).
 
-## What the evidence says
+## Does it work?
 
-The Royal Women's says there is still not enough research evidence to show that sterile water injections reduce the need for other pain relief. The Royal Women's says there are no side effects for you or your baby, and RANZCOG says they may help "without any side effects".
+Many people report relief, but the research is limited, and there isn't enough to show it reduces the need for other pain relief. Apart from the sting, there are no known side effects for you or the baby.
 
-## Who gives them
-
-Midwives can use the technique. The Royal Women's Hospital lists it under assisted non-medical pain relief, alongside transcutaneous electrical nerve stimulation (TENS).
-
-## Your choice
-
-RANZCOG says you can change your mind about pain relief at any time, and can choose one method or a few, or change from one to another during labour.
-
-## Availability
-
-RANZCOG notes that not all birth places can offer every method of pain management, which can matter when you choose where to give birth, so ask your care provider what's available at your planned place of birth.
+Not every hospital or birth centre offers it. Ask at a visit whether yours does, so you know before the day.

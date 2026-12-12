@@ -4,44 +4,49 @@ title: Massage, heat and moving about
 type: guide
 topic: labour
 ask: What can my partner do for the pain?
-aliases: [massage in labour, heat pack, hip squeeze, counter-pressure, walking in labour, birth ball]
+aliases: [massage in labour, heat pack, back pain in labour, counter-pressure, back rub in labour, walking in labour, birth ball]
 weeks: [34, 42]
 who: partner
 stakes: low
-summary: "You can help with touch and massage, hot or cold packs, snacks and drinks, and by helping them move; check what they want first, because it can change mid-labour."
+summary: "Three things, for the partner: steady pressure and kneading on the lower back through each contraction, a heat pack where it aches, and helping them stay upright and moving; ask first, and stop the moment you're told to."
 sources:
   - title: Pregnancy, Birth and Baby — Non-medical pain relief during labour
     url: https://www.pregnancybirthbaby.org.au/labour-and-birth/pain-relief/non-medical-pain-relief-during-labour
+  - title: Fiona Stanley Fremantle Hospitals Group (WA Health) — Relaxation and pain management during pregnancy and labour
+    url: https://fsfhg.health.wa.gov.au/Our-services/Maternity/Pregnancy-care/Physiotherapy-during-pregnancy/Relaxation-and-pain-management-during-pregnancy-and-labour
   - title: The Royal Women's Hospital — Managing pain in labour
     url: https://www.thewomens.org.au/health-information/pregnancy-and-birth/labour-birth/managing-pain-in-labour
-  - title: The Royal Women's Hospital — Stages of labour
-    url: https://www.thewomens.org.au/health-information/pregnancy-and-birth/labour-birth/stages-of-labour
-  - title: Pregnancy, Birth and Baby — The role of a birth support partner
-    url: https://www.pregnancybirthbaby.org.au/labour-and-birth/preparing-for-birth/being-a-birth-support-partner
-related: [support-person-role, positions-for-labour, pain-relief]
-checked: 2026-10-29
+  - title: Pregnancy, Birth and Baby — Contractions
+    url: https://www.pregnancybirthbaby.org.au/labour-and-birth/labour/giving-birth-contractions
+  - title: Pregnancy, Birth and Baby — Positions for labour and birth
+    url: https://www.pregnancybirthbaby.org.au/labour-and-birth/labour/positions-for-labour-and-birth
+related: [birth-support-person, support-person-role, positions-for-labour, pain-relief, breathing-and-relaxation, water-and-showers, sterile-water-injections, term-posterior]
+checked: 2026-12-12
 ---
-A support person can make a real difference to pain in labour. Pregnancy, Birth and Baby says they can give practical help with non-medical pain relief such as touch or massage, emotional support and encouragement, and can help communicate your partner's needs to the healthcare team.
+This one is written to the partner. Your hands, a heat pack and your shoulder to lean on are real pain relief: touch eases muscle tension and gives them something else to feel, heat helps most with backache, and staying upright and moving is one of the most useful things anyone can do for labour pain.
 
-## Massage and touch
+One rule covers all of it. What feels good one minute can be unbearable the next, so ask, watch, and stop the moment you're told to, without taking it personally.
 
-Massage and touch can help distract from the pain, reduce muscle tension and anxiety, and keep the room calm. Sometimes it will feel good and at other times be irritating, and the Royal Women's says that's important for you to know: even a massage that felt good a minute ago can suddenly become annoying. Talk it over, and practise together during pregnancy to find how they like to be massaged.
+## Your hands
+
+They can be on hands and knees, kneeling over a pile of pillows, sitting backwards on a chair or on a birth ball. Over clothes is fine.
+
+- **Pressure on the lower back.** Put a relaxed hand flat just above the tailbone and lean your body weight in and out, keeping the hand in contact. When a contraction starts, lean in and hold the pressure until it ends. It's a gentle technique: don't press too heavily.
+- **Kneading.** Press your hands into the skin and move them in slow circles. Two hands give the deeper pressure that often helps a sore lower back.
+- **Long strokes.** From the neck down the back, starting each stroke a little further out from the spine, and from the shoulders down the arms to the hands.
+
+Practise in the last weeks of pregnancy, so you both know what works before the day.
 
 ## Heat and cold
 
-Both hot and cold packs are useful, and so is a shower or bath. Heat on the body can reduce pain, especially backache. A cold face washer can soothe if they feel hot.
+A hot pack or warm towel on the lower back, or wherever it aches. Check it isn't too hot, and take care near the belly: stretched skin is less sensitive to heat, so it can burn without them noticing. A cold face washer on the forehead when they're hot. A warm [shower or bath](water-and-showers) does the same job over the whole body.
 
-## Moving about
+## Keeping them moving
 
-Moving freely, walking, changing positions, rocking the pelvis and using a birth ball are among the most helpful things for pain.
+Walk with them, sway with them, and be the thing they hold on to in a contraction. Suggest a change of position when one stops working ([Positions for labour](positions-for-labour)). Ask the midwife whether the birth suite has a birth ball.
 
-Ask your midwife whether your hospital or birthing centre provides a birth ball for use in labour.
+## If the back pain won't shift
 
-## Being there
+Ask the midwife about [sterile water injections](sterile-water-injections), which are for exactly this.
 
-Having someone who knows you during labour may help you feel more comfortable. Pregnancy, Birth and Baby also says a support person can alert the healthcare team if they notice anything.
-
-## Other things you can do
-
-- Encourage them to eat and drink, and offer snacks, drinks and ice.
-- Wipe their face, hold their hand and guide their breathing.
+Everything else the support person does is in [Being the birth support person](birth-support-person).

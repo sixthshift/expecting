@@ -7,7 +7,7 @@ ask: Can I say no to a test or change my doctor?
 aliases: [informed consent, refuse a test, second opinion, change provider, interpreter, shared decision making, healthcare rights, complaint]
 weeks: [4, 42]
 stakes: medium
-summary: "Every test and treatment needs your informed consent: you can say no, change your mind, ask for more time or a second opinion, and complain without it affecting your care."
+summary: "Yes to both. Every test and treatment needs your informed consent: you can say no, change your mind, ask for more time or a second opinion, change who looks after you, and complain without it affecting your care."
 sources:
   - title: Pregnancy, Birth and Baby — Informed consent and your rights when having a baby
     url: https://www.pregnancybirthbaby.org.au/healthcare-and-services/healthcare-rights/understanding-informed-consent-and-your-rights-when-having-a-baby
@@ -19,10 +19,10 @@ sources:
     url: https://www.pregnancybirthbaby.org.au/healthcare-and-services/medicare-insurance-and-digital-services/my-health-record
   - title: Pregnancy, Birth and Baby — Pregnancy and newborn care on a visa in Australia
     url: https://www.pregnancybirthbaby.org.au/healthcare-and-services/healthcare-professionals-and-services/pregnancy-care-on-a-visa-in-australia
-related: [questions-to-ask-at-appointments, screening-vs-diagnostic, choosing-your-model-of-care]
+related: [questions-to-ask-at-appointments, changing-your-care, screening-vs-diagnostic, choosing-your-model-of-care, birth-preferences, pregnancy-health-record, my-health-record-for-baby, disability-and-pregnancy]
 checked: 2026-10-29
 ---
-The choice to have any test, scan or treatment in pregnancy is yours. Your rights are set out in the Australian Charter of Healthcare Rights, and they apply everywhere: public and private hospitals, general practice and the community.
+Yes, and yes. The choice to have any test, scan or treatment in pregnancy is yours, and so is who looks after you. Your rights are set out in the Australian Charter of Healthcare Rights, and they apply everywhere: public and private hospitals, general practice and the community.
 
 ## Informed consent
 
@@ -34,11 +34,15 @@ Consent can be spoken, written or implied (holding out your arm for a blood pres
 
 You can decide to have all the recommended tests, some, or none. You can refuse a treatment, and you can ask for more time to decide. Before you do, make sure you understand the benefits and risks of the treatment, and of doing nothing.
 
-If you disagree with a recommendation, your doctor or midwife must respect your decision and can keep caring for you; you won't need to switch providers. They may check you understand the risks, ask about your reasons, talk through alternatives, and note it in your record and ask you to sign.
+If you disagree with a recommendation, your doctor or midwife must respect your decision and can keep caring for you; saying no to one thing doesn't mean you have to find someone else. They may check you understand the risks, ask about your reasons, talk through alternatives, and note it in your record and ask you to sign.
 
 ## Shared decision making
 
-Your doctor or midwife brings the evidence about each option; you bring your values, goals, culture and circumstances, and you can involve your partner. Useful questions: What are my options? What are the possible benefits and harms? How likely is each for me? A decision aid can help, if one exists for your choice.
+Your doctor or midwife brings the evidence about each option; you bring your values, goals, culture and circumstances, and you can involve your partner. Useful questions: What are my options? What are the possible benefits and harms? How likely is each for me? A decision aid can help, if one exists for your choice. More in [Questions to ask at appointments](questions-to-ask-at-appointments).
+
+## Changing your doctor, midwife or hospital
+
+You can. If a doctor's or midwife's approach doesn't fit what you want, you can choose a different one, and you can change your mind about where to give birth at any time. How to do it, and what it means for a booking or for fees already paid, is in [Changing your hospital, doctor or midwife](changing-your-care).
 
 ## A second opinion, or a complaint
 
@@ -50,4 +54,4 @@ TIS National, on 131 450, provides interpreters for health appointments, usually
 
 ## Your records
 
-My Health Record holds things like scan and blood test reports, medicines and discharge summaries. It can be seen by you, your healthcare providers and anyone you choose to share it with. You can set access controls, see who has looked at it, and delete it at any time.
+Your results and notes are yours to see and to carry: [The pregnancy record you carry](pregnancy-health-record) covers the record itself and My Health Record.

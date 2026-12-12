@@ -17,7 +17,7 @@ sources:
     url: https://www.pregnancybirthbaby.org.au/healthcare-and-services/healthcare-rights/what-is-trauma-informed-care
   - title: Pregnancy, Birth and Baby — Traumatic childbirth experience
     url: https://www.pregnancybirthbaby.org.au/womens-health/mental-health/birth-trauma-emotional
-related: [birth-trauma, tokophobia, previous-caesarean-pointer, previous-trauma-and-pregnancy]
+related: [birth-trauma, tokophobia, vbac, caesarean-on-request, birth-preferences, previous-caesarean-pointer, previous-trauma-and-pregnancy, choosing-your-model-of-care, your-rights-in-pregnancy-care]
 discreet: true
 appointment:
   - Can we go through what happened at my last birth?
@@ -29,21 +29,25 @@ If your last birth felt traumatic, it was traumatic, and it's absolutely underst
 
 ## Work through the last birth
 
-Processing your last birth may well reduce your fear of the next one. If you're not sure about something that happened, meet with your doctor or midwife: talking to the people involved in your care can help you understand what happened and why. If you're unhappy with the care you received, you can contact your birth hospital or your state or territory's health complaints body.
+Going back over your last birth may well reduce your fear of the next one, so make it an appointment of its own, not five minutes at the end of a check-up. Ask your GP or the antenatal clinic to book time to go through what happened, and if you gave birth somewhere else, ask that hospital whether someone can go through your notes with you. Talking to the people who were involved in your care can help you understand what happened and why. If you're unhappy with the care you received, you can contact your birth hospital or your state or territory's health complaints body. More on the last birth itself is in [When the birth was traumatic](birth-trauma).
 
 A social worker, counsellor, psychologist or psychiatrist can help. Your doctor, midwife or child health nurse can refer you.
 
 ## Choose your team
 
-Birth Trauma Australia recommends, ideally, a team of a midwife, a doctor, a pelvic health physio and a mental health clinician, though this isn't readily available through public services. Look for a care provider who treats you as an individual and supports your choices. Being on the same page as your team lets you make plans for possible situations and outcomes: "if X happens, we'll try our best to do Y."
+The ideal is a team of a midwife, a doctor, a pelvic health physio and a mental health clinician, though that isn't readily available through public services. When you [choose your model of care](choosing-your-model-of-care), look for a care provider who treats you as an individual and supports your choices. Being on the same page as your team lets you make plans for possible situations and outcomes: "if X happens, we'll try our best to do Y." Write those into your [birth preferences](birth-preferences).
 
 ## Ask for trauma-informed care
 
-Trauma-informed care recognises past trauma and responds to it, so you feel physically and emotionally safe. It uses neutral, supportive language, and you should never feel judged. It's collaborative: you're supported to make informed choices, and informed consent means you agree to care while understanding the potential benefits and risks. It helps to write down your concerns before appointments and bring a trusted person.
+You can ask for it by name. Tell your midwife or doctor, early, that your last birth was traumatic and that you'd like trauma-informed care: care that takes what happened into account so that you feel physically and emotionally safe. In practice it means being spoken to without judgement, having things explained before they're done, and being asked, not told. It helps to write down what worries you before each appointment and to bring someone you trust. If [the fear of birth itself](tokophobia) is taking over, say that too.
 
 ## How you'll give birth
 
-A previous birth trauma has been linked to requests for a caesarean. If you had birth injuries, ask your trusted health professional about the risks of another vaginal birth. If you'd like a vaginal birth after a caesarean, ask about the pros and cons of both, and consider a pelvic health physio during pregnancy if one is available to you.
+This is yours to raise, and early is better than late.
+
+- **If you'd feel safer with a caesarean,** you can ask for one: [Choosing a caesarean without a medical reason](caesarean-on-request) says how that conversation goes.
+- **If you had a caesarean and want a vaginal birth,** ask about the pros and cons of both: the numbers are in [Vaginal birth after a caesarean](vbac).
+- **If you had birth injuries,** ask a health professional you trust about the risks of another vaginal birth, and see a pelvic health physio during the pregnancy if one is available to you.
 
 ## The two of you
 
@@ -51,7 +55,7 @@ Whether and when to have another baby is yours and your partner's decision, and 
 
 ## Support
 
-- Birth Trauma Australia runs Peer2Peer support with trained volunteers who've been through birth trauma themselves: a private Facebook group and a six-week group program.
+- Birth Trauma Australia runs Peer2Peer support with people who've been through birth trauma themselves: a private Facebook group and, in some places, a six-week group program.
 - Perinatal Anxiety & Depression Australia (PANDA): 1300 726 306.
 - Gidget Foundation Australia: 1300 851 758.
 - Medicare Mental Health, for advice and local services: 1800 595 212.

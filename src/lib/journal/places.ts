@@ -29,7 +29,7 @@ export const PLACES: readonly Place[] = [
   {
     key: "morphology-scan",
     itemId: "morphology-scan",
-    weeks: [16, 20],
+    weeks: [16, 22],
     kind: "scan",
     says: "Your morphology scan is usually around now. There's a place ready for the picture.",
   },

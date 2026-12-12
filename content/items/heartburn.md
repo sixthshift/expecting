@@ -14,7 +14,9 @@ sources:
     url: https://www.pregnancybirthbaby.org.au/pregnancy/body-changes-and-anatomy/indigestion-and-heartburn-in-pregnancy
   - title: Pregnancy, Birth and Baby — Pre-eclampsia
     url: https://www.pregnancybirthbaby.org.au/pregnancy/health-conditions-and-complications/pre-eclampsia
-related: [pain-under-the-ribs, signs-of-pre-eclampsia, insomnia]
+  - title: healthdirect — Chest pain
+    url: https://www.healthdirect.gov.au/symptoms/aches-and-pains/chest-pain
+related: [antacids, reflux-medicines, spicy-food, pain-under-the-ribs, signs-of-pre-eclampsia, chest-pain, insomnia]
 checked: 2026-10-29
 ---
 ## What's usual
@@ -27,19 +29,19 @@ Changing how you eat usually helps:
 
 - Eat smaller meals more often, slowly.
 - Don't eat for 2 or 3 hours before exercise or bed.
-- Steer clear of your triggers: big meals, fatty or spicy food, chocolate, citrus juice and caffeine are common ones.
+- Steer clear of your triggers: big meals, fatty or [spicy food](spicy-food), chocolate, citrus juice and caffeine are common ones.
 - Sit up straight to eat, and don't lie down right after.
 - Raise the head of your bed or sleep on at least 2 pillows.
 
-Antacids work quickly and are safe in pregnancy at no more than the recommended dose; ask your pharmacist which suits you. If they don't help, your doctor can prescribe other safe medicines.
+[Antacids](antacids) work quickly and are safe in pregnancy at no more than the recommended dose; ask your pharmacist which suits you. If they don't help, your doctor can prescribe [other medicines for reflux](reflux-medicines) that are safe.
 
 ## Call 000 or go to emergency
 
-If what feels like heartburn comes with chest pain or shortness of breath, call triple zero (000) and ask for an ambulance: chest pain is treated as your heart until it's proven otherwise.
+If what feels like heartburn comes with shortness of breath, or with chest pain that is severe, is getting worse, has lasted 10 minutes, feels heavy or tight, or comes with breathlessness, nausea, dizziness or a cold sweat, call 000, and call if you're not sure: [chest pain](chest-pain) is treated as your heart until it's proven otherwise. Have a doctor check any other chest pain straight away.
 
 ## Contact your hospital now
 
-After 20 weeks, heartburn that doesn't go away with antacids can be a sign of pre-eclampsia, which can cause pain under your ribs and a feeling of heartburn. Contact your doctor, midwife or hospital immediately if antacids don't fix it, or it comes with severe pain below the ribs, sudden swelling of your hands, face or feet, a headache simple pain relief doesn't fix, or vision problems.
+After 20 weeks, heartburn that doesn't go away with antacids can be a sign of [pre-eclampsia](signs-of-pre-eclampsia), which can cause pain under your ribs and a feeling of heartburn. Contact your doctor, midwife or hospital immediately if antacids don't fix it, or it comes with severe pain below the ribs, sudden swelling of your hands, face or feet, a headache simple pain relief doesn't fix, or vision problems.
 
 Seek immediate care too if you're vomiting up blood, losing weight, or find swallowing painful or difficult.
 

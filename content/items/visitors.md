@@ -1,6 +1,10 @@
 ---
 id: visitors
 title: Visitors, and how to say not yet
+ask: How do we handle visitors after the baby comes?
+aliases: [visitors in hospital, visitors at home, saying no to visitors, visiting hours, whooping cough vaccine for grandparents]
+who: together
+stakes: low
 summary: "Decide together who visits in hospital and the first weeks, and ask the people who'll be close to the baby about their whooping cough vaccine."
 weeks: [32, 38]
 type: moment
@@ -20,11 +24,12 @@ tasks:
   - id: ask-close-family-about-vaccines
     title: Ask close family and carers to check their whooping cough vaccine
     due: 34
+related: [partner-whooping-cough-booster, whooping-cough-vaccine, grandparents, grandparents-and-boundaries, hospital-stay, meal-train, partner-after-the-birth]
 checked: 2026-10-31
 ---
 Everyone wants to meet the baby. The first days are also when you're sorest, most tired and learning to feed, so it helps to decide the rules before anyone asks.
 
-**In hospital.** Each hospital sets its own visiting hours and rules, and some limit numbers or children. Check yours, and decide whether you want anyone beyond the closest family, or would rather wait until you're home.
+**In hospital.** Each hospital sets its own visiting hours and rules, and some limit numbers or children; you may be [home within hours](hospital-stay) anyway. Check yours, and decide whether you want anyone beyond the closest family, or would rather wait until you're home.
 
 **At home.** Some ideas that work:
 
@@ -33,7 +38,7 @@ Everyone wants to meet the baby. The first days are also when you're sorest, mos
 - **Visitors who help:** bring food, hang out the washing, then go.
 - **Nobody comes unwell.** A cold for an adult can be serious for a newborn.
 
-**Vaccines.** The Australian Immunisation Handbook recommends a whooping cough booster for adults who'll be in close contact with the baby (partners, grandparents, carers) if their last was more than 10 years ago, ideally at least 2 weeks before they meet the baby. Ask early, so there's time.
+**Vaccines.** Adults who'll be in close contact with the baby ([partners](partner-whooping-cough-booster), [grandparents](grandparents), carers) are recommended a whooping cough booster if their last was more than 10 years ago, ideally at least 2 weeks before they meet the baby. Ask early, so there's time.
 
 **Saying not yet.** The partner is often the gatekeeper: they answer the messages and the door. A few lines ready make it easier:
 

@@ -7,7 +7,7 @@ ask: Do breathing techniques really help?
 aliases: [breathing for labour, relaxation, hypnobirthing, mindfulness in labour, visualisation, music in labour]
 weeks: [30, 42]
 stakes: low
-summary: "Relaxation methods like breathing, music, yoga and mindfulness can help ease labour pain by distracting you and creating a calm space; you can use them alongside other pain relief."
+summary: "They can help: slow, steady breathing with a long breath out gives you something to do through each contraction and keeps you calmer, though no Australian source puts a number on how much; it costs nothing and works alongside any other pain relief."
 sources:
   - title: Pregnancy, Birth and Baby — Non-medical pain relief during labour
     url: https://www.pregnancybirthbaby.org.au/labour-and-birth/pain-relief/non-medical-pain-relief-during-labour
@@ -15,23 +15,34 @@ sources:
     url: https://ranzcog.edu.au/wp-content/uploads/Pain-Relief-Labour-Childbirth.pdf
   - title: The Royal Women's Hospital — Managing pain in labour
     url: https://www.thewomens.org.au/health-information/pregnancy-and-birth/labour-birth/managing-pain-in-labour
-related: [pain-relief, positions-for-labour, antenatal-classes, support-person-role]
-checked: 2026-10-29
+  - title: Fiona Stanley Fremantle Hospitals Group (WA Health) — Relaxation and pain management during pregnancy and labour
+    url: https://fsfhg.health.wa.gov.au/Our-services/Maternity/Pregnancy-care/Physiotherapy-during-pregnancy/Relaxation-and-pain-management-during-pregnancy-and-labour
+  - title: Townsville Hospital and Health Service — Labouring at home
+    url: https://cdn.townsville.health.qld.gov.au/tgh/listingforms/page274/labouring_at_home.pdf
+  - title: Pregnancy, Birth and Baby — The role of a birth support partner
+    url: https://www.pregnancybirthbaby.org.au/labour-and-birth/preparing-for-birth/being-a-birth-support-partner
+related: [pain-relief, antenatal-classes, birth-support-person, other-complementary-therapies, birth-playlist, massage-heat-and-movement, early-labour]
+checked: 2026-12-12
 ---
-Pregnancy, Birth and Baby says relaxation methods can help ease pain in labour: they may distract you and help you focus away from the pain, and create a calm and peaceful environment. Options include music, yoga, breathing techniques and mindfulness. Hypnobirthing and hypnotherapy are listed among other non-medical methods.
+They can help, and they're free. Breathing and relaxing won't take the pain away. What they do is give you something to do through each contraction, draw your attention off the pain and keep the room calm. No Australian source says how much difference they make, so treat them as the base layer: you can use them from the first contraction and alongside [any other pain relief](pain-relief).
 
-## Why relaxing matters
+## The one thing to practise
 
-The Royal Australian and New Zealand College of Obstetricians and Gynaecologists (RANZCOG) says being relaxed has many benefits: your body works better, and your natural labour hormone (oxytocin) and natural pain-relief hormones (endorphins) are released more readily. Anxiety, fear, tension and resistance are a normal response when you feel overwhelmed or unsure what to expect, and relaxing and trusting that your body knows what to do will help you manage your pain. RANZCOG's advice is to learn how to relax, stay calm and breathe deeply.
+A long, easy breath out through a slightly open mouth. Let your lips close, pause while your body breathes in by itself, then the long breath out again. Start when the contractions start and keep it going as they get longer and stronger; adding an "ooo" or "ahh" on the way out helps some people when it gets intense. Take one contraction at a time, and rest in the gap before the next.
 
-## Touch and warmth
+Why it's worth the effort: when you're relaxed, the hormone that drives labour (oxytocin) and your body's own pain relievers (endorphins) are released more readily. Fear and tension are a normal response when you don't know what's coming next, and they can make the pain seem worse.
 
-The Royal Women's says your pain can often be managed with relaxation techniques, letting go and trusting that your body knows what to do. Fear, tension and resistance are a normal response when you feel out of control or unsure what to expect next. Touch and massage, and heat and water, can also reduce tension.
+## For the partner
 
-## Music
+Guiding the breathing is one of your jobs: soft, slow sighs out through the contraction, then rest. Agree beforehand how they'd like you to do it; more on your part is in [Being the birth support person](birth-support-person).
 
-The Royal Women's says music is a good distraction and can be very relaxing, but it can also be suddenly and unexpectedly annoying, so be prepared for any eventuality.
+## Other ways to relax
 
-## Alongside other options
+- **Music.** A good distraction and can be very relaxing, but it can also become suddenly annoying mid-labour, so be ready to turn it off ([Birth playlist](birth-playlist)).
+- **Mindfulness, yoga or picturing something** (the baby in your arms, say), if they already work for you.
+- **Hypnobirthing.** A course you take during pregnancy that teaches self-hypnosis to stay relaxed and calm in labour ([what's known about it](other-complementary-therapies)).
+- **A dark, quiet room**, a warm [bath or shower](water-and-showers), and [touch and massage](massage-heat-and-movement).
 
-You may choose non-medical pain relief alongside medical pain relief, and it's your choice whether to use pain relief at all. Different combinations are available. Your doctor or midwife can explain the risks and benefits of each.
+## Where to learn it
+
+[Antenatal classes](antenatal-classes) go through preparing for labour and your pain relief options, and are the place to ask to be shown. Practise together in the last weeks, so it isn't new on the day.

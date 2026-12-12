@@ -7,7 +7,7 @@ ask: Why do I feel faint lying on my back or standing up fast, and is it dangero
 aliases: [dizzy, faint, light-headed, supine hypotension, standing too long, blood pressure drop, getting up quickly]
 who: carrying
 stakes: medium
-summary: "Feeling faint when you get up quickly, stand for long or lie on your back is a common pregnancy discomfort. Move slowly, turn onto your side, and tell your doctor or midwife if it happens often."
+summary: "Feeling faint when you get up quickly, stand for long or lie on your back is common in pregnancy and passes when you sit down or turn onto your side. Tell your doctor or midwife if it happens often."
 verdict: yes
 sources:
   - title: The Royal Women's Hospital — Common concerns in early pregnancy
@@ -16,22 +16,22 @@ sources:
     url: https://www.thewomens.org.au/health-information/pregnancy-and-birth/a-healthy-pregnancy/active-pregnancy
   - title: Pregnancy, Birth and Baby — Playing sport during pregnancy
     url: https://www.pregnancybirthbaby.org.au/pregnancy/nutrition-and-lifestyle/playing-sport-during-pregnancy
-related: [sleeping-on-your-back, standing-all-day, exercise-lying-on-your-back, dizziness-and-fainting]
-checked: 2026-10-31
+related: [dizziness-and-fainting, exercise-lying-on-your-back, sleeping-on-your-back, standing-all-day, hot-baths, heart-and-blood-in-pregnancy]
+checked: 2026-12-12
 ---
-Fainting is one of the common discomforts of pregnancy. The Royal Women's Hospital says you're most likely to feel faint if you get up quickly from a chair or a hot bath, or if you stand for too long. In late pregnancy, lying on your back can do it too.
+A head-spin when you stand up fast, stand for a long time or lie flat on your back is one of the common discomforts of pregnancy, and it passes once you sit down or turn onto your side. Dizziness that keeps coming back, or comes with anything else, is a different matter: see [dizziness and fainting](dizziness-and-fainting) for when it needs a call.
 
 ## Why
 
-Your blood pressure may drop in pregnancy, so quick changes of position can bring on dizzy spells (Pregnancy, Birth and Baby).
+Your blood pressure may drop in pregnancy, so a quick change of position can bring on a dizzy spell. You also have more blood, softer vein walls and, later on, the weight of the uterus, all of which let blood pool in your legs when you stand still. More on that in [your heart and blood](heart-and-blood-in-pregnancy).
 
-Your blood volume also rises, and softer vein walls plus the weight of the uterus later on can let blood pool in your legs instead of returning to your heart. Lying on your back lets the baby's weight press on the major blood vessels returning blood to the heart.
+Lying flat on your back does it a different way: the baby's weight presses on the large blood vessels that return blood to your heart. That's why [exercises on your back](exercise-lying-on-your-back) are best avoided after 16 weeks. (The rule about [going to sleep on your side](sleeping-on-your-back) starts later, at 28 weeks, and is about the baby, not about feeling faint.)
 
 ## What to do
 
-- **Move slowly** when you change position, such as from sitting to standing.
-- **On your back and feeling faint?** Turn onto your side; you'll feel better.
-- **When you have to stand,** do calf raises and walk on the spot. Support stockings can help if you're prone to light-headedness.
-- **At the first sign of faintness,** lie or sit down.
+- **Get up in stages:** sit first, then stand. Take extra care getting out of a [hot bath](hot-baths).
+- **At the first sign of faintness,** sit or lie down.
+- **On your back and feeling faint?** Turn onto your side and it eases.
+- **When you have to stand,** do calf raises or walk on the spot to push blood back up. Support stockings can help if you're prone to it. See [standing all day](standing-all-day).
+- **If it happens while you're exercising,** stop and see your doctor straight away.
 - **Contact your doctor or midwife** if you have frequent dizziness or fainting.
-- **If it happens while exercising,** stop and see your doctor straight away.

@@ -18,20 +18,23 @@ sources:
     url: https://www.seslhd.health.nsw.gov.au/sites/default/files/groups/Royal_Hospital_for_Women/docs/Cold%20in%20pregnancy%20and%20breastfeeding%20.pdf
   - title: Pregnancy, Birth and Baby — Medicines during pregnancy
     url: https://www.pregnancybirthbaby.org.au/pregnancy/nutrition-and-lifestyle/medicines-during-pregnancy
-related: [oral-decongestants, antihistamines, cold-and-flu-tablets]
-checked: 2026-10-29
+related: [oral-decongestants, antihistamines, cold-or-flu, cold-and-flu-tablets]
+checked: 2026-12-12
 ---
-Yes, with limits on the decongestant kind. Check with your doctor or pharmacist before taking any medicine while pregnant.
+Yes. Saline, steroid and antihistamine sprays are considered safe in pregnancy; decongestant sprays are too, but for no more than 3 days at a time.
 
 ## Why
 
-Very small amounts of nasal spray medicines are expected to absorb into the body, so they're considered safe in pregnancy.
+Very little of a nasal spray is absorbed into the body, which is why sprays are preferred to tablets for a blocked nose.
 
-- **Saline (salt water) sprays** can help remove allergens from the nasal passages.
-- **Corticosteroid sprays** (budesonide, mometasone) act at the nose and enter your bloodstream in very small amounts only, so MotherSafe and King Edward Memorial Hospital (KEMH) consider them safe.
-- **Antihistamine sprays** (azelastine) are safe to use when needed.
-- **Decongestant sprays** (oxymetazoline, xylometazoline) are considered safe, but only short term. Use them for no more than 3 days at a time: longer, and the congestion can come back worse.
+- **Saline (salt water) sprays** clear mucus and wash allergens out of the nose.
+- **Corticosteroid sprays** (budesonide; mometasone, sold as Nasonex) act in the nose and reach your bloodstream in very small amounts only. They take time: some effect in the first day, the most after 2 weeks of regular use.
+- **Antihistamine sprays** (azelastine, levocabastine) are safe to use when needed, and usually work within 15 minutes.
+- **Decongestant sprays** (oxymetazoline, sold as Drixine; xylometazoline, sold as Otrivin) are considered safe, but only short term. Use them for no more than 3 days at a time: longer, and the congestion comes back worse. One of the sources allows 5 days; 3 is the stricter and the more widely given.
 
 ## What to do
 
-Steam inhalation is another option for a blocked nose. Decongestant tablets (pseudoephedrine, phenylephrine) aren't recommended in pregnancy: see [Sudafed and oral decongestants](oral-decongestants).
+- **A cold:** saline and steam first, a decongestant spray for a few days if you need to sleep. See [cold or flu](cold-or-flu).
+- **Hay fever most days:** a corticosteroid spray, used regularly, is the preferred treatment. See [antihistamines](antihistamines) for tablets.
+- **Blocked for weeks?** The pregnancy advice names pregnancy rhinitis, a stuffy nose that comes with pregnancy, but doesn't give it a treatment of its own. A decongestant spray isn't the answer to anything that lasts, because of the 3-day limit: use saline, and ask your pharmacist or doctor about a steroid spray.
+- **Not decongestant tablets** (pseudoephedrine, phenylephrine): see [Sudafed and oral decongestants](oral-decongestants).

@@ -4,42 +4,46 @@ title: Hiring a baby capsule
 type: guide
 topic: gear
 ask: Should we buy a capsule or hire one?
-aliases: [capsule hire, Kidsafe hire, infant carrier hire, car seat hire]
+aliases: [capsule hire, Kidsafe hire, infant carrier hire, car seat hire, capsule or convertible, hire or buy a capsule]
 weeks: [30, 36]
 stakes: medium
-summary: "A baby capsule is used for roughly the first 6 months, so hiring one, fitted for you, is a way to give yourself breathing space before buying a seat that may not suit your car or baby."
+summary: "Hire if you want a capsule for the first 6 months without buying one: about $110 to $250 with fitting included (Kidsafe Queensland and SA, 2026). Buy a convertible seat instead if you'd rather pay once for a seat that lasts to about 4 years."
 sources:
   - title: Kidsafe Queensland — Baby capsules and child car seat hire
     url: https://kidsafeqld.com.au/child-car-seat-hire/
   - title: Kidsafe SA — Hire a car seat
     url: https://kidsafesa.com.au/road-safety/hire-a-car-seat/
   - title: Pregnancy, Birth and Baby — Car and road safety for babies and children
-    url: https://www.pregnancybirthbaby.org.au/car-safety-for-babies
-related: [car-seat, second-hand-car-seat]
-checked: 2026-10-29
+    url: https://www.pregnancybirthbaby.org.au/parenting-and-family/family-safety/car-safety-for-babies
+related: [car-seat, car-seat-fitting, second-hand-car-seat, baby-budget]
+checked: 2026-12-12
 ---
-Babies up to 6 months old must travel in an approved rear-facing car seat, and the first trip is the drive home from hospital. A baby capsule (an infant carrier) is made for that stretch: Kidsafe SA describes its capsules as for newborns to about 6 months. Because it's used for such a short time, hiring one is an option.
+A capsule is used for about 6 months, so there are three sensible ways to do it: hire a capsule and buy the next seat later, buy a convertible seat that does from birth to about 4 years, or buy a capsule because you want to keep it for another baby. Hiring costs the least up front and comes fitted. Whichever you choose, it needs to be in the car by 36 weeks ([the car seat](car-seat) has the rest).
 
-## Why hire
+## When hiring makes sense
 
-Kidsafe Queensland puts it this way: with so many car seats and capsules available, hiring gives you breathing space before you invest in something that may not suit your car or your baby. It can also help if you're juggling several car seats in one car while an older child waits to move to their next seat.
+- You want a capsule but not to pay full price for something used for half a year.
+- You haven't decided on the long-term seat. Hiring buys you 6 months to work out what suits your car and your baby before you spend on it.
+- An older child is still in the seat the baby will inherit, or the back seat is a squeeze until they move up.
+- The baby may be early or small. The hire services keep capsules made for premature and low birth weight babies, which many ordinary seats can't hold safely.
 
-## What hire includes
+## When buying makes more sense
 
-Two Kidsafe hire services, as examples:
+- You'd rather buy once. A convertible seat goes in rear-facing from birth and turns forward-facing later, once the child reaches the seat's height markers, so it replaces the capsule and the seat after it.
+- You plan more children close together and would hire two or three times over.
+- There's no hire service near you.
 
-- **Kidsafe Queensland** offers long-term capsule hire for up to 6 months at one fee, plus a refundable deposit, with additional per-month fees to extend beyond that. The hire includes installation by qualified fitters, who show you how to adjust and use the seat safely. It also offers short-term hire of convertible seats (birth to 4 years), by the week, for up to 4 weeks.
-- **Kidsafe SA** hires capsules for periods from 1 week to 6 months, with free installation into your car by its qualified child restraint fitters, and a refundable deposit.
+If you buy, buy new where you can, from a shop that stocks only seats meeting the Australian standard. A [hand-me-down capsule](second-hand-car-seat) is only for when you know its whole history.
 
-Both hire capsules made for low birth weight and premature babies, which Kidsafe SA says many restraints can't accommodate. Check the current prices and booking with the service near you.
+## What it costs, and what you get
 
-## The alternative: a convertible seat from birth
+Two services publish their prices (as at December 2026):
 
-A convertible seat can be used rear-facing from birth and later turned forward-facing. Pregnancy, Birth and Baby recommends keeping children rear-facing for as long as they fit the seat, and moving to the next type only once they've outgrown it. Kidsafe Queensland notes young children have to reach the height markers before a convertible seat can be fitted forward-facing.
+- **Kidsafe Queensland** (Brisbane): a capsule and its base for up to 6 months, $110 to $249 depending on the model, plus a $60 refundable deposit. A second base for another car is $50 to $80. Monthly fees apply after 6 months. Its fitters install it and show you how to use it.
+- **Kidsafe SA** (Adelaide): $150 to $200 for 6 months, or by the week, month or 3 months, plus an $80 refundable deposit, with free installation by its fitters.
 
-## Whichever you choose
+Elsewhere, start with the Kidsafe office in your state or territory and ask whether it hires or who nearby does. Ask any service the same four things: the price for 6 months, the deposit, whether fitting is included, and what it costs if you need it longer.
 
-- It must meet the Australian/New Zealand Standard (AS/NZS) 1754, and be installed properly.
-- Buy from an outlet that only stocks restraints meeting Australian Standards, and buy new where possible.
-- Follow the manufacturer's instructions for your seat. If you're unsure, contact an authorised restraint fitting station in your state or territory.
-- Never swaddle your baby in their car seat.
+## Booking it
+
+Book a few weeks ahead, for a fitting that has it in the car by 36 weeks, and bring the car the baby will come home in. If both of you drive, ask about a second base. Put the return date in the calendar when you collect it: by then you'll need [the next seat](car-seat) chosen and [fitted](car-seat-fitting).

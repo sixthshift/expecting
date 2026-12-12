@@ -17,19 +17,31 @@ sources:
     url: https://www.fairwork.gov.au/leave/parental-leave/before-parental-leave/entitlements-while-pregnant
   - title: Services Australia — Work requirements for Parental Leave Pay
     url: https://www.servicesaustralia.gov.au/work-requirements-for-parental-leave-pay
-related: [unpaid-parental-leave, parental-leave-pay-work-test, safe-job-and-no-safe-job-leave]
-checked: 2026-10-29
+  - title: Fair Work Commission — Periods of service as a casual employee
+    url: https://www.fwc.gov.au/periods-service-casual-employee
+related: [unpaid-parental-leave, parental-leave-pay-work-test, safe-job-and-no-safe-job-leave, employer-leave-notice, flexible-work-request, flexible-unpaid-parental-leave, parental-leave-pay]
+checked: 2026-12-12
 ---
 Yes, often. Being casual doesn't rule you out of [unpaid parental leave](unpaid-parental-leave), but there's an extra test.
 
 ## Who qualifies
 
-You can take unpaid parental leave, and request flexible working arrangements, if you:
+You can take unpaid parental leave, and make a [flexible work request](flexible-work-request), if you:
 
 - have been working for your employer on a **regular and systematic basis for at least 12 months**, and
 - had a **reasonable expectation of continuing** that regular and systematic work, had it not been for the birth.
 
-The 12 months are counted back from the expected date of birth. Beyond that, the rules are the same as for everyone else, including for continuous and flexible parental leave.
+The 12 months are counted back from the due date if you're the one who's pregnant, and from the day the leave starts if you're the partner. Beyond that, the rules are the same as for everyone else, including for continuous and [flexible](flexible-unpaid-parental-leave) parental leave.
+
+## What "regular and systematic" means
+
+The law doesn't define it, so it comes down to how your work has actually run.
+
+- **It's the engagement that has to be regular, not the hours.** You don't need the same shifts every week. A repeating pattern counts: every weekend, most Thursday and Friday nights, a roster that changes but always has you on it.
+- **A clear roster is strong evidence.** Without one, it's enough that your employer has kept offering you work at the times you've made yourself available, and you've kept taking it, often enough that it can't be called occasional.
+- **Reasonable gaps don't break it.** A regular pattern can change over time for illness, injury or leave.
+
+A casual who has worked two or three shifts most weeks for 18 months is the kind of case this describes. One called in a handful of times a year isn't. If you're in between, pull together your rosters and payslips for the last 12 months before you ask, and if your employer says no, the Fair Work Ombudsman (13 13 94) can talk it through.
 
 ## A safe job, whatever your service
 

@@ -7,7 +7,7 @@ ask: Does a bath or shower help with the pain?
 aliases: [shower in labour, bath in labour, warm water, birth pool for pain]
 weeks: [36, 42]
 stakes: low
-summary: "Heat and water, a shower or a bath, can ease tension and backache in labour, and many hospitals let you labour in a bath; a transcutaneous electrical nerve stimulation (TENS) machine can't be used in water."
+summary: "Yes: warm water relaxes you and takes the edge off contractions and backache, at home and in the birth suite. You can't use it with an epidural, an oxytocin drip or a TENS machine on, or for 4 hours after an opioid, and at home it isn't advised once your waters have broken."
 sources:
   - title: The Royal Women's Hospital — Managing pain in labour
     url: https://www.thewomens.org.au/health-information/pregnancy-and-birth/labour-birth/managing-pain-in-labour
@@ -19,28 +19,40 @@ sources:
     url: https://ranzcog.edu.au/wp-content/uploads/Pain-Relief-Labour-Childbirth.pdf
   - title: Pregnancy, Birth and Baby — TENS
     url: https://www.pregnancybirthbaby.org.au/labour-and-birth/pain-relief/tens
-related: [water-birth, pain-relief, early-labour, tens-machine]
+  - title: Pregnancy, Birth and Baby — Pain relief during labour
+    url: https://www.pregnancybirthbaby.org.au/labour-and-birth/pain-relief/pain-relief-during-labour
+  - title: Pregnancy, Birth and Baby — Contractions
+    url: https://www.pregnancybirthbaby.org.au/labour-and-birth/labour/giving-birth-contractions
+  - title: The Royal Women's Hospital — Induction of labour
+    url: https://www.thewomens.org.au/health-information/pregnancy-and-birth/labour-birth/induction-of-labour
+related: [water-birth, pain-relief, early-labour, waters-breaking, tens-machine, epidural, morphine-and-opioids, oxytocin-drip, hot-baths, massage-heat-and-movement]
 appointment:
   - Will I be able to labour in a bath or shower where I'm giving birth?
   - Would a water birth be an option for me?
-checked: 2026-10-29
+checked: 2026-12-12
 ---
-The Royal Women's Hospital says heat and water can ease tension and backache in labour. Hot and cold packs are useful, as is being in water in a shower or a bath. Pregnancy, Birth and Baby says feeling heat on your body can also reduce pain, especially backache.
+Yes, for many people. Warm water relaxes you, raises your body's own pain relievers (endorphins), eases the pain of contractions and takes pressure off your pelvis and back. It's especially good for backache.
 
-## In early labour
+## At home
 
-The Royal Women's suggests relaxing in a bath or shower while you're at home in early labour. A bath or shower is also something to try in the second stage to help you relax and manage the pain.
+In early labour, a warm shower or bath is one of the first things to try. Stand or sway in the shower, or sit or kneel in the bath. Keep it warm rather than hot ([Hot baths and showers](hot-baths)).
+
+A bath, shower or pool isn't advised once your waters have broken (Pregnancy, Birth and Baby's advice): call your midwife, and ask what you can use ([Waters breaking](waters-breaking)).
 
 ## In the birth suite
 
-Many hospitals are set up to allow you to labour in a bath, and many people find it helps with relaxation and pain management. The Royal Australian and New Zealand College of Obstetricians and Gynaecologists (RANZCOG) says that if you're healthy and your pregnancy is uncomplicated, a warm bath may help with relaxation and pain relief: it increases relaxation and endorphins, and reduces the pain of contractions and pressure on your pelvis and muscles.
+Most hospitals and birth centres have showers, and many have baths, that you can use through the first stage. Your midwife keeps checking you and the baby while you're in the water. Ask at a visit whether your birth suite has a bath, because not all do.
 
-Pregnancy, Birth and Baby says most hospitals and birthing centres have facilities for a warm bath or shower during the first stage of labour, though warm baths and showers may not be possible for some people, and your midwife will still need to monitor you if you're in the bath.
+## When you can't
 
-## What decides if you can use water
+- **With an [epidural](epidural) in.** You need to stay on the bed.
+- **For 4 hours after an [opioid](morphine-and-opioids) injection.** The drowsiness makes water unsafe.
+- **On an [oxytocin drip](oxytocin-drip),** when you're attached to the drip and the monitor. Ask whether a shower is possible.
+- **With a [TENS machine](tens-machine) on.** Take it off first.
+- If there are concerns about you or the baby that mean closer monitoring.
 
-Some hospitals also let you stay in the bath for the birth. According to the Royal Women's, this depends on a midwife or obstetrician trained in water birth being available, and on your birth progressing without problems. The midwife needs good access to your baby and to be able to get you out of the bath if there are problems. If those conditions are met, the Royal Women's says water birth is very safe.
+So if water matters to you, try it before you move on to an opioid or an epidural: it's hard to come back to.
 
-## TENS and water
+## Staying in for the birth
 
-A transcutaneous electrical nerve stimulation (TENS) machine should not be used in or around water, including the bath or shower.
+Labouring in water and giving birth in it are different things. Some hospitals offer a water birth when labour is going smoothly and a trained midwife or doctor is there; that decision is in [Labouring and giving birth in water](water-birth).

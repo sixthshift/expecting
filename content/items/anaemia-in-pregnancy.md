@@ -4,40 +4,48 @@ title: Anaemia and low iron
 type: guide
 topic: tests
 ask: My iron is low, what happens now?
-aliases: [iron deficiency, low haemoglobin, low ferritin, iron tablets, iron infusion, Ferinject]
+aliases: [iron deficiency, low haemoglobin, low ferritin, anaemic, anemia, low iron, low blood count]
 weeks: [6, 42]
 stakes: medium
-summary: "Anaemia affects about 1 in 4 pregnancies, mostly from low iron; it's found on the blood tests at the first visit and around 28 weeks, and usually treated with iron tablets, or an iron infusion if tablets don't work."
+summary: "Low iron is the usual reason for anaemia, which shows up in about 1 in 4 pregnancies: you'll usually be given iron tablets, your blood is checked again, and an iron infusion is the next step if the tablets don't work."
 sources:
   - title: Pregnancy, Birth and Baby — Anaemia in pregnancy
     url: https://www.pregnancybirthbaby.org.au/pregnancy/health-conditions-and-complications/anaemia-in-pregnancy
   - title: Pregnancy, Birth and Baby — Blood tests during pregnancy
     url: https://www.pregnancybirthbaby.org.au/pregnancy/antenatal-care-and-tests/blood-tests-during-pregnancy
-related: [full-blood-count, third-trimester-bloods, first-blood-tests]
+  - title: healthdirect — Chest pain
+    url: https://www.healthdirect.gov.au/symptoms/aches-and-pains/chest-pain
+  - title: healthdirect — Shortness of breath
+    url: https://www.healthdirect.gov.au/symptoms/shortness-of-breath
+related: [iron, iron-infusion, full-blood-count, third-trimester-bloods, first-blood-tests, vitamin-b12, folic-acid, tiredness, blood-donation, term-ferritin, term-thalassaemia]
 appointment:
   - What did my haemoglobin and iron results show?
   - Do I need iron tablets, or an infusion?
   - When will my iron be checked again?
-checked: 2026-10-29
+checked: 2026-12-12
 ---
-Anaemia means your blood doesn't have enough healthy red blood cells or haemoglobin, the protein that carries oxygen around your body and to your baby. It's common, happening in about 1 in every 4 pregnancies, and your doctor can manage it.
+Usually this: your doctor or midwife recommends [iron tablets](iron), your blood is checked again to see that they're working, and if they aren't, the next step is iron through a drip, an [iron infusion](iron-infusion). It's common, about 1 in every 4 pregnancies, and it can be managed.
 
-## Why it happens
+## What happens now
 
-Low iron is the main cause. In pregnancy your blood volume increases so you and your baby get enough oxygen and nutrients, and your body needs extra iron. Low iron can come from not enough iron in your diet, poor absorption, or, less often, blood loss from parasites such as hookworm. Anaemia can also come from a lack of folate or vitamin B12, or a blood disorder such as thalassaemia or sickle cell disease.
+- **Finding the cause.** Anaemia means your blood doesn't have enough healthy red blood cells or haemoglobin, the protein that carries oxygen around your body and to the baby. It's found on the [full blood count](full-blood-count), done at your first visit and usually again at about 28 weeks. Low iron is the main cause in pregnancy, because you need more of it now. If your haemoglobin is low, you may have more blood tests to find out why.
+- **Iron tablets.** For iron deficiency anaemia your doctor may recommend iron tablets. Some people get nausea or constipation from them: [Iron tablets](iron) has what helps, and how to take them so they absorb.
+- **A re-check.** Your doctor keeps monitoring your haemoglobin. Ask when your next blood test is.
+- **An infusion, if tablets don't work.** Your doctor may offer iron into a vein instead. [Iron infusion](iron-infusion) has when it can be given, what the day is like and what to ask.
+- **Food.** Eating well may help: iron is in meat, chicken and fish, legumes, nuts, wholegrain breads and cereals, and leafy green vegetables, and citrus fruit may help you absorb it.
 
-It's more likely with a vegetarian or vegan diet, a poor diet, severe morning sickness, pregnancies close together, or a history of anaemia.
+If the cause isn't iron, the treatment follows the cause. Anaemia can also come from a lack of folate or vitamin B12, or from an inherited blood condition such as thalassaemia or sickle cell disease.
 
-## How it's found
+## Why it's treated
 
-A full blood count, which checks your haemoglobin, is done at your first antenatal visit and usually again at about 28 weeks. If your haemoglobin is low, you may have more blood tests to find the cause. You might feel weak, tired or dizzy, or have headaches, shortness of breath or chest pain. Chest pain or severe trouble breathing: call 000.
+Anaemia can leave you weak, tired or dizzy, with headaches or shortness of breath. It also matters for the birth and the baby: it can mean your body is less able to cope with blood loss at the birth, and it can affect the baby's iron stores. Severe iron deficiency anaemia can cause heart failure. Anaemia from a lack of folate or vitamin B12 is linked to neural tube defects in the baby; taking [folic acid](folic-acid) lowers the chance of folate anaemia and of neural tube defects.
 
-## Treatment
+## Why it happened
 
-Treatment depends on the cause. For iron deficiency anaemia, your doctor may recommend iron tablets. Some people get nausea or constipation from them. If the tablets don't help, your doctor may offer iron through an intravenous infusion; ask whether to expect any side effects. Your doctor will keep monitoring your haemoglobin. If there are concerns, your iron will be watched closely through the pregnancy.
+In pregnancy your blood volume increases and your body needs extra iron. Low iron can come from not enough iron in your food or from absorbing it poorly. It's more likely with a vegetarian or vegan diet, a poor diet, severe morning sickness, pregnancies close together, or a history of anaemia.
 
-Eating well may also help: iron is in meat, chicken and fish, legumes, nuts, wholegrain breads and cereals, and leafy green vegetables.
+## When to get help
 
-## Why it matters
+Anaemia can cause shortness of breath and chest pain. **Call 000** for chest pain that is severe, is getting worse, has lasted 10 minutes, feels heavy or tight, or comes with breathlessness, nausea, dizziness or a cold sweat, or for severe trouble breathing. If you're not sure, call. Have a doctor check any other chest pain straight away.
 
-Anaemia can make it harder for your body to cope with blood loss during labour and birth, and it can affect your baby's iron stores. Severe iron deficiency anaemia can cause heart failure. Anaemia from a lack of folate or vitamin B12 is linked to neural tube defects in the baby.
+Tell your doctor or midwife if the tablets are making you sick or you can't take them, rather than just stopping: [Iron tablets](iron) has what can be changed.

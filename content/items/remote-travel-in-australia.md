@@ -17,20 +17,36 @@ sources:
   - title: MotherSafe (Royal Hospital for Women) — Travel in pregnancy
     url: https://www.seslhd.health.nsw.gov.au/sites/default/files/groups/Royal_Hospital_for_Women/Mothersafe/documents/Factsheets/TravelInPregFeb23.pdf
   - title: RANZCOG — Travelling during pregnancy (August 2024)
-    url: https://ranzcog.edu.au/womens-health/patient-information-resources/travelling-during-pregnancy
-related: [long-drives, hot-weather, travel-in-pregnancy, camping-and-the-bush]
-checked: 2026-10-31
+    url: https://ranzcog.edu.au/wp-content/uploads/Travelling-During-Pregnancy.pdf
+  - title: "Pregnancy, Birth and Baby — Giving birth: early signs of labour"
+    url: https://www.pregnancybirthbaby.org.au/labour-and-birth/labour/giving-birth-early-signs-of-labour
+related: [long-drives, hot-weather, travel-in-pregnancy, camping-and-the-bush, rural-and-remote, travel-insurance, baby-coming-now, signs-of-preterm-labour, ambulance-cover, bushwalking-and-hiking]
+appointment:
+  - How far from a hospital is it sensible for me to be at the stage I'll be?
+checked: 2026-12-12
 ---
-Talk it through with your midwife or doctor before you plan the route. Pregnancy, Birth and Baby says it's not recommended to travel to very remote areas while pregnant.
+Talk it through with your midwife or doctor before you plan the route. Travel within Australia is usually fine, but travel to very remote areas isn't recommended while you're pregnant. Nobody defines "very remote" in kilometres. The useful measure is time: how many hours you'd be from a hospital with a maternity unit, on each day of the trip.
 
 ## Why
 
-You can get pregnancy care anywhere in Australia on Medicare, but maternity care may be harder to find in rural or remote areas, and things can go wrong quickly in pregnancy. Heat adds to it: you're more sensitive to hot weather when pregnant, and in remote areas extreme heat can affect access to transport, services and the safety of outdoor activities.
+Things can go wrong quickly in pregnancy, an early labour above all, and outside the towns maternity care is harder to find and getting out can be difficult. Heat adds to it: you're more sensitive to it when pregnant, and in remote country extreme heat also affects transport and services.
+
+No source gives a week after which you shouldn't be hours from a birth unit. The second trimester is the best time for any trip; for anything later, ask your midwife what they'd advise for the weeks you'll be away.
 
 ## What to do
 
-- **Pick the timing.** The second trimester is usually the best time to travel.
-- **Know your nearest care.** Before you go, think about the medical and maternity care available along the way and at your destination.
-- **Take your records** and a letter from your doctor or midwife listing any medical problems and a short pregnancy history.
-- **Plan the days:** break the drive at least every 2 hours, keep travel and outdoor tasks out of the hottest part of the day, carry water and rest between activities.
-- **Heatstroke is an emergency:** call triple zero (000) for hot, dry skin with no sweating, a temperature over 40 °C, rapid breathing, vomiting, confusion or slurred speech, or collapse or seizures.
+- **Go in the second trimester** if you can choose.
+- **Map the care, not just the fuel.** For each night, know the nearest hospital, whether it has a maternity unit, and how long the drive is. Write the numbers down on paper.
+- **Plan for no reception.** Ask before you go what coverage there is, tell someone your route and dates, and work out how you'd raise help from the places your phone won't work. No pregnancy source says how; the people who hire the vehicle or run the station or park can.
+- **Take your records** and a letter from your doctor or midwife with your due date, any medical problems and a short pregnancy history.
+- **Check your [ambulance cover](ambulance-cover) and insurance** cover an evacuation, since getting out of a remote place can be difficult.
+- **Plan the days:** stop at least every 2 hours, keep to 5 or 6 hours' travel a day, do the driving and the walking out of the hottest hours, carry more water than you think you need, and rest in the shade. More in [long drives](long-drives) and [hot days](hot-weather).
+- **Know what you'd do if labour started:** [signs of labour before 37 weeks](signs-of-preterm-labour) mean contacting a midwife, doctor or birth unit immediately, and going straight to hospital, wherever you are.
+
+## When to get help
+
+**Call 000 immediately** for signs of heatstroke: hot, dry skin with no sweating, a temperature over 40 °C, rapid breathing, vomiting, confusion or slurred speech, or collapse or seizures.
+
+**Call 000** too if you think the baby is coming and you can't get to a hospital: [the baby is coming now](baby-coming-now).
+
+If you live in the country and this is about your own care, not a trip, see [pregnancy care in rural and remote areas](rural-and-remote).

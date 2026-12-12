@@ -4,11 +4,11 @@ title: Twins found at a scan
 type: guide
 topic: tests
 ask: It's twins, what changes in our care?
-aliases: [twins, multiple pregnancy, twin pregnancy care, chorionicity, identical twins, DCDA, MCDA, vanishing twin, twin scans]
+aliases: [just found out twins, two heartbeats, multiple pregnancy, twin pregnancy care, chorionicity, twin scans, triplets found]
 weeks: [6, 40]
 who: together
 stakes: high
-summary: "Most twin pregnancies go smoothly, but you'll be offered more appointments and scans, finding out whether the twins share a placenta matters a lot, and they're more likely to come before 37 weeks."
+summary: "You'll have more appointments and scans, the first thing to settle is whether the twins share a placenta, your choice of where to give birth narrows towards a hospital that looks after twins, and costs can rise; most twin pregnancies go well."
 sources:
   - title: Pregnancy, Birth and Baby — Pregnant with twins
     url: https://www.pregnancybirthbaby.org.au/pregnancy/multiple-pregnancy/twin-pregnancy
@@ -16,45 +16,38 @@ sources:
     url: https://www.pregnancybirthbaby.org.au/healthcare-and-services/medicare-insurance-and-digital-services/private-health-insurance-and-pregnancy
   - title: Pregnancy, Birth and Baby — Ultrasound scans during pregnancy
     url: https://www.pregnancybirthbaby.org.au/pregnancy/antenatal-care-and-tests/ultrasound-scan
-related: [dating-scan, choosing-a-hospital, growth-scans, higher-risk-pregnancy, choosing-your-model-of-care, term-ttts, term-vanishing-twin, twins-birth]
+related: [twins-and-multiples, twins-birth, twins-and-multiples-support, card-identical-twins-share-a-placenta, card-twins-more-appointments, dating-scan, choosing-a-hospital, growth-scans, higher-risk-pregnancy, choosing-your-model-of-care, term-ttts, term-vanishing-twin]
 appointment:
   - Do our twins share a placenta?
   - How often will we have scans from now?
   - Which hospital should we plan to give birth at?
 checked: 2026-10-29
 ---
-Most people having twins have a healthy pregnancy and healthy babies. There are more risks than with one baby, though, so your care changes. An early scan can confirm whether you're carrying one baby or more.
+Most people having twins have a healthy pregnancy and healthy babies. What changes is how closely you're watched, and some of the choices you may have already made. This is the first week or two after the scan; [Twins and multiples](twins-and-multiples) is the full guide to how twins happen, the kinds of twins and what carrying them is like.
 
-## Do they share a placenta?
+## First: do they share a placenta?
 
-This is the question that shapes the plan. Fraternal (non-identical) twins each have their own placenta and sac. Identical twins can be:
-
-- **Dichorionic diamniotic (DCDA):** each with their own placenta and sac. This is the most common type of twin pregnancy.
-- **Monochorionic diamniotic (MCDA):** sharing a placenta, each in their own sac.
-- **Monochorionic monoamniotic (MCMA):** sharing a placenta and a sac. This is rarer.
-
-Finding out whether your twins share a placenta is very important, because that kind of pregnancy needs careful monitoring.
+Ask at the scan, or at your next visit, whether the twins share a placenta. An ultrasound can show it, and it shapes everything after: twins with a shared placenta (written MCDA or MCMA on a report) need more careful monitoring than twins with one each (DCDA), because some complications only happen when a placenta is shared. If the report doesn't say, ask whether another scan is needed to settle it. [Twins and multiples](twins-and-multiples) explains the three kinds.
 
 ## What changes in your care
 
-You'll need more health checks and ultrasounds, so problems show up early. You're also more likely to have backache, heartburn, morning sickness, swollen ankles, tiredness and varicose veins, and a twin pregnancy can be more tiring, physically and emotionally.
-
-Your midwife or doctor may recommend against a home birth or birth centre, because of the higher risk of complications at the birth. They may recommend a hospital with services to care for twins, because twins are more likely to be born before 37 weeks and may need time in a neonatal intensive care unit (NICU) or special care nursery.
-
-## The higher chances
-
-Some problems are twice as likely with twins: anaemia, gestational diabetes, high blood pressure and pre-eclampsia, hyperemesis gravidarum, miscarriage and congenital conditions (more likely in identical twins). Bleeding after the birth, low birth weight and premature birth are also more likely.
-
-Twins who share a placenta can get **twin-to-twin transfusion syndrome (TTTS)**, where one baby gets too much blood and the other too little. It's rare. Twins sharing one sac can have their cords tangle.
-
-## A vanishing twin
-
-Sometimes an early scan shows twins and by the next scan one can't be seen, because that twin miscarried early. Most of the time this doesn't cause problems for the other twin.
+- **More appointments and more scans**, so problems show up early. No Australian source for parents gives a set schedule, because it depends on whether the placenta is shared: ask your doctor or midwife how often you'll be seen and scanned from here, and book the next ones before you leave. See [growth scans](growth-scans).
+- **Who looks after you.** Twins make this a [higher-risk pregnancy](higher-risk-pregnancy), which usually means closer watching. Ask whether it changes your [model of care](choosing-your-model-of-care), and if you've already booked somewhere, ring and tell them it's twins.
+- **Where you give birth.** You may be advised against a home birth or a birth centre, and towards a hospital with services for twins, because twins are more likely to come before 37 weeks and may need time in a neonatal intensive care unit (NICU) or special care nursery. See [choosing a hospital](choosing-a-hospital) and, closer to the time, [giving birth to twins](twins-birth).
+- **How you feel.** Expect more of the usual: tiredness, morning sickness, heartburn, backache. Some conditions are more likely too, and your checks look for them.
 
 ## Costs
 
-A multiple pregnancy can increase your costs significantly. Twins are more likely to be born early and admitted to hospital, and some multiple births involve care in the NICU for days or weeks, which can be very expensive. Check with your hospital about likely costs and with your health fund about what's covered. As a public patient in a public hospital, most costs are covered by Medicare.
+A multiple pregnancy can increase your costs significantly, because twins are more likely to be born early and admitted to hospital, sometimes to the NICU for days or weeks. As a public patient in a public hospital, most costs are covered by Medicare. If you're going private, ask the hospital now what a multiple birth is likely to cost, and your health fund what it covers, including the babies' own admissions.
+
+## A vanishing twin
+
+Sometimes an early scan shows twins and by the next scan one can't be seen, because that twin miscarried early. Most of the time this doesn't cause problems for the other twin. See [vanishing twin](term-vanishing-twin).
+
+## For the two of you
+
+It's a lot to take in. [The support side](twins-and-multiples-support) has the Australian Multiple Birth Association and the other people worth knowing about.
 
 ## When to get help
 
-**Contact your doctor immediately** if your tummy feels tight, hurts or suddenly gets bigger, or you put on weight very quickly or are short of breath. These could be signs of TTTS.
+**Contact your doctor immediately** if your tummy feels tight, hurts or suddenly gets bigger, or you put on weight very quickly or are short of breath. These could be signs of twin-to-twin transfusion syndrome ([TTTS](term-ttts)), which can happen when twins share a placenta.

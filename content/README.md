@@ -24,7 +24,7 @@ who: carrying                    # optional
 stakes: high
 summary: "One sentence: the answer, or why it matters."
 verdict: avoid                   # can-i only: yes | limit | avoid | ask
-decide_by: 20                    # decision only: the week to decide by, from a source, within its weeks; it becomes a task
+decide_by: 20                    # decision only: the week to decide by, within its weeks: the source's, else ours (said so in the body); it becomes a task
 private: true                    # family violence and the like only: leaves no trace (docs/architecture.md, Content)
 discreet: true                   # mental health, drugs, smoking: a question from it isn't named "from <title>" on the shared list
 core: true                       # its tasks start on To do: only an entry with tasks, never an extra's (below)
@@ -94,7 +94,8 @@ booster if it's been ten years), and anything about feeding. A task's own
 mean "everyone": booking the caesarean date is core, for those planning one.
 
 A decision's `decide_by` is offered on To do at its week, as a choice is:
-set it only when the entry's `## When to decide` gives a time.
+take the week from the source where it gives one. Where none does,
+the week may be ours, and `## When to decide` says so and why.
 
 ## Lines: what to get
 

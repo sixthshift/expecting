@@ -12,8 +12,8 @@ summary: "A sharp or pulling pain low in your belly or groin when you move sudde
 sources:
   - title: Pregnancy, Birth and Baby — Round ligament pain
     url: https://www.pregnancybirthbaby.org.au/pregnancy/body-changes-and-anatomy/round-ligament-pain
-related: [abdominal-pain, pelvic-girdle-pain, braxton-hicks]
-checked: 2026-10-29
+related: [abdominal-pain, pelvic-girdle-pain, braxton-hicks, paracetamol, cramping-and-pain-in-early-pregnancy, pelvic-pressure, card-round-ligament-stab, term-round-ligament]
+checked: 2026-12-12
 ---
 ## What's usual
 
@@ -27,13 +27,13 @@ What helps:
 - rest, lying on your side with a pillow between your knees
 - an elastic belly band for support
 - gentle daily stretches, such as bending and flexing your hip
-- paracetamol, which most people can take safely; check with your doctor before taking any medicine
+- [paracetamol](paracetamol), which most people can take safely; check with your doctor before taking any medicine
 - changing position slowly, avoiding heavy lifting and long periods standing
 - when you feel a sneeze, cough or laugh coming, leaning forward and supporting your belly with your hands
 
 ## Call 000 or go to emergency
 
-If you have vaginal bleeding, strong pain or feel very unwell, call triple zero (000) immediately and ask for an ambulance.
+Call 000 if you have heavy bleeding from your vagina, strong pain, or you feel very unwell. Any lighter bleeding is a call to your doctor or midwife straight away.
 
 ## Contact your hospital now
 

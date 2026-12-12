@@ -8,28 +8,29 @@ aliases: [itching, itchy belly, itchy all over, pruritus, scratching]
 weeks: [1, 42]
 who: carrying
 stakes: high
-summary: "Itching is common as your belly stretches, but tell your doctor or midwife about any itch: an itch without a rash, especially on the hands and feet, can be cholestasis, a liver condition that can affect the baby."
+summary: "A mild itch over a stretching belly is common; mention it at your next visit. An itch that persists, comes with a rash, or comes with no rash at all, especially on the hands and feet, is one to show your doctor or midwife: the last can be cholestasis, a liver condition that can affect the baby."
 sources:
   - title: Pregnancy, Birth and Baby — Itching during pregnancy
     url: https://www.pregnancybirthbaby.org.au/pregnancy/health-conditions-and-complications/itching-during-pregnancy
   - title: The Royal Women's Hospital — Common concerns in early pregnancy
     url: https://www.thewomens.org.au/health-information/pregnancy-and-birth/a-healthy-pregnancy/common-concerns-in-early-pregnancy
   - title: healthdirect — Warning signs during pregnancy
-    url: https://www.healthdirect.gov.au/warning-signs-during-pregnancy
-related: [itchy-palms-and-soles, pregnancy-rash, stretch-marks, thrush]
+    url: https://www.healthdirect.gov.au/life-stages/pregnancy-and-post-natal-health/warning-signs-during-pregnancy
+related: [itchy-palms-and-soles, pregnancy-rash, stretch-marks, thrush, haemorrhoids, steroid-creams, antihistamines, cholestasis-of-pregnancy]
 appointment:
   - Can you check what's causing my itch?
-checked: 2026-10-29
+checked: 2026-12-12
 ---
 ## What's usual
 
-Itching is common in pregnancy. As the baby grows, the skin over your belly stretches and can feel itchy. An itchy vagina can be a sign of thrush, and an itchy bottom can be haemorrhoids; both are common in pregnancy.
+Itching is common in pregnancy, and it's a problem only sometimes. Sort yours by where it is and whether there's a rash:
 
-Some itches come with a rash. Eczema and prurigo (a red, bumpy rash on the belly, arms or legs) usually show up in the first or second trimester. Polymorphic eruption of pregnancy (PEP), a very itchy, red, bumpy rash that often starts in stretch marks, usually starts late in the third trimester of a first pregnancy.
+- **Over your belly, mild, skin looks normal.** The skin is stretching as the baby grows. A cool shower, loose cotton clothes and a moisturiser (one with menthol can help) ease it. Mention it at your next visit all the same, so the other kinds can be ruled out.
+- **With a rash.** Several rashes come with pregnancy and none harms the baby, but each is worth showing: see [Itchy rashes of pregnancy](pregnancy-rash).
+- **No rash at all, which usually starts on your palms and the soles of your feet.** This can be cholestasis, a liver condition that can be dangerous for the baby: see [Itchy palms and soles](itchy-palms-and-soles).
+- **Vagina or bottom.** An itchy vagina can be [thrush](thrush) and an itchy bottom [haemorrhoids](haemorrhoids); both are common in pregnancy.
 
-An itch **without** a rash is different. Intrahepatic cholestasis of pregnancy is a liver condition that causes itchy skin with no rash, usually starting on the palms and soles and spreading. It's rare, usually starts in the third trimester, and can be dangerous for the baby.
-
-For relief: a cool shower, loose cotton clothing, a moisturiser (such as one with menthol). Check with your doctor before using any treatment for the itch.
+Check with your doctor or pharmacist before using a medicated cream or tablet for an itch.
 
 ## Contact your hospital now
 
@@ -37,4 +38,4 @@ After 20 weeks, contact your doctor, midwife or hospital immediately if you have
 
 ## See your doctor or midwife
 
-If you're pregnant and feel itchy, see your doctor or midwife; they can check for the conditions that cause an itch or a rash. Contact your doctor or midwife for persistent itching, as it can be a sign of a more serious problem.
+See your doctor or midwife about an itch that doesn't settle, an itch with a rash, and any itch with no rash after 20 weeks; a blood test can check for cholestasis. If you're not sure which kind yours is, show them. Persistent itching can be a sign of a more serious problem.

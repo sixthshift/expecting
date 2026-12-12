@@ -7,7 +7,7 @@ ask: Can my own GP do my pregnancy appointments?
 aliases: [shared care, shared maternity care, GP antenatal care, GP obstetrician]
 weeks: [4, 42]
 stakes: medium
-summary: "Often, yes: in shared care your check-ups are split between your GP or a community midwife and the hospital's maternity team under an agreed plan, and the birth is usually in the hospital; it's a popular choice for a healthy, low-risk pregnancy."
+summary: "Often, yes, if your GP does shared care with the hospital you book into: most check-ups are then with the GP, some with the hospital, and the birth is in the hospital. Ask your GP at the first visit."
 sources:
   - title: Pregnancy, Birth and Baby — The role of your GP
     url: https://www.pregnancybirthbaby.org.au/healthcare-and-services/healthcare-professionals-and-services/the-role-of-your-gp
@@ -15,33 +15,31 @@ sources:
     url: https://www.pregnancybirthbaby.org.au/healthcare-and-services/healthcare-professionals-and-services/maternity-models-of-care
   - title: The Royal Women's Hospital — Pregnancy care and birthing options
     url: https://www.thewomens.org.au/health-information/pregnancy-and-birth/now-you-are-pregnant/pregnancy-care-birthing-options
-related: [choosing-your-model-of-care, first-antenatal-visit, antenatal-visit-schedule]
+related: [choosing-your-model-of-care, first-antenatal-visit, booking-in, antenatal-visit-schedule, public-hospital-care, rural-and-remote]
 appointment:
   - Could my GP share my pregnancy care with the hospital?
 checked: 2026-10-29
 ---
-Your GP is likely to be the first health professional you see when you think you're pregnant, and some GPs offer 'shared care', where you see your GP for some of your routine pregnancy care visits. It's one of the four most common models of maternity care in Australia.
+Often, yes. The catch is that your GP has to be one the hospital shares care with: hospitals work with affiliated local doctors and midwives, not with any GP. So ask yours at [the first visit](first-antenatal-visit): "Do you do shared care with the hospital I'd book into?" If they don't, ask the hospital which local GPs it works with.
 
-## How it works
+## How the visits split
 
-Your pregnancy care is shared between your local doctor or midwife and the hospital's maternity team, working together under an agreed plan. Check-ups happen at your GP clinic or midwifery practice, or at the hospital's outpatient clinic, on a schedule usually agreed in advance so everyone knows who does each part. Your tests and scans may be done at the hospital or organised by your GP.
+Your care is shared between the GP (or a community midwife) and the hospital's maternity team, under a plan agreed at the start, so everyone knows who does which visit. Routine check-ups are at the GP's clinic; others are at the hospital's antenatal clinic. Tests and scans may be done at the hospital or arranged by your GP.
 
-The birth usually happens in the hospital, with midwives and doctors. In some places, especially rural or regional areas, your community doctor or midwife may also be involved. Early care after the birth is usually in hospital, with some support sometimes continuing in the community.
-
-GPs with or without extra obstetric training may provide shared care, in partnership with local midwives, Aboriginal Health Workers or even a private obstetrician. The Royal Women's describes shared care as being with a local doctor or midwife who is affiliated with the hospital, so ask whether yours is.
+The birth is usually in the hospital, with its midwives and doctors, not with your GP. Early care after the birth is in hospital too, with some support sometimes continuing in the community.
 
 ## Who it suits
 
-Shared care is a popular choice if you're healthy and have a low-risk pregnancy. It can be more convenient, and cheaper.
+It's a popular choice for a healthy, low-risk pregnancy. It can be more convenient, with a doctor you already know, and cheaper.
 
 ## What it costs
 
-Medicare covers bulk-billed GP visits, so you pay nothing for those. Many GPs charge more than the Medicare rebate, and you pay the difference, the 'gap'. The Royal Women's says Medicare usually covers the cost of the visits that aren't at the hospital.
+The hospital's part is free as a public patient with a Medicare card. Medicare usually covers the GP's visits too, but only in full if the GP bulk bills. Many charge more than the rebate and you pay the difference, so ask what a pregnancy visit costs before you choose.
 
 ## GP obstetricians
 
-Some GPs do extra training in obstetrics and women's health to become GP obstetricians. They often provide pregnancy care and deliver babies in rural areas.
+Some GPs have extra training in obstetrics. They often provide pregnancy care and deliver babies in rural and regional areas, where your GP may do far more of the care: see [Having a baby far from the hospital](rural-and-remote).
 
 ## Getting started
 
-Ask your GP how shared care works locally. They can refer you to the hospital, and a referral helps share information between your GP and whoever cares for you in pregnancy.
+Tell your GP you'd like shared care when they write the hospital referral, and say it again when the hospital contacts you: [Booking in](booking-in). The rest of the options are in [Choosing your model of care](choosing-your-model-of-care).

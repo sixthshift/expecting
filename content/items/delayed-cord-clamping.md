@@ -7,38 +7,42 @@ ask: Should we ask for delayed cord clamping?
 aliases: [deferred cord clamping, optimal cord clamping, waiting for the cord to stop pulsing, who cuts the cord]
 weeks: [30, 42]
 stakes: low
-summary: "Cord clamping usually happens after the cord stops pulsing, about a minute after birth, so your baby gets more blood from the placenta; it may be cut sooner if you or your baby is unwell."
+summary: "You don't need to ask: waiting is now the usual practice, with the cord clamped once it stops pulsating, about a minute after the birth. Speak up only if you want it left longer, your partner to cut it, or to collect cord blood."
 sources:
   - title: Pregnancy, Birth and Baby — Giving birth, third stage of labour
     url: https://www.pregnancybirthbaby.org.au/labour-and-birth/labour/giving-birth-third-stage-of-labour
   - title: Pregnancy, Birth and Baby — Cord blood banking
     url: https://www.pregnancybirthbaby.org.au/labour-and-birth/after-birth/cord-blood-banking
-related: [third-stage-placenta, cord-blood-banking, birth-preferences, planned-caesarean]
+  - title: Better Health Channel — Developing a birth plan
+    url: https://www.betterhealth.vic.gov.au/health/servicesandsupport/developing-a-birth-plan
+related: [third-stage-placenta, card-cord-waits, cord-blood-banking, birth-preferences, the-umbilical-cord, planned-caesarean]
 appointment:
   - Can we talk about when the cord will be clamped at my birth?
   - Can my birth partner cut the cord?
-checked: 2026-10-29
+checked: 2026-12-12
 ---
-During the third stage of labour the umbilical cord is clamped and cut. This isn't painful for you or your baby.
+You don't need to ask. Waiting is the usual practice now: the cord is usually clamped after it has stopped pulsating, about a minute after the birth, and many services now do this routinely. What's worth saying ahead of time is anything different you want: the cord left longer, your partner to cut it, or cord blood collected.
 
-## What usually happens
+## Why the wait
 
-Pregnancy, Birth and Baby says clamping usually happens after the cord has stopped pulsating, usually about a minute after your baby's birth. This lets your baby receive more blood from the placenta, which may reduce the chance of iron deficiency later.
+While the cord is still pulsating, your baby keeps receiving blood from the placenta. That extra blood may reduce the chance of iron deficiency later. Clamping and cutting the cord isn't painful for you or your baby.
 
 ## When it's cut sooner
 
-Your midwife or doctor may need to cut the cord immediately if you or your baby is unwell at birth.
+Your midwife or doctor may need to cut the cord immediately if you or your baby is unwell at the birth. If your baby needs emergency treatment, waiting won't be an option.
 
-## Why it matters
+## If you want it left longer
 
-Because the cord is left until it stops pulsating, your baby gets more blood from the placenta. That may reduce the chance of iron deficiency later.
+You can ask for the cord to stay connected for longer than the usual minute. If you choose to birth the placenta without the injection ([physiological management](third-stage-placenta)), the cord is left until it has stopped pulsating or the placenta is out. Tell your midwife in advance and put it in your [birth preferences](birth-preferences).
 
-The evidence comparing the two ways of managing the third stage is limited, so Pregnancy, Birth and Baby says it's helpful to talk with your midwife or doctor during pregnancy about your options.
+## At a caesarean
 
-## Your preferences
+What happens to the cord at a caesarean is a question for your obstetrician: "Can the cord be left for a minute before it's clamped?" Ask at the visit where the [caesarean](planned-caesarean) is booked.
 
-If you'd like the cord kept connected for longer, or your birth partner wishes to cut the cord, tell your midwife in advance and include it in your birth preferences. With physiological management of the third stage, cord clamping is delayed until the cord stops pulsating or the placenta is out.
+## Who cuts it
 
-## Cord blood banking
+If your birth partner would like to cut the cord, tell your midwife ahead of time, and write it down with your other preferences, so nobody has to remember to ask in the moment.
 
-You can't bank cord blood if you delay cord clamping, because the cord must be clamped early to capture as many stem cells as possible. If you'd like both, talk it through with your midwife.
+## You can't have both this and cord blood
+
+To collect cord blood, the cord has to be clamped early, to capture as many stem cells as possible. So if you're thinking about donating or storing it, you're choosing between that and the wait: [Cord blood banking](cord-blood-banking) sets out the choice.

@@ -4,42 +4,46 @@ title: What happens at every appointment
 type: guide
 topic: appointments
 ask: What do they check at a normal appointment?
-aliases: [routine checkup, blood pressure check, urine test, measuring the bump, listening to the heartbeat, doppler]
+aliases: [routine checkup, blood pressure check, urine test, measuring the bump, listening to the heartbeat, doppler, being weighed]
 weeks: [10, 42]
 stakes: low
-summary: "Every visit includes your blood pressure, your general health, your baby's heartbeat (possibly from 12 weeks), a chat about movements and, from week 20, a measure of your tummy."
+summary: "Every visit checks your blood pressure and how you are, asks about the baby's movements, listens to the heartbeat (possibly from 12 weeks) and, from week 20, measures your tummy; scans and blood tests come at set weeks, not every time."
 sources:
   - title: Pregnancy, Birth and Baby — Checkups, tests and scans available during your pregnancy
     url: https://www.pregnancybirthbaby.org.au/pregnancy/antenatal-care-and-tests/checkups-and-scans-during-your-pregnancy
   - title: Pregnancy, Birth and Baby — Antenatal care during your pregnancy
     url: https://www.pregnancybirthbaby.org.au/pregnancy/antenatal-care-and-tests/antenatal-care-during-your-pregnancy
-related: [fundal-height, fetal-heartbeat-check, antenatal-visit-schedule, pre-eclampsia, baby-movements, term-nad]
+  - title: Pregnancy, Birth and Baby — Pre-eclampsia
+    url: https://www.pregnancybirthbaby.org.au/pregnancy/health-conditions-and-complications/pre-eclampsia
+  - title: Pregnancy, Birth and Baby — Your first antenatal visit
+    url: https://www.pregnancybirthbaby.org.au/pregnancy/antenatal-care-and-tests/your-first-antenatal-visit
+related: [antenatal-visit-schedule, fundal-height, fetal-heartbeat-check, term-bp-and-urine, pre-eclampsia, baby-movements, term-nad, questions-to-ask-at-appointments]
 checked: 2026-10-29
 ---
-Your doctor or midwife does the same routine health check at every visit, and adds tests and scans at set points in the pregnancy.
+A routine visit is much the same each time: a few checks on you, a few on the baby, and time for your questions.
 
 ## The routine check
 
-- **Blood pressure.**
-- **Measuring your tummy** to check your baby's growth, from week 20 onwards. This is called fundal height.
-- **Your general health and wellbeing.**
-- **Your baby's heartbeat,** possibly from week 12 onwards.
-- **A conversation about your baby's movements.**
+- **Your blood pressure,** every visit. It's how [pre-eclampsia](pre-eclampsia) is looked for: if it's high, you'll be offered tests, which may include a urine test for protein.
+- **How you are:** your general health and wellbeing, and any symptoms that are bothering you. Your mood is part of this; see [The mood questions at your appointments](mental-health-screening-epds).
+- **The baby's heartbeat,** possibly from week 12 onwards: [Listening to the heartbeat](fetal-heartbeat-check).
+- **The baby's movements.** Once you're feeling them you'll be asked about them each time. A change between visits doesn't wait for the next one: see [Your baby's movements matter](baby-movements).
+- **Your tummy, with a tape,** from week 20, to follow the baby's growth. This is [fundal height](fundal-height).
 
-Your doctor, midwife or obstetrician may suggest more tests, based on your risk factors and your situation.
+Your doctor or midwife may add other tests, depending on your own risks and situation.
 
-## What else you can bring up
+## Urine and weight
 
-Antenatal appointments are a chance to ask questions about your pregnancy: physical symptoms, what's happening in each trimester, the birth, and caring for your baby after it. You can also get support with mental health, dietary advice, quitting smoking and avoiding alcohol, and you can talk about any problems at home.
+Your urine may be tested at the first visit. From 28 weeks it's tested at a visit if your blood pressure is raised. [BP and urine tests](term-bp-and-urine) explains what they're looking for.
 
-## Urine tests
+You're weighed and measured at the first visit. Checking your weight can be part of later visits too.
 
-A urine test is offered if you have raised blood pressure, at the checks listed from 28 weeks (28, 29 to 34, 35 to 37, 38 to 40 and 41 weeks).
+## What comes at set weeks instead
 
-## Tests and scans at set points
+Scans, blood tests and vaccines belong to particular weeks, not to every visit: [the morphology scan](morphology-scan) at 18 to 22 weeks, [the glucose tolerance test](glucose-tolerance-test) at 24 to 28, and so on. [How many appointments, and when](antenatal-visit-schedule) has the list.
 
-Scans and extra tests come at particular weeks rather than every visit, for example the ultrasound at 18 to 22 weeks and the glucose tolerance test at 24 to 28 weeks. See how many appointments, and when.
+## What you can bring up
 
-## Your first visit is different
+Anything: symptoms, what's coming in the next few weeks, the birth, feeding and caring for the baby. Visits are also where you can get help with your mental health, eating well, stopping smoking or drinking, or a problem at home. [Questions to ask at appointments](questions-to-ask-at-appointments) has some to start from.
 
-It's longer. As well as the routine measurements, your doctor or midwife will ask about your medical and family history, measure your height and weight, and may arrange blood and urine tests.
+What gets written in your record at each visit, and the shorthand it's written in, is in [NAD and other record shorthand](term-nad).

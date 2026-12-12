@@ -19,14 +19,18 @@ sources:
     url: https://www.gidgetfoundation.org.au/fact-sheets/how-to-access-counselling
   - title: Gidget Foundation — How to check in with an expectant or new parent
     url: https://www.gidgetfoundation.org.au/fact-sheets/how-to-check-in-with-an-expectant-or-new-parent
+  - title: Gidget Foundation — Gidget House
+    url: https://www.gidgetfoundation.org.au/support/gidget-house
   - title: Gidget Foundation — Start Talking telehealth
     url: https://www.gidgetfoundation.org.au/support/start-talking-telehealth
   - title: Pregnancy, Birth and Baby — Who can I call for information and advice?
     url: https://www.pregnancybirthbaby.org.au/healthcare-and-services/medicare-insurance-and-digital-services/pregnancy-helpline-numbers
   - title: Pregnancy, Birth and Baby — Managing pregnancy with a mental illness
     url: https://www.pregnancybirthbaby.org.au/womens-health/mental-health/managing-pregnancy-with-a-mental-illness
-  - title: PANDA — Contact us
-    url: https://www.panda.org.au/contact-us
+  - title: PANDA — Contact
+    url: https://www.panda.org.au/contact
+  - title: healthdirect — Mental health treatment plan
+    url: https://www.healthdirect.gov.au/mental-health-treatment-plan
   - title: Beyond Blue — Talk to a counsellor
     url: https://www.beyondblue.org.au/get-support/talk-to-a-counsellor
   - title: Pregnancy, Birth and Baby — Depression and pregnancy
@@ -35,9 +39,9 @@ sources:
     url: https://www.lifeline.org.au/get-help
   - title: 13YARN
     url: https://www.13yarn.org.au/
-related: [antenatal-depression, antenatal-anxiety, partner-mental-health-support, loss-support-services]
+related: [seeing-a-psychologist, card-free-counselling-exists, antenatal-depression, antenatal-anxiety, intrusive-thoughts, partner-mental-health-support, partner-supporting-her-mental-health, loss-support-services]
 discreet: true
-checked: 2026-10-29
+checked: 2026-12-12
 ---
 You don't need to be sure it's "bad enough" to reach out. These are the places to start, for either of you.
 
@@ -51,7 +55,7 @@ Mental health emergencies are serious. You're not wasting anyone's time.
 
 ## To talk it through
 
-- **Perinatal Anxiety & Depression Australia (PANDA) National Helpline, 1300 726 306**. PANDA supports expecting and new parents and their support people, so the partner can call too, about you or about themselves. It isn't a crisis service: if you're having thoughts of suicide, call Lifeline.
+- **Perinatal Anxiety & Depression Australia (PANDA) National Helpline, 1300 726 306**, weekdays 9am to 7.30pm and weekends 9am to 4pm (eastern time), not overnight. PANDA supports expecting and new parents and their support people, so the partner can call too ([more for partners](partner-mental-health-support)). It isn't a crisis service: if you're having thoughts of suicide, call Lifeline.
 - **Beyond Blue, 1300 22 4636**, 24/7 mental health support from a trained professional.
 
 ## Not sure what you're feeling?
@@ -60,7 +64,7 @@ PANDA has an online mental health checklist that helps you see whether what you'
 
 ## Your GP or midwife
 
-Your GP can give you support, assessment and ongoing treatment, and can refer you to a psychologist or psychiatrist. Your GP, midwife or obstetrician can also refer you to a social worker. Depending on your needs and the services where you live, they might refer you to a perinatal mental health team, who specialise in pregnancy and the year after birth.
+Your GP can give you support, assessment and ongoing treatment, and can refer you to a psychologist or psychiatrist. With a Mental Health Treatment Plan from your GP, Medicare pays part of the cost of up to 10 sessions a calendar year with an eligible psychologist or other mental health professional: [Seeing a psychologist](seeing-a-psychologist) has the steps and the cost. Your GP, midwife or obstetrician can also refer you to a social worker. Depending on your needs and the services where you live, they might refer you to a perinatal mental health team, who specialise in pregnancy and the year after birth.
 
 ## Free counselling with Gidget Foundation
 
@@ -68,4 +72,4 @@ Gidget Foundation offers free psychological therapy for expectant and new parent
 
 It's up to 10 Medicare bulk-billed sessions a calendar year. To book, you'll need two things from your usual GP: a Mental Health Treatment Plan and a referral letter. Book a longer GP appointment, as it can take 30 minutes or so. Then call Gidget on 1300 851 758.
 
-Gidget isn't a crisis service either, and there's often a waiting list, so use the numbers above if you need help now.
+Gidget isn't a crisis service either, and there's often a waiting list, so use the numbers above if you need help now. A missed appointment, or one cancelled with less than 48 hours' notice, costs $60.

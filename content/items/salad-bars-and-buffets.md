@@ -4,10 +4,10 @@ title: Salad bars, buffets and smorgasbords
 type: can-i
 topic: food
 ask: Can I eat from a buffet?
-aliases: [buffet, salad bar, smorgasbord, breakfast buffet, hotel buffet, all you can eat, bain marie, food court]
+aliases: [buffet, salad bar, smorgasbord, breakfast buffet, hotel buffet, all you can eat, bain marie, food court, grazing table, platter]
 who: carrying
 stakes: high
-summary: "Skip the salads, cold meats, cut fruit and soft cheese at a buffet or salad bar; freshly cooked food eaten hot is the safer choice."
+summary: "Skip the cold side of a buffet: salads, cut fruit, cold meats, seafood and soft cheese. Hot food is fine only if it's steaming hot; freshly cooked to order is the safer choice."
 verdict: avoid
 sources:
   - title: Food Standards Australia New Zealand — Listeria in food
@@ -16,19 +16,27 @@ sources:
     url: https://www.foodstandards.gov.au/consumer/prevention-of-foodborne-illness/Food-safety-for-vulnerable-populations
   - title: NSW Food Authority — Foods to eat or avoid when pregnant
     url: https://www.foodauthority.nsw.gov.au/consumer/food-risk-you/pregnancy/foods-to-eat-or-avoid-when-pregnant
-related: [pre-cut-fruit-and-salads, takeaway-and-eating-out]
-checked: 2026-10-29
+  - title: Food Standards Australia New Zealand — Food safety basics
+    url: https://www.foodstandards.gov.au/consumer/prevention-of-foodborne-illness/food-safety-basics
+  - title: Pregnancy, Birth and Baby — Foods to avoid when pregnant
+    url: https://www.pregnancybirthbaby.org.au/pregnancy/nutrition-and-lifestyle/foods-to-avoid-when-pregnant
+related: [pre-cut-fruit-and-salads, takeaway-and-eating-out, christmas-barbecues-and-parties, listeria-foods, eggs]
+checked: 2026-12-12
 ---
-Mostly no. Pre-prepared fruit and vegetable salads, including those from buffets and salad bars, are on the list of foods to avoid when pregnant. The NSW Food Authority calls salads from salad bars and smorgasbords "do not eat (high risk)".
+The cold side, no. Salads and cut fruit from a buffet or salad bar are on the avoid list by name, and most of what sits beside them is too. The hot side depends on how hot it is.
 
 ## Why
 
-Pre-prepared salads have a higher risk of listeria, and listeria can grow even in the fridge. In pregnancy it can cause miscarriage, premature birth or stillbirth.
+Food at a buffet has been made ahead and left out to be picked over. For cold ready-to-eat food that's the pattern [listeria](listeria-foods) likes, and in pregnancy listeria can cause miscarriage, premature birth or stillbirth.
 
-At warm temperatures most food-poisoning bacteria grow very quickly, and some make toxins. Food Standards Australia New Zealand's (FSANZ) advice is to keep food either cold or hot, not lukewarm, and to limit time in the "danger zone" of 5 °C to 60 °C.
+Hot food is a different problem. Bacteria multiply quickly between 5 °C and 60 °C, so food that's held properly hot, above 60 °C, is out of the range, and food that has cooled to lukewarm is in the middle of it. None of the pages cited here rules on a bain-marie in pregnancy by name. What they do say is that freshly cooked food is the safest, and that hot food should be kept piping hot right up to serving.
 
 ## What to do
 
-- **Pass on the cold end**: pre-made salads, cut fruit, cold meats, cold cooked chicken, soft cheeses, smoked salmon and cooked prawns are all on the higher-risk list.
-- **Choose freshly cooked food.** FSANZ says if you're vulnerable, it's safest to eat only freshly prepared food.
-- **Make your own salad** instead: freshly prepared salads, washed well, are the safer alternative.
+- **Pass on the cold end:** [pre-made salads and cut fruit](pre-cut-fruit-and-salads), [cold meats](deli-meats), [cold cooked chicken](cold-cooked-chicken), [soft cheeses](soft-cheese), [smoked salmon](smoked-salmon), [cooked prawns](prawns) and [oysters](oysters), and [sushi](sushi).
+- **Hot trays:** take it only if it's steaming hot. Lukewarm, or you can't tell: leave it.
+- **Better, have something cooked for you:** an omelette made while you wait, or a dish off the menu.
+- **At a hotel breakfast:** fine are toast and cereal, whole fruit you peel or wash, yoghurt and milk from the fridge, hard cheese, [eggs](eggs) cooked firm, and bacon, sausages, mushrooms and tomatoes that are steaming hot. Leave the fruit salad, the cold meats, smoked salmon and soft cheese, and scrambled eggs that are soft and wet.
+- **A grazing table or platter at a party** is the cold end of a buffet: the crackers, hard cheese and whole fruit are yours.
+
+If you've already eaten from the cold side, listeriosis is rare. Symptoms usually start about 3 weeks later, though it can be anywhere from 3 to 70 days, and can look like a mild flu: fever, headache, tiredness, aches. They may seem mild in pregnancy, but if you get them, seek medical attention immediately. If you're only worried about something you ate, call your midwife or doctor.

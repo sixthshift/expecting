@@ -112,7 +112,7 @@ export const indexSchema = z
     stakes: z.enum(STAKES).optional(),
     /** A can-i's answer. */
     verdict: z.enum(VERDICTS).optional(),
-    /** A decision's week to decide by, from its source, within its weeks: it becomes a task, `decide-<id>`. */
+    /** A decision's week to decide by, within its weeks (its source's, else ours, said so in the body): it becomes a task, `decide-<id>`. */
     decide_by: z.number().int().optional(),
     /** Only when your answers match: `{ cover: "no", state: [vic, nsw] }`. See src/app/features/settings/model/facts.data.ts. */
     when: whenSchema.default({}),

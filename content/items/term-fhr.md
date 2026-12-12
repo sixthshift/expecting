@@ -10,9 +10,9 @@ summary: "FH is the fetal heart and FHR the fetal heart rate, your baby's heartb
 sources:
   - title: Queensland Health — Pregnancy Health Record (glossary)
     url: https://www.health.qld.gov.au/__data/assets/pdf_file/0021/1430058/pregnancy-health-record-iemr-sites.pdf
-related: [fetal-heartbeat-check, the-babys-heartbeat, baby-movements, term-nad]
+related: [fetal-heartbeat-check, the-babys-heartbeat, baby-movements, baby-moving-less, term-nad, pregnancy-health-record]
 checked: 2026-11-05
 ---
-On Queensland Health's Pregnancy Health Record, fetal heart (FH) is your baby's heart and fetal heart rate (FHR) your unborn baby's heart rate; auscultation is listening to it. Fetal movements (FM) are your baby's movements: FMF means fetal movements felt, and FMNF fetal movements not felt. The record's visit notes have a column for the FHR and one for fetal movement, filled in at your antenatal visits.
+FH is the fetal heart and FHR the fetal heart rate: your baby's heartbeat, which is [listened to](fetal-heartbeat-check) at your visits (auscultation is the word for the listening). FM is fetal movements. FMF means fetal movements felt, and FMNF fetal movements not felt. Each gets a line in [your record](pregnancy-health-record) at every visit; the rest of the shorthand is in [NAD and other record shorthand](term-nad).
 
-The same record says to call your GP, midwife, obstetrician or birth suite if your baby is moving less than usual, or the pattern of movement has changed so that you're concerned. Don't wait until the next day.
+FMF is what you told the midwife on the day, and it only covers that day. If the baby is moving less than usual, or the pattern has changed and it worries you, call your midwife, doctor or birth suite. Don't wait until the next day: see [The baby is moving less](baby-moving-less).

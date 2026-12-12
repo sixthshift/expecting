@@ -4,7 +4,7 @@ title: What to say to someone who has lost a baby
 type: guide
 topic: loss
 ask: My sister just miscarried. What do I say?
-aliases: [what to say, supporting a friend, grandparents grief, don't say, acknowledge]
+aliases: [what to say, supporting a friend, what not to say, at least, how to help after a miscarriage]
 weeks: [1, 42]
 stakes: medium
 summary: "You don't need perfect words: a simple, honest acknowledgement, listening without fixing, practical help, and remembering the dates matter more than anything clever."
@@ -13,9 +13,11 @@ sources:
     url: https://www.gidgetfoundation.org.au/fact-sheets/how-to-support-a-parent-through-grief-loss
   - title: Miscarriage Australia — Supporting someone who's had a miscarriage
     url: https://miscarriageaustralia.com.au/finding-miscarriage-support/for-family-and-friends/supporting-someone-after-miscarriage/
-related: [loss-support-services, grandparents-and-boundaries]
+related: [telling-people-after-a-loss, grief-and-anniversaries, loss-support-services, grandparents-and-boundaries]
 checked: 2026-10-29
 ---
+This page is written for the people around you: send it to them. If you are the two who have lost a baby, what to tell people and what to ask of them is in [Telling people after a loss](telling-people-after-a-loss).
+
 If someone you love has lost a baby, during pregnancy or after, it's hard to know what to say. You can't take the grief away, but you can help them feel less alone. You don't need the perfect words. What matters most is showing up with kindness, patience and care. Take care you're ready too: you may be grieving as well, and that's normal.
 
 ## What to say

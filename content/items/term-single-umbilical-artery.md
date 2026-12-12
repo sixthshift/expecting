@@ -9,10 +9,14 @@ stakes: medium
 summary: "An umbilical cord with one artery instead of two; it can be linked with other differences, so it usually means a closer look and growth scans."
 sources:
   - title: Safer Care Victoria — Single umbilical artery
-    url: https://www.safercare.vic.gov.au/clinical-guidance/neonatal/single-umbilical-artery
-related: [the-umbilical-cord]
-checked: 2026-10-29
+    url: https://www.safercare.vic.gov.au/best-practice-improvement/clinical-guidance/neonatal/single-umbilical-artery
+related: [the-umbilical-cord, morphology-scan-findings, growth-scans, term-umbilical-cord, amniocentesis, term-fgr]
+checked: 2026-12-12
 ---
-A single umbilical artery (SUA), or two-vessel cord, is when the umbilical cord has one artery instead of the usual two. It may be associated with other birth defects, and it can be hard to see on an ultrasound, depending on the baby's position.
+A two-vessel cord, or single umbilical artery (SUA), means the umbilical cord has one artery where there are usually two. It can be hard to see on a scan, depending on how the baby is lying.
 
-If it is found, the usual care is a thorough scan, including of the baby's heart, with chromosome testing sometimes considered. If nothing else is found, the advice is close follow-up of the baby's growth with repeat ultrasound scans as indicated clinically, and a routine examination after birth that includes a kidney ultrasound unless the kidneys were well seen on the scans in pregnancy. This guidance is from 2017 and may be past its review date, so check with your doctor or midwife for current practice.
+It can come with other differences, most often in the heart, the kidneys or the nervous system, or with a chromosome condition, so the next step is a closer look: a thorough scan, including a detailed scan of your baby's heart. Chromosome testing ([amniocentesis](amniocentesis)) may be raised, particularly if something else is seen.
+
+If nothing else is found, two things are followed. Growth: about 10 in 100 of these babies grow slowly, against about 4 in 100 with the usual cord, so expect [growth scans](growth-scans). And the kidneys: after the birth your baby has the routine check, with a kidney ultrasound unless the kidneys were seen well on your scans.
+
+This is Victoria's guidance for clinicians, the only Australian page we found. Ask your doctor what your hospital does, and see [When the morphology scan finds something](morphology-scan-findings).

@@ -7,26 +7,37 @@ ask: Can I eat custard or tiramisu?
 aliases: [custard, creme brulee, crème brûlée, pavlova, meringue, mousse, tiramisu, cheesecake, panna cotta, egg desserts]
 who: carrying
 stakes: medium
-summary: "Shop-bought custard is fine freshly opened; home-made custard needs cooking through and eating hot; desserts made with raw egg, like chocolate mousse, are out."
+summary: "Tiramisu, mousse and unbaked cheesecake are made with raw egg and are out; shop custard is fine freshly opened; home-made custard needs cooking through and eating hot."
 verdict: limit
 sources:
   - title: NSW Food Authority — Foods to eat or avoid when pregnant
     url: https://www.foodauthority.nsw.gov.au/consumer/food-risk-you/pregnancy/foods-to-eat-or-avoid-when-pregnant
+  - title: NSW Food Authority — Higher risk egg dishes
+    url: https://www.foodauthority.nsw.gov.au/consumer/food-extra-care/eggs-enjoy-safely/higher-risk-dishes
   - title: Food Standards Australia New Zealand — Food safety for vulnerable people
     url: https://www.foodstandards.gov.au/consumer/prevention-of-foodborne-illness/Food-safety-for-vulnerable-populations
   - title: Pregnancy, Birth and Baby — Foods to avoid when pregnant
     url: https://www.pregnancybirthbaby.org.au/pregnancy/nutrition-and-lifestyle/foods-to-avoid-when-pregnant
-related: [raw-eggs, soft-serve]
-checked: 2026-10-29
+related: [raw-eggs, eggs, soft-serve, ice-cream-and-gelato, soft-cheese]
+checked: 2026-12-12
 ---
-It depends how the egg is cooked. Commercial custard is fine; desserts that use raw or lightly cooked egg are not.
+Tiramisu, no. Custard, usually yes. It comes down to whether the egg in the dessert has been cooked through.
 
 ## Why
 
-Egg-based desserts can carry salmonella. If you get it while pregnant, it can cause miscarriage, though this is rare. Pregnancy, Birth and Baby names mousse and custard among the foods that may carry it when made with raw eggs, and says not to eat foods containing raw or undercooked eggs, such as mousses or raw cake batter. The NSW Food Authority puts raw egg in food, chocolate mousse included, under "do not eat (high risk)". Home-made custard may not get hot enough to be safe.
+[Raw and lightly cooked egg](raw-eggs) can carry salmonella. It causes food poisoning, and in pregnancy it can cause miscarriage, though this is rare. Cooking the egg until it's firm, or using pasteurised egg, takes the risk away.
 
 ## What to do
 
-- **Shop-bought custard:** eat with caution. It can be eaten cold if freshly opened. Once open, keep it in the fridge, reheat it to at least 60 °C and use it within a day. Check the use-by or best-before date.
-- **Home-made custard:** cook it thoroughly, to at least 71 °C, and eat it hot. Keep leftovers in the fridge, always reheat them to at least 60 °C, and use them within a day.
-- **Mousse and other desserts made with raw or undercooked egg:** don't eat them (NSW: "do not eat (high risk)"). Food Standards Australia New Zealand (FSANZ) lists commercial custard and pasteurised eggs as the safer choices.
+Dessert by dessert:
+
+- **Tiramisu, chocolate mousse and unbaked cheesecake:** made with raw egg, so no, unless the kitchen can tell you it uses pasteurised egg. It's a fair question to ask at a café or restaurant.
+- **Shop-bought custard:** fine cold from a freshly opened carton. After that, keep it in the fridge, use it within a day, and reheat it until steaming hot (at least 75 °C).
+- **Home-made custard:** cook it thoroughly, to at least 72 °C, and eat it hot. Leftovers go in the fridge and are reheated until steaming hot within a day.
+- **Crème brûlée and other set custards** at a restaurant count as home-made custard: the rule is cooked through and eaten hot, which a chilled brûlée isn't.
+- **Baked cheesecake:** the egg is cooked, which is the difference from the unbaked kind.
+- **Pavlova and meringue:** no Australian source names them. The egg rule is what applies: egg white baked until it's firm is cooked egg, and an uncooked or barely set meringue is raw egg. If you can't tell, skip it or ask who made it.
+- **Panna cotta** is set cream, not egg: fine when the cream is [pasteurised](milk-and-yoghurt).
+- **Cake batter and biscuit dough:** bake it, don't taste it.
+
+If you've already eaten one of the raw-egg ones, salmonella shows itself quickly, usually within 12 to 36 hours: see [raw and runny eggs](raw-eggs) for the signs and who to call.

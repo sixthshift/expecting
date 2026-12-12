@@ -16,7 +16,7 @@ sources:
     url: https://www.servicesaustralia.gov.au/meeting-work-test-for-parental-leave-pay
   - title: Services Australia — Exceptions to the work test
     url: https://www.servicesaustralia.gov.au/exceptions-to-work-test-for-parental-leave-pay
-related: [parental-leave-pay, parental-leave-pay-self-employed, parental-leave-pay-income-test]
+related: [parental-leave-pay, parental-leave-pay-self-employed, parental-leave-pay-income-test, parental-leave-pay-sharing, parental-leave-pay-claim, newborn-supplement-and-upfront-payment, casual-employees-parental-leave, changing-jobs-and-redundancy]
 checked: 2026-10-29
 tasks:
   - id: check-work-test
@@ -34,11 +34,11 @@ You need to have worked both:
 
 And you **can't have a gap of more than 12 weeks** between workdays in that 10-month period.
 
-You can include work for more than one employer, and many activities count as work, including paid leave. If you're self-employed, you may still meet it.
+You can include work for more than one employer, and many activities count as work, including paid leave. If you're [self-employed](parental-leave-pay-self-employed), you may still meet it.
 
 ## Who has to meet it
 
-The birth mother, as Services Australia puts it, must meet the work test to claim. If you're the partner, for you to get Parental Leave Pay, both you and the birth parent must meet the work test.
+The birth mother, as Services Australia puts it, must meet the work test to claim. If you're the partner, for you to get Parental Leave Pay, both you and the birth parent must meet the work test: see [sharing the days](parental-leave-pay-sharing).
 
 ## Exceptions
 
@@ -46,4 +46,4 @@ If something stopped you working during those 13 months, you may still qualify. 
 
 ## What to do
 
-Count back 13 months from your due date and check your work history, each of you. If it's close, or you're planning a job change or unpaid break, look at the gaps now.
+Count back 13 months from your due date and check your work history, each of you. If it's close, or you're planning a job change or unpaid break, look at the gaps now. If one of you won't meet it, the [Newborn Upfront Payment and Newborn Supplement](newborn-supplement-and-upfront-payment) is the payment to look at instead.

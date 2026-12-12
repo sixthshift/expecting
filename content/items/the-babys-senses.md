@@ -4,10 +4,10 @@ title: What your baby can hear, see, taste and feel
 type: guide
 topic: baby
 ask: Can the baby hear us yet?
-aliases: [baby hearing, can baby hear, baby see light, taste buds, talking to the bump, music, senses]
+aliases: [baby hearing, can baby hear, baby see light, taste buds, talking to the bump, reading to the bump, music, senses, can the baby feel pain]
 weeks: [9, 42]
 stakes: low
-summary: "Hearing develops over weeks 15 to 24, with your heartbeat and voice first, and by about 26 weeks your baby can suck, see, hear and taste and may respond to a firm hand on your belly."
+summary: "From about 15 weeks your baby hears you from the inside, and by about 24 weeks sounds from outside too, including the partner's voice; taste works from about 17 weeks, the eyes respond to light from about 24, and by 26 they may move when you press a hand on your belly."
 sources:
   - title: Pregnancy, Birth and Baby — Pregnancy at week 9
     url: https://www.pregnancybirthbaby.org.au/pregnancy/pregnancy-stages/pregnancy-at-week-9
@@ -15,25 +15,42 @@ sources:
     url: https://www.pregnancybirthbaby.org.au/pregnancy/pregnancy-stages/pregnancy-at-week-15
   - title: Pregnancy, Birth and Baby — Pregnancy at week 17
     url: https://www.pregnancybirthbaby.org.au/pregnancy/pregnancy-stages/pregnancy-at-week-17
+  - title: Pregnancy, Birth and Baby — Pregnancy at week 23
+    url: https://www.pregnancybirthbaby.org.au/pregnancy/pregnancy-stages/pregnancy-at-week-23
   - title: Pregnancy, Birth and Baby — Pregnancy at week 24
     url: https://www.pregnancybirthbaby.org.au/pregnancy/pregnancy-stages/pregnancy-at-week-24
   - title: Pregnancy, Birth and Baby — Pregnancy at week 26
     url: https://www.pregnancybirthbaby.org.au/pregnancy/pregnancy-stages/pregnancy-at-week-26
+  - title: Pregnancy, Birth and Baby — Pregnancy at week 28
+    url: https://www.pregnancybirthbaby.org.au/pregnancy/pregnancy-stages/pregnancy-at-week-28
   - title: Pregnancy, Birth and Baby — Bonding with your baby during pregnancy
     url: https://www.pregnancybirthbaby.org.au/pregnancy/nutrition-and-lifestyle/bonding-with-your-baby-during-pregnancy
-related: [how-your-baby-develops, card-baby-hears-your-heartbeat]
-checked: 2026-10-29
+related: [card-baby-hears-your-heartbeat, bonding-before-birth, the-babys-brain, how-your-baby-develops, baby-movements]
+checked: 2026-12-12
 ---
-Your baby's senses arrive gradually through the pregnancy; the weeks are approximate.
+Probably, yes: you from about 15 weeks, and both of you from about 24. The senses switch on one at a time through the second trimester, and the weeks below are approximate.
 
-**Taste.** By week 9 the face has a mouth and tongue with tiny taste buds. By week 17 the taste buds are working and your baby can tell sweet from bitter. By about week 24 they're becoming more sensitive.
+## Hearing
 
-**Hearing.** Hearing develops over weeks 15 to 24: first your heartbeat, digestive system and voice, and by week 24 sounds from outside the uterus. By about week 25 it's fully functional, and your baby may react to noises and be soothed by your voice. Some research suggests very early language development may start before birth.
+It starts at about 15 weeks, as the bones of the ear form, and the first sounds are from inside: your heartbeat, your digestion, your voice. By about 24 weeks your baby can hear sounds from outside the uterus, and by about 25 their hearing is fully working. From then on they may react to noises, startle at a loud one, and be soothed by your voice. By 28 weeks they can recognise familiar voices.
 
-**Sight.** From about week 24 your baby's eyes respond to light, and they keep developing after birth.
+## Taste
 
-**Touch.** At 26 weeks your baby can suck, see, hear and taste, and might move in response to you running your hand firmly over your tummy. From about week 24 your baby may be able to feel pain.
+The tongue has tiny taste buds by week 9. By about 17 weeks they work, and your baby can tell sweet from bitter; by 24 they're becoming more sensitive.
 
-## Talking and singing
+## Sight
 
-From around week 15 is a great time to start talking to your baby; you might feel silly at first but will get used to it. You can talk and sing to your baby, play calming music, and gently touch or rub your belly, and that partners and other people close to you can do the same. Bonding in pregnancy can help your baby's development after they're born.
+The eyes respond to light from about 24 weeks.
+
+## Touch, and pain
+
+By 26 weeks your baby might move in response to you running a hand firmly over your belly. By 23 weeks the baby can recognise light, sound and pain.
+
+## What to do with this
+
+Nothing is required, and it isn't a programme. But if you'd like a way in:
+
+- **You:** talk or sing to your baby, play calming music, rub your belly, or trace the spot where a kick lands.
+- **The partner:** your voice reaches them from about 24 weeks, and it becomes familiar only if they hear it. Talk or read close to the bump so they get used to you, and, if your partner is happy for you to, put a hand on and feel for the kicks. It feels silly at first, and you soon get used to it.
+
+Getting to know the baby before the birth can help their development afterwards, but there's no rule that you must feel close yet: [Not feeling bonded yet](bonding-before-birth).

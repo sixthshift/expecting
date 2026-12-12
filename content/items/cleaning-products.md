@@ -4,28 +4,38 @@ title: Cleaning products
 type: can-i
 topic: activities
 ask: Can I keep using bleach and oven cleaner?
-aliases: [cleaning products, bleach, oven cleaner, ammonia, disinfectant, mould spray, fumes, gloves, air freshener, scented candles]
+aliases: [cleaning products, bleach, oven cleaner, drain cleaner, ammonia, disinfectant, mould spray, fumes, gloves, bathroom cleaner]
 who: carrying
 stakes: low
-summary: "Yes: many cleaning products are safe in pregnancy; check the label, wear gloves and a face mask, and avoid breathing in fumes."
+summary: "Yes: ordinary cleaning products, bleach included, are fine used as the label says, with gloves on and the windows open. Never mix products, and hand the oven cleaner and drain cleaner to someone else."
 verdict: yes
 sources:
   - title: Pregnancy, Birth and Baby — Toxic household products to avoid during pregnancy
     url: https://www.pregnancybirthbaby.org.au/pregnancy/nutrition-and-lifestyle/toxic-household-products-to-avoid-during-pregnancy
   - title: Pregnancy, Birth and Baby — Things to avoid during pregnancy
     url: https://www.pregnancybirthbaby.org.au/pregnancy/nutrition-and-lifestyle/things-to-avoid-during-pregnancy
-related: [painting-and-renovating, mould, pesticides]
-checked: 2026-10-29
+  - title: NSW Poisons Information Centre — Cleaning products
+    url: https://www.poisonsinfo.nsw.gov.au/poisons-in-the-home/cleaning-products
+  - title: Better Health Channel — Chemicals in the home
+    url: https://www.betterhealth.vic.gov.au/health/HealthyLiving/Chemicals-in-the-home
+related: [mould, painting-and-renovating, pesticides, mothballs-and-naphthalene, chemicals-at-work, bending-and-housework]
+checked: 2026-12-12
 ---
-Yes. Pregnancy, Birth and Baby says many cleaning products are safe to use in pregnancy, but you should always check the label for safety warnings and follow the directions on it.
+Yes. Many cleaning products are safe to use in pregnancy. Check the label for a safety warning, follow its directions, and keep the fumes out of your face.
 
 ## Why
 
-Most chemicals you come across in daily life won't harm your baby, usually because the amount is so small that you don't need to worry. If you breathe in or swallow chemicals, though, they can enter your bloodstream and pass to your baby through the placenta. Large amounts can affect your baby and your pregnancy, and generally it's only long-term exposure to large amounts that is harmful. Being exposed once is very unlikely to cause harm.
+Most chemicals you meet in daily life won't harm the baby, because the amount is so small. What you breathe in or swallow can reach your bloodstream and cross the placenta, but it's large amounts that do harm.
+
+Oven cleaner and drain cleaner are among the products that commonly cause poisoning at home. And some products make a poisonous gas when they're mixed.
 
 ## What to do
 
-- **Protect yourself:** wear gloves and a face mask, and avoid breathing in fumes. Make sure you have plenty of fresh air, and keep your home well ventilated.
-- **Pass it on.** If a task involves chemicals, ask someone else to do it.
-- **Read and follow** the instructions on the packet, store chemicals safely with their safety caps on, and wash your hands regularly.
-- **If you're worried** you've been in contact with a chemical, call the Poisons Information Hotline on 13 11 26.
+- **Open the windows,** wear gloves and a face mask, and don't breathe the fumes in.
+- **Never mix cleaning products together.**
+- **Bleach and disinfectant:** fine, used as the label says, with plenty of fresh air.
+- **Oven cleaner and drain cleaner:** pass these on to your partner or someone else, as with any job that's mostly chemicals.
+- **Store them with their caps on,** in their own containers, out of a child's reach: a habit to have before the baby crawls.
+- **Worried about something you breathed in or got on your skin?** Call the Poisons Information Centre on 13 11 26, any time. For mould, see [mould in the house](mould).
+
+**For the partner:** the oven is yours.

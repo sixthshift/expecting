@@ -12,9 +12,11 @@ sources:
     url: https://www.pregnancybirthbaby.org.au/labour-and-birth/labour-complications/breech-pregnancy
   - title: Pregnancy, Birth and Baby — Umbilical cord prolapse
     url: https://www.pregnancybirthbaby.org.au/labour-and-birth/labour-complications/umbilical-cord-prolapse
-related: [the-umbilical-cord]
-checked: 2026-10-29
+related: [cord-prolapse, the-umbilical-cord, waters-breaking, term-breech, term-transverse-lie, term-malpresentation, emergency-caesarean]
+checked: 2026-12-12
 ---
-Cord prolapse is when the umbilical cord moves in front of your baby. It can only happen once your waters have broken, and is rare: about 1 in 600 births. It is an emergency because the cord can be squashed, which can reduce the flow of oxygen to your baby.
+**If your waters have broken and you can feel the umbilical cord in your vagina, call 000 and ask for an ambulance.** While you wait, get onto your hands and knees, then lower your head and chest so your bottom is higher than your head. This takes pressure off the cord. Stay like that until help arrives.
 
-If your waters have broken and you feel the cord in your vagina, call triple zero (000) and ask for an ambulance. While you're waiting for the ambulance, you may be asked to bring your knees to your chest with your head facing down. If your baby isn't head down and your waters break, call triple zero (000) and ask for an ambulance; if labour starts, go to hospital straight away.
+Cord prolapse is when the cord moves in front of your baby. It can only happen once [your waters have broken](waters-breaking), and it's rare: about 1 in 600 births. It's an emergency because the cord can be squashed, which can reduce the flow of oxygen to your baby. The baby needs to be born quickly, usually by [emergency caesarean](emergency-caesarean).
+
+It's more likely when the baby isn't head down. **If you've been told your baby isn't head first and your waters break, call 000 and ask for an ambulance.** If you think labour is starting, go to hospital urgently. [Cord prolapse](cord-prolapse) has the rest.

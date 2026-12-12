@@ -13,9 +13,9 @@ sources:
     url: https://www.pregnancybirthbaby.org.au/pregnancy/health-conditions-and-complications/urinary-tract-infections-utis-during-pregnancy
   - title: Pregnancy, Birth and Baby — Routine antenatal tests
     url: https://www.pregnancybirthbaby.org.au/pregnancy/antenatal-care-and-tests/routine-antenatal-tests
-related: [first-blood-tests, uti-found-on-testing, what-happens-at-each-visit]
+related: [first-blood-tests, uti-found-on-testing, what-happens-at-each-visit, term-bp-and-urine]
 checked: 2026-10-29
 ---
 Everyone pregnant is offered a urine test at or soon after the first antenatal visit. The lab checks it for bacteria, which can find an infection even when you have no symptoms.
 
-If bacteria are found, your doctor decides whether you need antibiotics. Treating an infection matters: in pregnancy a bladder infection is more likely to reach the kidneys, and a urinary tract infection (UTI) or kidney infection raises the chance of an early birth or a small baby. That risk goes away once it's treated.
+If bacteria are found ([an infection found when you feel fine](uti-found-on-testing)), your doctor decides whether you need antibiotics. Treating an infection matters: in pregnancy a bladder infection is more likely to reach the kidneys, and a urinary tract infection (UTI) or kidney infection raises the chance of an early birth or a small baby. That risk goes away once it's treated.

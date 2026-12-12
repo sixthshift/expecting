@@ -4,16 +4,22 @@ title: A loss between 13 and 20 weeks usually means going through labour
 type: card
 topic: loss
 ask: Why do I have to give birth after a miscarriage?
-aliases: [late miscarriage labour, second trimester loss]
+aliases: [late miscarriage labour, second trimester loss, give birth after miscarriage]
 weeks: [13, 20]
 stakes: high
-summary: "After a late miscarriage, between 13 and 20 weeks, you will usually need to go through labour and birth, often started with medicine, and you can ask for a more private space."
+summary: "By 13 weeks the baby is fully formed, and for the baby and the placenta to be born the cervix has to open, which takes contractions; so a loss between 13 and 20 weeks usually means a short labour in hospital."
 sources:
   - title: Pregnancy, Birth and Baby — What is a late miscarriage?
-    url: https://www.pregnancybirthbaby.org.au/pregnancy-and-infant-loss/miscarriage/what-is-a-late-miscarriage
-related: [late-miscarriage]
-checked: 2026-10-29
+    url: https://www.pregnancybirthbaby.org.au/pregnancy-and-infant-loss/pregnancy-loss-and-miscarriage/what-is-a-late-miscarriage
+  - title: Pregnancy, Birth and Baby — What physically happens during a miscarriage?
+    url: https://www.pregnancybirthbaby.org.au/pregnancy-and-infant-loss/pregnancy-loss-and-miscarriage/what-really-happens-during-a-miscarriage
+  - title: Miscarriage Australia — Late miscarriage
+    url: https://miscarriageaustralia.com.au/understanding-miscarriage/late-miscarriage/
+related: [late-miscarriage, miscarriage-management-options, partner-during-a-loss]
+checked: 2026-12-12
 ---
-A late miscarriage is a loss between 13 and 20 weeks. If it happens, you will usually need to go through labour and birth, which can be very hard emotionally. Your healthcare team will explain your choices and support you. Your doctor may recommend medicine to help start labour; sometimes a surgical procedure is recommended instead.
+By 13 weeks the baby is fully formed, and by 16 to 20 weeks would fit in your hand. For the baby and the placenta to be born your cervix has to open to about 4 or 5 centimetres. That takes contractions. So after a loss between 13 and 20 weeks you will usually go through a labour and a birth, started with medicine and looked after in hospital. Sometimes an operation is recommended instead: ask your doctor which they suggest for you, and why.
 
-Being on a labour ward then can be difficult. Let your care team know what you need: they may be able to offer a more private space or extra support. Afterwards you'll usually be offered the chance to see and hold your baby, if you want to. It's always your choice.
+It is likely to be shorter and less intense than a labour at full term, with pain relief and a midwife beside you. It is usually in a birth suite, so ask for a room away from other families if you want one. Afterwards you can choose to see and hold your baby, or not. [Late miscarriage](late-miscarriage) goes through all of it.
+
+Before or after, call 000 or go to emergency immediately for heavy bleeding (soaking 1 or more pads in an hour, or bleeding you can't contain), severe tummy pain, shoulder-tip pain, smelly discharge, a fever, or feeling faint, dizzy or unwell.

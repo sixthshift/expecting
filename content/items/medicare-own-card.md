@@ -13,14 +13,14 @@ sources:
     url: https://www.servicesaustralia.gov.au/have-your-own-medicare-card-and-number-if-youre-15-or-older-and-enrolled-medicare
   - title: Services Australia — Before the birth of your baby
     url: https://www.servicesaustralia.gov.au/before-birth-your-baby
-related: [medicare-enrol-baby, medicare-safety-net]
+related: [medicare-enrol-baby, medicare-safety-net, mygov-and-centrelink-setup]
 checked: 2026-10-29
 tasks:
   - id: get-own-medicare-card
     title: If you're on your parents' Medicare card, get your own
     due: 30
 ---
-If you're on the same Medicare card as your parents, **you need to transfer to your own Medicare card before you can enrol your baby**. Anyone 15 or older and enrolled in Medicare can get their own card and number.
+If you're on the same Medicare card as your parents, **you need to transfer to your own Medicare card before you can [enrol your baby](medicare-enrol-baby)**. Anyone 15 or older and enrolled in Medicare can get their own card and number.
 
 ## How
 
@@ -34,4 +34,4 @@ The card arrives by post in about **3 to 4 weeks**, and you can use a digital co
 
 - **Two cards at most.** You can only be on 2 different Medicare cards at the same time.
 - **You and your partner.** If you have different cards, you can copy or transfer onto one card or stay on separate cards. If your baby needs to be on your partner's card, you can ask to copy or transfer them after they're enrolled.
-- **Check your Safety Net.** If you're getting your own card because your family situation has changed, also check your Medicare Safety Net registration.
+- **Check your Safety Net.** If you're getting your own card because your family situation has changed, also check your [Medicare Safety Net](medicare-safety-net) registration.

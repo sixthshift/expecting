@@ -18,20 +18,24 @@ sources:
     url: https://www.seslhd.health.nsw.gov.au/sites/default/files/groups/Royal_Hospital_for_Women/Mothersafe/documents/skinhaircareandcosmetictreatmentsapril2021.pdf
   - title: Pregnancy, Birth and Baby — Working during pregnancy
     url: https://www.pregnancybirthbaby.org.au/pregnancy/nutrition-and-lifestyle/working-during-pregnancy
-related: [working-while-pregnant, standing-up-quickly, heavy-lifting, sudden-swelling, dizziness-and-fainting]
+related: [working-while-pregnant, standing-up-quickly, heavy-lifting, sudden-swelling, dizziness-and-fainting, safe-job-and-no-safe-job-leave, varicose-veins, back-pain, haemorrhoids, hairdressing-and-nail-salon-work]
 checked: 2026-10-29
 ---
-Fine, with breaks. The Royal Women's Hospital advises avoiding prolonged standing in pregnancy, and MotherSafe advises hairdressers and salon workers to avoid long periods on their feet and long hours.
+Fine, with breaks. You can keep doing a job that's on your feet; what to avoid is standing for long stretches without sitting down.
 
 ## Why
 
-Standing for long periods, especially in hot weather, lets fluid collect in your ankles and feet, and swelling is more noticeable by the end of the day. You're also more likely to feel faint if you stand for too long, and the Royal Women's suggests avoiding prolonged standing to ease backache and haemorrhoids.
+Standing for a long time, especially in the heat, lets fluid collect in your ankles and feet, and the swelling is worst by the end of the day. You're also more likely to [feel faint](dizziness-and-fainting) if you stand too long. Long standing is one of the things to cut back when you have a [sore back](back-pain) or [haemorrhoids](haemorrhoids), too.
 
 ## What to do
 
-- **Sit down and raise your feet** if you've been standing, and stretch if you've been sitting (SafeWork NSW).
-- **Take regular breaks** and rest often with your feet up.
+- **Sit down and put your feet up** whenever you've been standing a while, and stretch when you've been sitting.- **Take regular breaks,** and rest with your feet raised when you get home.
 - **Wear comfortable, loose shoes.**
-- **At the first sign of faintness**, sit or lie down.
-- **Talk to your employer** about your shifts: physically exhausting work is one of the risks they must reassess in pregnancy.
-- **Tell your doctor or midwife** if your ankles, feet or fingers are very swollen, the swelling isn't relieved by rest, or you notice it elsewhere: swelling can be a sign of high blood pressure or pre-eclampsia. Contact them too if you're often dizzy or fainting.
+- **At the first sign of faintness,** sit or lie down.
+- **Ask your employer for the changes:** a stool, shorter stretches at the till or on the floor, more breaks, shorter shifts. Physically exhausting work is one of the risks they have to reassess once you're pregnant. If the job can't be made manageable and your doctor says you shouldn't be doing it, you have a right to [a safe job](safe-job-and-no-safe-job-leave).
+
+## When to get help
+
+**Tell your doctor or midwife** if your ankles, feet or fingers are very swollen, the swelling doesn't go down with rest, or you notice it somewhere else: swelling can be a sign of high blood pressure or pre-eclampsia. For swelling that comes on suddenly, or in your face or hands, go by [sudden swelling](sudden-swelling).
+
+Contact them too if you're often dizzy or fainting.

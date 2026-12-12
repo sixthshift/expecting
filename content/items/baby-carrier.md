@@ -7,12 +7,12 @@ ask: Are slings and baby carriers safe for a newborn?
 aliases: [sling, baby sling, carrier, baby carrier, babywearing, TICKS, wrap carrier]
 weeks: [28, 38]
 stakes: medium
-summary: "A sling or carrier can be dangerous if it's worn wrong or is the wrong type; keep to TICKS: tight, in view, close enough to kiss, chin off the chest, back supported."
+summary: "Yes, worn right and of the right kind: no cocoon-shaped pouches, and every time keep to TICKS (tight, in view, close enough to kiss, chin off the chest, back supported)."
 sources:
   - title: Red Nose — Slings and baby carriers
     url: https://rednose.org.au/safe-sleep-and-safer-pregnancy/pregnancy-to-birth/slings-and-baby-carriers/
-related: [pram, what-you-need-for-the-baby]
-checked: 2026-11-30
+related: [pram, what-you-need-for-the-baby, safe-sleep, second-hand-baby-gear]
+checked: 2026-12-12
 lines:
   - id: get-baby-carrier
     title: Sling or baby carrier
@@ -20,7 +20,14 @@ lines:
     section: out-and-about
     maybe: true
 ---
-A sling or carrier is optional. Red Nose says they can be dangerous for your baby if worn incorrectly or if the wrong type of sling is used. Avoid products that are cocoon-like or womb-shaped, and follow the instructions for the one you have.
+Yes, worn right and of the right kind. The danger is a baby curled chin to chest, or with their face covered or pressed into fabric or your body, where they can't breathe freely. So two things matter: the shape of the carrier, and how the baby sits in it every time.
+
+## Choosing one
+
+- **Not a pouch.** Don't use anything cocoon-like or womb-shaped that the baby lies curled inside. Choose one that holds their tummy and chest against you, with their back supported.
+- **With its instructions,** and follow them. No Australian safe-sleep advice sets an age or weight to start from, so the maker's limits for that carrier are the ones to go by.
+
+A carrier is optional, and it can wait until the baby is here and you know whether you want one. It suits the times a [pram](pram) doesn't.
 
 ## TICKS
 

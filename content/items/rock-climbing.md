@@ -4,10 +4,10 @@ title: Rock climbing and bouldering
 type: can-i
 topic: activities
 ask: Can I keep climbing?
-aliases: [rock climbing, bouldering, indoor climbing, climbing gym, harness, abseiling]
+aliases: [rock climbing, bouldering, indoor climbing, climbing gym, top rope, lead climbing, harness, abseiling]
 who: carrying
 stakes: medium
-summary: "None of the sources listed here names climbing, but the general rules of avoiding falls and changes in balance apply. Talk it over with your doctor or midwife before you climb."
+summary: "No Australian source names climbing. The rule that applies is to avoid anything with a high risk of falling, which catches bouldering and lead climbing; roped climbing where you can't fall far is the question to take to your doctor or midwife."
 verdict: ask
 sources:
   - title: Pregnancy, Birth and Baby — Playing sport during pregnancy
@@ -16,22 +16,28 @@ sources:
     url: https://www.pregnancybirthbaby.org.au/pregnancy/nutrition-and-lifestyle/things-to-avoid-during-pregnancy
   - title: Australian Government — Physical activity recommendations for pregnancy
     url: https://www.health.gov.au/topics/physical-activity-and-exercise/pregnancy
-related: [contact-sports, falls-and-knocks, weights]
+related: [falls-and-knocks, exercise-in-pregnancy, weights, altitude, skating-and-rollerblading]
+appointment:
+  - Is top-rope climbing all right for me, and until when?
+  - Is there a harness you'd want me to use as the bump grows?
 checked: 2026-10-31
 ---
-Ask first. None of the sources listed here mentions climbing or bouldering by name, so this answer comes from their general rules rather than a specific verdict.
+Ask first. No Australian source mentions climbing, bouldering or abseiling, so there's no verdict to pass on, only the general rules and how they fit each kind.
 
 ## Why
 
-The general rules all point at the risks climbing carries:
+The rules are to avoid any activity with a high risk of falling or collision, and sports that need sudden or unsafe movements. Pregnancy adds to the risk: your centre of gravity moves as the bump grows, so your balance isn't what it was, and looser ligaments make joint injuries more likely. From the second trimester the baby is no longer protected by your pelvis.
 
-- **Falls.** Pregnancy, Birth and Baby says to avoid sports that could cause you to fall, and lists activities with a risk of tripping or falling among those that aren't safe in pregnancy. The national guidelines say to avoid any activity with a high risk of falling.
-- **Balance.** As the bump grows your centre of gravity moves, which makes a fall more likely.
-- **Looser joints.** Pregnancy hormones loosen your ligaments, so joint injuries are more likely.
+Set against the kinds of climbing:
 
+- **Bouldering:** every climb ends in a jump or a fall onto the mat. That is what the rule is aimed at.
+- **Lead climbing:** a fall is a real drop, with a jolt through the harness and a swing into the wall.
+- **Top rope and auto-belay:** you can't fall far, which takes away most of the reason. What's left is the harness sitting across the bump, and slips against the wall.
+- **Abseiling:** no fall, but all your weight in the harness.
 
 ## What to do
 
-- **Talk to your doctor or midwife** before you climb, and tell them exactly what kind of climbing you do.
-- **Stop if you feel unsteady** or uncomfortable.
-- The national guidelines' rule: speak with your doctor about the type of activity that best suits you.
+- **Tell your doctor or midwife exactly what you climb** (indoor or outdoor, roped or not, how hard, how often) and ask the two questions above.
+- **Until you've asked,** leave the bouldering and the leading.
+- **Stop when you feel unsteady or uncomfortable,** and when the harness no longer sits comfortably below the bump.
+- **Fell or swung into the wall?** A knock to your abdomen needs checking: see [a fall or a knock to the bump](falls-and-knocks).

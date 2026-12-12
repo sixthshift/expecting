@@ -134,8 +134,9 @@ the timeline, Planner and Home to work from.
 
 - **Weeks are optional.** An entry with weeks appears on them across the
   app; without, it's in the Library only.
-- **A decision becomes a task only with a decide-by week from its
-  source.** Otherwise it stays reading, on its weeks.
+- **A decision becomes a task with a decide-by week:** its source's,
+  or ours where no source gives one, and the entry says so. Without
+  one it stays reading, on its weeks.
 - **A task belongs to the entry that explains it:** "Book the RSV
   vaccine" lives on the RSV vaccine. Its window (opens, best by, a deadline
   only from a source) and whose it is are the entry's to say.

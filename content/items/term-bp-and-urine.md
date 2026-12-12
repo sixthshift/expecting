@@ -1,22 +1,26 @@
 ---
 id: term-bp-and-urine
-title: BP and urine tests
+title: Blood pressure and urine checks
 type: term
 topic: tests
 ask: Why do they check blood pressure and wee every visit?
-aliases: [BP, blood pressure, urine test, dipstick, protein in urine, wee test]
+aliases: [BP, BP and urine, blood pressure check, urine test, urine dipstick, protein in urine, wee test]
 stakes: medium
-summary: "Your blood pressure is checked at every antenatal visit to look for pre-eclampsia; a urine test checks for infection or kidney problems early on, and for protein if your blood pressure is raised."
+summary: "Blood pressure is checked at every visit because pre-eclampsia usually can't be felt; urine is tested at the first visit, and after that mainly when your blood pressure is up, to look for protein."
 sources:
-  - title: Pregnancy, Birth and Baby — Checkups, scans and tests during pregnancy
-    url: https://www.pregnancybirthbaby.org.au/pregnancy/antenatal-care-and-tests/checkups-scans-and-tests-during-pregnancy
   - title: Pregnancy, Birth and Baby — Pre-eclampsia
     url: https://www.pregnancybirthbaby.org.au/pregnancy/health-conditions-and-complications/pre-eclampsia
   - title: Pregnancy, Birth and Baby — Your first antenatal visit
     url: https://www.pregnancybirthbaby.org.au/pregnancy/antenatal-care-and-tests/your-first-antenatal-visit
-related: [term-pre-eclampsia, pre-eclampsia]
-checked: 2026-10-29
+  - title: Pregnancy, Birth and Baby — Checkups, tests and scans available during your pregnancy
+    url: https://www.pregnancybirthbaby.org.au/pregnancy/antenatal-care-and-tests/checkups-and-scans-during-your-pregnancy
+  - title: Pregnancy, Birth and Baby — High blood pressure in pregnancy
+    url: https://www.pregnancybirthbaby.org.au/pregnancy/health-conditions-and-complications/high-blood-pressure-in-pregnancy
+  - title: Pregnancy, Birth and Baby — Urinary tract infections (UTIs) in pregnancy
+    url: https://www.pregnancybirthbaby.org.au/pregnancy/health-conditions-and-complications/urinary-tract-infections-utis-during-pregnancy
+related: [term-blood-pressure-reading, pre-eclampsia, term-pre-eclampsia, signs-of-pre-eclampsia, urine-culture, what-happens-at-each-visit, high-blood-pressure-in-pregnancy]
+checked: 2026-12-12
 ---
-Your midwife or doctor will check your blood pressure at every antenatal visit. If it's high, they'll suggest tests for pre-eclampsia, which may include a urine test for protein.
+Blood pressure, yes, at every visit. Urine, usually not. [Pre-eclampsia](pre-eclampsia) raises your blood pressure, and most people who have it feel nothing, so the cuff at each antenatal visit is how it's found. In pregnancy [140 over 90 or more](term-blood-pressure-reading) counts as high, and your first reading is the one later ones are compared with. If yours is high, you're offered tests for pre-eclampsia, which may include a urine test for protein.
 
-At your first visit you may be offered a urine (wee) test, which can show a urinary tract infection or kidney problems. From 28 weeks, a urine test is part of your routine checks if your blood pressure is raised.
+Urine is tested at or soon after your first visit, when it's checked for a urinary tract infection you may not feel and for kidney problems ([the urine culture](urine-culture)). After that it isn't part of every visit: from 28 weeks it's tested when your blood pressure is raised. You may also be asked for another sample if you have symptoms of a urinary infection or have had them before. The rest of what's checked each time is in [what happens at each visit](what-happens-at-each-visit).

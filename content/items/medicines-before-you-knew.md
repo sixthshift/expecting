@@ -8,27 +8,37 @@ aliases: [took medicine before I knew, early pregnancy exposure, the pill while 
 weeks: [1, 8]
 who: carrying
 stakes: medium
-summary: "Often reassuring: in very early pregnancy a harmful exposure tends to cause either a miscarriage or no significant effect, and accidental anti-inflammatory use can generally be reassured; talk it through with your doctor, pharmacist or midwife before changing anything."
+summary: "Often reassuring: in very early pregnancy a harmful exposure tends to cause either a miscarriage or no significant effect, and accidental anti-inflammatory use can generally be reassured; tell your doctor, pharmacist or midwife what you took."
 verdict: ask
 sources:
   - title: KEMH — Commonly used medicines and safety in pregnancy
     url: https://kemh.health.wa.gov.au/Pregnancy-and-Birth/After-your-pregnancy/Pharmacy/Medicines-in-pregnancy
   - title: MotherSafe (Royal Hospital for Women) — Pain in pregnancy
     url: https://www.seslhd.health.nsw.gov.au/sites/default/files/groups/Pain%20in%20Pregnancy.pdf
-related: [alcohol-before-you-knew, ibuprofen-and-nsaids, isotretinoin]
-checked: 2026-10-29
+  - title: Better Health Channel — Contraception, the pill
+    url: https://www.betterhealth.vic.gov.au/health/healthyliving/contraception-the-pill
+  - title: healthdirect — Morning after pill (emergency contraception pill)
+    url: https://www.healthdirect.gov.au/morning-after-pill
+related: [medicines-in-pregnancy, alcohol-before-you-knew, illicit-drugs, ibuprofen-and-nsaids, isotretinoin, weight-loss-injections, medicines-information-lines]
+checked: 2026-12-12
 ---
-If you took something before you found out you're pregnant, the answer depends on the medicine and when you took it, so tell your doctor, pharmacist or midwife what you took.
+Often not, but it depends on the medicine and when you took it, so tell your doctor, pharmacist or midwife what it was.
 
 ## Why
 
 Every pregnancy starts with a 3 to 5% chance of a birth defect, called the background risk, and medicines account for only a small part of it.
 
-How a medicine affects the baby depends on when in the pregnancy it's taken. In very early pregnancy, a harmful exposure most likely causes an "all or nothing" response: either a miscarriage, or no significant effect on the pregnancy. In the first trimester, when the baby's major structures form, harmful exposures are most likely to cause birth defects. Later, they're more likely to cause growth problems, preterm birth or withdrawal symptoms in the newborn.
+Timing matters. In the very early weeks, a harmful exposure most likely causes an "all or nothing" response: either a miscarriage, or no significant effect on the pregnancy. Later in the first trimester, when the baby's major structures form, is when a harmful medicine is most likely to cause a birth defect.
 
-**Anti-inflammatories** such as ibuprofen, naproxen, diclofenac and aspirin are no longer recommended in pregnancy except under medical supervision. But MotherSafe says that people who have accidentally used one can generally be reassured, though there are various reasons to avoid them at different stages of pregnancy.
+- **Ibuprofen and other anti-inflammatories:** people who have taken one by accident can generally be reassured. They aren't recommended from here on: see [ibuprofen](ibuprofen-and-nsaids).
+- **The contraceptive pill:** it won't harm the pregnancy. Stop taking it.
+- **The morning-after pill:** emergency contraceptive pills will not harm a pregnancy if you were already pregnant.
+- **A single thrush tablet (fluconazole):** see [thrush treatments](thrush-treatments).
+- **A drink, or something else:** see [alcohol before you knew](alcohol-before-you-knew) and [other drugs](illicit-drugs).
+- **Roaccutane, or Ozempic and similar injections:** these two are stopped straight away, with a call to your doctor the same day. See [Roaccutane](isotretinoin) and [Ozempic, Wegovy and Mounjaro](weight-loss-injections).
 
 ## What to do
 
-- **Don't stop or change a regular medicine on your own.** Before starting, continuing, changing or stopping any medicine in pregnancy, talk to a doctor, pharmacist or midwife.
-- **For specific medicines,** call MotherSafe, the NSW medicines in pregnancy service: 9382 6539 (Sydney metro) or 1800 647 848 (non-metro), Monday to Friday, 9am to 5pm.
+- **Write down what, how much and when,** and take it to your [first visit](first-antenatal-visit), or ring sooner if it's on your mind.
+- **Don't stop or change a regular medicine on your own.** See [prescription medicines for ongoing conditions](prescription-medicines-ongoing).
+- **For a specific medicine,** ring [the medicines line for your state](medicines-information-lines).

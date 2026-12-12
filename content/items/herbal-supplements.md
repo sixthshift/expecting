@@ -16,7 +16,7 @@ sources:
     url: https://www.seslhd.health.nsw.gov.au/sites/default/files/groups/Royal_Hospital_for_Women/Mothersafe/documents/MSHerbalApril2020.pdf
   - title: KEMH — Commonly used medicines and safety in pregnancy
     url: https://kemh.health.wa.gov.au/Pregnancy-and-Birth/After-your-pregnancy/Pharmacy/Medicines-in-pregnancy
-related: [herbal-tea, st-johns-wort, echinacea, raspberry-leaf, homeopathy]
+related: [herbal-tea, st-johns-wort, echinacea, raspberry-leaf, ginger, chamomile-tea, homeopathy, medicines-information-lines]
 checked: 2026-10-29
 ---
 Ask first. Herbal medicines, although natural, are not necessarily safe, especially in pregnancy. Talk to your doctor or midwife about any herbal preparation you plan to take, and about any you're already taking.
@@ -33,5 +33,6 @@ Ask first. Herbal medicines, although natural, are not necessarily safe, especia
 
 - **Discuss it first** with your midwife, GP or obstetrician, or ask a pharmacist.
 - **If you do use one,** make sure it's from a reputable source.
-- **Seeing a complementary practitioner?** Ask whether the treatment is safe at your stage of pregnancy, what the risks are, and check they're registered.
-- **For a specific herb,** call MotherSafe: Sydney metro (02) 9382 6539, NSW non-metro 1800 647 848.
+- **Seeing a complementary practitioner?** Tell them you're pregnant, and ask whether the treatment is safe at your stage and what the risks are. Some kinds of practitioner are registered with the national health practitioner regulator and some aren't: you can check on its website.
+- **The ones people ask about most** have their own entries: [raspberry leaf](raspberry-leaf), [herbal tea](herbal-tea), [ginger](ginger), [echinacea](echinacea), [St John's wort](st-johns-wort) and [chamomile tea](chamomile-tea). [Homeopathy](homeopathy) is a different thing.
+- **For a specific herb,** ring [the medicines line for your state](medicines-information-lines).

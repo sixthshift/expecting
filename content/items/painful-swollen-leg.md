@@ -11,30 +11,30 @@ stakes: high
 summary: "One leg more swollen than the other, with pain, redness or warmth, can be a blood clot: contact your doctor, midwife or maternity hospital straight away."
 sources:
   - title: healthdirect — Pulmonary embolism
-    url: https://www.healthdirect.gov.au/pulmonary-embolism
+    url: https://www.healthdirect.gov.au/conditions/lung-and-respiratory-diseases/pulmonary-embolism
   - title: Pregnancy, Birth and Baby — Swelling during pregnancy
     url: https://www.pregnancybirthbaby.org.au/pregnancy/health-conditions-and-complications/swelling-during-pregnancy
   - title: healthdirect — Warning signs during pregnancy
-    url: https://www.healthdirect.gov.au/warning-signs-during-pregnancy
+    url: https://www.healthdirect.gov.au/life-stages/pregnancy-and-post-natal-health/warning-signs-during-pregnancy
   - title: healthdirect — Deep vein thrombosis
-    url: https://www.healthdirect.gov.au/deep-vein-thrombosis
+    url: https://www.healthdirect.gov.au/conditions/vascular-diseases/deep-vein-thrombosis
   - title: Pregnancy, Birth and Baby — Leg cramps during pregnancy
     url: https://www.pregnancybirthbaby.org.au/pregnancy/health-conditions-and-complications/leg-cramps-during-pregnancy
-related: [leg-cramps, swollen-feet-and-ankles, chest-pain, breathlessness, varicose-veins]
+related: [leg-cramps, swollen-feet-and-ankles, chest-pain, breathlessness, varicose-veins, dvt-and-compression-stockings, blood-thinners]
 checked: 2026-10-29
 ---
 ## What's usual
 
-Gradual, mild swelling in your ankles, feet and fingers can be a normal part of pregnancy, and leg cramps, most often in the calf, are common too. Swelling in one leg or arm and not the other is different: it can be a sign of a blood clot.
+It can be, and it's checked the same day. [Swelling in both ankles](swollen-feet-and-ankles) that builds slowly is a normal part of pregnancy, and a [cramp](leg-cramps) in the calf that lets go is common too. Swelling in one leg (or arm) and not the other is different: it can be a sign of a blood clot.
 
 Being pregnant raises the chance of a deep vein thrombosis (DVT), a blood clot in a deep vein, most often in the leg. The area may feel sore, look red or discoloured, be swollen, or have more noticeable veins. Some people have no signs at all. Being pregnant or having recently had a baby also makes a pulmonary embolism more likely: that's when part of a clot breaks off and travels to the lung.
 
 ## Call 000 or go to emergency
 
-Call triple zero (000) and ask for an ambulance if you have chest pain, trouble breathing, a racing or pounding heart, dizziness or fainting, or you cough up blood. These can be signs of a clot in the lung.
+Call 000 if you have chest pain, trouble breathing, a racing or pounding heart, dizziness or fainting, or you cough up blood. These can be signs of a clot in the lung.
 
 ## Contact your hospital now
 
-If one arm or leg is more swollen than the other and you also have pain, redness or warmth in it, contact your doctor, midwife or maternity hospital straight away.
+At any time in pregnancy, or soon after the birth, pain or swelling in one leg (or one arm), with or without redness or warmth, means contacting your doctor, midwife or maternity hospital immediately. Don't wait until morning.
 
-Any time in pregnancy, pain or swelling in one leg means contacting your doctor, midwife or hospital immediately.
+If it is a clot, it's treated with [blood thinners](blood-thinners) that can be used in pregnancy.

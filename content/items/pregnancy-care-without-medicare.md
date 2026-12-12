@@ -13,14 +13,14 @@ sources:
     url: https://www.pregnancybirthbaby.org.au/healthcare-and-services/healthcare-professionals-and-services/pregnancy-care-on-a-visa-in-australia
   - title: Pregnancy, Birth and Baby — Medicare during pregnancy
     url: https://www.pregnancybirthbaby.org.au/healthcare-and-services/medicare-insurance-and-digital-services/medicare-during-pregnancy
-related: [what-medicare-covers, private-health-insurance-and-pregnancy]
-checked: 2026-10-29
+related: [what-medicare-covers, private-health-insurance-and-pregnancy, pregnancy-on-a-visa-pointer, medicare-enrol-baby, ambulance-cover, booking-in]
+checked: 2026-12-12
 ---
 If you're on a visa, you can still get care for yourself and your baby during and after pregnancy and birth. What it costs depends on your visa and your health insurance.
 
 ## Who can get Medicare
 
-You can enrol in Medicare if you're an Australian citizen or permanent resident, a New Zealand citizen, in the process of applying for permanent residency, or on some types of temporary visa; check the list to see if your visa is included.
+You can enrol in Medicare if you're an Australian citizen or permanent resident, a New Zealand citizen, in the process of applying for permanent residency, or on a temporary visa covered by a Ministerial Order. Services Australia has the list of those visas: check whether yours is on it before assuming either way.
 
 ## Without Medicare
 
@@ -30,13 +30,19 @@ Public hospitals may offer financial support if you need help paying the out-of-
 
 ## Reciprocal health care agreements
 
-Belgium, Finland, Ireland, Italy, Malta, the Netherlands, New Zealand, Norway, Slovenia, Sweden and the United Kingdom have agreements with Australia. If you're from one of them, you should be able to get free **urgent** treatment: emergencies and conditions that must be treated before you can go home. You can also apply for limited Medicare cover. Each agreement is different (for example, people on student visas from Finland, Malta, Norway or Ireland aren't included), so check how yours applies. For non-urgent treatment, ambulance and private care you'll need private insurance.
+Belgium, Finland, Ireland, Italy, Malta, the Netherlands, New Zealand, Norway, Slovenia, Sweden and the United Kingdom have agreements with Australia. If you're from one of them, you may be able to enrol in Medicare with more limited cover, and you may be covered for **urgent** treatment: emergencies, and conditions that need treating before you can safely go home. That can include treatment as a public patient in a public hospital. It does **not** include routine pregnancy appointments, so plan to pay for those. Each agreement is different (for example, people on student visas from Finland, Malta, Norway or Ireland aren't included), so check how yours applies. For non-urgent treatment, [an ambulance](ambulance-cover) and private care you'll need private insurance.
 
 ## Health insurance and the waiting period
 
 If you can't get Medicare, take out Overseas Visitors Health Cover; some visas require it. Students on a temporary student visa must hold Overseas Student Health Cover for their whole stay, with dependants included on the policy.
 
-Overseas Visitors Health Cover can cover pregnancy and birth, but you may need to wait **up to 12 months** for parts of the cover to start. Many private health insurance funds have a **waiting period of 12 months** before they cover maternity care, and if you get pregnant before it ends you may need to pay the full cost of your care. With Overseas Student Health Cover there is usually a waiting period of 12 months: you won't be covered for pregnancy care or birth for the first 12 months you're insured, though emergency treatment is covered. Some policies don't cover pregnancy and birth at all, and even with cover you might pay a gap. Check what yours includes before you become pregnant.
+Whichever cover you hold, the catch is the same: a waiting period of **up to 12 months** before it pays for pregnancy and birth.
+
+- **Overseas Visitors Health Cover:** can cover pregnancy and birth, after the wait.
+- **Overseas Student Health Cover:** may cover them, after a wait of up to 12 months from when you were first insured; some longer policies have no wait. Your policy may cover emergency treatment in the meantime.
+- **An ordinary Australian health fund:** the same 12 months for maternity care.
+
+If you're already pregnant and inside the wait, you may have to pay the full cost of your care. Some policies don't cover pregnancy and birth at all, and even with cover you might pay a gap. Ring your insurer and ask exactly what you're covered for and from what date.
 
 ## Your baby
 
@@ -44,4 +50,4 @@ A baby born in Australia is an Australian citizen if at least one parent is a ci
 
 ## Interpreters
 
-The Translating and Interpreting Service (TIS National), on 131 450, provides interpreters for health appointments, usually free of charge.
+Tell the hospital or health service when you book if you need an interpreter, and ask whether there's a cost. The Translating and Interpreting Service (TIS National), on 131 450, can help you get in touch with a service.

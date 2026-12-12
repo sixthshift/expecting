@@ -9,7 +9,7 @@ aliases: [birth registration, register baby, Births Deaths and Marriages, BDM, 6
 weeks: [36, 42]
 who: together
 stakes: high
-summary: "You register the birth yourselves, free, with the registry of the state or territory the baby is born in: within 60 days in most places, 6 months in the ACT."
+summary: "You do it yourselves, online and free, with the Births, Deaths and Marriages registry of the state the baby is born in, within 60 days (the ACT allows 6 months). The hospital doesn't do it for you, and each parent usually fills in their own part."
 sources:
   - title: SA.GOV.AU — Register a birth
     url: https://www.sa.gov.au/topics/family-and-community/births-deaths-and-marriages/register-a-birth
@@ -24,7 +24,7 @@ sources:
   - title: Births, Deaths and Marriages Victoria — Register a birth
     url: https://www.bdm.vic.gov.au/register-birth
   - title: Queensland Government — Register a birth
-    url: https://www.qld.gov.au/law/births-deaths-marriages-and-divorces/birth-registration-and-adoption-records/register-a-birth
+    url: https://www.qld.gov.au/family/births/births-and-registrations/register-birth
   - title: WA Government — Birth registration and certificates
     url: https://www.wa.gov.au/service/justice/civil-law/birth-registration-and-certificates
   - title: Access Canberra — Birth registration
@@ -33,28 +33,36 @@ sources:
     url: https://www.servicesaustralia.gov.au/parental-leave-pay
   - title: Services Australia — When your baby arrives
     url: https://www.servicesaustralia.gov.au/when-your-baby-arrives
-related: [birth-certificate, proof-of-birth, parental-leave-pay, baby-passport, medicare-enrol-baby]
-checked: 2026-10-31
+related: [birth-certificate, naming-and-registering-the-baby, proof-of-birth, parental-leave-pay-claim, choosing-names, baby-passport, medicare-enrol-baby, neonatal-death, lgbtqia-families]
+checked: 2026-12-12
 tasks:
   - id: register-the-birth
-    title: Register the baby's birth with your state's registry
+    title: Register the baby's birth with your state's registry, within 60 days
     due: 42
 ---
-Registering the birth is the parents' job. In NSW, the registry says plainly that hospitals will not register your baby for you. You register with the Births, Deaths and Marriages registry of the state or territory where the baby is born, and it's free to register. A birth certificate is separate: in most states it costs extra, though Victoria gives a free digital one once the birth is registered.
+You register the birth yourselves. The hospital does not register your baby for you: that's a form the parents fill in, online, with the Births, Deaths and Marriages registry of the state or territory where the baby is born. It's free everywhere.
 
-**Why it matters.** Services Australia says to register the birth as soon as possible: if you don't, they may not be able to pay you. To get Parental Leave Pay for a newborn, you need to have registered, or applied to register, the birth. Registration gives your baby a legal name and identity, and NSW says the birth certificate is used for things like a passport.
+**By when: within 60 days of the birth**, in every state and the NT. The ACT's own law allows 6 months, but do it inside 60 days there too, because the payments don't wait.
 
-**Decide the name first.** Registration records the baby's given names, so you'll need them to register.
+**Why it can't slide.** To get [Parental Leave Pay](parental-leave-pay-claim) you must have registered the birth, or applied to, and you're asked to confirm it in the claim. Without it Services Australia may not be able to pay you. Registration is also what gives the baby a legal name, and you can't order a [birth certificate](birth-certificate) until it's done.
 
-## By when, and how, where you live
+## What to have ready
 
-The rules differ by state and territory:
+- **The name.** Registration records the baby's full name, so [the name](choosing-names) has to be settled, surname included. What a registry will and won't accept is in [the name on the birth registration](naming-and-registering-the-baby).
+- **The birth:** date, time and place, the baby's sex and birth weight in grams. It's all in the baby's health record book.
+- **Each parent:** full name, address, place of birth, occupation, and if you're married, the date and place.
+- **ID for each parent,** such as a driver licence, passport or Medicare card.
+- **Both of you.** Where there are two parents, each has a part to do: in Victoria each fills in their own section from their own email address, and in Queensland both verify their ID before the form can be sent. If one parent can't or won't take part, see [the name on the birth registration](naming-and-registering-the-baby).
 
-- **NSW:** you should register within the first 60 days. You can still register after that: the registry says it's never too late and you won't get in trouble. There's an online form.
-- **Victoria:** births must be registered within 60 days. You register online with a Service Victoria account, and each parent fills in their own details separately.
-- **Queensland:** you must register within 60 days. Apply online, by post or in person; both parents verify their ID for the online form.
-- **WA:** the registration form must be lodged within 60 days. The hospital or midwife gives you information on how to register.
-- **ACT:** you must register within 6 months. If your baby is born at the Centenary Hospital for Women and Children or the North Canberra Hospital, you may be able to register through myGov under the Newborn Enrolment Trial, by completing a consent form at the hospital. Otherwise, register online with Access Canberra.
-- **SA:** babies must be registered within 60 days. It's free, the hospital won't do it for you, and you can apply online.
-- **Tasmania:** register within 60 days. There's no fee, and you apply online.
-- **NT:** you must register within 60 days, a stillbirth included. It's free, online or on a form.
+Order the birth certificate in the same sitting.
+
+## Where you do it
+
+- **NSW:** online, through the NSW Government's "Register a birth" form. Late is allowed: the registry says it's never too late and you won't be in trouble, but the payments still need it.
+- **Victoria:** online with a Service Victoria account.
+- **Queensland:** online, or by post or in person with a paper form.
+- **WA:** the hospital or midwife gives you the details for registering online.
+- **SA:** online, with Consumer and Business Services.
+- **Tasmania:** online, with Births, Deaths and Marriages Tasmania.
+- **ACT:** online with Access Canberra. If the baby is born at the Centenary Hospital for Women and Children or North Canberra Hospital, you can sign a consent form there and register through myGov instead, under the Newborn Enrolment Trial.
+- **NT:** online or on a paper form. A stillbirth is registered the same way, within the same 60 days.

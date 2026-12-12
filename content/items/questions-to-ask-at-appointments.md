@@ -8,57 +8,63 @@ aliases: [questions for the midwife, questions for the obstetrician, what to ask
 weeks: [4, 42]
 who: together
 stakes: low
-summary: "Ask about any test or scan whether it's routine, why, when, the risks, the alternatives, when you'll get results and what it costs; you're entitled to be fully informed and to refuse."
+summary: "Write them down before you go: five questions that fit any test or treatment, and the ones worth asking at each stage."
 sources:
   - title: Pregnancy, Birth and Baby — Questions to ask your doctor about tests and scans
     url: https://www.pregnancybirthbaby.org.au/pregnancy/antenatal-care-and-tests/questions-to-ask-your-doctor-about-tests-and-scans
-  - title: Pregnancy, Birth and Baby — Routine antenatal tests
-    url: https://www.pregnancybirthbaby.org.au/pregnancy/antenatal-care-and-tests/routine-antenatal-tests
+  - title: Pregnancy, Birth and Baby — GPs, what they do during your pregnancy
+    url: https://www.pregnancybirthbaby.org.au/healthcare-and-services/healthcare-professionals-and-services/the-role-of-your-gp
   - title: Pregnancy, Birth and Baby — Antenatal care during your pregnancy
     url: https://www.pregnancybirthbaby.org.au/pregnancy/antenatal-care-and-tests/antenatal-care-during-your-pregnancy
-related: [your-rights-in-pregnancy-care, what-happens-at-each-visit, partner-at-appointments]
+  - title: Pregnancy, Birth and Baby — Choosing where to give birth
+    url: https://www.pregnancybirthbaby.org.au/labour-and-birth/preparing-for-birth/choosing-where-to-give-birth
+  - title: Pregnancy, Birth and Baby — Shared decision making
+    url: https://www.pregnancybirthbaby.org.au/healthcare-and-services/healthcare-rights/what-is-shared-decision-making
+related: [your-rights-in-pregnancy-care, what-happens-at-each-visit, partner-at-appointments, paying-for-scans, birth-preferences, who-to-ring-between-appointments]
 checked: 2026-10-29
 ---
-You'll be offered a number of tests and scans during your pregnancy. Your doctor or midwife is there to support you, so don't be afraid to ask them questions about the care they give you.
+Ask whatever you want to know: nothing is too small, and your doctor or midwife expects questions. The trick is having them with you. In the Planner each appointment has its own list of questions that either of you can add to as they occur to you, and entries in the Library offer ones you can add with a tap. Open the list in the room and write the answers in.
 
-## Questions about any test or scan
+## Five that fit any test, scan or treatment
 
-**About the procedure**
-- Is this routine?
-- How does it work?
-- Why might I need it?
-- When should I have it?
+1. Is this routine, or is there a reason it's being suggested for me?
+2. What are the benefits and the risks, for me and for the baby?
+3. What happens if I don't have it, and is there an alternative?
+4. When do I get the result, and what happens after it?
+5. What does it cost?
 
-**Benefits and risks**
-- What are the benefits to me or my baby?
-- Are there any side effects?
-- Are there any risks to me or my baby?
+You have a right to the answers before you agree to anything, and to say no: [Your rights in pregnancy care](your-rights-in-pregnancy-care). For what scans cost, see [Paying for ultrasounds](paying-for-scans).
 
-**My choice**
-- Is there an alternative if I don't want this test?
-- Do I have to have it?
+## By stage
 
-**About the results**
-- When will I get the results?
-- What happens after I get the results?
-- What are the chances of the result being wrong?
+**The first visit, with your GP**
 
-**Before and after**
-- Do I need to do anything to prepare?
-- Do I need to care for myself afterwards?
+- When is the baby due?
+- What should I be taking, and is anything I take now a problem?
+- What should I change about what I eat and drink?
+- Which kinds of care are there near us, and am I likely to be low risk?
+- Which screening tests are on offer, and when do they need booking?
 
-**Costs and support**
-- Are there any costs involved?
-- What support is available if something is wrong?
+**The booking visit, at the hospital**
 
-## Your rights
+- Which kinds of care do you offer, and is there a place in the midwifery group practice?
+- Who do I ring between appointments, and after hours?
+- Can we tour the maternity unit?
+- What pain relief do you have, and how long do people usually stay?
 
-It's your right to be fully informed about any tests or treatment you're asked to have, and to refuse any you're offered. You will be offered recommended antenatal tests and can decide whether you'd like them: this is called informed consent.
+**Around 28 weeks**
 
-## Costs
+- Where do I have the vaccines?
+- Where are the antenatal classes, and when should we book?
+- What did my blood tests show?
 
-Medicare covers some of the cost of routine antenatal tests, but not all. Depending on the test and where you have it, you may pay an out-of-pocket cost, so it's a good idea to check the fees when you book.
+**From about 36 weeks**
 
-## Other things to bring up
+- When can we go through our birth preferences?
+- When should we ring, and when should we come in?
+- What happens if I go past my due date?
+- What help is there with feeding and in the first days at home?
 
-Appointments are also a chance to ask about pregnancy symptoms, what to expect in each trimester, the birth itself and caring for your baby afterwards. It's a good idea for your birth support partner to come along, especially when you're discussing your birth plan.
+## When you don't follow the answer
+
+Say so, and ask again: it's important to ask when you don't understand something or need more information. Having your partner there helps, as a second pair of ears and to ask what you forget. If something worries you between visits, don't save it for the list: see [Who to ring between appointments](who-to-ring-between-appointments).

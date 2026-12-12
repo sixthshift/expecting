@@ -6,11 +6,13 @@ topic: body
 ask: "What does nulliparous mean?"
 aliases: [nullipara, nulliparous, nullip]
 stakes: low
-summary: "Nulliparous means you've had no previous pregnancy resulting in a live birth or stillbirth."
+summary: "Nulliparous means you haven't given birth before: your parity, the P in G and P, is 0."
 sources:
   - title: "Australian Institute of Health and Welfare — Mothers and babies glossary"
     url: https://www.aihw.gov.au/reports-data/population-groups/mothers-babies/glossary
-related: [term-primigravida, term-gravida-para]
+related: [term-gravida-para, term-primigravida, term-multipara]
 checked: 2026-10-29
 ---
-Nulliparous means you've had no previous pregnancy resulting in a live birth or stillbirth: your parity is 0. In a first pregnancy, you're also called a primipara.
+Nulliparous means you haven't given birth before: your parity, the P in [G and P](term-gravida-para), is 0. Parity counts earlier pregnancies that ended in a live birth or a stillbirth, so an earlier miscarriage doesn't change it; that pregnancy is counted in the G instead.
+
+Once you are pregnant, the same thing is usually said as primipara, or "[primip](term-primigravida)".

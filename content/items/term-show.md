@@ -13,9 +13,11 @@ sources:
     url: https://www.pregnancybirthbaby.org.au/glossary-of-pregnancy-and-labour
   - title: Pregnancy, Birth and Baby — Giving birth, early signs of labour
     url: https://www.pregnancybirthbaby.org.au/labour-and-birth/labour/giving-birth-early-signs-of-labour
-related: [term-mucus-plug, braxton-hicks-contractions, signs-of-labour]
-checked: 2026-10-29
+related: [term-mucus-plug, signs-of-labour, signs-of-preterm-labour, bleeding-after-20-weeks, braxton-hicks-contractions]
+checked: 2026-12-12
 ---
-A show is when the thick plug of mucus that seals your cervix through pregnancy comes away. It's a pink or bloodstained mucus you might see when you wipe, and means your cervix may be starting to soften and open, sometimes before contractions start.
+A show is when the thick plug of mucus that seals your cervix through pregnancy comes away. It's a pink or bloodstained mucus you might see on your underwear or when you wipe, and it means your cervix may be starting to soften and open. It can happen before contractions start.
 
-Bleeding from your vagina is different: call your midwife or doctor straight away. For heavy bleeding, call triple zero (000) and ask for an ambulance. If you notice early signs of labour, such as a show, before 37 weeks, contact your midwife or doctor and let them know. Call them straight away if your contractions start or you have other signs of labour before 37 weeks.
+From 37 weeks it is an early sign that labour is on the way, not labour itself: watch for [the other signs](signs-of-labour), and if you're unsure whether labour has started, contact your midwife or doctor for advice. Before 37 weeks, a show or any other sign of labour is a call: contact your midwife, doctor or birth unit immediately, and go straight to hospital ([signs of labour before 37 weeks](signs-of-preterm-labour)).
+
+Bleeding from your vagina is different from a show: call your midwife or doctor straight away. For heavy bleeding, call 000 and ask for an ambulance.

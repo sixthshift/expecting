@@ -4,43 +4,48 @@ title: When the baby comes early
 type: guide
 topic: loss
 ask: I'm 31 weeks and in labour. What happens to the baby?
-aliases: [premature, preterm, early labour, born early, 32 weeks, 37 weeks, special care nursery]
+aliases: [premature, preterm, early labour, born early, 31 weeks, 32 weeks, told the baby may come early, Miracle Babies, Life's Little Treasures]
 weeks: [20, 37]
 stakes: high
-summary: "A baby born before 37 weeks is premature; most born from 32 weeks have no serious long-term problems, and babies born before 32 weeks are usually cared for in a neonatal intensive care unit (NICU) at first."
+summary: "If you have any sign of labour before 37 weeks, contact your midwife, doctor or birth unit immediately, and go straight to hospital. Most babies born from 32 weeks have no serious long-term problems, and there are people to talk to before and after: Miracle Babies' Nurture Line, 1300 622 243, is open 24 hours."
 sources:
   - title: Pregnancy, Birth and Baby — Premature baby
     url: https://www.pregnancybirthbaby.org.au/babies/premature-baby/premature-baby
   - title: Miracle Babies — I'm pregnant
     url: https://www.miraclebabies.org.au/content/im-pregnant/gns21k
-related: [baby-in-the-nicu, twins-and-multiples-support, something-has-happened, preterm-birth]
+  - title: Miracle Babies — NurtureLine
+    url: https://www.miraclebabies.org.au/content/nurtureline/gjncnc
+related: [preterm-birth, signs-of-preterm-labour, baby-in-the-nicu, special-care-nursery, viability-and-prematurity, twins-and-multiples-support, partner-mental-health-support, something-has-happened]
 checked: 2026-10-29
 ---
-A baby born before 37 weeks is premature, or preterm. In Australia about 8 in every 100 babies are born early, and often no one knows why. Twins or more make it more likely.
+**If you have signs of labour and you are less than 37 weeks, contact your midwife, doctor or birth unit immediately, and go straight to hospital.** Don't finish reading first. Sometimes labour can be slowed or stopped, and each day the baby stays inside is likely to be better for them. The signs are in [Signs of labour before 37 weeks](signs-of-preterm-labour).
 
-## If you have signs of labour before 37 weeks
+To your question: it depends a great deal on how early.
 
-Contact your midwife, doctor or nearest birthing centre immediately. Sometimes labour can be slowed or stopped, and each day the baby stays inside is likely to be better for their health. The signs, and the injections you may be offered to protect the baby's lungs, are on the labour pages.
+- **Between 32 and 37 weeks,** babies may need a stay in a special care nursery, and most have no serious long-term problems.
+- **Before 32 weeks,** babies have a higher risk of health and developmental problems. Many need help with breathing, and they usually start in a neonatal intensive care unit (NICU).
 
-## What it means for the baby
+Most premature babies thrive as they grow. A team from the newborn unit will be at the birth and will look after your baby from the first minute.
 
-It depends a lot on how early.
+What the hospital does to delay the birth and protect the baby, the birth itself, and the weeks in the nursery are in [If the baby comes early](preterm-birth). This page is for the part nobody plans for: how it feels, and who to call.
 
-- **Between 32 and 37 weeks:** babies may need care in a special care nursery (SCN). Most of them don't have any serious long-term problems.
-- **Before 32 weeks:** babies have a higher risk of health and developmental problems. Many may need help breathing, and they are usually cared for in a neonatal intensive care unit (NICU) at first.
+## If you've been told it may happen
 
-Most premature babies thrive as they grow, though they will need regular health and development checks.
+Being told in advance that your baby may come early, or may need neonatal care, is frightening in its own way: you are still pregnant, and already afraid. You don't have to wait for the birth to get support. Miracle Babies' Nurture Line, 1300 622 243, is free and open 24 hours, and it is answered by parents who have had a premature or sick baby themselves. They can't give medical advice; they can tell you what it was like.
 
-## Where the birth happens
-
-If labour starts early, you may need to go to a hospital with a NICU or special care nursery. A team from the newborn unit will be at the birth and care for your baby straight away; once the baby is stable, they may move to the NICU or SCN. If the hospital where your baby is born doesn't have a NICU, your baby may be transferred to another hospital.
-
-How soon you can hold your baby depends on how they are. Holding them on your chest (kangaroo care) is an important part of their health, and staff will help you do it as soon as you can.
+Ask your doctor and midwife every question you have. You are not bothering them.
 
 ## How it can feel
 
-A birth you didn't plan for, and a baby in intensive care, can be overwhelming. You may feel distant from your baby, find it hard to bond, and worry about their health now and later. Talking to family and friends, to people who've been through it, writing down your feelings and getting professional help can all help.
+A birth you didn't plan, at a time you didn't choose, and then a baby you can't take home. Many parents feel distant from their baby at first and find it hard to bond, and worry about their baby's health now and later. That is common in a neonatal unit, and it is not a sign of the parent you will be. Talking helps: to each other, to family and friends, to parents who have been through it, and to a professional if the worry isn't lifting.
 
-## Support, even before the birth
+## For the partner
 
-If you've been told your baby may need neonatal care, or may come before 37 weeks, Miracle Babies can support you now and all the way through. Their Nurture Line, 1300 622 243, is free and open 24 hours, answered by parents who have had a premature or sick baby themselves. Life's Little Treasures Foundation is on 1300 697 736 and the Preterm Infants Parents Association on 1300 773 672.
+You may be asked to go with the baby while your partner stays behind, and to take in a lot of information quickly. [Your baby in the NICU](baby-in-the-nicu) has a section for you.
+
+## Who to call
+
+- **Miracle Babies Nurture Line, 1300 622 243**, free, 24 hours: before the birth, in hospital, and after you're home.
+- **Life's Little Treasures Foundation, 1300 697 736**, for families of babies born early or sick.
+- **Preterm Infants Parents Association, 1300 773 672.**
+- For your own mental health, **Perinatal Anxiety & Depression Australia (PANDA), 1300 726 306.**

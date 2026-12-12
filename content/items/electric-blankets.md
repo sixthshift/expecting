@@ -7,25 +7,33 @@ ask: Can I use an electric blanket or a heat pack on my back?
 aliases: [electric blanket, heat pack, wheat bag, hot water bottle, heated throw, heating pad, heat on belly]
 who: carrying
 stakes: low
-summary: "Yes, sensibly: unless you're exposed to very high heat for a long time, an electric blanket or heat pack is unlikely to raise your core temperature enough to cause problems; overheating is the thing to avoid."
+summary: "Yes: a heat pack, hot water bottle or electric blanket warms one part of you and is unlikely to raise your core temperature. Keep it warm, not hot."
 verdict: yes
 sources:
   - title: MotherSafe (Royal Hospital for Women) — Fever and pregnancy
     url: https://www.seslhd.health.nsw.gov.au/sites/default/files/groups/Royal_Hospital_for_Women/Mothersafe/documents/2020feverp.pdf
-  - title: The Royal Women's Hospital — Active pregnancy
-    url: https://www.thewomens.org.au/health-information/pregnancy-and-birth/a-healthy-pregnancy/active-pregnancy
-related: [hot-baths, saunas, sleeping-on-your-back]
-checked: 2026-10-29
+  - title: Pregnancy, Birth and Baby — Round ligament pain
+    url: https://www.pregnancybirthbaby.org.au/pregnancy/body-changes-and-anatomy/round-ligament-pain
+  - title: Pregnancy, Birth and Baby — Things to avoid during pregnancy
+    url: https://www.pregnancybirthbaby.org.au/pregnancy/nutrition-and-lifestyle/things-to-avoid-during-pregnancy
+  - title: healthdirect — Warning signs during pregnancy
+    url: https://www.healthdirect.gov.au/life-stages/pregnancy-and-post-natal-health/warning-signs-during-pregnancy
+  - title: healthdirect — Fever
+    url: https://www.healthdirect.gov.au/symptoms/fever
+related: [back-pain, round-ligament-pain, hot-baths, saunas, fever, feeling-hot-and-overheating]
+checked: 2026-12-12
 ---
-Yes, sensibly. MotherSafe says that unless you're exposed to extremely high temperatures for a long time, things like electric blankets are unlikely to raise your core temperature enough to cause problems.
+Yes. A heat pack or hot water bottle on a sore back, and an electric blanket on the bed, are fine. Keep them warm, not hot.
 
 ## Why
 
-Body temperature matters in pregnancy. MotherSafe says a sustained fever of more than 38.9 °C for at least 24 hours has been associated with an increased risk of miscarriage and certain malformations, including neural tube defects like spina bifida in early pregnancy, and stillbirth in later pregnancy. That figure is about fever, not about a warm bed: MotherSafe says that unless you have prolonged exposure at extremely high temperatures, hot tubs, saunas, electric blankets and sustained exercise are unlikely to raise your core temperature enough to cause problems.
+The worry with heat in pregnancy is your core temperature: a significant rise in it may affect the baby. Unless you have prolonged exposure at extremely high temperatures, an electric blanket is unlikely to raise your core temperature enough to cause problems. A heat pack, a wheat bag or a hot water bottle warms only one part of you. A [sauna](saunas) or a [spa](spas-and-hot-tubs) heats all of you at once.
 
-The Royal Women's advises keeping your temperature down when you exercise (a cool ventilated environment, no spas or saunas).
+Heat on your belly isn't ruled out either: a warm compress over the lower abdomen is one of the things suggested for [round ligament pain](round-ligament-pain).
 
 ## What to do
 
-- **If you're unsure,** ask your doctor or midwife about how you use your blanket or heat pack.
-- **If you have a fever** of 38°C or more, contact your doctor or midwife straight away. Drink plenty of fluids and rest.
+- **Warm, not hot,** and take it off if you start to feel hot all over.
+- **In bed,** you'll probably feel warmer than usual in pregnancy anyway. Use the blanket to warm the bed and turn it down or off if you wake up hot.
+- **For a sore back or hips,** see [back pain](back-pain) for what else helps.
+- **A fever is a different thing.** If you have a [fever](fever) of 38 °C or more, contact your doctor or midwife straight away.

@@ -15,25 +15,25 @@ sources:
     url: https://www.pregnancybirthbaby.org.au/labour-and-birth/preparing-for-birth/having-a-baby-in-hospital
   - title: The Royal Women's Hospital — Pregnancy care and birthing options
     url: https://www.thewomens.org.au/health-information/pregnancy-and-birth/now-you-are-pregnant/pregnancy-care-birthing-options
-related: [choosing-your-model-of-care, booking-in, what-medicare-covers, private-patient-in-a-public-hospital]
+related: [choosing-your-model-of-care, booking-in, booking-visit, gp-shared-care, midwifery-group-practice, what-medicare-covers, private-patient-in-a-public-hospital, higher-risk-pregnancy, antenatal-visit-schedule]
 checked: 2026-10-29
 ---
 Public hospital maternity care is the most widely used model of maternity care in Australia. Public maternity hospitals generally give very good care in pregnancy, at the birth and afterwards, and fees and expenses are low if you have a Medicare card.
 
 ## How it works
 
-- **Check-ups** mostly happen at the hospital's outpatient antenatal clinic, at the hospital itself or at an outreach clinic in the community. The clinic does your pregnancy care, scans and blood tests.
-- **Who you see:** midwives and doctors, sometimes with physiotherapists, social workers or dietitians. You might not see the same midwife or doctor each time, and the ones you see in pregnancy often won't be there at the birth, except in team midwifery or caseload care (the Royal Women's).
-- **Midwife-led or obstetrician-led:** care ranges from midwife-led care for low-risk pregnancies to obstetrician-led care if you have medical or pregnancy risk factors, such as pre-eclampsia.
+- **Check-ups** mostly happen at the hospital's outpatient antenatal clinic, at the hospital itself or at an outreach clinic in the community. The clinic arranges your scans and blood tests; ask where each is done ([How a scan or blood test gets booked](booking-a-scan-or-blood-test)).
+- **Who you see:** midwives and doctors, sometimes with physiotherapists, social workers or dietitians. You might not see the same midwife or doctor each time, and the ones you see in pregnancy often won't be there at the birth, except in team midwifery or caseload care.
+- **Midwife-led or obstetrician-led:** care ranges from midwife-led care for low-risk pregnancies to obstetrician-led care if you have medical or pregnancy risk factors, such as pre-eclampsia ([What a "high-risk" pregnancy means for your care](higher-risk-pregnancy)).
 - **The birth** usually happens in the hospital, with midwives and doctors working together. Afterwards, midwives and doctors look after you in hospital, and some follow-up may be at home or in the community. If you go home early, midwives will usually visit.
 
 ## Options inside the public system
 
 Hospitals often offer more than one way of being cared for. Ask yours what it has:
 
-- **Shared care:** your check-ups are shared between the hospital and a local GP or midwife affiliated with it.
+- **[Shared care](gp-shared-care):** your check-ups are shared between the hospital and a local GP or midwife affiliated with it.
 - **Team midwifery:** a team of midwives cares for you, so you're more likely to get to know them, though you won't always see the same one.
-- **Midwifery group practice (caseload):** one known midwife, with a small backup team, through pregnancy, birth and after. It's publicly funded, and the birth may be in hospital, a birth centre or sometimes at home.
+- **[Midwifery group practice](midwifery-group-practice) (caseload):** one known midwife, with a small backup team, through pregnancy, birth and after. It's publicly funded, and the birth may be in hospital, a birth centre or sometimes at home.
 
 ## Things to weigh
 
@@ -43,4 +43,4 @@ Downsides: parking can be hard, waiting times can be longer than at a private cl
 
 ## Getting started
 
-Book into the maternity unit at your chosen hospital as soon as your pregnancy is confirmed; your first appointment will most likely be between 10 and 16 weeks. If your pregnancy is healthy, the Royal Women's says you're usually advised to book in at your closest maternity hospital.
+See your GP and ask for a referral to the maternity hospital for your area: you can book in as soon as the pregnancy is confirmed, and the hospital's first appointment, [the booking visit](booking-visit), is usually between 10 and 16 weeks. [Booking in](booking-in) has the steps, and what it costs is in [What Medicare covers in pregnancy](what-medicare-covers).

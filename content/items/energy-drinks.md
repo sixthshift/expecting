@@ -12,23 +12,25 @@ verdict: avoid
 sources:
   - title: Pregnancy, Birth and Baby — Foods to avoid when pregnant
     url: https://www.pregnancybirthbaby.org.au/pregnancy/nutrition-and-lifestyle/foods-to-avoid-when-pregnant
-  - title: Pregnancy, Birth and Baby — Caffeine during pregnancy
+  - title: Pregnancy, Birth and Baby — Caffeine during pregnancy and breastfeeding
     url: https://www.pregnancybirthbaby.org.au/pregnancy/nutrition-and-lifestyle/caffeine-during-pregnancy
   - title: Food Standards Australia New Zealand — Caffeine
     url: https://www.foodstandards.gov.au/consumer/prevention-of-foodborne-illness/caffeine
-related: [coffee-and-caffeine, pre-workout-and-caffeine-powders, cola-and-soft-drink]
-checked: 2026-10-29
+related: [coffee-and-caffeine, pre-workout-and-caffeine-powders, cola-and-soft-drink, soft-drink-and-sugar, tiredness]
+checked: 2026-12-12
 ---
 Energy drinks aren't recommended during pregnancy. In Australia they must carry a label saying they're not suitable for young children, people who are pregnant or breastfeeding, or people sensitive to caffeine.
 
 ## Why
 
-Energy drinks are a concentrated source of caffeine. Pregnancy, Birth and Baby puts a 250 mL can at about 80 mg, and the Food Standards Code allows up to 320 mg of caffeine per litre. The pregnancy limit is no more than 200 mg of caffeine a day from all sources, and too much caffeine may increase the risk of miscarriage, stillbirth and low birth weight.
+Energy drinks are a concentrated source of caffeine. A 250 mL can has about 80 mg, and the Food Standards Code allows up to 320 mg of caffeine per litre, so a 500 mL can may hold 160 mg. The pregnancy limit is no more than 200 mg of caffeine a day from [all sources](coffee-and-caffeine), and too much caffeine may increase the risk of miscarriage, stillbirth and low birth weight.
 
-Guarana is a plant that's naturally high in caffeine, so foods that contain it must be labelled as containing caffeine. Energy drinks often contain a lot of sugar too.
+A small can has less caffeine than an espresso, and the sources don't say why energy drinks are the ones singled out. What they do note is that the food standard for them limits "caffeine and other substances", and that they often contain a lot of sugar too.
+
+Guarana is a plant that's naturally high in caffeine, so foods that contain it must be labelled as containing caffeine.
 
 ## What to do
 
 - **Leave energy drinks for now,** including the ones that list guarana rather than caffeine.
-- **If you need a pick-me-up,** coffee and tea are fine within the 200 mg a day limit. Alternatives without caffeine include water with lemon or lime, caffeine-free herbal tea, diluted fruit juice or a glass of milk.
+- **If you need a pick-me-up,** [coffee](coffee-and-caffeine) and [tea](tea) are fine within the 200 mg a day limit. Alternatives without caffeine include water with lemon or lime, caffeine-free [herbal tea](herbal-tea), diluted fruit juice or a glass of milk. If you're reaching for one most days, see [tiredness](tiredness).
 - **Questions about caffeine?** Talk to your doctor or midwife.

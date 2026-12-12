@@ -16,19 +16,22 @@ sources:
     url: https://www.pregnancybirthbaby.org.au/pregnancy/nutrition-and-lifestyle/foods-to-avoid-when-pregnant
   - title: NSW Food Authority — Foods to eat or avoid when pregnant
     url: https://www.foodauthority.nsw.gov.au/consumer/food-risk-you/pregnancy/foods-to-eat-or-avoid-when-pregnant
-related: [hot-takeaway-chicken, salad-bars-and-buffets, sushi, raw-eggs]
-checked: 2026-10-29
+  - title: NSW Food Authority — Higher risk egg dishes
+    url: https://www.foodauthority.nsw.gov.au/consumer/food-extra-care/eggs-enjoy-safely/higher-risk-dishes
+related: [pies-pizza-kebabs-and-yum-cha, hot-takeaway-chicken, salad-bars-and-buffets, sushi, raw-eggs, leftovers, christmas-barbecues-and-parties, spicy-food]
+checked: 2026-12-12
 ---
-Yes. Generally the safest foods are those freshly cooked or prepared, and Food Standards Australia New Zealand (FSANZ) says that if you're vulnerable, as you are in pregnancy, it's safest to only eat freshly prepared food.
+Yes. Food that's cooked for you and eaten hot is the safest kind there is in pregnancy, and most takeaway is exactly that.
 
 ## Why
 
-The risky foods are the same whether you're at home or out. At warm temperatures most food-poisoning bacteria grow very quickly, and some make toxins, so food should be kept either cold or hot, not lukewarm. Listeria can grow even in the fridge.
+The risky foods are the same whether you're at home or out: the cold, ready-to-eat ones, and anything raw or undercooked. Food that has been sitting lukewarm is the other thing to watch, because bacteria grow fastest between cold and hot.
 
 ## What to do
 
-- **Order something cooked and hot.** Meat cooked through with no pink in pork, sausages or mince; ham or salami only if it's cooked to at least 75 °C and eaten straight away; fish and seafood cooked and eaten straight away.
-- **Skip the higher-risk foods:** cold deli meats and cold cooked chicken, soft cheeses such as brie, feta and ricotta unless cooked, store-bought sushi and raw seafood, pre-made salads, raw or lightly cooked sprouts, raw or lightly cooked enoki, and soft serve.
-- **Check the sauces.** House-made mayonnaise and aioli are raw-egg foods; commercial ones are fine. Hummus and tahini are on the avoid list too.
-- **Hot chicken** is fine if you eat it straight away.
-- **Keep food either cold or hot, not lukewarm** (FSANZ). Anything you save for later is a leftovers question: fridge it straight away, eat within a day, reheat until steaming hot.
+- **Order something cooked and hot.** Meat [cooked through](rare-meat), fish and seafood cooked and served straight away, [ham or salami](bacon-and-cooked-ham) only when it's been heated until steaming.
+- **Skip the usual list:** [cold deli meats](deli-meats) and [cold chicken](cold-cooked-chicken), [soft cheese](soft-cheese) unless it's cooked, [sushi](sushi) and [raw seafood](sashimi-and-raw-fish), [pre-made salads](pre-cut-fruit-and-salads) and [sandwiches](pre-packaged-sandwiches), raw [sprouts](sprouts) and [enoki](enoki-mushrooms), and [soft serve](soft-serve).
+- **Ask about the sauces.** Aioli, mayonnaise and hollandaise made in the kitchen are [raw egg](raw-eggs); the ones from a jar are fine. You can't tell by looking, so ask. [Hummus and tahini](hummus-and-tahini) are on the avoid list too.
+- **Dish by dish:** pizza, burgers, kebabs, pies, pho and yum cha each have a line in [pies, pizza, kebabs and yum cha](pies-pizza-kebabs-and-yum-cha). [Hot chicken](hot-takeaway-chicken) and [buffets](salad-bars-and-buffets) have their own entries.
+- **Delivery that arrives lukewarm:** reheat it until it's steaming hot before you eat it.
+- **Anything you keep for later** is [leftovers](leftovers): in the fridge straight away, eaten within a day, reheated until steaming hot. Takeaway rice is best eaten when you buy it.

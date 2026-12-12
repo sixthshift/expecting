@@ -16,9 +16,11 @@ sources:
     url: https://www.pregnancybirthbaby.org.au/pregnancy/nutrition-and-lifestyle/pelvic-floor-exercises
   - title: Pregnancy, Birth and Baby — Anatomy of pregnancy and birth, perineum and pelvic floor
     url: https://www.pregnancybirthbaby.org.au/pregnancy/body-changes-and-anatomy/anatomy-of-pregnancy-and-birth-perineum-pelvic-floor
-related: [term-pelvic-floor, term-perineum, term-prolapse, abdominal-muscles-and-separation, staying-active-in-pregnancy]
+related: [leaking-urine, perineal-massage, perineal-tears, term-pelvic-floor, term-perineum, term-prolapse, frequent-urination, constipation, abdominal-muscles-and-separation, exercise-in-pregnancy, staying-active-in-pregnancy, six-week-check]
 checked: 2026-10-29
 ---
+Yes, you really do, and a caesarean doesn't let you off: pregnancy itself weakens the pelvic floor, however the baby is born. Exercising it every day is what helps prevent leaking and prolapse.
+
 Your pelvic floor is a group of muscles and ligaments that supports your bladder, uterus and bowel. The muscles form a sling that attaches to your pubic bone at the front and your tailbone at the back. The urethra, vagina and anus all pass through it.
 
 ## What it does
@@ -29,9 +31,9 @@ In pregnancy it has an extra job: supporting your growing baby. In labour and bi
 
 ## Why pregnancy matters to it
 
-During pregnancy and childbirth your pelvic floor can become weak, stretched, strained or damaged. Pregnancy and birth (caesarean or vaginal) are both named as things that weaken it, along with constipation and straining, heavy lifting, excessive coughing, sitting for long periods and living with obesity. Birth is harder on it after a large baby, a long time pushing or an assisted birth with forceps or vacuum.
+During pregnancy and childbirth your pelvic floor can become weak, stretched, strained or damaged. Pregnancy weakens it, and so does birth, caesarean or vaginal. So do [constipation](constipation) and straining, heavy lifting, a lot of coughing, sitting for long periods and living with obesity. Birth is harder on it after a large baby, a long time pushing or an assisted birth with forceps or vacuum.
 
-A weak pelvic floor can show as needing to wee often or leaking urine, trouble controlling your bowel, or prolapse symptoms such as pressure or a bulge. Damage can sometimes lead to incontinence during and after pregnancy, ranging from a small leak to a complete loss of control.
+A weak pelvic floor can show as needing to wee often or [leaking urine](leaking-urine), trouble controlling your bowel, or [prolapse](term-prolapse) symptoms such as pressure or a bulge. Damage can sometimes lead to incontinence during and after pregnancy, ranging from a small leak to a complete loss of control.
 
 ## Finding the muscles
 
@@ -39,17 +41,21 @@ Sit or lie with your thighs, buttocks and stomach relaxed. Imagine stopping your
 
 If you can't feel a distinct tightening, see a women's health (pelvic floor) physiotherapist or a continence nurse.
 
-## The two exercises (from the Royal Women's Hospital)
+## The two exercises
 
 1. **Slow holds.** Tighten around your front passage, vagina and back passage as strongly as you can and hold for 3 to 5 seconds, longer if you can but no more than 8 seconds. Rest a few seconds and repeat up to 10 times, or until the muscles tire. If you can, do 3 sets a day in different positions.
 2. **Quick squeezes.** Squeeze and lift as strongly and quickly as you can, then let go straight away. Repeat 10 to 20 times, one to three times a day.
 
-Exercise your pelvic floor every day for the rest of your life; it's best to start before pregnancy and keep going while you're pregnant. Link them to something you do daily, like waiting for the kettle, and squeeze your pelvic floor whenever you cough, sneeze or lift.
+The advice is to do them every day, in pregnancy and for life; it's best to start before pregnancy and keep going through it. Link them to something you do daily, like waiting for the kettle, and squeeze your pelvic floor whenever you cough, sneeze or lift.
+
+A partner's part is small but real: be the reminder if you're asked to be, and do the heavy lifting.
 
 ## After the birth
 
-Pelvic floor function often recovers within the first year. You may be able to restart gentle exercises from 48 hours after the birth, even with perineal trauma; check with your doctor or midwife about your situation. The perineum, and perineal massage from around 34 weeks, have their own entries.
+Pelvic floor function often recovers within the first year. You may be able to restart gentle exercises from 48 hours after the birth, even with perineal trauma; check with your doctor or midwife about your situation.
+
+The [perineum](term-perineum) is the tissue between the opening of the vagina and the anus, just below the pelvic floor. Preparing it for the birth is a separate job: see [Perineal massage](perineal-massage), which starts from around 34 weeks.
 
 ## When to get help
 
-If you have bladder or bowel problems, see your doctor. They may refer you to a physiotherapist or continence nurse.
+If you have bladder or bowel problems, in pregnancy or after, see your doctor. They may refer you to a physiotherapist or continence nurse. More in [Leaking wee when you cough or sneeze](leaking-urine).

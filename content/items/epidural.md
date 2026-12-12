@@ -7,7 +7,7 @@ ask: What does an epidural involve, and what are the trade-offs?
 aliases: [epidural block, spinal, combined spinal-epidural, walking epidural, epidural side effects, epidural and pushing]
 weeks: [30, 42]
 stakes: high
-summary: "An epidural can take away the pain of contractions and you stay awake and aware, but it means a drip, continuous monitoring, a catheter and staying in bed; it doesn't make a caesarean more likely, and the Royal Australian and New Zealand College of Obstetricians and Gynaecologists (RANZCOG) says modern epidurals don't change the chance of an assisted birth."
+summary: "An epidural can take away the pain of contractions and you stay awake and aware, but it means a drip, continuous monitoring, a catheter and mostly staying on the bed; it doesn't make a caesarean more likely, sources differ on whether it raises the chance of forceps or a vacuum, and it's only available in hospitals, not birth centres or at home."
 sources:
   - title: Pregnancy, Birth and Baby — Epidural pain relief in labour
     url: https://www.pregnancybirthbaby.org.au/labour-and-birth/pain-relief/epidural
@@ -15,11 +15,11 @@ sources:
     url: https://ranzcog.edu.au/wp-content/uploads/Pain-Relief-Labour-Childbirth.pdf
   - title: The Royal Women's Hospital — Managing pain in labour
     url: https://www.thewomens.org.au/health-information/pregnancy-and-birth/labour-birth/managing-pain-in-labour
-related: [pain-relief, term-spinal-block, monitoring-in-labour, assisted-birth, second-stage, positions-for-labour]
+related: [pain-relief, term-spinal-block, card-epidural-package, monitoring-in-labour, assisted-birth, second-stage, positions-for-labour, morphine-and-opioids, nitrous-oxide-gas, birth-support-person]
 appointment:
   - Does my hospital offer epidurals, and a walking epidural?
   - Is there anything in my health that means an epidural wouldn't suit me?
-checked: 2026-10-29
+checked: 2026-12-12
 ---
 An epidural is your choice. It can take away the pain of contractions, can last for hours, and you stay awake and aware, able to push your baby out.
 
@@ -29,15 +29,19 @@ An anaesthetist gives it. You'll usually have a drip put in your arm first. You 
 
 It usually takes 25 to 40 minutes to set up and take full effect.
 
+## For the partner
+
+The hard part is keeping very still through contractions while the needle goes in. Stay close, help them hold the position and breathe, and tell the anaesthetist when a contraction is starting if they can't say it themselves.
+
 ## What it means for the rest of labour
 
 - **A drip,** because your blood pressure can fall, and closer blood pressure checks.
-- **Continuous monitoring** of the baby with a cardiotocograph (CTG).
+- **Continuous monitoring** of the baby's heart with a [CTG](ctg-monitoring) ([Monitoring the baby in labour](monitoring-in-labour)).
 - **A catheter** in your bladder, because you won't feel when you need to wee.
-- **Staying in bed.** You can move your legs but may not be able to stand. A few large hospitals offer a walking epidural.
-- **Pushing** may be harder, and the second stage may be longer.
+- **Staying on the bed.** Generally you won't be able to walk; how much you can move your legs depends on the type and dose. A few large hospitals offer a walking epidural. You can still change position on the bed ([Positions for labour](positions-for-labour)).
+- **Pushing** may be harder, because the urge is weaker, and the [second stage](second-stage) may be longer.
 
-An epidural doesn't make a caesarean more likely. The Royal Australian and New Zealand College of Obstetricians and Gynaecologists (RANZCOG) says modern epidurals may slightly lengthen labour but don't change the chance of forceps or a vacuum, though some sources still say they may raise it.
+An epidural doesn't make a caesarean more likely. On [forceps or a vacuum](assisted-birth) the sources differ: RANZCOG, the obstetricians' college, says modern epidurals may slightly lengthen labour but don't change the chance of needing help with the birth, while Pregnancy, Birth and Baby says the chance may increase. We go with the college, and it's a fair thing to ask your own doctor.
 
 ## Side effects and complications
 
@@ -51,6 +55,4 @@ An epidural may be recommended if you're having twins, have high blood pressure,
 
 ## When you can have one
 
-At almost any stage of labour, if there's no medical reason against it (such as a bleeding disorder, an infection or past back surgery). Epidurals are available at most hospitals, but not in birth centres or at home births.
-
-Questions worth asking your midwife or doctor: whether your hospital offers it, whether there are extra costs, what else is available, and the risks for you and your birth.
+At almost any stage of labour, if there's no medical reason against it (such as a bleeding disorder, an infection or past back surgery). Epidurals are available at most hospitals, but not in birth centres or at home births. If an epidural isn't possible for you, there may be other options, such as an opioid pump you control (remifentanil); the other medical choices are [gas](nitrous-oxide-gas) and an [opioid injection](morphine-and-opioids).

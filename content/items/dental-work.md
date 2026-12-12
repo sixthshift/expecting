@@ -4,7 +4,7 @@ title: Dental work
 type: can-i
 topic: care
 ask: Can I have a filling, a root canal or a tooth out while pregnant?
-aliases: [dentist, dental check-up, filling, root canal, tooth extraction, wisdom teeth, local anaesthetic at dentist, amalgam, dental infection, bleeding gums, gum disease, pregnancy gingivitis, free dental]
+aliases: [dentist, dental check-up, filling, root canal, tooth extraction, local anaesthetic at dentist, dental infection, toothache, gum disease, pregnancy gingivitis, mouthwash, mouth ulcer gel]
 who: carrying
 stakes: medium
 summary: "Yes: check-ups, fillings, root canals and extractions can be done at any stage, and leaving a dental problem or infection untreated carries more risk."
@@ -14,21 +14,25 @@ sources:
     url: https://www.pregnancybirthbaby.org.au/pregnancy/nutrition-and-lifestyle/looking-after-your-teeth-during-pregnancy
   - title: MotherSafe (Royal Hospital for Women) — Dental treatment in pregnancy and breastfeeding
     url: https://www.seslhd.health.nsw.gov.au/sites/default/files/groups/Royal_Hospital_for_Women/Mothersafe/documents/DentaltreatmentpregbreastNov2020.pdf
-related: [dental-x-rays, teeth-whitening, cosmetic-surgery, bleeding-gums]
-checked: 2026-10-29
+related: [dental-x-rays, bleeding-gums, teeth-whitening, paracetamol, ibuprofen-and-nsaids, codeine-and-opioids, antibiotics, medicines-information-lines, morning-sickness]
+checked: 2026-12-12
 ---
-Yes. Most dental treatment is safe in pregnancy. Check-ups and cleaning can be done at any stage, and root canals, fillings and extractions can be done at any time without raising the risk of poor pregnancy outcomes (MotherSafe).
+Yes. Most dental treatment is safe in pregnancy. Check-ups and cleaning can be done at any stage, and so can root canals, fillings and extractions, without raising the risk to the pregnancy.
 
 ## Why
 
-Hormone changes make gums more likely to swell, bleed and become inflamed, and vomiting and reflux can wear away tooth enamel. Severe gum disease has been linked with premature birth, lower birth weight and pre-eclampsia, and not treating a dental infection may increase the risk of poor outcomes.
+Putting it off is the riskier choice. Pregnancy hormones make gums more likely to swell, [bleed](bleeding-gums) and become inflamed, and vomiting and reflux wear at tooth enamel, so teeth often get worse in pregnancy. Severe gum disease has been linked with premature birth, lower birth weight and pre-eclampsia, and an untreated dental infection may itself raise the risk of a poor outcome.
 
 ## What to do
 
-- **See your dentist at least once** in pregnancy, ideally in the first or second trimester. You may find the second trimester best: you're less likely to have morning sickness than in the first, and the dental chair may be more comfortable than in the third.
-- **Tell the receptionist and the dentist** you're pregnant.
-- **Local anaesthetic** hasn't been linked with increased pregnancy risk. **Most antibiotics** are safe throughout pregnancy.
-- **For pain**, MotherSafe says paracetamol and codeine for acute pain are considered the first choice in pregnancy. Non-steroidal anti-inflammatory drugs (NSAIDs) such as ibuprofen or diclofenac are no longer recommended in pregnancy and should only be used under medical supervision; MotherSafe says inadvertent use is not considered to be of concern. If you're unsure about a medicine, MotherSafe is on 1800 647 848 (outside Sydney) or 9382 6539.
-- **X-rays**: most dental x-rays are safe in pregnancy because the radiation dose is very small; a lead apron is usual practice. Tell your dentist you're pregnant.
-- **After vomiting**, rinse with plain water straight away and wait at least 30 minutes before brushing. If your gums bleed, keep brushing gently.
-- **Elective work** like whitening and implants may be put off until after the birth.
+- **See your dentist at least once** in pregnancy, ideally in the first or second trimester. The second is often easiest: less nausea than the first, and the chair is more comfortable than in the third.
+- **Tell the receptionist when you book, and the dentist,** that you're pregnant.
+- **Local anaesthetic** is fine: it hasn't been linked with any increased risk in pregnancy.
+- **Antibiotics** for a dental infection: most are safe throughout pregnancy. See [Antibiotics](antibiotics).
+- **For pain,** [paracetamol](paracetamol), and for acute pain [codeine](codeine-and-opioids), are considered the first choice in pregnancy. Anti-inflammatories such as [ibuprofen](ibuprofen-and-nsaids) or diclofenac aren't recommended in pregnancy except under medical supervision; if you've already taken some before reading this, that isn't considered a concern, but don't take more without asking.
+- **X-rays:** fine when the dentist needs one. See [Dental x-rays](dental-x-rays).
+- **Mouthwash, and gels for ulcers or sore gums,** aren't expected to be harmful: they act in the mouth and very little reaches your bloodstream, even from a mouthwash with some alcohol in it, which you spit out.
+- **After vomiting,** rinse with plain water straight away and wait at least 30 minutes before brushing. If your gums bleed, keep brushing gently.
+- **Whitening and implants** can wait until after the birth: [Teeth whitening](teeth-whitening).
+
+Not sure about a medicine the dentist suggests? Your pharmacist can tell you, and each state has a medicines-in-pregnancy line: [Who to ring about a medicine](medicines-information-lines).

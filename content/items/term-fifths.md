@@ -13,9 +13,13 @@ sources:
     url: https://www.health.qld.gov.au/__data/assets/pdf_file/0021/1430058/pregnancy-health-record-iemr-sites.pdf
   - title: Peninsula Health — Abdominal palpation in pregnancy (clinical practice guideline, 2023)
     url: https://www.peninsulahealth.org.au/wp-content/uploads/Abdominal-ExaminationPalpatation.pdf
-related: [term-engagement, the-babys-position, term-station, term-nad]
-checked: 2026-11-05
+related: [term-engagement, the-babys-position, term-station, term-nad, pregnancy-health-record, babys-position-check]
+checked: 2026-12-12
 ---
-Fifths above the brim is where your baby's head is in relation to your pelvis, found by examining your tummy. On Queensland Health's Pregnancy Health Record it has its own column in the visit notes, "Descent / Fifths above brim". Your midwife or doctor presses in with flat hands just above your pubic bone to feel how much of the head is still above the brim of your pelvis. It can be tender, and it's usually more relevant from 36 weeks (Peninsula Health's guideline for clinicians). So 3/5 means three fifths of the head can still be felt above the brim.
+The amount of your baby's head still above the brim of your pelvis is measured in fifths, so 3/5 means three fifths of it can still be felt above the brim.
 
-The head is engaged when its widest part has passed through the brim, which is measured in fifths above the brim. It usually happens from 36 weeks in a first pregnancy, and may not until labour in later ones. On the record, E or Eng means engaged, and NE not engaged.
+Your midwife or doctor finds it by pressing in with flat hands just above your pubic bone. It can be tender, and it matters most from 36 weeks. On your record it may have its own column in the visit notes, "Descent / Fifths above brim" ([The pregnancy record you carry](pregnancy-health-record)).
+
+The head is [engaged](term-engagement) when its widest part has passed through the brim. On the record that's E or Eng, and NE is not engaged. It usually happens from 36 weeks in a first pregnancy, and may not until labour in later ones.
+
+Fifths are felt from the outside. In labour, how far down your baby has come is checked from the inside and called [station](term-station).

@@ -6,13 +6,13 @@ topic: body
 ask: "What is the dark line down my belly?"
 aliases: [linea nigra, dark line, line on belly]
 stakes: low
-summary: "Linea nigra is a dark vertical line down the middle of the abdomen, caused by pregnancy hormones."
+summary: "Linea nigra is the dark vertical line that can appear down the middle of your belly in pregnancy; it is harmless and usually fades afterwards."
 sources:
   - title: "Pregnancy, Birth and Baby — Glossary of pregnancy and labour"
     url: https://www.pregnancybirthbaby.org.au/glossary-of-pregnancy-and-labour
   - title: "Pregnancy, Birth and Baby — Changes to your body during pregnancy"
     url: https://www.pregnancybirthbaby.org.au/pregnancy/body-changes-and-anatomy/changes-to-your-body-during-pregnancy
-related: [skin-in-pregnancy]
+related: [linea-nigra, skin-darkening, skin-in-pregnancy]
 checked: 2026-10-29
 ---
-Linea nigra is a dark vertical line down the middle of the abdomen, caused by pregnancy hormones. It is not dangerous, and it usually fades away after pregnancy.
+Linea nigra is the name for the dark vertical line that can appear down the middle of your belly in pregnancy. It is caused by pregnancy hormones, it is not dangerous, and it usually fades away after the birth. More in [the dark line down your belly](linea-nigra).

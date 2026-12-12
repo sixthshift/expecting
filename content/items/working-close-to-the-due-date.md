@@ -17,13 +17,13 @@ sources:
     url: https://www.fairwork.gov.au/leave/parental-leave/before-parental-leave/types-of-parental-leave
   - title: Pregnancy, Birth and Baby — Working during pregnancy
     url: https://www.pregnancybirthbaby.org.au/pregnancy/nutrition-and-lifestyle/working-during-pregnancy
-related: [safe-job-and-no-safe-job-leave, employer-leave-notice, unpaid-parental-leave]
+related: [safe-job-and-no-safe-job-leave, employer-leave-notice, unpaid-parental-leave, flexible-unpaid-parental-leave, working-while-pregnant, parental-leave-pay-when-to-start]
 appointment:
   - Is it safe for me to keep doing my job in the last 6 weeks?
   - If my employer asks, can you give me a certificate saying whether I'm fit for work?
-checked: 2026-10-29
+checked: 2026-12-12
 ---
-Yes, if you're fit for work. There isn't one right time to stop: it depends on your pregnancy, your health, your finances and your job. Parental leave usually starts up to 6 weeks before the due date, or earlier if your employer agrees.
+Yes, if you're fit for work. There isn't one right time to stop: it depends on your pregnancy, your health, your finances and your job. [Parental leave](unpaid-parental-leave) can start up to 6 weeks before the due date, or earlier if your employer agrees, and it doesn't have to: you can work until the day before, with one condition.
 
 ## Why
 
@@ -36,5 +36,8 @@ Your employer can direct you to start continuous parental leave if you don't pro
 
 ## What to do
 
-- **Fit, but not for this job?** If the certificate says you're fit for work but it isn't safe to continue in your normal job, you're entitled to a safe job, or no-safe-job leave if there isn't one.
-- **Flexible days.** If you're working in those last 6 weeks, you can start taking flexible unpaid parental leave days then.
+- **Get the certificate before you're asked.** If you mean to work past week 34, ask your doctor at a visit around then for a certificate saying you're fit for work and fit for your job. Seven days is not long to get an appointment, and without it your leave can be started for you.
+- **Fit, but not for this job?** If the certificate says you're fit for work but it isn't safe to continue in your normal job, you're entitled to [a safe job, or no-safe-job leave](safe-job-and-no-safe-job-leave) if there isn't one.
+- **Ease off without stopping.** If you're working in those last 6 weeks, you can start taking [flexible unpaid parental leave days](flexible-unpaid-parental-leave) then, a day or two a week, if you named them in your [leave notice](employer-leave-notice).
+- **Plan the handover early,** so the last weeks aren't the busiest.
+- **Check what stopping earlier does to the money:** [when to start Parental Leave Pay](parental-leave-pay-when-to-start).

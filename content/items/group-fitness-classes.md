@@ -4,10 +4,10 @@ title: Gym classes, aerobics and dance
 type: can-i
 topic: activities
 ask: Can I keep going to my classes?
-aliases: [gym class, aerobics, step class, Zumba, dance class, boxercise, body attack, pump class, circuit, boot camp, trampoline, jumping]
+aliases: [gym class, aerobics, step class, Zumba, dance class, dancing, boxercise, body attack, pump class, circuit, boot camp, trampoline, jumping, spin class, aqua aerobics, fitball]
 who: carrying
 stakes: low
-summary: "Yes, with changes: make sure the teacher knows you're pregnant, and avoid lots of jumping and bouncing, sudden changes of direction and sports where you could fall or be hit."
+summary: "Yes to most: dance, low-impact aerobics, spin, aqua, fitball and light-weights classes are all fine once the teacher knows you're pregnant. Change or skip the ones built on jumping, bouncing and sudden changes of direction."
 verdict: limit
 sources:
   - title: Pregnancy, Birth and Baby — Exercising during pregnancy
@@ -16,18 +16,28 @@ sources:
     url: https://www.pregnancybirthbaby.org.au/pregnancy/nutrition-and-lifestyle/playing-sport-during-pregnancy
   - title: The Royal Women's Hospital — The abdominal muscles
     url: https://www.thewomens.org.au/health-information/pregnancy-and-birth/a-healthy-pregnancy/the-abdominal-muscles
-related: [exercise-in-pregnancy, contact-sports, hot-yoga]
-checked: 2026-10-29
+  - title: RANZCOG — Exercise during pregnancy (patient information, August 2024)
+    url: https://ranzcog.edu.au/wp-content/uploads/Exercise-During-Pregnancy.pdf
+related: [exercise-in-pregnancy, exercise-intensity-and-heart-rate, yoga, pilates, hot-yoga, weights, swimming, staying-active]
+checked: 2026-12-12
 ---
-Yes, with changes. Pregnancy, Birth and Baby lists dancing and fitness classes among aerobic exercises in pregnancy, and says your gym may offer classes designed especially for pregnancy. If you go to ordinary classes, make sure the teacher is properly qualified and knows you're pregnant and how many weeks along you are.
+Yes, most of them, with the teacher told. Sorted by what the class is made of:
+
+- **Fine as they are:** dance classes, low-impact aerobics, a spin or exercise-bike class, aqua aerobics, a fitball class, [yoga](yoga) and [Pilates](pilates) in a room that isn't heated, and anything run for pregnancy.
+- **Fine with changes:** Zumba and other dance fitness (keep your feet low, drop the jumps and fast turns), a Pump or circuit class (light weights, nothing flat on your back after 16 weeks), boxercise on a bag or pads (no sparring).
+- **Skip, or ask the trainer for a different session:** step and high-impact aerobics, boot camp with jumping and sprints, trampoline and rebounder classes, kickboxing, and anything [in a heated room](hot-yoga).
 
 ## Why
 
-Pregnancy, Birth and Baby says to avoid sports and activities that make you work very hard or become too hot, could cause you to fall, could hit your baby, or involve lots of jumping or bouncing, sudden movements or changes in direction. Low-impact aerobics is one of the moderate activities it calls great for minimal stress on your joints.
+The exercise is good for you; three things about a pregnant body change which classes suit. Looser ligaments and a shifting centre of gravity make jumping, bouncing, high stepping, sudden stops and quick changes of direction harder on your joints and easier to fall from. Jumping and bouncing also load the [pelvic floor](the-pelvic-floor). And you shouldn't get too hot.
+
+The guidance names dancing, fitness classes, low-impact aerobics, exercise bikes and water classes as good choices, and kickboxing, jumping and bouncing as things to avoid. It doesn't name Zumba, boot camp or trampolines; the sort above is those rules applied to them.
 
 ## What to do
 
-- **Skip the jumping and bouncing,** and anything with sudden changes of direction.
-- **Keep to a level where you can still hold a conversation,** and drink plenty of water. Avoid strenuous exercise in hot or humid weather.
-- **For a good abdominal workout in a group,** the Royal Women's suggests clinical Pilates, a fitball class, boxercise, aquarobics or a Pump class with light weights.
-- **Tell your maternity team** about any sport you play.
+- **Tell the teacher you're pregnant and how many weeks,** before the class starts, and ask for the changes that make each move safe for you.
+- **Keep to a level where you can still talk,** and drink water before and after. See [how hard to push](exercise-intensity-and-heart-rate).
+- **Pick a cool, ventilated room,** and wear light clothing.
+- **For your core,** the classes that work it best in pregnancy are clinical Pilates, fitball, boxercise, aqua aerobics and a light-weights Pump class.
+- **Ask whether your gym runs a pregnancy class:** some do. See [a pregnancy exercise class](staying-active).
+- **Know when to stop:** the list is in [exercise in pregnancy](exercise-in-pregnancy).

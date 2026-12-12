@@ -12,12 +12,12 @@ summary: "From about 34 or 35 weeks, massaging the perineum once or twice a week
 sources:
   - title: Pregnancy, Birth and Baby — Perineal massage
     url: https://www.pregnancybirthbaby.org.au/labour-and-birth/preparing-for-birth/perineal-massage
-related: [perineal-tears, episiotomy]
+related: [card-perineal-massage-from-34, perineal-tears, episiotomy, the-pelvic-floor, term-perineum]
 appointment:
   - Is perineal massage safe for me, and when should I start?
-checked: 2026-10-29
+checked: 2026-12-12
 ---
-Perineal massage is a technique to help stretch the perineum, the space between the opening of the vagina and the anus. It may reduce your risk of tears or other perineal trauma during birth, especially with a first birth, and can lower your chance of needing an episiotomy. It's your choice, and some people choose not to.
+Perineal massage is a technique to help stretch the [perineum](term-perineum), the space between the opening of the vagina and the anus. It may reduce your risk of [tears](perineal-tears) or other perineal trauma during birth, especially with a first birth, and can lower your chance of needing an [episiotomy](episiotomy). It's your choice, and some people choose not to.
 
 ## When and how often
 
@@ -46,4 +46,4 @@ Don't massage your perineum if you:
 - have severe blood pressure problems during your pregnancy
 - have an open cut or infection on your hands or fingers
 
-If you've had previous perineal surgery or your waters have broken, speak with your maternity care provider before starting.
+If you've had previous perineal surgery, speak with your midwife or doctor before starting. If your waters have broken, don't massage until you've spoken with them.

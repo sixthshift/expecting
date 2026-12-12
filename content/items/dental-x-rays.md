@@ -7,7 +7,7 @@ ask: Can I have a dental x-ray?
 aliases: [dental x-ray, OPG, bitewing, lead apron, x-ray at the dentist]
 who: carrying
 stakes: low
-summary: "Yes, when your dentist needs them: MotherSafe says dental x-rays are safe during pregnancy, and Pregnancy, Birth and Baby says they can usually be taken."
+summary: "Yes, when your dentist needs one: the dose is very small and aimed well away from the baby. Tell the dentist you're pregnant and expect a lead apron."
 verdict: yes
 sources:
   - title: MotherSafe (Royal Hospital for Women) — Dental treatment in pregnancy and breastfeeding
@@ -17,13 +17,15 @@ sources:
 related: [dental-work, medical-x-rays-and-ct]
 checked: 2026-10-29
 ---
-Yes, when your dentist needs them. MotherSafe says dental x-rays are safe during pregnancy. Pregnancy, Birth and Baby says your dentist may need to take them to give you the best care, and that they can usually be taken during pregnancy.
+Yes, when your dentist needs one to treat you properly.
 
 ## Why
 
-Pregnancy, Birth and Baby's general advice on x-rays is to tell your doctor and the radiology staff you're pregnant before one, and to discuss whether the test can be delayed or avoided. It says x-rays that don't directly involve your abdomen give a lower dose of radiation to your baby.
+The radiation dose from a dental x-ray is very small, and it's aimed at your jaw, not your belly: x-rays that don't involve the abdomen give the baby a lower dose still.
 
 ## What to do
 
-- **Tell your dentist you are pregnant** before they take any x-rays.
-- **Expect a lead apron.** MotherSafe says it is usual practice to provide one for shielding during dental x-rays.
+- **Tell the dentist you're pregnant** before any x-ray is taken.
+- **Expect a lead apron** over your front. It's usual practice.
+
+Everything else about the dentist in pregnancy, from fillings to pain relief, is in [Dental work](dental-work). For x-rays and scans of the rest of the body, see [X-rays, CT scans and MRI](medical-x-rays-and-ct).

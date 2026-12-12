@@ -11,10 +11,10 @@ summary: "You can extend shorter leave up to 12 months with 4 weeks' written not
 sources:
   - title: Fair Work Ombudsman — Extending parental leave
     url: https://www.fairwork.gov.au/leave/parental-leave/during-parental-leave/extending-parental-leave
-related: [unpaid-parental-leave, returning-to-work, flexible-work-request]
+related: [unpaid-parental-leave, returning-to-work, flexible-work-request, keeping-in-touch-days, flexible-unpaid-parental-leave, parental-leave-pay, employer-leave-notice]
 checked: 2026-10-29
 ---
-Employees can take up to 12 months of unpaid parental leave, and can ask for up to 12 months more. There are two different steps, with different rules.
+Yes. If you booked less than 12 months you can stretch it to 12 by giving notice, and past 12 months you can ask for up to 12 more, which your employer can only refuse on reasonable business grounds. Either parent can. They're two different steps, with different rules, and both have the same deadline: **in writing, at least 4 weeks before your leave is due to end.** Count back from your return date and put that day in the calendar; in practice, decide a couple of months out, so there's time to talk before the letter.
 
 ## Within the first 12 months
 
@@ -22,7 +22,7 @@ If you planned to take less than 12 months, you can **extend it up to a total of
 
 ## Beyond 12 months
 
-Once you've taken 12 months, you can **apply to extend by up to a further 12 months**. Apply in writing, at least 4 weeks before your first 12 months ends. The Fair Work Ombudsman has free template letters.
+Once you've taken 12 months, you can **apply to extend by up to a further 12 months**. Apply in writing, at least 4 weeks before your first 12 months ends. Fair Work has a free template letter for it on its Templates page.
 
 The total can't be more than **24 months from the birth**. In a couple, each parent can take up to 12 months of unpaid parental leave and apply to extend by up to 12 more.
 
@@ -33,3 +33,9 @@ Your employer has to reply **in writing within 21 days**. They can agree, agree 
 ## If you can't agree
 
 Try to resolve it by talking first. If your employer refuses or doesn't reply in writing within 21 days, and you can't sort it out at work, you can take the dispute to the Fair Work Commission.
+
+## What a longer leave changes
+
+- **The money.** The extra time is unpaid; check where your [Parental Leave Pay](parental-leave-pay) days will have run out.
+- **Keeping in touch days.** An extension past 12 months comes with up to 10 more [keeping in touch days](keeping-in-touch-days).
+- **Coming back part-time instead.** If what you want is fewer days, not more months, a [flexible work request](flexible-work-request) or [flexible leave days](flexible-unpaid-parental-leave) may do it: see [going back to work](returning-to-work).

@@ -12,14 +12,14 @@ summary: "Your body runs warmer in pregnancy, so you feel the heat more; avoid o
 sources:
   - title: Pregnancy, Birth and Baby — Dealing with hot weather during pregnancy and breastfeeding
     url: https://www.pregnancybirthbaby.org.au/pregnancy/nutrition-and-lifestyle/dealing-with-hot-weather-during-pregnancy-and-breastfeeding
-related: [fever, dizziness-and-fainting, swollen-feet-and-ankles]
+related: [hot-weather, saunas, spas-and-hot-tubs, hot-baths, fever, dizziness-and-fainting, swollen-feet-and-ankles, water, maternity-clothes]
 checked: 2026-10-29
 ---
 ## What's usual
 
-Your metabolism speeds up in pregnancy to support your baby, which raises your body temperature and makes you more sensitive to hot weather. 
+Feeling hot is normal: your metabolism speeds up in pregnancy to support the baby, which raises your body temperature and makes you feel the heat more.
 
-It's important to avoid overheating, particularly in the first trimester, when becoming overheated can affect your baby's growth and development: when you're hot, more blood goes to your skin to cool you, and less may reach the placenta.
+Overheating itself is worth avoiding, most of all in the first trimester, when it can affect the baby's growth and development. When you're hot, more blood goes to your skin to cool you, and less may reach the placenta. For particular sources of heat, see [saunas](saunas), [spas and hot tubs](spas-and-hot-tubs) and [hot baths](hot-baths); getting through a heatwave is in [Heatwaves and hot days](hot-weather).
 
 To stay cool:
 
@@ -32,7 +32,7 @@ To stay cool:
 
 ## Call 000 or go to emergency
 
-Heatstroke can be life-threatening. Call triple zero (000) immediately and ask for an ambulance if you have signs of it, such as:
+Heatstroke can be life-threatening. Call 000 immediately if you have signs of it, such as:
 
 - hot, dry skin with no sweating
 - a sudden rise in temperature to over 40 °C

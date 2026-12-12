@@ -4,44 +4,59 @@ title: After the diagnosis, the three options
 type: decision
 topic: loss
 ask: They've offered to wait, tablets or surgery. How do we choose?
-aliases: [expectant management, medical management, surgical management, D&C, misoprostol, curette, wait and see]
+aliases: [expectant management, medical management, surgical management, D&C, suction curettage, misoprostol, mifepristone, curette, wait and see, what to have at home]
 weeks: [4, 20]
 stakes: high
-summary: "There are three ways to manage a miscarriage (waiting, medicine or a short operation); which are open to you depends on your situation, and you choose with your doctor or midwife."
+summary: "Waiting, medicine or a short operation: none is better for everyone, your doctor says which are safe for you, and you can change your mind. Whichever you choose, call 000 or go to emergency for heavy bleeding, severe pain, a fever or feeling faint."
 sources:
   - title: Pregnancy, Birth and Baby — What is expectant management of miscarriage?
-    url: https://www.pregnancybirthbaby.org.au/pregnancy-and-infant-loss/miscarriage/expectant-management-of-miscarriage
+    url: https://www.pregnancybirthbaby.org.au/pregnancy-and-infant-loss/pregnancy-loss-and-miscarriage/expectant-management-of-miscarriage
   - title: Pregnancy, Birth and Baby — What is medical management of miscarriage?
-    url: https://www.pregnancybirthbaby.org.au/pregnancy-and-infant-loss/miscarriage/medical-management-of-miscarriage
+    url: https://www.pregnancybirthbaby.org.au/pregnancy-and-infant-loss/pregnancy-loss-and-miscarriage/medical-management-of-miscarriage
   - title: Pregnancy, Birth and Baby — What is surgical management of miscarriage?
-    url: https://www.pregnancybirthbaby.org.au/pregnancy-and-infant-loss/miscarriage/surgical-management-of-miscarriage
-  - title: Pregnancy, Birth and Baby — Miscarriage
-    url: https://www.pregnancybirthbaby.org.au/pregnancy-and-infant-loss/miscarriage/miscarriage
-  - title: Pregnancy, Birth and Baby — What should I do if I think I'm having a miscarriage?
-    url: https://www.pregnancybirthbaby.org.au/pregnancy-and-infant-loss/miscarriage/what-should-i-do-if-i-think-im-having-a-miscarriage
-  - title: Miscarriage Australia — What are the options for treatment and care?
-    url: https://miscarriageaustralia.com.au/having-a-miscarriage/what-are-the-options-for-treatment-and-care/
-related: [miscarriage, after-a-miscarriage]
-checked: 2026-10-29
+    url: https://www.pregnancybirthbaby.org.au/pregnancy-and-infant-loss/pregnancy-loss-and-miscarriage/surgical-management-of-miscarriage
+  - title: Miscarriage Australia — Surgical management
+    url: https://miscarriageaustralia.com.au/having-a-miscarriage/what-are-the-options-for-treatment-and-care/surgical-management/
+  - title: Miscarriage Australia — Your body after miscarriage
+    url: https://miscarriageaustralia.com.au/after-a-miscarriage/ive-just-miscarried-what-happens-now/caring-for-yourself-after-miscarriage/you-body-after-miscarriage/
+related: [miscarriage, after-a-miscarriage, partner-during-a-loss, anti-d, late-miscarriage, blighted-ovum, remembering-the-baby, loss-support-services]
+checked: 2026-12-12
 ---
-Once a miscarriage is confirmed, there are three ways to manage it. The treatment depends on your circumstances and the type of miscarriage, so ask your doctor which are open to you. You should discuss the options with your doctor or midwife.
+We're sorry you are having to choose anything this week. There are three ways for the pregnancy tissue to pass, and no one of them is right for everyone. Your doctor or midwife tells you which are safe for you; among those, the choice is yours, you can ask for more time unless treatment is urgent, and you can change your mind at any point.
 
 ## The options
 
-**Expectant (natural) management: waiting.** You wait for your body to pass the pregnancy tissue on its own. Bleeding and cramping usually start within 7 to 14 days of the pregnancy ending, building to heavy bleeding and stronger cramps, sometimes with large clots. The pain and bleeding should ease within 1 to 2 days, and some bleeding or spotting may go on for about 2 weeks. Your doctor will want to see you within 7 to 10 days for a blood test, and maybe an ultrasound. It usually takes longer than the other options.
+**Waiting (expectant management).** You wait for it to happen without medicine or surgery. It is hard to predict when bleeding and cramping will start: it may be days, and it can take a few weeks. If some tissue has already passed, the rest may pass within a few days. The bleeding starts light and gets heavier, with strong cramps, clots and tissue; the worst of it eases once the tissue has passed, and lighter bleeding or spotting goes on for around 2 weeks. For many people everything passes this way, more likely if some already has; some go on to need medicine or surgery. It may not suit you if you have heavy bleeding, severe or worsening pain, signs of infection, a bleeding disorder or anaemia, take blood-thinning medicine, or live a long way from a hospital.
 
-**Medical management: medicine.** Misoprostol, alone or with mifepristone, helps the cervix open and the uterus contract so the tissue comes away. Usually you take it at home; sometimes in hospital. For most people the tissue starts to pass about 4 to 6 hours later, with heavier bleeding, clots and strong period-like cramps. Bleeding can take up to 2 weeks to stop. You'll have a follow-up and a blood test a week later; if tissue stays behind, you may need surgery. It is usually not recommended if you've already lost a lot of blood, have an infection or high blood pressure, or are allergic to the medicines.
+**Medicine (medical management).** Misoprostol, on its own or after a first tablet of mifepristone, makes the cervix open and the uterus contract. You take it at home or in hospital. Cramping can begin 30 to 60 minutes after the misoprostol and bleeding often starts within 2 to 4 hours, though it varies; expect strong period-like cramps, heavier bleeding, clots and tissue. It can cause nausea, vomiting, diarrhoea, and a fever or chills that usually settle within 24 hours. Lighter bleeding or spotting goes on for around 2 weeks, sometimes longer. If it doesn't all pass, you may be offered more time, another dose, or surgery. It may not suit you if you have heavy bleeding, signs of infection, an IUD in place, a bleeding disorder or take blood-thinning medicine, severe asthma, or an allergy to the medicines.
 
-**Surgical management: a short operation.** A dilatation and curettage (D&C) is done through the vagina, often under general anaesthetic, and takes about 10 minutes. Light bleeding and cramps last 7 to 14 days. The risks are very low: up to 3 in 100 get an infection that needs antibiotics.
+**A short operation (surgical management).** Also called a suction curettage or a D&C. Under a general anaesthetic, usually, the doctor gently opens the cervix and removes the tissue by suction, through the vagina, with no cuts or stitches. The operation itself takes 5 to 15 minutes and most people go home the same day. Afterwards expect period-like cramps and light bleeding for 1 to 2 weeks. Serious complications are uncommon; the risks are infection, tissue left behind, heavy bleeding, and a reaction to the anaesthetic, and rarely damage to the cervix or uterus, or scar tissue. It is what is offered if you are bleeding heavily, in significant pain or have signs of infection, or if waiting or medicine hasn't completed it.
 
 ## Things to weigh
 
-What draws some people to each: waiting may feel more natural, help with grieving and give a sense of control, though the waiting itself can be emotionally draining. Surgery may suit you if you want to limit pain and bleeding, or don't want to wait for the other options to work. Some people would rather have a planned procedure in hospital than wait at home and possibly need emergency surgery later.
+- **Certainty about when.** Surgery has a date. Medicine gives you more say over the timing. Waiting has none, and the uncertainty is what people find hardest about it.
+- **What you'd rather avoid.** Waiting avoids medicine, an anaesthetic and an operation. Surgery avoids going through the bleeding and pain at home.
+- **Where you'd rather be.** At home, with your own bathroom and each other, or in hospital with staff around you. If home isn't safe or you'd be alone, say so: it changes what they can offer.
+- **How far you are from help.** Waiting and medicine both need a plan for getting to hospital if you bleed heavily.
+- **What happens to the tissue.** If testing, or a burial or cremation, matters to you, ask before you start, whichever option it is. [Ways to remember](remembering-the-baby).
+- **Cost.** There may be costs for surgery, depending on where it is done. Ask.
 
-Whichever you choose, plan a follow-up with your doctor 4 to 6 weeks after the miscarriage.
+How likely waiting is to work for you is a fair thing to ask your doctor; it depends on the kind of miscarriage.
+
+## What to have ready at home
+
+This is the partner's list. For waiting or medicine: several packs of pads; the pain relief you've been advised to use (paracetamol or ibuprofen, or something stronger on prescription) and something for nausea; a heat pack; water and food that needs no cooking; the bed made up near a bathroom; the hospital's phone number, on paper; a full tank and a plan for getting there; and time off arranged, for both of you if you can. For surgery: someone to drive home, because you can't drive after an anaesthetic, and to stay as long as the hospital says. [While it's happening](partner-during-a-loss) has the rest of your part.
+
+If your blood group is RhD negative, your team checks whether you need [anti-D](anti-d).
 
 ## When to decide
 
-There's no set deadline. If you're waiting, bleeding can take 2 to 4 weeks to stop; if heavy bleeding goes on for more than 2 weeks, see your doctor: you might keep waiting if you feel well, or choose treatment. Medical or surgical treatment is sometimes needed to avoid heavy bleeding and prevent infection.
+There is no set deadline unless your doctor says treatment is urgent; ask how long it is safe to wait, and when they will check you again. After waiting or medicine there is a check that it is complete: a blood or urine test, sometimes a scan, and you may be asked to do a home pregnancy test about 3 weeks later. Whichever way it goes, see your doctor 4 to 6 weeks afterwards. [After a miscarriage](after-a-miscarriage) has what follows.
 
-At any point, call 000 or go to the nearest emergency department if you're soaking 1 or more pads an hour, pass clots the size of a golf ball, have strong pain, a fever of 38°C or more or chills, smelly discharge, or feel dizzy, lightheaded or faint. See your doctor if you have pain worse than period pain, or heavy bleeding that goes on for more than 2 weeks.
+## When to get help
+
+Strong cramps and heavy bleeding are expected while the tissue passes. These are not:
+
+**Call 000 or go to your nearest hospital emergency department immediately** if you have heavy vaginal bleeding (soaking 1 or more pads in an hour, bleeding you can't catch or contain, or clots the size of a golf ball), severe tummy pain, pain in the tip of your shoulder, smelly discharge from the vagina, a fever, or you feel faint, dizzy, lightheaded or unwell.
+
+**Contact your hospital or doctor promptly** if the pain is getting worse or isn't helped by the pain relief you were given; if no bleeding or cramping has started in the time you were told to expect; if a fever after misoprostol lasts beyond 24 hours; or if bleeding or pain goes on longer than you were told it would. You don't have to wait until it is severe to ask.

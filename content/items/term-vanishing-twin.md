@@ -10,7 +10,9 @@ summary: "When an early scan shows twins and a later one shows only one, because
 sources:
   - title: Pregnancy, Birth and Baby — Pregnant with twins
     url: https://www.pregnancybirthbaby.org.au/pregnancy/multiple-pregnancy/twin-pregnancy
-related: [twins-and-multiples, miscarriage]
+related: [twins-and-multiples, miscarriage, loss-support-services, twins-found-at-a-scan, partner-after-a-loss]
 checked: 2026-10-29
 ---
-"Vanishing twin" is the term used when an early ultrasound shows twins, and by the next ultrasound one can't be seen anymore. It happens because one twin miscarried early in the pregnancy. Most of the time, it won't cause any problems for the other twin.
+"Vanishing twin" is what it's called when an early ultrasound shows twins and, by the next one, only one can be seen. It means one twin miscarried early in the pregnancy. That is a loss, however early it was, and you can grieve it as one while the pregnancy goes on. [Who to call after a loss](loss-support-services) has people to talk to, and it happened to the partner too ([The partner's grief](partner-after-a-loss)).
+
+Most of the time it won't cause any problems for the other twin. Ask your doctor or midwife whether anything changes in your care from here, and what, if anything, to expect physically. [Miscarriage](miscarriage) has more on an early loss.

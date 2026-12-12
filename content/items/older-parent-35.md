@@ -4,45 +4,46 @@ title: Pregnant at 35 and over
 type: guide
 topic: special-circumstances
 ask: I'm 37. Am I a 'geriatric' pregnancy?
-aliases: [advanced maternal age, over 35, geriatric pregnancy, older mother, older parents]
+aliases: [advanced maternal age, AMA, over 35, geriatric pregnancy, elderly primigravida, older mother, older parents, 35 plus]
 weeks: [4, 42]
 stakes: medium
-summary: "Many people 35 and over have healthy pregnancies; the chance of some complications rises with age, so being over 35 counts as higher risk, which means closer care and a conversation about screening."
+summary: "No Australian guidance uses that word. Being 35 or older puts you on the higher-risk list, which in practice means a closer watch and a conversation about screening; many people this age have healthy pregnancies."
 sources:
   - title: Pregnancy, Birth and Baby — Trying for pregnancy after 35
     url: https://www.pregnancybirthbaby.org.au/fertility-and-conception/fertility/trying-for-pregnancy-after-35
   - title: Pregnancy, Birth and Baby — What is a high risk pregnancy?
     url: https://www.pregnancybirthbaby.org.au/pregnancy/health-conditions-and-complications/what-is-a-higher-risk-pregnancy
-  - title: Pregnancy, Birth and Baby — Miscarriage
-    url: https://www.pregnancybirthbaby.org.au/pregnancy-and-infant-loss/miscarriage/miscarriage
-related: [older-parent-40, first-trimester-screening, told-higher-risk]
+  - title: Pregnancy, Birth and Baby — Being pregnant after 40
+    url: https://www.pregnancybirthbaby.org.au/pregnancy/nutrition-and-lifestyle/being-pregnant-after-40
+  - title: healthdirect — Down syndrome
+    url: https://www.healthdirect.gov.au/down-syndrome
+related: [older-parent-40, higher-risk-pregnancy, told-higher-risk, first-trimester-screening, nipt, genetic-counselling, pre-eclampsia, gestational-diabetes]
 appointment:
   - Does my age change the care you'd recommend for me?
   - Would screening or testing for chromosomal conditions suit me?
-checked: 2026-10-29
+checked: 2026-12-12
 ---
-Many people in their mid-30s and older go on to have healthy pregnancies. Age is one factor among many. What it does change is the odds of some complications, and so the care you're offered.
+Not in any Australian guidance: the word isn't used. What you may see on a form is "advanced maternal age", or just your age circled, and what it means is plain. Being over 35 is one of the things on the [higher-risk](higher-risk-pregnancy) list, so your midwife or doctor watches a little more closely. It is a statement about chances. Many people in their mid-30s and older have healthy pregnancies and healthy babies, and age is one factor among several.
 
-## What changes with age
+## What your age changes
 
-As you get older, the chance of pregnancy complications increases. Pregnancy, Birth and Baby lists:
+The chance of some things rises gradually as you get older. Nothing switches on at a birthday. They are:
 
-- pre-eclampsia
-- gestational diabetes
-- miscarriage: being older is one of the things that makes it more likely
-- chromosomal conditions such as Down syndrome
+- [pre-eclampsia](pre-eclampsia)
+- [gestational diabetes](gestational-diabetes)
+- miscarriage
+- a chromosomal condition in the baby, such as Down syndrome
 
-## Why you may hear "higher risk"
+The first two are what the blood pressure check at every visit and the [glucose tolerance test](glucose-tolerance-test) at 24 to 28 weeks look for, in everyone. For the last, the chance goes up with age but stays low overall. The national sources give no table of the chance at each age; your doctor or a genetic counsellor can give you the figure for yours.
 
-Being over 35 is on Pregnancy, Birth and Baby's list of things that can make a pregnancy higher risk. That's a statement about chances, not a prediction. In practice your midwife or doctor watches the pregnancy more closely, which may mean more blood tests, scans or appointments.
+## The conversation to have: screening
 
-## What to do
+This is where being 35 or older most often changes what you're offered, and it is your decision at each step.
 
-Good antenatal care matters. It's recommended to have your first antenatal visit before 10 weeks. Talk to your doctor or midwife about:
+- **Screening** tells you whether the baby is more likely to have a chromosomal condition. It is offered to everyone: [first-trimester screening](first-trimester-screening), or [NIPT](nipt), a blood test from 10 weeks. Because they happen early, ask about them at your first visit.
+- **A diagnostic test** ([CVS](cvs) or [amniocentesis](amniocentesis)) gives a definite answer, and is offered if screening shows a higher chance.
+- **[Genetic counselling](genetic-counselling)** helps at any point: before screening, after a result, or when you're deciding about a further test.
 
-- prenatal screening and testing for chromosomal conditions
-- genetic counselling, if you'd like help understanding the options or a result
+## What else may change
 
-## If you're still trying
-
-Fertility drops more after the age of 35, and getting pregnant may become more difficult for some. See your doctor if you're 35 or older and have been trying for 6 months or more, or sooner if you have endometriosis or another condition that may affect fertility. Trying can be emotionally hard, especially when it takes longer than expected; counselling and peer support are there if you want them.
+Often very little. You may have an extra blood test, scan or appointment. From 40, there is one more conversation, about when the baby is born: see [Pregnant after 40](older-parent-40).

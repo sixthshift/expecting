@@ -13,12 +13,12 @@ sources:
     url: https://www.pregnancybirthbaby.org.au/pregnancy/health-conditions-and-complications/what-is-a-higher-risk-pregnancy
   - title: Pregnancy, Birth and Baby — Maternity models of care
     url: https://www.pregnancybirthbaby.org.au/healthcare-and-services/healthcare-professionals-and-services/maternity-models-of-care
-related: [choosing-your-model-of-care, public-hospital-care, pre-eclampsia, gestational-diabetes, twins-found-at-a-scan, small-for-dates]
+related: [told-higher-risk, choosing-your-model-of-care, public-hospital-care, midwifery-group-practice, high-blood-pressure-in-pregnancy, pre-eclampsia, gestational-diabetes, twins-and-multiples, small-for-dates, your-rights-in-pregnancy-care, changing-your-care, travel-in-pregnancy, disability-and-pregnancy]
 appointment:
   - Is my pregnancy higher risk, and would that change my care?
 checked: 2026-10-29
 ---
-A high-risk pregnancy is one where you or your baby has a greater chance of problems or complications during the pregnancy or birth. It often means extra tests and scans. The specific risks depend on your situation and are different in every case.
+It means you or the baby has a greater chance of a problem in the pregnancy or at the birth, so you'll be watched more closely. The risks depend on your own situation and are different in every case. If you've only just been told, [Being told your pregnancy is higher risk](told-higher-risk) is the short version for today.
 
 ## Why a pregnancy gets the label
 
@@ -30,9 +30,9 @@ Your midwife or doctor may consider your pregnancy high risk if:
 
 ## What changes
 
-Your midwife or doctor will watch the pregnancy more closely. That may mean more blood tests, more scans, and appointments with obstetricians who specialise in high-risk pregnancies, such as maternal-fetal medicine specialists. You may also need to start a medicine. With high blood pressure, you'll go to the hospital or health centre for blood tests, blood pressure checks and monitoring of your baby's heart rate.
+Your midwife or doctor will watch the pregnancy more closely. That may mean more blood tests, more scans, and appointments with obstetricians who specialise in high-risk pregnancies, such as maternal-fetal medicine specialists. You may also need to start a medicine. What the extra care looks like for one common reason is in [High blood pressure in pregnancy](high-blood-pressure-in-pregnancy).
 
-Public hospitals have a model of care designed for high-risk or complex pregnancies (for example twins or a previous caesarean), led by specialist obstetricians or maternal-fetal medicine specialists together with midwives. In midwifery group practice, if risk factors come up your midwife works closely with doctors and other specialists.
+Public hospitals have a model of care designed for high-risk or complex pregnancies (for example twins or a previous caesarean), led by specialist obstetricians or maternal-fetal medicine specialists together with midwives. In [a midwifery group practice](midwifery-group-practice), if risk factors come up your midwife works closely with doctors and other specialists, so being higher risk doesn't always mean losing your midwife: ask.
 
 ## Where and how you give birth
 
@@ -40,4 +40,12 @@ You may need to give birth in a hospital or birth unit with the right staff and 
 
 ## It's still your care
 
-Your midwife or doctor will explain why they're recommending something, and the risks and benefits of having it or not, so you can give informed consent.
+Your midwife or doctor will explain why they're recommending something, and the risks and benefits of having it or not, so you can give informed consent. More in [Your rights in pregnancy care](your-rights-in-pregnancy-care).
+
+## What to ask when you're told
+
+- What exactly is the risk, for me and for the baby?
+- What changes now: which extra tests, scans or appointments, and how often?
+- Who leads my care from here, and who do I ring with a worry?
+- Can I keep my midwife, or my GP's shared care?
+- Does this change where I can give birth?

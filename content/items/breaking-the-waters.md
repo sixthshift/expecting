@@ -7,7 +7,7 @@ ask: What does it mean when they break your waters?
 aliases: [ARM, artificial rupture of membranes, amniotomy, amnihook, breaking the waters]
 weeks: [37, 42]
 stakes: medium
-summary: "Breaking the waters (artificial rupture of membranes, or ARM) is making a small hole in the sac around the baby with a small instrument during a vaginal examination, to bring on or speed up labour."
+summary: "Your midwife or doctor makes a small hole in the sac around the baby during a vaginal examination, to start labour or speed it up; it's usually straightforward, the examination is the uncomfortable part, and most people then need an oxytocin drip as well."
 sources:
   - title: The Royal Women's Hospital — Induction of labour
     url: https://www.thewomens.org.au/health-information/pregnancy-and-birth/labour-birth/induction-of-labour
@@ -17,32 +17,44 @@ sources:
     url: https://www.pregnancybirthbaby.org.au/labour-and-birth/labour-complications/induced-labour
   - title: RANZCOG — Induction of Labour (patient information)
     url: https://ranzcog.edu.au/wp-content/uploads/Induction-Labour.pdf
-related: [induction, oxytocin-drip, slow-progress, waters-breaking, cord-prolapse, vasa-praevia]
-checked: 2026-10-29
+  - title: RANZCOG — Labour and Birth (patient information)
+    url: https://ranzcog.edu.au/wp-content/uploads/Labour-Birth.pdf
+related: [induction, oxytocin-drip, prostaglandin, balloon-catheter, slow-progress, waters-breaking, vaginal-examinations, cord-prolapse, vasa-praevia, term-augmentation, term-arm-srom]
+checked: 2026-12-12
 ---
-Breaking the waters, or artificial rupture of membranes (ARM), is when your midwife or doctor makes a small hole in the sac of membranes holding the fluid around the baby. It's a form of induction, and it's also used to help bring on or speed up labour.
+It means your midwife or doctor makes a small hole in the sac of membranes around the baby, so the fluid drains out. It's called an artificial rupture of membranes (ARM). It's one of the steps of an [induction](induction), and it's also offered when a labour that started on its own has [slowed](slow-progress).
 
 ## How it's done
 
-It's done during a vaginal examination, with a small hook-like instrument passed through the vagina. It can only be done once your cervix is ripened, soft and open enough, and only with your consent.
+During a [vaginal examination](vaginal-examinations), a small hook-like instrument is passed through your vagina to nick the sac. It can only be done once your cervix is soft and open enough, which is what the [gel or pessary](prostaglandin) or the [balloon](balloon-catheter) is for, and only with your consent.
 
-Releasing the waters lets the baby's head come lower into the pelvis and press harder on the cervix, which may be enough to get labour started.
+With the waters gone, the baby's head comes lower and presses harder on the cervix, and that may be enough to get labour going.
 
 ## Does it hurt?
 
-The vaginal examination may cause you some discomfort, and pain and discomfort are among the risks.
+The examination is the uncomfortable part, and pain is listed among the risks, so it does hurt for some. No source says how much.
 
-## What happens next
+## Afterwards
 
-Sometimes breaking the waters is enough, and labour starts. If contractions don't start, an oxytocin drip is begun, and most people need one.
+It feels as it does when [waters break](waters-breaking) on their own: a gush or a trickle of fluid.
 
-The Royal Australian and New Zealand College of Obstetricians and Gynaecologists (RANZCOG) says that if contractions don't start after the waters are broken and labour doesn't become established, your doctor will recommend a caesarean.
+Then one of three things happens, in this order:
+
+1. **Contractions start by themselves.** Sometimes breaking the waters is enough.
+2. **If they don't, an [oxytocin drip](oxytocin-drip) is started.** Most people need it.
+3. **If labour still doesn't establish,** your doctor will recommend a caesarean.
 
 ## The risks
 
-ARM is usually straightforward, but it can increase the risk of:
+It's usually straightforward. It can raise the chance of:
 
-- cord prolapse (the cord slipping down in front of the baby) or the cord being squashed
+- the cord slipping down in front of the baby ([cord prolapse](cord-prolapse)), or being squashed
 - bleeding
-- rupture of vasa praevia (the baby's blood vessels lying near the cervix)
 - infection
+- a tear in the baby's blood vessels, if they lie across the cervix ([vasa praevia](vasa-praevia))
+
+None of the Australian patient information puts a number on these. Ask your doctor or midwife how likely each is for you before you agree.
+
+## When to get help
+
+Once your induction has begun, tell your doctor or midwife straightaway if you start bleeding or feel the baby moving less ([The baby is moving less](baby-moving-less)).

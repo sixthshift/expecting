@@ -12,9 +12,15 @@ sources:
     url: https://www.pregnancybirthbaby.org.au/labour-and-birth/labour-complications/breech-pregnancy
   - title: Pregnancy, Birth and Baby — Malpresentation
     url: https://www.pregnancybirthbaby.org.au/labour-and-birth/labour-complications/malpresentation
-related: [term-presentation, term-malpresentation]
-checked: 2026-10-29
+  - title: Pregnancy, Birth and Baby — Umbilical cord prolapse
+    url: https://www.pregnancybirthbaby.org.au/labour-and-birth/labour-complications/umbilical-cord-prolapse
+related: [malpresentation, term-presentation, term-malpresentation, cord-prolapse, planned-caesarean, term-occiput-transverse]
+checked: 2026-12-12
 ---
-A transverse lie is when your baby is lying sideways across your uterus, so their back, shoulders, arms or legs may be first to enter the birth canal. An oblique lie is when they lie diagonally, with no particular part against the cervix.
+A transverse lie is your baby lying sideways across your uterus, so their back, a shoulder, an arm or a leg may be first into the birth canal. An oblique lie is diagonal, with no particular part of the baby against the cervix. It matters as the birth approaches; your midwife or doctor checks by feeling your belly, with an ultrasound if they aren't sure.
 
-Most babies with a malpresentation close to birth are born by caesarean. If your waters break and you've been told your baby isn't head first, seek medical help immediately by calling triple zero (000) and asking for an ambulance: there is a risk of cord prolapse.
+Most babies with a malpresentation close to the birth are born by caesarean. If your baby is lying sideways or diagonally, your midwife or doctor may recommend staying in hospital from 37 weeks, so help is at hand when your waters break or labour starts. [Other positions](malpresentation) has what happens.
+
+**If your waters break and you've been told your baby isn't head first, call 000 and ask for an ambulance.** There is a risk of [cord prolapse](cord-prolapse), which is an emergency.
+
+A transverse (lateral) position is a different thing: [Occiput transverse](term-occiput-transverse).

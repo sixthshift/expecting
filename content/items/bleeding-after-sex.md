@@ -17,17 +17,19 @@ sources:
 related: [sex, spotting-and-bleeding-in-early-pregnancy, bleeding-after-20-weeks, heavy-bleeding]
 checked: 2026-10-29
 ---
-It can be harmless, but tell your health team. Pregnancy, Birth and Baby says to contact your doctor or midwife about bleeding at any stage of pregnancy.
+It can be harmless, but it always gets a call. Bleeding at any stage of pregnancy is something to contact your doctor or midwife about, even a little, even once it has stopped.
 
 ## Why
 
-Sometimes bleeding after sex isn't something to worry about. One cause is cervical ectropion, where the cells on the surface of the cervix change and bleed more easily, for example after sex. It doesn't affect the pregnancy. But bleeding has other causes too, so it needs checking.
+Sometimes bleeding after sex is nothing to worry about. One cause is cervical ectropion, where the cells on the surface of the cervix change and bleed more easily, for example after sex. It doesn't affect the pregnancy. But bleeding has other causes too, and only a check can tell them apart.
+
+For the partner: sex doesn't harm the baby, and this isn't something you did. Your part now is practical. Stay with her, help her make the call, and be ready to drive.
 
 ## What to do
 
-- **Call triple zero (000)** and ask for an ambulance if you have heavy bleeding (soaking a pad or more an hour, passing clots, or you can't contain it), strong pain or feel very unwell.
-- **After 20 weeks, contact your birth unit straight away** about any bleeding.
+- **Call 000** and ask for an ambulance for [heavy bleeding](heavy-bleeding) (soaking a pad or more an hour, passing clots, or bleeding you can't contain), strong pain, or feeling very unwell.
+- **After 20 weeks, contact your birth unit straight away** about any bleeding: see [bleeding after 20 weeks](bleeding-after-20-weeks).
 - **Contact your doctor urgently, or go to the nearest emergency department,** if you have strong pain in your tummy or shoulder, you feel dizzy or faint, you're short of breath, or your discharge smells bad.
-- **Otherwise, contact your doctor or midwife** for advice. Note how much you bled and its colour.
-- **Speak to your doctor** if you also have severe cramps, unusual discharge, sharp pain or fever after sex.
-- **Your doctor might advise no sex** after bleeding, even once it has stopped.
+- **Otherwise, contact your doctor or midwife** for advice. Tell them how much you bled, its colour, whether there were clots, and about any cramps, sharp pain, unusual discharge or fever since. Before 20 weeks, [spotting and bleeding in early pregnancy](spotting-and-bleeding-in-early-pregnancy) has more.
+- **Keep the pad** or the stained underwear to show them, if you can.
+- **You may be told not to have sex** for a while, even once the bleeding has stopped. Ask when it's fine again.

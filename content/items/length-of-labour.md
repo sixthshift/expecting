@@ -4,33 +4,46 @@ title: How long labour takes
 type: guide
 topic: labour
 ask: How long will labour be?
-aliases: [average labour length, how long is labour, first labour length, long labour]
+aliases: [average labour length, how long is labour, first labour length, long labour, how long is pushing]
 weeks: [34, 42]
 stakes: low
-summary: "It varies a lot: the first stage is the longest and is usually longer for a first birth; Pregnancy, Birth and Baby gives rough ranges but says the evidence on what is normal isn't strong."
+summary: "Nobody can tell you yours, but as a guide: for a first baby the first stage usually takes about 12 hours once it's under way (8 if you've had a baby before), then up to 3 hours to the birth (2), with early labour before that lasting anything from hours to days."
 sources:
+  - title: RANZCOG — Labour and Birth (patient information)
+    url: https://ranzcog.edu.au/wp-content/uploads/Labour-Birth.pdf
+  - title: RANZCOG — Care in Labour in the Absence of Pregnancy Complications (C-Obs 31)
+    url: https://ranzcog.edu.au/wp-content/uploads/Care-Labour-Absence-Pregnancy-Complications.pdf
   - title: Pregnancy, Birth and Baby — Giving birth, first stage of labour
     url: https://www.pregnancybirthbaby.org.au/labour-and-birth/labour/giving-birth-first-stage-of-labour
-  - title: Pregnancy, Birth and Baby — Slow progress in labour
-    url: https://www.pregnancybirthbaby.org.au/labour-and-birth/labour-complications/slow-progress-in-labour
   - title: Pregnancy, Birth and Baby — Giving birth, second stage of labour
     url: https://www.pregnancybirthbaby.org.au/labour-and-birth/labour/giving-birth-second-stage-of-labour
-related: [stages-of-labour, early-labour, slow-progress]
-checked: 2026-10-29
+  - title: Pregnancy, Birth and Baby — Slow progress in labour
+    url: https://www.pregnancybirthbaby.org.au/labour-and-birth/labour-complications/slow-progress-in-labour
+related: [stages-of-labour, early-labour, active-labour, second-stage, third-stage-placenta, slow-progress, card-labour-can-take-days, card-nobody-knows-how-long]
+checked: 2026-12-12
 ---
-Nobody can say how long yours will be. The first stage is the longest and its length varies widely between births; it's usually longer for a first birth and shorter if you've given birth before.
+Nobody can tell you how long yours will be, and it varies a lot. As a guide, a normal labour is over in less than a day once it's properly under way: the first stage usually takes about 12 hours for a first baby and about 8 if you've had a baby before. The slow start before that, early labour, is the part that can stretch to days.
 
-## First stage
+## A first baby
 
-- **Latent phase** (early labour): can last for many hours or even days.
-- **Active phase:** may take up to 8 to 18 hours for a first baby, and 5 to 12 hours if you've had a baby before.
+- **[Early labour](early-labour):** many hours, sometimes days. You're usually at home for it.
+- **[Active labour](active-labour)** (from about 4 cm to fully open): usually no more than 18 hours.
+- **[Pushing and the birth](second-stage):** generally within 3 hours of being fully open.
+- **[The placenta](third-stage-placenta):** around 30 minutes with the injection, around 60 without.
 
-## Second stage
+## Not the first
 
-From full dilatation, birth is generally expected within 3 hours for a first birth, or within 2 hours if you have given birth before. An epidural can make this stage take longer.
+It will probably be quicker than your first.
+
+- **Early labour:** still hard to predict.
+- **Active labour:** usually no more than 12 hours.
+- **Pushing and the birth:** generally within 2 hours of being fully open.
+- **The placenta:** the same, around 30 or 60 minutes.
+
+## What stretches it
+
+An [epidural](epidural) can lengthen the pushing stage: there's usually about an hour of waiting for the baby to come down first, then 1 to 2 hours of pushing for a first baby (30 minutes to an hour if you've had one before). A first labour, an induction, not being able to move about, and the baby's size and position can all make labour longer too.
 
 ## When it's called slow
 
-Pregnancy, Birth and Baby says the evidence on what is "normal" and what is "slow" isn't strong, and experts have different views. Slow progress in the first stage is when the latent phase lasts longer than 20 hours in a first labour (14 hours if you've had a baby before), or in the active phase the cervix dilates less than 2 cm in 4 hours.
-
-In the second stage it's when birth hasn't happened after 2 hours of full dilatation or 1 hour of involuntary pushing for a first baby (90 minutes and 30 minutes if you've had a baby before). If birth isn't close after 2 hours for a first birth, or up to an hour if you've had a baby, your care team will call a doctor to review how things are progressing.
+These are ranges, not deadlines, and the evidence for where "normal" ends isn't strong. What your team looks at, and what they can offer if progress stalls, is in [Slow progress and augmentation](slow-progress).

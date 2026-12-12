@@ -14,22 +14,37 @@ sources:
     url: https://www.pregnancybirthbaby.org.au/pregnancy/nutrition-and-lifestyle/working-during-pregnancy
   - title: SafeWork NSW — Pregnancy
     url: https://www.safework.nsw.gov.au/safety-starts-here/physical-safety-at-work-the-basics/pregnancy
-related: [standing-all-day, heavy-lifting, chemicals-at-work, radiation-at-work, shift-work, working-with-children, safe-job-and-no-safe-job-leave]
+  - title: Fair Work Ombudsman — Entitlements while pregnant
+    url: https://www.fairwork.gov.au/leave/parental-leave/before-parental-leave/entitlements-while-pregnant
+related: [standing-all-day, heavy-lifting, chemicals-at-work, radiation-at-work, shift-work, working-with-children, safe-job-and-no-safe-job-leave, telling-your-employer, working-close-to-the-due-date, flexible-work-request, time-off-for-antenatal-appointments, computer-screens, hairdressing-and-nail-salon-work, loud-noise]
 appointment:
   - Is there anything about my health that means I should change how I work?
-checked: 2026-10-29
+checked: 2026-12-12
 ---
-Yes. It's safe to work while you're pregnant unless your doctor tells you it isn't. Depending on your job, you and your employer may need to make some changes.
+Yes. It's safe to work while you're pregnant unless your doctor tells you it isn't. Depending on the job, some things may need to change, and making them change is your employer's responsibility once they know.
 
 ## Why
 
-Employers must protect pregnant workers from risks at work. SafeWork NSW lists the potential risks as chemicals and materials, excessive travel, shift work, heavy lifting, and physically or mentally exhausting work. Changes are more likely if you work with chemical or biological hazards or do physically demanding work.
+Your employer must protect you from risks at work, and has to do a new risk assessment that takes the pregnancy into account. It's repeated as the pregnancy goes on or if your work changes: what's fine at 10 weeks may not be at 30. What to look at depends on the work:
 
-Your employer needs to do a new risk assessment that takes your pregnancy into account, and repeat it at different stages or if your work changes: what isn't a risk early on can become one later. That may mean telling them sooner than you'd planned; you can do it confidentially.
+- **Chemicals and other substances:** [chemicals at work](chemicals-at-work), and for salons, [hairdressing and nail work](hairdressing-and-nail-salon-work).
+- **Radiation:** [x-rays and radiation at work](radiation-at-work).
+- **Infections:** [working with children](working-with-children).
+- **Heavy lifting:** [heavy lifting](heavy-lifting).
+- **Long hours standing:** [standing all day](standing-all-day).
+- **Shift work, and work that's physically or mentally exhausting:** [night shifts and long hours](shift-work).
+- **A lot of travel for work.**
+
+For a desk job, see [screens and office work](computer-screens).
 
 ## What to do
 
-- **Raise any concerns** with your manager, HR or union representative.
-- **If your usual job isn't safe**, every pregnant employee, casuals included, can move to a safe job at the same pay and hours. If there isn't one, you may get no safe job leave. Your employer can ask for a medical certificate.
-- **If a task makes you dizzy, sore or unwell**, or you're not sure it's safe, stop and get advice from your doctor or midwife.
-- **Look after yourself**: regular breaks, comfortable shoes and clothes, water, and a workspace set up for your changing body. Aches in your hands and arms (carpal tunnel syndrome) are more likely in pregnancy.
+- **Tell your employer when you need the changes,** which for a job with hazards may be earlier than you'd planned. You can ask them to keep it confidential. More in [telling work you're pregnant](telling-your-employer).
+- **Raise anything that worries you** with your manager, HR, your health and safety officer or your union representative, and ask for the risk assessment.
+- **If the job can't be made safe,** you have a right to [a safe job](safe-job-and-no-safe-job-leave) for as long as it isn't, and to no-safe-job leave if there's none. Casuals have it too. Your employer can ask for a certificate from your doctor.
+- **If it's the hours or the commute,** pregnancy lets you make a [flexible work request](flexible-work-request) once you've been there 12 months.
+- **Appointments** come up from the first weeks: [time off for antenatal appointments](time-off-for-antenatal-appointments).
+- **If a task makes you dizzy, sore or unwell,** or you're not sure it's safe, stop doing it and get advice from your doctor or midwife.
+- **Day to day:** regular breaks, water, comfortable shoes and clothes, and a workspace reset as your body changes.
+
+How long you keep working is up to you: [working in the last six weeks](working-close-to-the-due-date).

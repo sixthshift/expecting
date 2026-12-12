@@ -4,59 +4,55 @@ title: Vaccines not to have in pregnancy
 type: guide
 topic: tests
 ask: Which vaccines can't I have while pregnant?
-aliases: [live vaccines, MMR pregnancy, chickenpox vaccine pregnancy, varicella vaccine, yellow fever vaccine, BCG, travel vaccines pregnancy, immunisation history]
+aliases: [live vaccines, MMR pregnancy, chickenpox vaccine pregnancy, varicella vaccine, yellow fever vaccine, BCG, HPV vaccine pregnancy, Gardasil, vaccinated before I knew, nasal flu vaccine]
 weeks: [1, 42]
 who: carrying
 stakes: high
-summary: "Live vaccines such as measles, mumps and rubella (MMR) and chickenpox (varicella) aren't given in pregnancy, so have them at least 28 days before you conceive; if one is given by accident, the risk is only theoretical."
+summary: "Live vaccines aren't given in pregnancy: measles, mumps and rubella (MMR), chickenpox (varicella) and a few travel vaccines. If you had one before you knew, the risk is only theoretical and you can be reassured; the people you live with can have theirs."
 sources:
   - title: Australian Immunisation Handbook — Vaccination for women who are planning pregnancy, pregnant or breastfeeding
     url: https://immunisationhandbook.health.gov.au/contents/vaccination-for-special-risk-groups/vaccination-for-women-who-are-planning-pregnancy-pregnant-or-breastfeeding
   - title: Pregnancy, Birth and Baby — Vaccinations and pregnancy
     url: https://www.pregnancybirthbaby.org.au/pregnancy/antenatal-care-and-tests/vaccinations-and-pregnancy
-related: [rubella-immunity, flu-vaccine, covid-vaccine-in-pregnancy, chickenpox-exposure]
+related: [rubella-immunity, flu-vaccine, whooping-cough-vaccine, rsv-vaccine, covid-vaccine-in-pregnancy, travel-vaccines, chickenpox-exposure, vaccines-in-one-visit, measles-and-mumps]
 appointment:
   - Am I immune to rubella?
   - Should any vaccine I'm due for wait until after the birth?
-checked: 2026-10-29
+checked: 2026-12-12
 ---
-Some vaccines contain a tiny amount of live, weakened virus or bacteria. Because of a very small chance that the live vaccine could pose a risk to the baby, they aren't given in pregnancy. Before any vaccination, tell the doctor or nurse if you may be pregnant.
+The live ones. A live vaccine contains a tiny amount of weakened virus or bacteria, and because of a very small, theoretical chance it could affect the baby, live vaccines aren't given in pregnancy. For most people that means two: measles, mumps and rubella (MMR) and chickenpox (varicella). Before any vaccination, tell the doctor, nurse or pharmacist that you're pregnant.
+
+The ones you should have are a different list: [flu](flu-vaccine), [whooping cough](whooping-cough-vaccine) and [respiratory syncytial virus (RSV)](rsv-vaccine), none of them live.
+
+## If you had one before you knew
+
+The risk to the baby is theoretical, and you can be reassured. People have been given the rubella vaccine in pregnancy, usually without knowing they were pregnant, without harm to the baby, and babies of people given the chickenpox vaccine in early pregnancy haven't had the problems it was feared it might cause. You don't need to consider ending the pregnancy because of it. Tell your doctor or midwife.
+
+## The people you live with
+
+They can have their vaccines as usual. It's safe for the people around you to have MMR, chickenpox, shingles and the nasal flu vaccine, and for a baby or toddler in the house to have the rotavirus vaccine. The one precaution: if someone gets a chickenpox-like rash after the chickenpox vaccine, they should keep it covered around you.
 
 ## Not given in pregnancy
 
-The Australian Immunisation Handbook lists these as **contraindicated** in pregnancy:
+- **Measles, mumps and rubella (MMR)**, and the version with chickenpox added (MMRV)
+- **Chickenpox (varicella)**
+- **Bacillus Calmette-Guérin (BCG)**, for tuberculosis
+- **Some travel vaccines:** the oral typhoid vaccine, the live oral cholera vaccine and the live Japanese encephalitis vaccine. Each has a non-live version that can be used instead. See [travel vaccines](travel-vaccines).
 
-- measles, mumps and rubella (MMR) and measles, mumps, rubella and varicella (MMRV, with chickenpox)
-- varicella (chickenpox)
-- rotavirus (not registered or recommended for adults anyway)
-- Bacillus Calmette-Guérin (BCG), for tuberculosis
-- oral typhoid (Vivotif oral): the injected typhoid vaccine is used instead
-- live oral cholera (Vaxchora): the inactivated oral cholera vaccine is used instead
-- Japanese encephalitis (Imojev): the inactivated vaccine (JEspect) is used instead
+Not recommended, though not ruled out in the same way:
 
-Two more are **not recommended**:
+- **The nasal spray flu vaccine.** The injected one is the flu vaccine to have in pregnancy. There's no evidence the spray causes harm.
+- **Yellow fever.** The advice is not to travel to rural areas where yellow fever is common. If travel to a country with a risk of yellow fever can't be avoided, the vaccine can be given: that's a risk and benefit conversation with your doctor, along with how to avoid mosquitoes.
+- **The human papillomavirus (HPV) vaccine**, which isn't live. If you'd started the course, stop and finish it after the birth; doses given before you knew haven't been shown to cause harm.
 
-- **the nasal spray flu vaccine.** The injected flu vaccine is the one to have in pregnancy, though there's no evidence the spray causes harm.
-- **yellow fever.** Pregnant people are advised not to go to rural areas where yellow fever is common. If travel to a country with a risk of yellow fever is unavoidable, the Handbook's table says pregnant people should receive the vaccine, and its guidance says to weigh the risks and benefits of vaccination.
+## Other vaccines
 
-Pregnancy, Birth and Baby also says the human papillomavirus (HPV) vaccine isn't recommended in pregnancy: if you started the course, finish it after the birth.
-
-## Before you conceive
-
-Check you're up to date before trying, and have any live vaccines at least 28 days (4 weeks) before you get pregnant. You can see your vaccination history on your immunisation history statement in myGov or My Health Record, or ask your doctor. A blood test can check your immunity to some diseases.
-
-## If you had one by accident
-
-The risk to the baby is theoretical. Pregnant people have had the rubella vaccine, usually without knowing they were pregnant, without harm to the baby, and babies of people given the chickenpox vaccine in early pregnancy haven't had the birth defects it was feared to cause. The Handbook says you don't need to consider ending the pregnancy and should be reassured.
+Apart from the ones recommended in every pregnancy, most non-live vaccines aren't given routinely while you're pregnant, as a precaution, but pregnancy doesn't rule them out. They're used when the protection outweighs the risk, for example before travel to a place where a disease is common. [The COVID-19 vaccine](covid-vaccine-in-pregnancy) is one you can choose.
 
 ## Not immune to rubella?
 
-Everyone who's pregnant is recommended to have a rubella immunity test. If you're not immune, you'll be offered the vaccine as soon as possible after the birth. The Handbook says vaccination is never contraindicated while breastfeeding.
+Everyone who's pregnant is recommended to have a [rubella immunity](rubella-immunity) test. If you're not immune, the vaccine has to wait: you'll be offered it as soon as possible after the birth. Breastfeeding isn't a reason to hold off the rubella vaccine. If you've been near someone with chickenpox or shingles, contact your doctor or midwife straight away: see [near someone with chickenpox or shingles](chickenpox-exposure).
 
-## Travel vaccines
+## Planning another pregnancy
 
-Most non-live vaccines aren't routinely given in pregnancy, as a precaution, but pregnancy doesn't rule them out. The Handbook recommends them when the benefit of protection outweighs the risk, for example some vaccines before travel to places where a disease is common.
-
-## Your household
-
-It's safe for the people you live with to have live vaccines, including MMR and chickenpox, while you're pregnant.
+Have any live vaccines you need at least 28 days before you conceive. Your immunisation history statement, in myGov or My Health Record, shows what you've had.

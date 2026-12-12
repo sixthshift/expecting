@@ -4,47 +4,51 @@ title: Recurrent miscarriage
 type: guide
 topic: loss
 ask: "This is our second loss. Will anyone investigate?"
-aliases: [recurrent miscarriage, recurrent pregnancy loss, repeated miscarriage, two losses, three losses, recurrent miscarriage clinic]
+aliases: [recurrent miscarriage, recurrent pregnancy loss, repeated miscarriage, two losses, second miscarriage, recurrent miscarriage clinic, tests after miscarriage]
 weeks: [4, 20]
 stakes: high
-summary: "In Australia, two miscarriages before 20 weeks, in a row or not, now counts as recurrent miscarriage, and that's when tests are usually offered; often no cause is found, but most later pregnancies are successful."
+summary: "Yes, from your second loss: two miscarriages before 20 weeks, in a row or not, is recurrent miscarriage, and that is when to ask your doctor for tests. Often no cause is found, and even so most later pregnancies are successful."
 sources:
   - title: Pregnancy, Birth and Baby — What is a recurrent miscarriage?
-    url: https://www.pregnancybirthbaby.org.au/pregnancy-and-infant-loss/miscarriage/what-is-a-recurrent-miscarriage
+    url: https://www.pregnancybirthbaby.org.au/pregnancy-and-infant-loss/pregnancy-loss-and-miscarriage/what-is-a-recurrent-miscarriage
+  - title: Pregnancy, Birth and Baby — What causes miscarriage and can it be prevented?
+    url: https://www.pregnancybirthbaby.org.au/pregnancy-and-infant-loss/pregnancy-loss-and-miscarriage/what-causes-miscarriage-and-can-it-be-prevented
   - title: Miscarriage Australia — Recurrent miscarriage
     url: https://miscarriageaustralia.com.au/understanding-miscarriage/recurrent-miscarriage/
-related: [miscarriage, pregnancy-after-loss, loss-support-services]
-checked: 2026-10-29
+related: [miscarriage, after-a-miscarriage, genetic-counselling, pregnancy-after-loss, miscarriage-signs-what-to-do, partner-after-a-loss, loss-support-services]
+checked: 2026-12-12
 ---
-Yes, from your second loss. In Australia the definition of recurrent miscarriage was updated, in line with international guidelines, to two pregnancy losses before 20 weeks, whether or not they were in a row. Around 1 to 2 in 100 people experience it. Losing one pregnancy after another is often highly distressing, and **you are not to blame**: most miscarriages come from things outside anyone's control.
+Yes, from your second loss. Two miscarriages before 20 weeks count as recurrent miscarriage in Australia, whether or not they came one after the other, and that is the point at which tests are advised. We're so sorry it has happened again. **You are not to blame**: most miscarriages come from things nobody could have controlled.
 
-## Tests
+## What to ask for
 
-In Australia, testing for the cause of miscarriage isn't common unless you've had recurrent miscarriage (or have a personal or family history of a relevant condition). After two or more, your doctor may recommend:
+See your GP, or your obstetrician if you have one, and say it plainly: "This is my second miscarriage. I'd like to be investigated." Go together, since some of the tests are for both of you. Ask what each test involves, what it could show, and what it will cost. Some hospitals have a recurrent miscarriage clinic, and you can ask to be referred to one.
 
-- blood tests for hormones, thyroid function, and clotting or immune factors (such as antiphospholipid syndrome)
-- chromosome testing for you and your partner, sometimes with a genetic counsellor
-- a pelvic ultrasound, to look at the shape of the uterus or for fibroids
-- testing of pregnancy tissue from a miscarriage, if it's available
+The tests your doctor may recommend:
 
-Some hospitals have specialist recurrent miscarriage clinics that help find reasons and, where possible, start treatment. If you'd like testing, speak with your doctor or specialist.
+- blood tests for hormones, thyroid function, and clotting and immune factors (such as antiphospholipid syndrome)
+- chromosome testing for each of you, sometimes with a [genetic counsellor](genetic-counselling)
+- a pelvic ultrasound, to look at the shape of the uterus and for fibroids
+- testing of the pregnancy tissue from a miscarriage, if it is available
 
 ## What might be found
 
-The cause of most recurrent miscarriage can't be found. When something is, it may be chromosomal; a condition such as diabetes, thyroid problems, polycystic ovary syndrome (PCOS) or a clotting disorder; the shape of the uterus, fibroids or scarring; an immune condition; an infection; or older maternal age.
+Often, nothing: the cause of most recurrent miscarriage can't be found, which is hard to hear when you came for an answer. When something is found, it may be chromosomal; a condition such as diabetes, a thyroid problem, polycystic ovary syndrome (PCOS) or a clotting disorder; the shape of the uterus, fibroids or scarring; an immune condition; or an infection. It is more likely with age.
 
 ## Treatment
 
-It depends on the cause: medicines for hormone or thyroid problems, low-dose aspirin or blood thinners for clotting or immune conditions, surgery for some uterus conditions, and lifestyle advice where it helps.
+It depends on the cause: medicine for a hormone or thyroid problem, low-dose aspirin or a blood thinner for a clotting or immune condition, surgery for some conditions of the uterus. Even when no cause is found, supportive care and early, frequent checks in the next pregnancy can make a difference, so ask for them.
 
 ## Next time
 
-Even after recurrent miscarriage, most pregnancies are successful. Around 1 in 5 people may have another miscarriage, but most do not.
+Even after recurrent miscarriage, most pregnancies are successful. Around 1 in 5 people have another miscarriage; most do not. Recurrent miscarriage itself is not common: it happens to about 1 or 2 people in 100.
 
 ## The toll
 
-Repeated loss can bring grief, guilt, anger, anxiety and depression, and the effects can last longer than after one miscarriage and shape how you cope in later pregnancies. You and your partner may cope differently. If sadness, anxiety or guilt become overwhelming or last for weeks, speak with your doctor, who can refer you to a support group, counsellor or psychologist. Call Beyond Blue on 1300 22 4636, or Medicare Mental Health on 1800 595 212 to connect with local services.
+Losing one pregnancy after another wears differently from one loss. The effects can last longer, and they follow you into the next pregnancy, where it is hard to let yourself be glad. The two of you may cope in different ways. If sadness, anxiety or guilt are overwhelming, or go on for weeks, see your doctor, who can refer you to a counsellor, a psychologist or a support group.
+
+Red Nose Grief and Loss is on 1300 308 307, 24 hours a day; Beyond Blue is on 1300 22 4636, and Medicare Mental Health, 1800 595 212, connects you with local services. [Pregnant again after a loss](pregnancy-after-loss) is for when you get there.
 
 ## When to get help
 
-**Call 000 or go to the nearest emergency department immediately** with heavy bleeding (soaking 1 or more pads an hour, or bleeding you can't contain), severe tummy pain, shoulder-tip pain, smelly discharge, a fever, or feeling faint, dizzy or unwell. If you or someone close to you is in crisis, call 000; to talk to someone now, call Lifeline on 13 11 14.
+If you are bleeding or in pain now, go to [I think I'm having a miscarriage](miscarriage-signs-what-to-do): heavy bleeding, severe pain, shoulder-tip pain, a fever, smelly discharge or feeling faint mean calling 000 or going to emergency immediately. If you or someone close to you is in crisis, call 000; to talk to someone now, call Lifeline on 13 11 14.

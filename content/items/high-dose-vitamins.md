@@ -4,27 +4,30 @@ title: High-dose vitamin C, E and other megadoses
 type: can-i
 topic: medicines
 ask: Can I take high-dose vitamin C for a cold?
-aliases: [vitamin C, high dose vitamin C, vitamin E, megadose, 1000mg vitamin C, immune boosters, zinc tablets, vitamin B complex]
+aliases: [vitamin C, high dose vitamin C, vitamin E, megadose, 1000mg vitamin C, immune boosters]
 who: carrying
 stakes: medium
-summary: "Avoid high doses: high doses of vitamins A, C and E can be dangerous, and it's best not to take them as supplements in pregnancy; check with your doctor before taking any."
+summary: "Avoid high doses: high doses of vitamins A, C and E can be dangerous, so take a high-dose vitamin only if your doctor recommends it."
 verdict: avoid
 sources:
   - title: Pregnancy, Birth and Baby — Vitamins and supplements during pregnancy
     url: https://www.pregnancybirthbaby.org.au/pregnancy/nutrition-and-lifestyle/vitamins-and-supplements-during-pregnancy
-related: [vitamin-a-supplements, pregnancy-multivitamins, cold-and-flu-tablets]
+  - title: MotherSafe (Royal Hospital for Women) — Vitamins and minerals in pregnancy and breastfeeding
+    url: https://www.seslhd.health.nsw.gov.au/sites/default/files/groups/Royal_Hospital_for_Women/Mothersafe/documents/VitaminsmineralspandbupdateSept19.pdf
+related: [vitamin-a-supplements, pregnancy-multivitamins, cold-or-flu, echinacea, folic-acid, iodine]
 checked: 2026-10-29
 ---
-Avoid them. Pregnancy, Birth and Baby says it's best to check with your midwife, doctor or dietitian before taking any vitamin, mineral or other supplement.
+Better not. High doses of vitamins A, C and E can be dangerous in pregnancy, and the advice is to take a high-dose vitamin only if your doctor recommends it. For a cold, vitamin C from food is enough.
 
 ## Why
 
-Your body only needs a small amount of each vitamin and mineral, and more isn't always better: taking more than you need can sometimes cause harm. Pregnancy, Birth and Baby says high doses of vitamins A, C and E can be dangerous, and it's best not to take them as supplements in pregnancy.
+Your body needs only a small amount of each vitamin, and more isn't better. Very high doses of vitamin C can cause stomach cramps and diarrhoea. Too much [vitamin A](vitamin-a-supplements) may increase the chance of birth defects.
 
-Very high doses of vitamin C can cause stomach cramps and diarrhoea.
+No Australian source for parents gives a number for how much vitamin C or E is too much in pregnancy, so there is no figure to hold your tablet against. What can be said: a multivitamin made for pregnancy covers most vitamin needs, and a separate high-dose tablet is on top of that.
 
 ## What to do
 
-- **Get vitamin C from food.** It's in a wide range of fruit and vegetables, and a balanced diet gives you all you need. It may also help you absorb iron from your food.
-- **Check with your doctor** before taking any supplement, just as you would a medicine. Your pharmacist, midwife or dietitian can help too.
-- **The supplements recommended for everyone** in pregnancy are folic acid and iodine; some people also need vitamin D or iron.
+- **Get vitamin C from food.** It's in a wide range of fruit and vegetables, a balanced diet gives you all you need, and it helps you absorb iron.
+- **Check before you take any supplement,** as you would a medicine: your doctor, midwife, pharmacist or a dietitian.
+- **Took some already?** Tell your doctor or midwife if you're worried.
+- **What you do need** is [folic acid](folic-acid) and [iodine](iodine); for the rest see [pregnancy multivitamins](pregnancy-multivitamins). For the cold itself, see [cold or flu](cold-or-flu).

@@ -15,25 +15,28 @@ sources:
     url: https://www.seslhd.health.nsw.gov.au/sites/default/files/groups/Royal_Hospital_for_Women/Mothersafe/documents/Factsheets/SmokNRTPregBfeedFeb23.pdf
   - title: Australian Pregnancy Care Guidelines — Smoking, tobacco use and vaping
     url: https://app.magicapp.org/#/guideline/jm83RE/section/nBMGr0
-related: [smoking, vaping, cannabis]
+related: [smoking, vaping, partner-smoking, cannabis]
 appointment:
   - Which kind of nicotine replacement would suit me?
   - What else could help me quit, besides nicotine replacement?
 discreet: true
 checked: 2026-11-01
 ---
-Yes, if you can't stop smoking without it, and with your doctor's or pharmacist's advice. There is no safe amount of smoking in pregnancy, and stopping at any point reduces the risks for the baby.
+Yes, if you can't stop smoking without it, and with your doctor's or pharmacist's advice. Nicotine replacement is safer than smoking, though not harmless, and stopping at any point in the pregnancy lowers the risks for the baby.
 
 ## Why
 
-Pregnancy, Birth and Baby says nicotine replacement therapy (NRT) products are safer than smoking, but they can still be harmful to your baby. MotherSafe says research is somewhat limited, but it's generally felt NRT is likely to be less harmful than smoking cigarettes, because it delivers nicotine without the other harmful chemicals and carbon monoxide in cigarette smoke. Both say to use it with your doctor's or pharmacist's advice.
+A patch, gum or lozenge gives you nicotine without the carbon monoxide and the other chemicals in cigarette smoke, which is why it is likely to be less harmful than smoking. Nicotine itself can still affect the baby, and the research in pregnancy is limited, so it is for when quitting without it hasn't worked.
 
 ## What to do
 
-- **Get support.** Talk to your GP or midwife, or call Quitline on 13 7848.
-- **Patches or the shorter-acting kinds.** The national pregnancy care guidelines (December 2025) say that if you choose nicotine replacement, you should be offered patches as early as possible in the pregnancy. Pregnancy, Birth and Baby says your doctor or pharmacist may suggest gum, lozenges, mouth spray or an inhaler, which usually give a lower daily dose, and the patch if those give you side effects such as nausea. Ask which suits you, and use the lowest dose that works.
+- **Get support with it.** Talk to your GP or midwife, or call Quitline on 13 7848. Nicotine replacement works better with support than alone.
+- **Which kind.** The national pregnancy care guidelines (December 2025) say that if you choose nicotine replacement, you should be offered patches as early in the pregnancy as possible. Older advice, still on many pages, starts with gum, lozenges, mouth spray or an inhaler, which give a lower daily dose, and keeps the patch for when those cause side effects such as nausea. Ask for the patch conversation, and use the lowest dose that works.
 - **If you use a patch,** take it off before bed. Don't use a 24-hour patch in pregnancy.
-- **Don't smoke while using NRT.** It increases how much nicotine you're exposed to.
-- **Prescription quitting medicines.** Pregnancy, Birth and Baby says varenicline (Champix) and bupropion are not recommended in pregnancy or breastfeeding. MotherSafe notes there's little research on them in pregnancy and inadequate safety data on varenicline; talk to your doctor if NRT isn't working.
+- **Don't smoke while using it.** That raises the nicotine you and the baby get.
+- **Prescription quitting medicines,** varenicline (Champix) and bupropion (Zyban), aren't recommended in pregnancy or breastfeeding: there is little research on them in pregnancy. Talk to your doctor if nicotine replacement isn't working.
+- **Not vapes.** See [vaping](vaping).
 
-**For the partner:** it is always easier to quit if your partner stops smoking with you, and second-hand smoke is a risk to the baby too. If you're not ready to quit, smoke outside the house and car.
+For the reasons to quit and the rest of the plan, see [smoking and quitting](smoking).
+
+**For the partner:** it is always easier to quit if your partner stops with you, and second-hand smoke is a risk to the baby too. If you're not ready to quit, smoke outside the house and car. See [the partner and smoking](partner-smoking).

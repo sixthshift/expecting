@@ -4,55 +4,73 @@ title: Pregnancy with an existing mental illness
 type: guide
 topic: mental-health
 ask: "I have bipolar disorder. What does that mean for my pregnancy?"
-aliases: [bipolar, schizophrenia, eating disorder, ADHD, borderline, perinatal mental health team, psychiatrist]
+aliases: [bipolar, schizophrenia, eating disorder, anorexia, bulimia, ADHD, perinatal mental health team, psychiatrist, relapse after the birth]
 weeks: [1, 42]
 stakes: high
-summary: "Tell your doctor or midwife early, don't stop or change a daily medicine without talking to your doctor first, and plan with them, and perhaps a perinatal mental health team, for the pregnancy and the months after the birth."
+summary: "Tell your doctor or midwife early, keep taking your medicine until you've talked to your doctor, and make a plan with them for the pregnancy and, above all, for the first weeks after the birth."
 sources:
   - title: Pregnancy, Birth and Baby — Managing pregnancy with a mental illness
     url: https://www.pregnancybirthbaby.org.au/womens-health/mental-health/managing-pregnancy-with-a-mental-illness
   - title: The Royal Women's Hospital — Bipolar disorder & pregnancy
     url: https://www.thewomens.org.au/health-information/pregnancy-and-birth/mental-health-pregnancy/bipolar-disorder-pregnancy
+  - title: The Royal Women's Hospital — Schizophrenia & pregnancy
+    url: https://www.thewomens.org.au/health-information/pregnancy-and-birth/mental-health-pregnancy/schizophrenia-pregnancy
   - title: The Royal Women's Hospital — Eating disorders in & after pregnancy
     url: https://www.thewomens.org.au/health-information/pregnancy-and-birth/mental-health-pregnancy/eating-disorders-in-after-pregnancy
   - title: The Royal Women's Hospital — Post-partum psychosis
     url: https://www.thewomens.org.au/health-information/pregnancy-and-birth/mental-health-pregnancy/post-partum-psychosis
   - title: Gidget Foundation — ADHD during pregnancy and early motherhood
     url: https://www.gidgetfoundation.org.au/fact-sheets/adhd-during-pregnancy-and-early-motherhood
-related: [mental-health-medication, postpartum-psychosis-signs, mental-health-screening-epds]
+  - title: Lifeline — Get help
+    url: https://www.lifeline.org.au/get-help
+related: [mental-health-medication, antidepressants, prescription-medicines-ongoing, postpartum-psychosis-signs, body-image-in-pregnancy, mental-health-screening-epds, partner-supporting-her-mental-health, perinatal-mental-health-help]
 appointment:
   - Can we plan my care for the pregnancy and the months after the birth?
 discreet: true
-checked: 2026-10-29
+checked: 2026-12-12
 ---
-If you live with a mental illness, talk to your doctor or midwife early, ideally before you start trying and otherwise as soon as you're pregnant. Pregnancy can affect your mental health, and your mental health can affect the pregnancy. Planning ahead helps you stay as well as possible.
+It means planning, not that something will go wrong. Whatever your diagnosis, planning ahead with people who know you is what helps you stay as well as possible. So the first step is a conversation with your doctor: ideally before you start trying, otherwise as soon as you know you're pregnant.
+
+Until you've had it, **keep taking your medicine.** Don't stop or change the dose yourself.
 
 ## Planning your care
 
-Your healthcare team will listen to what matters to you, including your culture, your community and your ways of staying strong. Depending on your needs and what's available locally, they may refer you to a perinatal mental health team, who specialise in mental illness in pregnancy and after the birth and will plan treatment with your wishes, cultural background and health needs in mind. Being supported by the same team throughout can reduce stress and improve outcomes for you and your baby.
+Tell your GP, and tell the midwife at your [booking visit](booking-visit). They should listen to what matters to you, and you should never feel judged or labelled. Depending on what you need and where you live, they may refer you to a perinatal mental health team, who look after mental illness in pregnancy and the year after the birth and plan your treatment around your wishes, your background and your health. Having the same people with you all the way through lowers stress and is better for you and the baby.
 
-Living with a mental illness can bring a higher risk of some complications, such as gestational diabetes, a baby born small or early, and miscarriage or stillbirth. Different conditions affect pregnancy in different ways, and your doctor will talk these through with you.
+Pregnancy can change your mental health, and a mental illness can raise the chance of some pregnancy complications, in different ways for different conditions. Good care and early support help protect you and the baby. Ask your doctor which apply to you and what will be done about them, so that you hear it from someone who knows your history and not from a list.
+
+A plan is worth having in writing: who you see and how often, what happens with your medicine, the early signs that you're becoming unwell, and who rings whom if they appear.
 
 ## Your medicines
 
-If you take medicines every day, **do not stop or change your dose without first discussing it with your doctor.** Some are safe in pregnancy and breastfeeding, including most selective serotonin reuptake inhibitors (SSRIs) for depression and anxiety. Others need to be changed: valproic acid, used for bipolar disorder, is not recommended in pregnancy. Your doctor will go through the risks and benefits of each option, including how stopping might affect your mental health, so you can decide together.
+Some medicines are fine to keep taking in pregnancy and while breastfeeding, some need changing, and for some there isn't enough evidence either way. Your doctor weighs each one with you, and the risk of you becoming unwell without it is part of the weighing. [Mental health medicines in pregnancy](mental-health-medication) has how that decision is made, and [Antidepressants](antidepressants) has those in detail. If you take other regular medicines too, see [Prescription medicines for ongoing conditions](prescription-medicines-ongoing).
 
 ## Particular conditions
 
-**Bipolar disorder.** For some, giving birth triggers a first bipolar episode. If you've already been diagnosed, the Royal Women's advises planning the pregnancy with a doctor and never stopping medication abruptly. You're at greatest risk of relapse in the first month after the birth, so extra monitoring then is a good idea. Bipolar disorder also raises the risk of postpartum psychosis.
+**Bipolar disorder.** Plan the pregnancy with your doctor if you can. Some bipolar medicines can't be taken in pregnancy, and any change has to be balanced against the risk of relapse, so never stop abruptly. The time of greatest risk is the first month after the birth, when extra check-ins with your GP or psychiatrist are a good idea; some people who have had repeated episodes choose to start or increase medicine as soon as the baby is born. Relapse is often tied to lost sleep, so how the nights will work belongs in the plan. Bipolar disorder also raises the risk of [postpartum psychosis](postpartum-psychosis-signs), and both of you should know its signs.
 
-**Eating disorders.** Pregnancy can be tricky because you have less control over your eating and weight gain, and some people find that very distressing. You're likely to need extra monitoring, ideally from a team that may include a dietitian, a physician and a psychiatrist as well as your midwife and obstetrician. Relapse is a risk after the birth: if you find yourself dieting, purging or exercising excessively again, go back to your health professionals.
+**Schizophrenia.** If you're being treated when you find out you're pregnant, don't stop your medicines without talking to your psychiatrist or GP. You may prefer not to take medicine while pregnant or breastfeeding; that wish is weighed with you against the chance of relapse.
 
-**Attention deficit hyperactivity disorder (ADHD).** Pregnancy adds appointments, planning and memory load, hormones and medication changes can shift symptoms, and ADHD raises the risk of depression and anxiety after the birth. Gidget suggests apps and reminders for appointments, and taking notes or a support person to appointments.
+**Eating disorders.** Pregnancy takes away much of your control over eating and weight, and some people find that very distressing. You're likely to have extra monitoring, ideally from a team that includes a dietitian, a physician and a psychiatrist alongside your midwife and obstetrician. Even if things have been steady through the pregnancy, relapse is a risk after the birth: if you find yourself dieting, purging or exercising hard again, go back to your team. [Your changing body](body-image-in-pregnancy) has more.
+
+**Attention deficit hyperactivity disorder (ADHD).** Pregnancy piles on appointments, planning and things to remember; hormones and any change in medicine can shift your symptoms; and ADHD raises the risk of depression and anxiety after the birth. Reminders and apps for appointments, notes, and a second person in the room all help. We have found no Australian guidance written for parents on ADHD medicines in pregnancy, so ask your prescriber about yours before changing anything.
 
 ## For the partner
 
-The Royal Women's describes treatment for bipolar disorder as a shared process between you, your partner and your GP or psychiatrist.
+You are part of the treatment, not a bystander: care for bipolar disorder is meant to be worked out between the person, their partner and their GP or psychiatrist, and the same is sensible for any of these. What that looks like:
 
-## When to see your doctor
+- Go to the planning appointment, and know what's in the plan.
+- Learn their early signs of becoming unwell, and agree now, while everyone is well, what you'll do when you see them.
+- Guard their sleep after the birth. Take night feeds or settling where you can, and ask family for help.
+- Keep the first month after the birth as clear as you can. For bipolar disorder that is when the risk of relapse is highest.
+- Have the numbers in your phone: the GP, the psychiatrist or mental health team, and the hospital.
 
-- before you start trying for a baby
-- during pregnancy if you, or people around you, are worried you're not acting like your usual self
-- towards the end of pregnancy, to plan your mental health care after the birth and while breastfeeding
+[Supporting a partner who is struggling](partner-supporting-her-mental-health) has the words to use.
 
-If you're not coping, speak with your perinatal mental health team, midwife, GP or obstetrician. To talk to someone, call Beyond Blue on 1300 22 4636.
+## When to get help
+
+See your doctor during the pregnancy if you, or the people around you, think you're not your usual self; and again towards the end, to settle the plan for after the birth and for feeding.
+
+If you're not coping, contact your perinatal mental health team, midwife, GP or obstetrician. To talk to someone at any hour, call Beyond Blue on 1300 22 4636.
+
+**If you're having thoughts of suicide or of harming yourself, call Lifeline on 13 11 14 now, at any hour, or call 000. If you or anyone is in immediate danger, call 000.** [Where to get help](perinatal-mental-health-help) has every number in one place.

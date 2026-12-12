@@ -4,33 +4,35 @@ title: Kombucha, kefir and ginger beer
 type: can-i
 topic: drink
 ask: Can I drink kombucha?
-aliases: [kombucha, kefir, ginger beer, kvass, water kefir, fermented drinks, non-alcoholic beer, zero alcohol wine, "0.5%", home brew]
+aliases: [kombucha, kefir, ginger beer, kvass, water kefir, fermented drinks, home brew]
 who: carrying
 stakes: medium
-summary: "Fermented drinks like kombucha, kefir and ginger beer can contain alcohol from the way they're made, and there's no safe level of alcohol in pregnancy; the NSW Food Authority says not to drink them in pregnancy."
+summary: "Best left, home-brewed and shop-bought: fermented drinks like kombucha, kefir, kvass and ginger beer can hold alcohol left over from fermenting, and carry a higher chance of contamination."
 verdict: avoid
 sources:
-  - title: Pregnancy, Birth and Baby — Foods to avoid when pregnant
-    url: https://www.pregnancybirthbaby.org.au/pregnancy/nutrition-and-lifestyle/foods-to-avoid-when-pregnant
+  - title: NSW Food Authority — Foods to eat or avoid when pregnant
+    url: https://www.foodauthority.nsw.gov.au/consumer/food-risk-you/pregnancy/foods-to-eat-or-avoid-when-pregnant
   - title: NSW Food Authority — Why avoid certain foods
     url: https://www.foodauthority.nsw.gov.au/consumer/food-risk-you/pregnancy/why-avoid-certain-foods
+  - title: Pregnancy, Birth and Baby — Foods to avoid when pregnant
+    url: https://www.pregnancybirthbaby.org.au/pregnancy/nutrition-and-lifestyle/foods-to-avoid-when-pregnant
   - title: MotherSafe (Royal Hospital for Women) — Alcohol in pregnancy
     url: https://www.seslhd.health.nsw.gov.au/sites/default/files/groups/Royal_Hospital_for_Women/Alcohol%20in%20Pregnancy.pdf
-related: [alcohol, milk-and-yoghurt]
-checked: 2026-10-29
+related: [alcohol, zero-alcohol-drinks, ginger, milk-and-yoghurt, cooking-with-alcohol, medicines-information-lines]
+checked: 2026-12-12
 ---
-Fermented drinks such as kombucha, kefir, kvass and ginger beer can contain alcohol left over from fermentation. The NSW Food Authority names all four as drinks that present a higher risk in pregnancy. Pregnancy, Birth and Baby lists kombucha, kefir and ginger beer under alcohol on its foods-to-avoid page.
+Best left until after the pregnancy, home-brewed and shop-bought alike. Kombucha, kefir, kvass and ginger beer are all on the do-not-drink list.
 
 ## Why
 
-There's no safe level of alcohol in pregnancy. Alcohol can harm your unborn baby: it can cause fetal alcohol spectrum disorder (FASD) and increase the risk of miscarriage, stillbirth or premature birth.
+Two reasons. Fermenting makes a little alcohol, and some of it stays in the drink; there is [no amount of alcohol](alcohol) known to be safe in pregnancy. And fermented drinks carry a higher chance of contamination.
 
-How much alcohol a fermented drink holds isn't always what you'd expect. MotherSafe says commercial products generally contain only trace amounts, but some have been recalled because they contained more significant amounts.
+Sources differ on how much the shop-bought ones matter. One says commercial fermented drinks generally contain only trace amounts of alcohol, though some have been recalled for containing more; the food safety advice makes no exception for them and says not to drink any. Expecting follows the stricter line: you can't tell from the bottle which batch is which.
 
-Home-brewed drinks have no regulation and should be avoided in pregnancy: their alcohol levels may be higher, and they may also contain other contaminants.
+Home brew is the clearer case. Nothing regulates it, the alcohol can be higher, and it may carry other contaminants.
 
 ## What to do
 
-- **Leave home-brewed kombucha, kefir and ginger beer** until after the pregnancy.
-- **Shop-bought ones too.** The NSW Food Authority puts kombucha, kvass, kefir and ginger beer under "do not drink (high risk)": they may carry leftover alcohol and have a higher contamination risk.
-- **If you've already had some,** MotherSafe says the risk is likely to be low after small amounts of alcohol, and stopping at any time in the pregnancy reduces the risk. For individual advice, call MotherSafe: Sydney Metro (02) 9382 6539, NSW non-metro 1800 647 848.
+- **Leave kombucha, kvass, kefir and ginger beer** for now. The list doesn't tell milk kefir from water kefir. For kefir's place among the dairy foods, see [milk and yoghurt](milk-and-yoghurt).
+- **Want something like it?** Soda water with fruit, or a [ginger](ginger) tea. Zero-alcohol beer and wine are [their own question](zero-alcohol-drinks).
+- **Already had some?** The risk to the baby is likely to be low after only a small amount of alcohol in pregnancy. Tell your doctor or midwife if you're worried, or ring [the medicines information line for your state](medicines-information-lines).

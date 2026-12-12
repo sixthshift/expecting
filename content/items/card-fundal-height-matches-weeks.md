@@ -7,15 +7,17 @@ ask: "Why does the midwife measure my belly with a tape?"
 aliases: [fundal height, tape measure, bump measurement]
 weeks: [24, 42]
 stakes: low
-summary: "Fundal height, from your pubic bone to the top of your uterus, is measured from 24 weeks and should be similar to your weeks of pregnancy."
+summary: "The tape from your pubic bone to the top of your uterus should read about the same in centimetres as your weeks of pregnancy: about 30 cm at 30 weeks."
 sources:
   - title: "Pregnancy, Birth and Baby — Anatomy of pregnancy and birth: uterus"
     url: https://www.pregnancybirthbaby.org.au/pregnancy/body-changes-and-anatomy/anatomy-of-pregnancy-and-birth-uterus
   - title: Pregnancy, Birth and Baby — Glossary of pregnancy and labour
     url: https://www.pregnancybirthbaby.org.au/glossary-of-pregnancy-and-labour
-related: [term-fundal-height]
-checked: 2026-10-29
+  - title: Pregnancy, Birth and Baby — Pregnancy at week 20
+    url: https://www.pregnancybirthbaby.org.au/pregnancy/pregnancy-stages/pregnancy-at-week-20
+related: [fundal-height, term-fundal-height, what-happens-at-each-visit]
+checked: 2026-12-12
 ---
-Fundal height is the distance from your pubic bone to the top of your uterus (the fundus), measured with a tape measure. Your doctor, obstetrician or midwife may measure it at each antenatal visit from 24 weeks onwards, and it should be similar to the number of weeks you are pregnant.
+There's a number you can check yourself at the next visit. When the midwife or doctor runs a tape from your pubic bone to the top of your uterus, the answer in centimetres should be about the same as the number of weeks you are: about 20 at 20 weeks, about 30 at 30. It's called the [fundal height](fundal-height), and from about week 20 it may be measured at every visit.
 
-It can differ, for example if you are carrying more than one baby. A smaller than expected measurement could be a sign that your baby is growing slowly or that there is too little amniotic fluid; a larger than expected measurement could mean the baby is larger than average. In both cases your doctor will carefully monitor you and your baby.
+"About" matters. The measurement runs differently if you're carrying more than one baby, with a higher body weight, and with some health conditions, and no Australian source for parents says how far off counts. A reading that is smaller or larger than expected isn't an answer in itself; it means your doctor will watch you and the baby's growth more closely. If a number worries you, ask at the visit what they made of it.

@@ -18,17 +18,23 @@ sources:
     url: https://www.foodstandards.gov.au/consumer/prevention-of-foodborne-illness/raw-fish-dishes
   - title: Food Standards Australia New Zealand — Food safety for vulnerable people
     url: https://www.foodstandards.gov.au/consumer/prevention-of-foodborne-illness/Food-safety-for-vulnerable-populations
-related: [sashimi-and-raw-fish, safe-fish, canned-fish]
-checked: 2026-10-29
+  - title: NSW Food Authority — Seafood safety
+    url: https://www.foodauthority.nsw.gov.au/consumer/food-risk-you/summer-eating/seafood-safety
+  - title: NSW Food Authority — Foods to eat or avoid when pregnant
+    url: https://www.foodauthority.nsw.gov.au/consumer/food-risk-you/pregnancy/foods-to-eat-or-avoid-when-pregnant
+related: [sashimi-and-raw-fish, safe-fish, canned-fish, oysters, listeria-foods]
+checked: 2026-12-12
 ---
 ## Why
 
-Smoked ready-to-eat seafood is one of the foods Food Standards Australia New Zealand says to avoid in pregnancy, because of listeria. Cold-smoked salmon counts as a raw fish dish: it's ready-to-eat raw fish kept in the fridge, and listeria can grow in the fridge. Listeriosis is rare, but in pregnancy it can cause miscarriage, premature birth or stillbirth.
-
-Pregnancy, Birth and Baby puts it simply: don't eat raw or ready-to-eat fish or seafood, including smoked salmon.
+Smoked seafood from the fridge is ready to eat and has had a long chilled life, which is where [listeria](listeria-foods) grows. Cold-smoked salmon is, in effect, raw fish. Listeriosis is rare, but in pregnancy it can cause miscarriage, premature birth or stillbirth.
 
 ## What to do
 
-- Skip it cold: on a bagel, a platter or a salad.
-- Cooked is fine. Smoked seafood freshly cooked into a hot dish, or thoroughly reheated until steaming hot, is the safer option.
-- Leftovers: into the fridge, and eat within a day.
+- Skip it cold: on a bagel, a platter, a salad, in sushi.
+- Hot-smoked salmon and trout from the fridge are in the same group. The advice is about chilled smoked seafood that's ready to eat, not about how it was smoked.
+- Cooked is fine. Smoked fish cooked into a hot dish, or reheated until steaming hot, is safe: through a pasta, in a quiche or a fish pie, hot from the oven.
+- Tinned smoked oysters and mussels are a different thing: canned seafood is heat-treated and safe from the tin. See [canned food](canned-food).
+- Leftovers go in the fridge and are eaten within a day.
+
+If you've already eaten some, listeriosis is rare. Symptoms usually start about 3 weeks later, though it can be anywhere from 3 to 70 days, and can look like a mild flu: fever, headache, tiredness, aches. They may seem mild in pregnancy, but if you get them, seek medical attention immediately. If you're only worried about something you ate, call your midwife or doctor.

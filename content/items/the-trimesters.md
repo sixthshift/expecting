@@ -4,10 +4,10 @@ title: The three trimesters
 type: guide
 topic: body
 ask: What are the trimesters and when does each one start?
-aliases: [first trimester, second trimester, third trimester, trimester dates]
+aliases: [first trimester, second trimester, third trimester, trimester dates, when does the second trimester start, when does the third trimester start, how many weeks is a trimester]
 weeks: [1, 42]
 stakes: low
-summary: "Pregnancy is split into three trimesters of about three months each, the first to about week 12, the second to about week 26, and the third from about week 27."
+summary: "The first trimester runs to the end of week 12, the second from week 13 to week 26, and the third from week 27 until the baby is born."
 sources:
   - title: Pregnancy, Birth and Baby — First trimester
     url: https://www.pregnancybirthbaby.org.au/pregnancy/pregnancy-stages/first-trimester
@@ -19,25 +19,38 @@ sources:
     url: https://www.betterhealth.vic.gov.au/health/healthyliving/pregnancy-week-by-week
   - title: Better Health Channel — Medical terms and definitions during pregnancy and birth
     url: https://www.betterhealth.vic.gov.au/health/servicesandsupport/medical-terms-and-definitions-during-pregnancy-and-birth
-related: [dating-scan, term-trimester, term-first-trimester, term-second-trimester, term-third-trimester]
-checked: 2026-10-29
+related: [dating-scan, term-trimester, term-first-trimester, term-second-trimester, term-third-trimester, how-your-body-changes, antenatal-visit-schedule, warning-signs]
+checked: 2026-12-12
 ---
-A full-term pregnancy lasts around 9 months, and most people, including doctors and midwives, break it into three trimesters of around three months each.
+- **First trimester:** from the first day of your last period to the end of week 12.
+- **Second trimester:** week 13 to week 26.
+- **Third trimester:** week 27 until the baby is born.
 
-## Where the lines fall
+## Why you'll see other dates
 
-- **First trimester:** from the first day of your last period to week 12.
-- **Second trimester:** about week 13 to week 26.
-- **Third trimester:** from about week 27 until the baby is born.
+The lines are a convention, not biology, and you'll see them drawn a week either way: the same website can start the second trimester at week 13 in one sentence and week 14 in the next. Nothing changes on the day you cross one. They're a way of dividing roughly nine months into three.
 
-The edges are approximate: you'll see them drawn a week either way.
+The count starts from your last period because the day of conception usually isn't known. That is why the first weeks are counted before you could have conceived. A [dating scan](dating-scan) can confirm how many weeks you are.
 
-The weeks are counted from your last period, which is why the first 12 or so are counted before you could know the date of conception.
+A baby born from 37 to 42 weeks is full term, so the third trimester can be anything from ten weeks long to fifteen.
 
-## What each one is like
+## What each one is known for
 
-**First.** You may have nausea ("morning sickness", at any time of day), food cravings or aversions, tender larger breasts, tiredness, moodiness and needing to wee more. By the end of it your baby is a fetus whose heart has started to beat. You'll be offered health checks and genetic screening tests. Pregnancy, Birth and Baby says to get medical help for vaginal bleeding or abdominal pain, and to speak with your midwife or doctor about severe nausea and vomiting.
+- **First.** The one that often feels worst and shows least: [nausea](morning-sickness), [tiredness](tiredness), [sore breasts](sore-breasts), going off foods. The first visits, blood tests and the choice about screening all fall here. Get medical help for vaginal bleeding or abdominal pain.
+- **Second.** Nausea usually settles and energy often comes back. The bump appears, you start to feel [the baby move](baby-movements), and the [morphology scan](morphology-scan) and the glucose test happen.
+- **Third.** Heavier, [more tired, sleeping less](sleep-in-pregnancy), with [heartburn](heartburn) and [breathlessness](breathlessness) both common. [Visits get closer together](antenatal-visit-schedule), and from 28 weeks it's recommended to [go to sleep on your side](sleeping-on-your-back).
 
-**Second.** Nausea usually settles and you may have more energy. Your uterus grows, your ligaments stretch and your belly skin may itch. You may start to feel your baby move by about week 19, possibly sooner if it isn't your first pregnancy. You should start sleeping on your side from 28 weeks.
+In the second and third trimesters, contact your doctor, midwife or hospital immediately for:
 
-**Third.** Skin and ligaments keep stretching, you tire more easily, sleep gets harder, and heartburn or breathlessness are normal. Check-ups are about every 4 weeks until 36 weeks, then every 2 weeks. Around 36 weeks, if it's your first baby, the baby may move lower into your pelvis. Babies born in weeks 37 to 42 are full term, and the trimester ends whenever your baby is born.
+- vaginal bleeding, or a constant, clear, watery discharge
+- severe nausea, vomiting or abdominal pain
+- sudden blurry vision or a severe headache
+- sudden swelling of your face, fingers or ankles
+- a fever
+- regular, painful contractions before 37 weeks
+- a change in your baby's movements
+- severe itching (the second-trimester page lists it; the third-trimester page does not)
+
+The list for any stage, with what each sign can mean, is in [Warning signs](warning-signs).
+
+What changes in your body and why is in [How your body changes](how-your-body-changes). The week notes in the app carry the rest.

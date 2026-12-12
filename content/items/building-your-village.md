@@ -4,10 +4,10 @@ title: Building your village
 type: guide
 topic: relationships
 ask: "Who's going to help us? We don't have anyone."
-aliases: [support network, village, mothers group, new parents group, friends with babies, isolation]
+aliases: [support network, village, mothers group, new parents group, friends with babies, isolation, no family nearby, no one to help, lonely pregnant]
 weeks: [12, 42]
 stakes: medium
-summary: "Many parents don't have family nearby, so build a support network on purpose before the baby comes: a list of people and services, a backup, and the concrete things you'll ask them for."
+summary: "If there's no family nearby you build the help on purpose, and you start now: the antenatal class, the council and the child health centre for people; services and a short list of specific asks for the rest."
 sources:
   - title: Gidget Foundation — The importance of a support network
     url: https://www.gidgetfoundation.org.au/adjusting-to-parenthood/building-a-support-network
@@ -15,45 +15,41 @@ sources:
     url: https://www.gidgetfoundation.org.au/fact-sheets/how-can-support-people-help-expectant-and-new-parents
   - title: Pregnancy, Birth and Baby — Single parenting
     url: https://www.pregnancybirthbaby.org.au/parenting-and-family/relationships-and-support/single-parenting
-related: [grandparents-and-boundaries, family-overseas, single-and-solo-parents]
-checked: 2026-10-29
+  - title: Pregnancy, Birth and Baby — Feelings, relationships and pregnancy
+    url: https://www.pregnancybirthbaby.org.au/pregnancy/nutrition-and-lifestyle/feelings-relationships-and-pregnancy
+related: [help-network, card-village-has-changed, family-overseas, single-and-solo-parents, antenatal-classes, child-health-nurse, parenting-helplines, meal-train, grandparents-and-boundaries]
+checked: 2026-12-12
 ---
-The village has changed. Many parents live away from their families and don't have a close network of friends, so there's less help when it's most needed. New parents often leave work, social groups and sport behind and spend long stretches home alone with the baby, and that isolation, on top of everything else changing, can make a mental health problem more likely. Gidget's advice is to build a support network as part of planning for the baby. Asking for help doesn't mean you're not coping or not a good parent.
+Plenty of couples have nobody down the road: family interstate or overseas, friends without children, a new suburb. It isn't a failing, and it can be fixed, but you have to build the help on purpose and it's easier started in pregnancy than with a newborn.
+
+## Where people are found
+
+- **[The antenatal classes](antenatal-classes).** Everyone in the room is due within weeks of you and lives near the same hospital. Swap numbers before the last session; nobody minds being asked.
+- **The new parents' group.** After the birth, the child health centre usually puts new parents in your area into a group. Say yes to it, both of you where it's open to partners. [The child health nurse](child-health-nurse) is the way in.
+- **Your council.** Ring or look up what it runs: groups for parents, and services you wouldn't know to ask for.
+- **Other parents you half know.** The colleague with a one-year-old, the neighbour with a pram. People who are a year ahead of you are usually glad to talk.
+- **Online groups,** which suit you if you live a long way out or leaving the house is hard. Treat what you read on social media with care: many parents find the information unreliable and the picture of parenting unrealistic.
+
+## When there's nobody to ask: services
+
+A support network isn't only friends. Put these in it:
+
+- your GP, your midwife and, after the birth, the child health nurse and a lactation consultant
+- the phone lines that answer when it's 2 am and there's no one to ring ([Parenting helplines](parenting-helplines)); Pregnancy, Birth and Baby's nurses are on 1800 882 436
+- whatever you can afford to pay for in the first weeks, even briefly: a cleaner, groceries delivered, meals
 
 ## Make the list before the baby comes
 
-Write a list of people your partner or family can call on. Gidget suggests checking that each person:
+Write down who you can call on, for what. Check that each person is actually available and can listen without judging or dismissing, and include a backup for when your usual people can't come. [Lining up help](help-network) turns this into jobs with names against them, and [a meal train](meal-train) is one way to let people far away help.
 
-- is actually available
-- can listen without judging or dismissing
+People often want to help and don't know how, so ask for something specific: a meal that reheats, some shopping, an hour with the baby while you sleep, a message that doesn't need a reply. Asking for help doesn't mean you're not coping.
 
-And that the list includes:
-
-- outside support services
-- a backup plan for when your usual people can't come
-- support you can reach if you live rural or remote
-
-It's worth thinking about what makes asking for help hard for you, too.
-
-## Who can be in it
-
-- friends nearby who can drop in during the day
-- friends or family for phone or video calls
-- other new or expectant parents you already know
-- your midwife, maternal health nurse, lactation consultant or GP
-- a new parents' group: maternal health centres usually run them after the birth
-- online groups, which can suit you if leaving home is hard or you live far out
-
-Social media can connect you too, but use it with caution: many parents find the information unreliable and the picture of parenting unrealistic.
-
-## What to ask for
-
-People often want to help but don't know how. Gidget's list for supporters gives you words for it: a meal that reheats easily, some shopping, cleaning, a cake, taking an older child to the park, checking before visiting, a message that doesn't need a reply, and just listening. Emotional and practical help both count.
+It's worth thinking about what makes asking hard for you. People used to managing on their own often find it hardest.
 
 ## If you're on your own
 
-Pregnancy, Birth and Baby (PBB) says other single parents may be your best source of support. Local groups, your council and swap arrangements with other parents (taking turns minding the children) can all help.
+Other single parents may be your best support: look for local groups, and swap arrangements with other parents, taking turns minding the children. [Doing it on your own](single-and-solo-parents) has more.
 
 ## When it's more than tired
 
-Perinatal depression and anxiety affect 1 in 5 birthing parents and 1 in 10 partners. Gidget tells supporters to take it seriously if someone seems low, overwhelmed, quick to anger or distant from the baby, and to help them get support, such as an appointment with their GP. Words like "my family would be better off without me" need to be taken seriously. Lifeline gives 24/7 crisis support on 13 11 14; call 000 if anyone is in immediate danger.
+Long days alone with a baby, on top of everything else changing, make a mental health problem more likely. If either of you is low, overwhelmed, quick to anger or distant from the baby for more than a couple of weeks, see your GP. Words like "my family would be better off without me" need to be taken seriously. Lifeline gives 24/7 crisis support on 13 11 14; call 000 if anyone is in immediate danger.

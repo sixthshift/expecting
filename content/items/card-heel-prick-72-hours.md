@@ -1,19 +1,21 @@
 ---
 id: card-heel-prick-72-hours
-title: The heel prick happens before you've worked out the nappies
+title: You won't hear back about the heel prick, and that's the good result
 type: card
 topic: after-the-birth
-ask: When is the newborn heel prick test done?
-aliases: [heel prick timing, bloodspot 72 hours, newborn screening day 2]
+ask: When do we get the heel prick results?
+aliases: [heel prick results, heel prick timing, bloodspot 72 hours, newborn screening day 2, no news heel prick]
 weeks: [36, 42]
 stakes: low
-summary: The newborn bloodspot test is done within 72 hours of birth, with your agreement; you're only contacted if the results need a look.
+summary: "Nobody rings with a normal heel prick result: you only hear if something needs another look, and a request for a second sample usually just means the first wasn't clear."
 sources:
   - title: Pregnancy, Birth and Baby — Newborn bloodspot screening (neonatal screening test)
     url: https://www.pregnancybirthbaby.org.au/labour-and-birth/after-birth/neonatal-screening-test
   - title: Pregnancy, Birth and Baby — Your baby in the first few days
     url: https://www.pregnancybirthbaby.org.au/labour-and-birth/after-birth/your-baby-in-the-first-few-days
 related: [newborn-bloodspot-screening, newborn-checks]
-checked: 2026-10-29
+checked: 2026-12-12
 ---
-The newborn bloodspot screening test, or heel prick, is done within the first 72 hours after birth, usually when your baby is between 48 and 72 hours old. It's free, recommended and not compulsory, and you give verbal or written agreement first. Pregnancy, Birth and Baby says comforting and holding your baby, or breastfeeding, helps ease the pain. If the results are normal you won't be contacted, and you're only contacted if the doctors are concerned. Some babies need a second blood test, usually because the first didn't give a clear result.
+A midwife takes a few drops of blood from your baby's heel when they're 2 or 3 days old, the card goes off to a laboratory, and then nothing happens. No letter, no call. That silence is the result: if the screening is normal, as it is for more than 9 in 10 babies, you aren't contacted at all.
+
+If you are asked to bring the baby back for a second sample, it is usually because the first one didn't give a clear result, not because something was found. What the test looks for, and your say in it, is in [the heel prick test](newborn-bloodspot-screening).

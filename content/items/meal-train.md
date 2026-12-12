@@ -1,11 +1,16 @@
 ---
 id: meal-train
 title: A meal train
+ask: How do we set up a meal train?
+aliases: [meal roster, friends bringing food, dinner roster, food after the baby]
+who: together
+stakes: low
 summary: "Friends take turns bringing dinner in the first weeks home; set it up before the birth so someone else can run it."
 weeks: [30, 38]
 type: moment
 topic: after-the-birth
 extra: help-network
+related: [freezer-meals, help-network, visitors, grandparents]
 tasks:
   - id: choose-meal-train-organiser
     title: Ask a friend to organise the meal train
@@ -29,6 +34,8 @@ A meal train is a roster of friends and family who each bring a meal on a given 
 
 **A shared roster** keeps it simple: a shared document, a group chat or one of the free online meal-train sign-up sites. People pick a day, and nobody brings the third lasagne.
 
-**Food that works:** meals that reheat well, freeze, or can be eaten one-handed, labelled with what it is and the date.
+**Food that works:** meals that reheat well, freeze, or can be eaten one-handed, labelled with what it is and the date. What's left goes in with [the freezer meals](freezer-meals).
+
+A meal train also answers the [visitors](visitors) question for you: people get to do something and see the baby for ten minutes at the door.
 
 Keep a note of who brought what, for the thank-yous.

@@ -4,18 +4,24 @@ title: Budgeting for the leave
 type: guide
 topic: money
 ask: How do we plan our money for a year on one income?
-aliases: [budget for maternity leave, income on leave, cash flow, how long can we afford]
+aliases: [budget for maternity leave, income on leave, cash flow, how long can we afford, money on parental leave]
 weeks: [16, 30]
 who: together
 stakes: medium
-summary: "Lay out the leave week by week, what's coming in and when it stops, against what goes out, and do it in Moneysmart's budget planner before the income drops."
+summary: "A year of leave is three stretches: employer pay at your wage, Parental Leave Pay at $1,004.70 a week before tax (2026–27) for up to 26 weeks, then nothing. Write the weeks of each on one page and you can see the gap to save for."
 sources:
   - title: Moneysmart — How to do a budget
     url: https://moneysmart.gov.au/budgeting/how-to-do-a-budget
   - title: Moneysmart — Budget planner
     url: https://moneysmart.gov.au/budgeting/budget-planner
+  - title: Moneysmart — Having a baby
+    url: https://moneysmart.gov.au/family-and-relationships/having-a-baby
   - title: Services Australia — How much Parental Leave Pay you can get
     url: https://www.servicesaustralia.gov.au/how-much-parental-leave-pay-you-can-get
+  - title: Services Australia — Getting your Parental Leave Pay
+    url: https://www.servicesaustralia.gov.au/getting-your-parental-leave-pay
+  - title: Services Australia — Choose how to take your payment
+    url: https://www.servicesaustralia.gov.au/choose-how-to-take-your-parental-leave-pay
   - title: Services Australia — Income test for Family Tax Benefit Part B
     url: https://www.servicesaustralia.gov.au/income-test-for-family-tax-benefit-part-b
   - title: Fair Work Ombudsman — Accruing and taking other leave during parental leave
@@ -24,34 +30,41 @@ sources:
     url: https://www.fairwork.gov.au/ending-employment/final-pay
   - title: ATO — Paid Parental Leave Superannuation Contribution
     url: https://www.ato.gov.au/individuals-and-families/super-for-individuals-and-families/super/growing-and-keeping-track-of-your-super/how-to-save-more-in-your-super/government-super-contributions/paid-parental-leave-superannuation-contribution
-related: [parental-leave-pay, employer-paid-parental-leave, family-tax-benefit-b, child-care-subsidy, parental-leave-pay-employer-delivered]
-checked: 2026-11-02
+related: [parental-leave-pay, parental-leave-pay-when-to-start, employer-paid-parental-leave, family-tax-benefit-a, family-tax-benefit-b, child-care-subsidy, parental-leave-pay-employer-delivered, baby-budget, cost-of-having-a-baby, unpaid-parental-leave]
+checked: 2026-12-12
 ---
-A year of leave isn't one budget, it's several: the weeks when employer pay comes in, the weeks of government pay, and the weeks after both stop. Moneysmart's five steps for a budget work for each of them.
+A year of leave isn't one budget, it's three: the weeks your employer pays you, the weeks the government does, and the weeks when neither does. Put the three on one page, with the date each one ends, and the question "how long can we afford?" mostly answers itself.
 
-## Step 1: what comes in, and until when
+## Stretch one: your employer's pay
 
-Moneysmart's first step is to list every bit of income: wages, government payments, anything else. For leave, write each one against the weeks it covers:
+Whatever [your employer's own paid parental leave](employer-paid-parental-leave) gives you, at your usual wage and taxed as usual, plus any annual leave or long service leave you choose to take. Ask payroll for the number of weeks in writing, and whether you can take it at half pay for twice as long.
 
-- **Paid parental leave from your employer**, if you get it.
-- **[Parental Leave Pay](parental-leave-pay)** from the government: for a child born from 1 July 2026, up to 130 days for the family, at $200.94 a day before tax, or $1,004.70 for a 5-day week, in 2026–27. It's taxable, and the rate usually changes each 1 July. If you have a partner, 20 of the days are reserved for them, and you decide together how to use the rest.
-- **Annual leave and long service leave.** You can get Parental Leave Pay before, after or at the same time as them. If you might not go back to the job, know that unused annual leave is paid out when your employment ends, but sick and carer's leave isn't.
-- **[Family Tax Benefit Part B](family-tax-benefit-b)** can't be paid on the days Parental Leave Pay is paid.
+Annual leave can be taken during unpaid parental leave, so it can also sit later in the year as a top-up. If you might not go back to the job, unused annual leave is paid out when you finish; sick and carer's leave isn't.
 
-Then mark the week the money stops. If an income varies, Moneysmart suggests working out an average.
+## Stretch two: Parental Leave Pay
 
-## Step 2: what goes out
+[Parental Leave Pay](parental-leave-pay) is **$200.94 a day before tax, $1,004.70 for a 5-day week**, for days taken in 2026–27. Days that fall after 1 July 2027 are paid at that year's rate.
 
-List the essentials (rent or mortgage, groceries, power, gas and phone, medical costs, insurance premiums, transport), then debt repayments, then irregular costs such as car repairs and annual bills. Your bank statements show what you've missed.
+- For a baby born from 1 July 2026 the family gets **130 days: 26 weeks**, about $26,100 before tax in all.
+- **20 of those days are the partner's.** With two of you, that's at most 22 weeks (about $22,100) for the parent at home and 4 weeks (about $4,000) for the partner. You can each take up to 20 days at the same time.
+- **Tax comes out.** If your employer pays it through payroll, at your usual rate. If Services Australia pays it, 15% is withheld, which leaves about $854 a week, and 15% may not be enough if you've earned a wage for part of the year: ask for a higher rate, or keep some aside for tax time.
 
-## Step 3: compare, and plan the gap
+You don't have to take it straight after the employer's pay. It can run at the same time as employer pay or annual leave (more money for fewer weeks), or after them (the same money stretched further), or a few days a week beside part-time work. [Choosing when it starts](parental-leave-pay-when-to-start) goes through the trade.
 
-The planner shows whether you'll have money left over or spend more than you earn. If you're spending more, Moneysmart points to simple ways to save, starting with one of the biggest regular costs, groceries. Savings are the safety net for unexpected costs, so you don't rely on credit or loans when an emergency happens; the planner lets you test different savings amounts.
+## Stretch three: nothing
 
-## Super while you're off
+Once both have run out, the rest of the [unpaid leave](unpaid-parental-leave) is the other wage and your savings. Mark the week it begins: that's the number to plan around. What can still come in:
 
-For a child born from 1 July 2025, the Australian Taxation Office (ATO) pays a super contribution on Parental Leave Pay, at the superannuation guarantee rate, as a lump sum after the financial year ends.
+- **[Family Tax Benefit Part A](family-tax-benefit-a)** is set by the family's income across the financial year, and a year with months of leave in it may bring you under limits you'd normally be over.
+- **[Family Tax Benefit Part B](family-tax-benefit-b)** can't be paid on days either of you gets Parental Leave Pay, so for many couples it starts when the leave pay ends.
+- **Annual leave** you kept back.
 
-## Keep it going
+## Super
 
-Moneysmart says to review your budget when your income changes, which on leave is often, and to check it each month. The [budget planner](https://moneysmart.gov.au/budgeting/budget-planner) runs in the browser, or there's an Excel version you can use across multiple devices.
+Ask your employer whether they pay super while you're on paid or unpaid leave. On Parental Leave Pay, [the tax office adds a super contribution](parental-leave-pay-superannuation), paid as a lump sum to your fund after the financial year ends; you won't see it during the leave.
+
+## Putting it on a page
+
+Open Moneysmart's [budget planner](https://moneysmart.gov.au/budgeting/budget-planner) together and enter the income for each stretch, then what goes out: rent or mortgage, groceries, power and phone, insurance, transport, debt repayments, and the irregular costs such as annual bills and car repairs (your bank statements show what you've forgotten). The planner shows whether each stretch leaves money over or falls short. The shortfall in stretch three, times its number of weeks, is what to save before the leave starts, or the week to plan a return to work by.
+
+Do it again when something changes: a different return date, a pay rise, the 1 July rates. The things to buy have their own list in [a budget for the baby](baby-budget), and the birth itself in [what having a baby costs](cost-of-having-a-baby).

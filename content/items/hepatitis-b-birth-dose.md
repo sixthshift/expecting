@@ -5,30 +5,29 @@ type: moment
 topic: after-the-birth
 ask: Why is the baby vaccinated on day one?
 aliases: [hep B birth dose, newborn hepatitis B vaccine, first vaccine, birth dose]
-weeks: [40, 42]
+weeks: [32, 42]
 stakes: medium
-summary: "Every newborn is recommended a free dose of hepatitis B vaccine, preferably within 24 hours of birth and within the first 7 days, the first of 4 doses."
+summary: "Every newborn is offered a free hepatitis B vaccine in hospital, ideally in the first 24 hours, as a safety net against catching the virus at the birth or in the first months, whatever your own test showed."
 sources:
   - title: Australian Immunisation Handbook — Hepatitis B
     url: https://immunisationhandbook.health.gov.au/contents/vaccine-preventable-diseases/hepatitis-b
-related: [vitamin-k, newborn-checks, going-home]
-checked: 2026-10-29
+  - title: Pregnancy, Birth and Baby — Your baby in the first few days
+    url: https://www.pregnancybirthbaby.org.au/labour-and-birth/after-birth/your-baby-in-the-first-few-days
+related: [vitamin-k, newborn-checks, baby-first-days, going-home, hepatitis-b-screening]
+checked: 2026-12-12
 ---
-Your baby's first vaccine comes on their first day or so. The Australian Immunisation Handbook recommends every infant has 4 doses of hepatitis B vaccine: one at birth, then 3 more at 2, 4 and 6 months of age, as part of a hepatitis B–containing vaccine. Hepatitis B vaccine is free under the National Immunisation Program for all infants.
+Because the first day is when it does the most good. Hepatitis B can pass to a baby at the birth, or in the first months from someone close to them who carries the virus, and it can lead to ongoing liver problems and liver cancer. Your blood is [tested for it in pregnancy](hepatitis-b-screening), but tests and their follow-up can be wrong or late, so the birth dose is given to every baby as a safety net, not only to babies thought to be at risk.
+
+## What happens
+
+You'll be offered it while you're in hospital, usually at the same time as [vitamin K](vitamin-k). It is an injection into your baby's thigh, it is free, and newborns tolerate it very well. Like everything done to your baby, it is offered, and you say yes or no. It is worth deciding before the birth, because the question comes in the first hours.
 
 ## When
 
-Newborns should have the birth dose as soon as they're medically stable, preferably within 24 hours of birth, though it can be given within the first 7 days of life. If a baby misses it before 7 days of age, the birth dose isn't caught up; they have a 3-dose course instead. The 2-month dose can be given as early as 6 weeks.
+As soon as your baby is medically stable, preferably within 24 hours of the birth, and in any case within the first 7 days. After 7 days the birth dose isn't caught up: the baby simply starts with the routine doses.
 
-Newborns tolerate the birth dose very well. It can be given at the same time as other things your baby is offered, such as vitamin K.
+Those come at 2, 4 and 6 months, as part of a combined vaccine, also free. The 2-month dose can be given from 6 weeks, which is why it is often done at the baby's [6-week check](six-week-check).
 
-## Why at birth
+## If you have hepatitis B
 
-The birth dose is for every newborn, to prevent:
-
-- the virus passing from a parent with chronic hepatitis B at birth, allowing for errors or delays in antenatal testing, reporting or follow-up
-- infection in the first months of life from household members or other close contacts who have chronic hepatitis B
-
-## If the birth parent has hepatitis B
-
-Screening for hepatitis B is a routine part of pregnancy care. If you're known to have chronic hepatitis B, your baby **must** receive both the birth dose of vaccine and hepatitis B immunoglobulin (HBIG), given on the day of birth at the same time, in separate thighs. HBIG works best given immediately after birth: preferably within 12 hours and certainly within 48 hours, as it works much less well after that. Your baby will then have a blood test 3 to 12 months after finishing the infant course, and not before 9 months of age.
+If you're known to have chronic hepatitis B, your baby needs two injections on the day of the birth, one in each thigh: the vaccine, and hepatitis B immunoglobulin (HBIG). HBIG works best within 12 hours of the birth and must be given within 48 hours; it works much less well after that. Your baby then has a blood test 3 to 12 months after finishing the infant doses, and not before 9 months of age, to check they are protected.

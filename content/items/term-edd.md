@@ -6,13 +6,17 @@ topic: body
 ask: What's the difference between EDD, EBD and EDC?
 aliases: [EDD, EBD, EDC, estimated due date, estimated date of birth, estimated date of confinement, due date]
 stakes: low
-summary: "EDD is the estimated due date, about 40 weeks after your last period; EBD, the estimated birth date, means the same, and only about 5 in 100 babies arrive on the day."
+summary: "No difference: EDD (estimated due date), EBD (estimated birth date) and EDC (estimated date of confinement) all mean your due date, and only about 5 in 100 babies arrive on the day."
 sources:
   - title: Pregnancy, Birth and Baby — Glossary of pregnancy and labour
     url: https://www.pregnancybirthbaby.org.au/glossary-of-pregnancy-and-labour
   - title: Pregnancy, Birth and Baby — Working out your due date
     url: https://www.pregnancybirthbaby.org.au/pregnancy/antenatal-care-and-tests/working-out-your-due-date
-related: [term-lmp, dating-scan, term-term]
+  - title: Better Health Channel — Baby due date
+    url: https://www.betterhealth.vic.gov.au/health/healthyliving/baby-due-date
+related: [term-lmp, dating-scan, term-term, term-gestational-age]
 checked: 2026-10-29
 ---
-EDD is the estimated due date; the glossary lists EBD (estimated birth date) as the same thing. It's only an estimate: your baby is "due" around 40 weeks after the first day of your last period, and only about 5 out of 100 babies are born on their actual due date.
+There is no difference: EDD, EBD and EDC are three names for one date. EDD is the estimated due date, EBD the estimated birth date, and EDC the estimated date of confinement, a medical term for the same day. Each is the day your baby is "due": about 40 weeks after the first day of your [last period](term-lmp), or the date an early ultrasound gives (the [dating scan](dating-scan)).
+
+It is only an estimate. About 5 in 100 babies are born on the day, and most arrive somewhere between 37 and 42 weeks, which is the range called [term](term-term).

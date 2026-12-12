@@ -13,27 +13,25 @@ sources:
     url: https://www.seslhd.health.nsw.gov.au/sites/default/files/groups/Royal_Hospital_for_Women/Mothersafe/documents/depressanxietypregbr2021.pdf
   - title: MotherSafe (Royal Hospital for Women) — Herbal medicines in pregnancy and breastfeeding
     url: https://www.seslhd.health.nsw.gov.au/sites/default/files/groups/Royal_Hospital_for_Women/Mothersafe/documents/MSHerbalApril2020.pdf
-related: [antidepressants, herbal-supplements]
+related: [antidepressants, antenatal-depression, antenatal-anxiety, mental-health-medication, herbal-supplements, medicines-information-lines]
 appointment:
   - What can I do for my mood instead of St John's wort?
 discreet: true
 checked: 2026-10-29
 ---
-No. MotherSafe doesn't recommend herbal medicines, St John's wort included, for depression or anxiety while you're pregnant or breastfeeding.
+No. St John's wort isn't recommended for depression or anxiety while you're pregnant or breastfeeding. If your mood is why you're asking, your GP is the person to see, and there are treatments that are well studied in pregnancy.
 
 ## Why
 
-MotherSafe's herbal medicines sheet says several small studies suggest St John's wort may be safe in pregnancy and breastfeeding, but further research is needed to confirm it. Meanwhile:
+A few small studies haven't shown harm from St John's wort in pregnancy, but they are too small to rely on. The firmer reason is that it interacts with many other medicines, antidepressants among them, and some of those interactions are dangerous.
 
-- the depression and anxiety sheet says it may have dangerous interactions with prescribed medicines; the herbal medicines sheet says it can interact with many other medicines, including some antidepressants, so caution is recommended
-- most herbal medicines haven't been studied enough to know whether they're safe in pregnancy
-- herbal products aren't strictly regulated, so there are no standards for ingredients or dose, and the label may not match what's inside
+Like other herbal products, it also isn't strictly regulated: there are no set standards for the ingredients or the dose, and the label may not match what's inside.
 
-Depression and anxiety in pregnancy are worth treating properly. Left untreated, they carry significant risk for you and your baby, and have been linked with miscarriage, low birth weight and premature birth.
+Depression and anxiety in pregnancy are worth treating properly. Left untreated, they have been linked with miscarriage, low birth weight and premature birth.
 
 ## What to do
 
-- **See your GP or a mental health professional.** They can help coordinate treatment, which may include counselling or cognitive behavioural therapy.
-- **Already on an antidepressant?** Don't stop it suddenly. Many have been studied in pregnancy without an increased risk of birth defects, and staying on a medicine that keeps you well is often advisable.
-- **Already taking St John's wort?** Tell your GP, or call MotherSafe on 9382 6539 (Sydney) or 1800 647 848 (rest of NSW).
-- **Support lines:** Perinatal Anxiety & Depression Australia (PANDA) 1300 726 306, Beyond Blue 1300 22 4636.
+- **See your GP or a mental health professional.** Treatment may be counselling or cognitive behavioural therapy, a medicine, or both. See [depression during pregnancy](antenatal-depression) and [anxiety during pregnancy](antenatal-anxiety).
+- **Already on an antidepressant?** Don't stop it suddenly, and don't add St John's wort to it. See [antidepressants](antidepressants).
+- **Already taking St John's wort?** Tell your GP, or ring [the medicines line for your state](medicines-information-lines).
+- **To talk to someone now:** Perinatal Anxiety & Depression Australia (PANDA) 1300 726 306, Beyond Blue 1300 22 4636.

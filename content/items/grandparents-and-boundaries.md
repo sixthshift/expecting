@@ -4,10 +4,10 @@ title: Grandparents, in-laws and boundaries
 type: guide
 topic: relationships
 ask: "How do we handle the grandparents without a war?"
-aliases: [grandparents, in-laws, mother-in-law, boundaries, visitors, unsolicited advice, overbearing family]
+aliases: [grandparents, in-laws, mother-in-law, boundaries, overbearing family, grandparents at the birth, grandparents staying, old-fashioned advice]
 weeks: [12, 42]
 stakes: low
-summary: Help from family is welcome, but it's fine to put limits on it, deflect unwanted advice and decide how many visitors you have; ask what you actually want from them.
+summary: "Decide between you what you want, then each of you tells your own parents: about advice, turning up, staying, the birth, and minding the baby. Limits on help are fine, and they're easier set before the baby than after."
 sources:
   - title: Pregnancy, Birth and Baby — Feelings, relationships and pregnancy
     url: https://www.pregnancybirthbaby.org.au/pregnancy/nutrition-and-lifestyle/feelings-relationships-and-pregnancy
@@ -19,30 +19,39 @@ sources:
     url: https://www.pregnancybirthbaby.org.au/parenting-and-family/relationships-and-support/having-difficult-conversations
   - title: Pregnancy, Birth and Baby — Your first few days after giving birth
     url: https://www.pregnancybirthbaby.org.au/labour-and-birth/after-birth/your-first-few-days-after-giving-birth
-related: [everyone-has-advice, family-overseas, when-to-tell-people]
-checked: 2026-10-29
+  - title: Australian Immunisation Handbook — Pertussis (whooping cough)
+    url: https://immunisationhandbook.health.gov.au/contents/vaccine-preventable-diseases/pertussis-whooping-cough
+related: [grandparents, visitors, everyone-has-advice, support-person, partner-whooping-cough-booster, family-overseas, arguments-and-stress, card-village-has-changed]
+checked: 2026-12-12
 ---
-Family and friends are often excited, and Pregnancy, Birth and Baby says people can offer help in all sorts of ways. It also says you may sometimes need to put limits on outside help, for example if it feels as if they're taking over, and that you might get a lot of advice, and even some criticism. The important thing is to decide what's right for you.
+Without a war means two things: the two of you agree first, and each of you talks to your own parents. A limit lands better from someone's own child, and neither of you ends up as the in-law who said no. Help from family is worth a great deal; it's also fine to put limits on it when it starts to feel like taking over.
 
-## Unwanted advice
+[The grandparents-to-be](grandparents) is the friendly version of this, for setting things up early. This entry is for the points where it usually goes wrong.
 
-The Gidget Foundation says a baby's arrival often brings an influx of advice from family, peers and even strangers. Most comes from people who want to feel useful, but unsolicited advice, information overload and inaccurate information can undermine new parents' confidence.
+## Advice
 
-Pregnancy, Birth and Baby suggests explaining gently that some decisions are only for you and your partner to make. The Gidget Foundation suggests other options too:
+You'll get a lot of it, and some criticism. Some will be useful. Where it isn't, the line that works is that some decisions are only for the two of you to make, said gently. [Everyone has an opinion](everyone-has-advice) has ways out of the conversation and sentences to practise.
 
-- deflect it with humour, or just say "thanks"
-- give a nod, then disengage, or divert by asking the person to help
-- ask a friend or partner to be an advocate
-- if you need to be firmer, practise a couple of sentences, such as "Thank you for trying to help. I really appreciate that you care about me and the baby. We are going to take our time with trying a few different things and we'll work it out."
+When the advice is about how the baby sleeps, feeds or travels, and it differs from what your midwife or child health nurse has told you, go with the midwife or nurse, and say that's who it came from. It takes the argument out of the family.
 
-## Hard conversations
+## Turning up
 
-Pregnancy, Birth and Baby says to pick a time when you're both calm, explain your point of view and listen with an open mind. It's OK to suggest stopping if either of you feels angry, emotional or overwhelmed, and to try again when calmer.
+It's up to you how many visitors you have, and when. If you're exhausted, you can put visits off for a while. Say before the birth how the first days will go: who comes to the hospital, who waits until you're home, and that people check before they come. [Visitors, and how to say not yet](visitors) has the words.
 
-## Visitors after the birth
+## Staying
 
-Pregnancy, Birth and Baby says a lot of people may want to meet your baby, and that's great, but it can be tiring. It's up to you how many visitors you have, and when, and if you're exhausted you can avoid visitors for a while.
+A parent who stays for weeks can be the best help there is, or a guest to look after while you learn to feed a baby. Agree between you how long, and what you'd like them to do while they're there: meals, washing, the older child. A list of jobs is kinder than hints.
 
-## For grandparents and friends
+## The birth
 
-The Gidget Foundation says to ask "what can I do for you?" and listen, check before visiting and respect the parents' need for space, offer practical help (a meal, taking a toddler to the park, some shopping or cleaning), stay in touch without expecting a quick reply, and generally avoid giving parenting advice. It notes the "village" has changed, with many families living far from their families of origin, so support is harder to find when it's most needed.
+Who is in the room is the pregnant parent's choice, within your hospital's rules ([Who will be at the birth](support-person)). A grandparent who expects to be there needs to hear early and plainly if they won't be, from their own child.
+
+## Minding the baby
+
+Some grandparents assume they'll help with care once leave ends; some assume they won't be asked. Ask, don't guess, and ask whether they want to. Anyone who'll be looking after the baby in the first 6 months is recommended [a whooping cough booster](partner-whooping-cough-booster) if their last was more than 10 years ago, at least 2 weeks before they meet the baby.
+
+## Having the conversation
+
+Pick a time when everyone is calm. Explain your point of view and listen with an open mind. It's OK to stop if anyone is angry or overwhelmed, and come back to it. If it's the two of you who can't agree about a family, [Arguments and the relationship under strain](arguments-and-stress) may help.
+
+If a grandparent asks what they can do, there's a short answer: ask "what can I do for you?", check before visiting, offer something practical, stay in touch without expecting a quick reply, and hold back on parenting advice.

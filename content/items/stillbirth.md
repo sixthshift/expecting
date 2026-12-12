@@ -4,50 +4,83 @@ title: Stillbirth
 type: guide
 topic: loss
 ask: What is a stillbirth, and what happens if it is us?
-aliases: [stillbirth, stillborn, baby died before birth, no heartbeat late pregnancy, 20 weeks]
+aliases: [stillbirth, stillborn, baby died before birth, no heartbeat late pregnancy, 20 weeks, bereavement midwife, going home without the baby]
 weeks: [20, 42]
 stakes: high
-summary: "A stillbirth is when a baby dies from 20 weeks of pregnancy; about 6 babies a day in Australia. If it happens, there is time, care and support, and no rush to decide anything."
+summary: "If your baby has died, there is time: your team explains the birth, you choose whether to see and hold your baby, and nothing else has to be decided quickly. If you are pregnant and worried about your baby's movements, contact your midwife or doctor immediately."
 sources:
   - title: Pregnancy, Birth and Baby — What is a stillbirth?
     url: https://www.pregnancybirthbaby.org.au/pregnancy-and-infant-loss/stillbirth-and-neonatal-death/what-is-a-stillbirth
   - title: Pregnancy, Birth and Baby — Your body after stillbirth or neonatal death
     url: https://www.pregnancybirthbaby.org.au/pregnancy-and-infant-loss/stillbirth-and-neonatal-death/your-body-after-stillbirth-or-neonatal-death
-  - title: Pregnancy, Birth and Baby — Ectopic pregnancy (Red Nose's hours)
-    url: https://www.pregnancybirthbaby.org.au/pregnancy-and-infant-loss/pregnancy-loss/ectopic-pregnancy
   - title: Gidget Foundation — Stillbirth
     url: https://www.gidgetfoundation.org.au/fact-sheets/stillbirth
   - title: Stillbirth CRE — The Safer Baby Bundle
-    url: https://stillbirthcre.org.au/about-us/our-work/the-safer-baby-bundle/
-related: [neonatal-death, remembering-the-baby, loss-support-services, pregnancy-after-loss, something-has-happened, smoking]
-checked: 2026-10-29
+    url: https://www.stillbirthcre.org.au/about-us/our-work/the-safer-baby-bundle/
+related: [baby-moving-less, baby-movements, partner-during-a-loss, milk-after-a-loss, autopsy-after-a-loss, stillborn-baby-payment, leave-after-loss, remembering-the-baby, telling-people-after-a-loss, neonatal-death, term-stillbirth, pregnancy-after-loss, loss-support-services, something-has-happened, card-sleep-on-your-side, smoking, cholestasis-of-pregnancy, card-babies-dont-slow-down]
+checked: 2026-12-12
 ---
-In Australia, a stillbirth is the birth of a baby who has died any time from 20 weeks of pregnancy, or who weighs 400 grams or more if the length of the pregnancy isn't known. About 6 babies are stillborn every day in Australia. Often, no one knows why.
+If your baby has died, we are so sorry. In most situations nothing you did or didn't do caused it, and there is no rush: the sections below go in the order things happen.
 
-This page is here so you know what happens, gently, if it is ever you. What lowers the risk (knowing your baby's movements, going to sleep on your side from 28 weeks, not smoking) has its own pages; the Safer Baby Bundle is the national initiative behind that advice.
+**If you are pregnant and worried right now:** contact your midwife or doctor immediately if you think your baby has stopped moving, is moving less or differently, or something doesn't feel right. Do not wait until the next day. If you can't reach them, go to your nearest hospital birthing unit or emergency department. More in [The baby is moving less](baby-moving-less).
 
 ## If your baby has died
 
-A stillbirth is diagnosed when the baby's heart has stopped, which an ultrasound can show. Shock, disbelief, deep sadness, anger and emptiness are all normal; there's no right or wrong way to feel. Your care team may include a bereavement midwife, a bereavement counsellor, a cultural, religious or spiritual advisor, and an Aboriginal and/or Torres Strait Islander health worker.
+It is confirmed when a scan shows that your baby's heart has stopped. Your obstetrician or midwife will explain, and you should be given time to take it in and to ask questions. Have your partner or another person with you if you can. Your team may include a bereavement midwife, a bereavement counsellor, a cultural, religious or spiritual adviser, and an Aboriginal and/or Torres Strait Islander health worker; ask for any of them.
 
-You will still need to give birth. In most cases your team will suggest inducing a vaginal birth rather than a caesarean, and you may be able to go home for a day or 2 first. Your feelings and preferences about the birth will be considered too.
+## The birth
+
+You will still need to give birth, which is a frightening thing to hear. Usually labour is induced and a vaginal birth is recommended over a caesarean, because recovery is shorter and it carries fewer risks for a later pregnancy. Your team will give you their reasons, tell you what the labour will be like and what pain relief you can have. Depending on your circumstances you may be able to go home first, before labour begins.
+
+You can say how you want the birth to be: who is there, any practices that matter to you, whether you want your baby placed on your chest, who cuts the cord.
+
+## For the partner
+
+You will be in the room for all of it. Take in the information, because your partner may not be able to: write down what is said, ask the questions, and ask for things to be repeated. You have a say in the choices below, and you are a parent here, so hold your baby if you want to. Afterwards the phone calls, the forms and the drive home tend to fall to you. Someone needs to be looking after you as well. [While it's happening](partner-during-a-loss) and [The partner's grief](partner-after-a-loss) are written for you.
 
 ## Time with your baby
 
-If you choose to, you can spend time with your baby: hold, bathe and dress them, take photos and videos, and name them. You don't have to decide straight away, and you can change your mind. Some families spend a few days with their baby, or take them home for a while. The hospital can help collect keepsakes: a lock of hair, the cot card, the ID bracelet, hand and footprints.
+If you choose to, you can see and hold your baby, bathe and dress them, take photographs and video, and give them their name. Some people do this straight away, some need time first, some decide not to. You can change your mind at any point. You can invite family and close friends to meet your baby, and you may be able to take your baby home for a while.
+
+The hospital can collect keepsakes for you: a lock of hair, the cot card, the tape used to measure them, the identity bracelet, handprints and footprints. If you can't face them now, ask for them to be gathered anyway and kept for you until you are ready.
 
 ## The decisions, in your own time
 
-- **A funeral or memorial:** there is no rush. The hospital can help with information, and with rituals that meet your cultural, religious and spiritual needs.
-- **Finding out why:** your team may suggest tests, including an autopsy. You don't have to say yes to any of them. They won't always give an answer.
-- **Registration:** the hospital will give you information and support about registering your baby's birth and death, and about financial support from Centrelink. The hospital's social worker or bereavement midwife can help with the paperwork.
+- **Finding out why.** Your team may suggest tests: blood tests, an examination of the placenta and cord, and an autopsy. You don't have to agree to any of them, and they don't always give an answer. [Finding out why](autopsy-after-a-loss) explains what each involves.
+- **A funeral or memorial.** There is no rush. The hospital can explain the options and help with rituals that matter to you. See [Ways to remember](remembering-the-baby).
+- **Registration.** Your baby's birth and death are registered. Your hospital team guides you through it when you are ready.
+- **Money and work.** You can claim either the Stillborn Baby Payment or Parental Leave Pay, within 52 weeks: [The Stillborn Baby Payment](stillborn-baby-payment) says which. Your parental leave still stands, for both of you: [Leave from work after a loss](leave-after-loss).
+- **Telling people.** Ask one trusted person to pass on the news so you say it once. [Telling people after a loss](telling-people-after-a-loss) has words for it.
 
-## Your body after
+## Going home, and your body
 
-Your body will go through the usual changes after a birth, which can be a painful reminder. Your milk may come in; cold packs, a firm bra and a mild pain reliever can ease it, and you can choose to express. Bleeding can last up to 6 weeks. See your doctor about 8 to 12 weeks after the birth.
+Leaving hospital without your baby is the moment many parents say was the worst. The hospital may let your GP or community midwife know, and some hospitals send a bereavement midwife to visit you at home; ask what yours does.
+
+Your body goes through everything it does after any birth. You will bleed, heavily and bright red for the first days, then lighter and pink or brown, for what may be many weeks. You may have afterpains, and your milk may come in a few days after the birth, which can be a shock; there are ways to ease it and to stop it ([Milk after a loss](milk-after-a-loss)).
+
+A postnatal check with your GP, obstetrician or midwife is usual at about 6 weeks: your recovery, how you both are, any test results, and another pregnancy if and when you want to talk about one. Go together.
 
 ## When to get help
 
-See your doctor immediately if you have signs of mastitis: a painful or warm breast, which may have a red patch, or flu-like symptoms such as a fever, aches or chills. Seek help from your doctor or midwife if, more than 24 hours after the birth, the bleeding suddenly increases, you pass large clots, it turns bright red, you feel dizzy, weak or sweaty or have trouble breathing, you have a high temperature, or you're worried it isn't normal. If your feelings are overwhelming and you're not coping, get professional help; parents are at higher risk of anxiety, depression and post-traumatic stress.
+**Seek urgent medical help** after going home if you have:
 
-Red Nose Grief and Loss is on 1300 308 307, 24 hours a day. Gidget Foundation offers therapy to birthing and non-birthing parents after a stillbirth. If you or someone close to you is in crisis, call 000, or Lifeline on 13 11 14.
+- heavy bleeding that doesn't stop, or soaks through more than one pad every 1 to 2 hours
+- a fever
+- painful, red, hot areas or lumps in your breasts
+- or you feel weak, dizzy or sweaty, or have trouble breathing.
+
+**See your doctor or midwife** if, more than 24 hours after the birth, the bleeding suddenly increases, you pass large clots, or you are worried it isn't normal; and for signs of mastitis, a painful, warm or red area on a breast with a fever, aches or chills.
+
+For how you are: grief after a stillbirth lasts, and it comes back around the due date, the birthday and family milestones. Some parents experience anxiety, depression and post-traumatic stress. If it is overwhelming, or you are worried that one of you isn't coping, see your doctor, who can refer you to a counsellor or psychologist with experience of pregnancy loss.
+
+- **Red Nose Grief and Loss, 1300 308 307**, 24 hours a day, with support groups for partners.
+- **Gidget Foundation, 1300 851 758:** psychological therapy for parents after a stillbirth.
+- **13YARN, 13 92 76**, for Aboriginal and Torres Strait Islander people.
+
+If you, or someone close to you, is thinking of suicide and in immediate danger, call 000. For help now, call Lifeline on 13 11 14.
+
+## What a stillbirth is
+
+In Australia a stillbirth is the birth of a baby who has died at any time from 20 weeks of pregnancy, or who weighs 400 grams or more if the length of the pregnancy isn't known. About 6 babies are stillborn in Australia every day. Often no one can say why. Known causes include a congenital or genetic condition, a problem with the placenta or cord, an infection, and conditions such as diabetes or pre-eclampsia.
+
+If you are reading this while pregnant: the national advice for lowering the chance is to [know your baby's movements](baby-movements) and act on any change, and to [go to sleep on your side from 28 weeks](card-sleep-on-your-side).

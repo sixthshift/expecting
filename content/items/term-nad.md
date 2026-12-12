@@ -4,15 +4,26 @@ title: NAD and other record shorthand
 type: term
 topic: appointments
 ask: What does NAD mean on my notes?
-aliases: [NAD, no abnormality detected, nothing abnormal detected, nil abnormal detected, pregnancy health record, pregnancy record, antenatal record, abbreviations, U/A, urinalysis]
+aliases: [NAD, no abnormality detected, nothing abnormal detected, nil abnormal detected, pregnancy record abbreviations, antenatal record, abbreviations, U/A, urinalysis, liquor]
 stakes: low
-summary: "NAD means no abnormality detected; the record's glossary explains the rest of its shorthand."
+summary: "NAD means no abnormality detected: that check was normal. The other letters in the visit notes are BP, U/A, Ceph or Br, FHR, FMF and fifths."
 sources:
   - title: Queensland Health — Pregnancy Health Record (glossary)
     url: https://www.health.qld.gov.au/__data/assets/pdf_file/0021/1430058/pregnancy-health-record-iemr-sites.pdf
-related: [what-happens-at-each-visit, term-fhr, term-fifths, term-gravida-para]
+related: [pregnancy-health-record, what-happens-at-each-visit, term-fhr, term-fifths, term-gravida-para, term-bp-and-urine, term-cephalic, term-breech, fundal-height]
 checked: 2026-11-05
 ---
-NAD stands for no abnormality detected (Queensland Health's Pregnancy Health Record).
+NAD stands for no abnormality detected: whatever was checked was normal.
 
-That record's visit notes have a column for each routine check: blood pressure (BP), weeks of gestation, fundal height in centimetres, presentation, descent or fifths above the brim, fetal heart rate (FHR), fetal movement, liquor (the fluid around the baby), weight in kilograms, and urinalysis (U/A), if required. Under presentation you may see C or Ceph, lying head down, or Br, lying bottom down. A glossary at the back explains the rest, and the record says to ask your GP, midwife or obstetrician if you don't understand any of the terms or words they use.
+The rest of what's written at each visit, as one state's record sets it out (yours may use slightly different letters):
+
+- **BP:** your blood pressure. See [BP and urine tests](term-bp-and-urine).
+- **U/A:** urinalysis, a urine test, done if required.
+- **Fundal height:** the tape measure, in centimetres. See [Fundal height](fundal-height).
+- **Presentation:** which way the baby is lying. C or Ceph is [cephalic](term-cephalic), head down; Br is [breech](term-breech), bottom down.
+- **Descent, or fifths above the brim:** how far the baby's head has moved into your pelvis. See [Fifths above the brim](term-fifths).
+- **FHR, FMF:** the baby's heart rate, and movements felt. See [FH, FHR and FMF](term-fhr).
+- **Liquor:** the fluid around the baby.
+- **Weight,** in kilograms, and your weeks of gestation.
+
+If a word or a set of letters in your notes isn't clear, ask your GP, midwife or obstetrician: the record itself tells you to. More about the record itself is in [The pregnancy record you carry](pregnancy-health-record).

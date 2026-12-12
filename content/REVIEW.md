@@ -39,6 +39,16 @@ and statistics use legitimately.
 
 - **Money:** every 1 July, and Services Australia's 20 March and 20
   September indexations.
+- **Money, added 2026-12-12:** the shared figures the rewrite brought in:
+  the PBS Safety Net thresholds, the Child Care Subsidy rates and caps, the
+  Medicare Levy Surcharge tiers and rebate rates (the rebate rates change
+  on 1 April), the MBS psychology rebates (items 80110, 80010 and 81000,
+  in-person sessions), MBS 16590, Parenting Payment rates, the Health Care
+  Card income limits, and the Stillborn Baby Payment income limit
+  (Services Australia's pages disagree: the entry says to confirm it).
+- **Phone numbers:** the state lines in `medicines-information-lines` and
+  `parenting-helplines`, and QLife's hours, once a year. A number goes into
+  the table in `test/content/review.test.ts` before it goes into an entry.
 - **Clinical:** when a national guideline is revised. The guidelines' iron
   and omega-3 recommendations are drafts, said as drafts; re-check when the
   NHMRC approves them. RANZCOG's 2017 screening leaflet and C-Obs 11 and 36
@@ -75,8 +85,10 @@ and statistics use legitimately.
   bottom higher than head.
 - Vitamin D: no routine test or supplement; hepatitis C: offered to everyone
   at the first visit (national guidelines, August 2026).
-- `stillborn-baby-payment`: the income test is $77,177 (Services Australia,
-  1 July 2026).
+- `stillborn-baby-payment`: the income test is $79,955 (Services Australia's
+  "Who can get it", 1 July 2026). Its "Deciding between Parental Leave Pay
+  and Stillborn Baby Payment" page still shows $77,177, so the entry says to
+  confirm the limit when claiming. Settle it at the next money re-check.
 - `bassinet`, `portable-cot` and the cot entries cite the ACCC's mandatory
   standard (from 19 January 2026); `pram` its own.
 - `farm-animals-and-lambing`: `avoid` (Darling Downs Health).
@@ -96,6 +108,78 @@ and statistics use legitimately.
   fun. Its length is crown to rump to week 13, crown to heel from 14 (`to:
   bottom`, `to: heel`), so the jump from 13 to 14 is the measure, not the
   baby.
+
+## One number each (settled 2026-12-10)
+
+Entries disagreed on these; the sources were read again and every entry now
+says the one thing:
+
+- Reheating: steaming hot, at least 75 °C (FSANZ; not the NSW Food
+  Authority's 60 °C). Mozzarella is a soft cheese: cold, avoid (FSANZ).
+- Overdue is from 42 weeks (PBB's overdue page over its glossary).
+- Active labour from about 4 cm, contractions about every 3 to 4 minutes;
+  each labour guide gives the same call rule and defers to the hospital's own.
+- The morphology scan: 18 to 22 weeks, usually about 20.
+- Colostrum from about 16 weeks. Meconium black and sticky, then
+  greenish-brown.
+- Miscarriage: up to 1 in 4 pregnancies; lighter bleeding for around 2 weeks.
+- Scans: Medicare pays part and there may be a gap; never "covers the cost".
+- Follow-up scans: a low-lying placenta at 32 to 34 weeks; vasa praevia
+  confirmed at about 28 to 32.
+- Cord clamping: usually once the cord stops pulsating, about a minute.
+- ECV from 37 weeks, 36 for a first baby.
+- Signs of labour before 37 weeks: contact your midwife, doctor or birth
+  unit immediately, and go straight to hospital (PBB's contractions page:
+  "call your midwife or doctor for advice and go straight to hospital").
+  Every entry and day read that gives the line gives both halves;
+  `signs-of-preterm-labour` owns the list and its 000 line. PBB's
+  premature-baby and early-signs pages say only "immediately" or "straight
+  away", so where an entry cites only those pages the hospital half is ours
+  and stricter than the page (see "Stricter than the page, ours" below).
+  The waters entries keep their own wording.
+- Partners: depression about 1 in 10, anxiety 1 in 6 in pregnancy and 1 in 5
+  after (PBB), never mixed with PANDA's combined figure.
+- The baby in your room for at least the first 6 months, and up to 12.
+- Braxton Hicks: about 30 seconds, sometimes up to 2 minutes.
+- The repeat blood count at about 28 weeks; anti-D offered at 28 and 34;
+  the glucose tolerance test offered to everyone at 24 to 28.
+- A safe job: the same ordinary hours (Fair Work); "the same pay rate" is
+  PBB's and SafeWork NSW's, said only in `safe-job-and-no-safe-job-leave`.
+- One list of when to stop exercising, in `exercise-in-pregnancy`.
+- Antidepressants: most SSRIs are considered safe; don't stop suddenly.
+- Zika: men 6 months, women 8 weeks (healthdirect).
+- After a stillbirth the postnatal check is at about 6 weeks.
+- Alcohol: anyone who drank regularly sees a doctor to stop safely, not
+  "stop now" alone.
+- **Stricter than the page, ours.** These lines are kept stricter than
+  their page on purpose (settled 2026-12-12). Each stands as long as it
+  attributes the strictness to no source; a later fact check doesn't reopen
+  them:
+  - `gastro-and-food-poisoning`: blood or mucus in vomit or poo at "contact
+    immediately" (healthdirect: "contact your doctor", no timing).
+  - The miscarriage 000 lists (`miscarriage-signs-what-to-do`,
+    `heavy-bleeding`, `spotting-and-bleeding-in-early-pregnancy`): chills,
+    shortness of breath and a fast heartbeat, on no cited page.
+  - `episiotomy` and `perineal-tears`: "contact your doctor or midwife
+    straight away if you develop a temperature" (PBB gives no "straight
+    away"; no figure is given, since PBB gives none).
+  - "Go straight to hospital" for signs of labour before 37 weeks, in
+    entries that cite only PBB's premature-baby or early-signs pages.
+  - The chest-pain sentence, modelled on `chest-pain` (healthdirect): call
+    000 for chest pain that is severe, getting worse, has lasted 10 minutes,
+    feels heavy or tight, or comes with breathlessness, nausea, dizziness or
+    a cold sweat, or for severe trouble breathing, and call if unsure; any
+    other chest pain, stop and see your doctor immediately. It is in the
+    exercise entries (`exercise-in-pregnancy`, `staying-active-in-pregnancy`,
+    `staying-active`, `walking`, `running`, days/9/5), `anaemia-in-pregnancy`,
+    `heartburn`, `antacids`, `reflux-medicines` and `first-days-mum`, whose
+    own pages say less (PBB: stop and see your doctor immediately; talk to
+    your doctor or midwife straight away).
+
+Duplicates were given one job each and linked both ways (breech, exercise,
+the support person, preterm birth, the first visit, the third stage, twins,
+leave after a loss, the cord); which entry keeps what is in
+`docs/library-critique/`.
 
 ## Settled without an entry of their own
 
@@ -125,7 +209,21 @@ to 5 hours a week), nasal sprays (3 or 5 days), ginger, doxylamine
 for sleep, the COVID vaccine, the serum screening window (14–20 or 15–20
 weeks).
 
+## Below the bar (recorded 2026-12-12)
+
+Entries that rest on a source short of the bar, kept because nothing
+national covers the subject: `baby-coming-now` (a Conversation article by a
+midwifery professor and a Queensland hospital leaflet); `term-efw` and
+`term-centile` (Mater Mothers' patient page); the termination and autopsy
+entries (King Edward Memorial Hospital, Red Nose, Stillbirth Foundation);
+massage and TENS (hospital physiotherapy pages); `term-single-umbilical-artery`
+(one Victorian clinicians' page); `blood-thinners` (thinly sourced).
+
 ## Open
+
+- **Calcium** (2026-12-12): the national guidelines' calcium section is a draft (3 December 2026, consultation to 22 January 2027) that no longer recommends supplements routinely. Five places now say so (`calcium`, `pre-eclampsia`, `pregnancy-supplements`, `aspirin`, `days/14/5`). Recheck once NHMRC approves it or the draft changes.
+- The questions the 2026-12 fact check left for a decision are in
+  `docs/library-critique/fixes/todo.txt`.
 
 - Tailor It's time's entries by its two questions: `home-birth` and
   `birth-centre` by `birthPlace`, `breech-birth` by `presentation`

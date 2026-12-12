@@ -2,10 +2,14 @@
 id: birth-announcement
 title: Announcing the birth
 summary: "Agree before the birth who hears first and how, and who's allowed to share it, so nobody finds out from a post."
+ask: Who do we tell when the baby is born, and how?
+aliases: [birth announcement, announcing the baby, telling people the baby is here, baby announcement message, social media baby photo, announcement cards]
 weeks: [32, 40]
 type: moment
 topic: celebrations
+stakes: low
 extra: birth-announcement
+related: [visitors, thank-you-notes, registering-the-birth, choosing-names, maternity-photos, telling-people]
 tasks:
   - id: agree-who-hears-first
     title: Agree who hears first, and who's allowed to share the news
@@ -20,7 +24,7 @@ tasks:
 ---
 The hours after the birth are not a good time to work out who to tell. Settle it now.
 
-**Who hears first.** Usually the grandparents and siblings, by phone, before anything is written. Agree the order between you, and whether it's straight away or after you've had some time alone with the baby.
+**Who hears first.** Usually the grandparents and siblings, by phone, before anything is written. Agree the order between you, and whether it's straight away or after you've had some time alone with the baby. The same conversation settles [who visits, and when](visitors).
 
 **Who tells whom.** Often the partner does the calls and messages while the birth parent rests. Ask the first people you tell to keep it to themselves until you've told everyone you want to tell yourselves.
 
@@ -34,6 +38,6 @@ The hours after the birth are not a good time to work out who to tell. Settle it
 - A message drafted with gaps for the name, time and weight.
 - A group chat set up for the wider family, so it's one message, not twenty.
 
-**Later.** Printed announcement cards, a newspaper notice or a post with the newborn photos can come weeks later. Many people send cards with the thank-you notes.
+**Later.** Printed announcement cards, a newspaper notice or a post with the newborn photos can come weeks later. Many people send cards with [the thank-you notes](thank-you-notes).
 
 If things don't go to plan, nobody has to be told anything until you're ready. Someone close can let others know for you.

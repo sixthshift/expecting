@@ -17,20 +17,29 @@ sources:
   - title: Pregnancy, Birth and Baby — Rhesus D negative in pregnancy
     url: https://www.pregnancybirthbaby.org.au/pregnancy/health-conditions-and-complications/rhesus-d-negative-pregnancy
   - title: RANZCOG — Travelling during pregnancy
-    url: https://ranzcog.edu.au/womens-health/patient-information-resources/travelling-during-pregnancy
-related: [long-drives, falls-and-knocks]
-checked: 2026-10-31
+    url: https://ranzcog.edu.au/wp-content/uploads/Travelling-During-Pregnancy.pdf
+  - title: MotherSafe — Travel in pregnancy (fact sheet, February 2023)
+    url: https://www.seslhd.health.nsw.gov.au/sites/default/files/groups/Royal_Hospital_for_Women/Mothersafe/documents/Factsheets/TravelInPregFeb23.pdf
+related: [long-drives, falls-and-knocks, baby-moving-less, anti-d, rhd-negative]
+checked: 2026-12-12
 ---
+Keep wearing it, every trip. The lap belt goes over your hips and under the bump; the sash goes between your breasts and above the bump. Never across the bump.
+
 ## Why
 
-Not wearing your seatbelt correctly is one of the things that raises the risk of being injured in pregnancy, and a blow to the abdomen can make the placenta separate from the uterus (Pregnancy, Birth and Baby).
+Not wearing the belt correctly is one of the things that raises the risk of being injured in pregnancy. In a crash, a blow to the abdomen can make the placenta separate from the uterus. Worn low and high, the belt holds you by your hips and chest, not by the bump.
 
 ## What to do
 
-- **Lap belt:** across your lap, over your hips and under the bump.
-- **Shoulder sash:** above the bump and between your breasts.
-- **Seat:** as a passenger, move the seat well back from the dashboard; driving, as far back from the wheel as is safe. Both reduce airbag impact in a crash.
+- **Lap belt:** low, across your hips and under the bump.
+- **Sash:** between your breasts and above the bump.
+- **Seat:** move the seat well back from the steering wheel if you're driving, or from the dashboard if you're the passenger. This reduces the risk of airbag impact.
+- **Belt adjusters and "pregnancy seatbelts"** sold online: no Australian health source recommends or mentions them. The standard belt worn as above is the advice.
 
-**After any accident, however minor**, see a doctor or midwife as soon as possible, even if you feel fine. If you're Rhesus D (RhD) negative, tell them: you may need an anti-D injection.
+## After a crash
 
-After any injury to your abdomen, go to the nearest hospital and tell them you're pregnant. Even after a minor injury, go straight away if the baby is moving less than normal, or you have vaginal bleeding or pain in your abdomen. If you have abdominal pain, a firm or tightening uterus or vaginal bleeding after an injury to your abdomen, call triple zero (000), ask for an ambulance and tell them you're pregnant.
+**Call 000 and ask for an ambulance** if you've had an injury to your abdomen and you have pain in your abdomen, a firm or tightening uterus, or vaginal bleeding. Tell the operator you're pregnant.
+
+**Otherwise, get checked as soon as possible, even if you feel fine and the crash was minor.** See a doctor or midwife after any accident. If your abdomen took any knock, from the belt, the wheel or an airbag, contact your midwife or doctor immediately or go to the nearest hospital, and tell staff you're pregnant. Go to hospital straight away if [the baby is moving less than normal](baby-moving-less), or you have any bleeding or pain in your abdomen. You may be kept in for at least 4 hours so the baby's heart rate can be monitored.
+
+If your blood group is RhD negative, say so: after an injury to the abdomen you may need an [anti-D injection](anti-d).

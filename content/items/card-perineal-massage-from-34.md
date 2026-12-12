@@ -1,6 +1,6 @@
 ---
 id: card-perineal-massage-from-34
-title: Perineal massage starts at 34 or 35 weeks, not before
+title: Massage from 34 weeks may lower the chance of a tear
 type: card
 topic: labour
 ask: When can I start perineal massage?
@@ -8,13 +8,17 @@ aliases: [perineal massage timing, 34 weeks massage]
 weeks: [32, 36]
 who: carrying
 stakes: low
-summary: Most people can start around week 34 or 35, once or twice a week; not before 34 weeks, and not if you have bleeding, a low placenta, a short cervix or an infection.
+summary: "From week 34 or 35, massaging the perineum once or twice a week may reduce the risk of a tear, especially in a first birth; not before 34 weeks, and check with your midwife or doctor first."
 sources:
   - title: Pregnancy, Birth and Baby — Perineal massage
     url: https://www.pregnancybirthbaby.org.au/labour-and-birth/preparing-for-birth/perineal-massage
   - title: Pregnancy, Birth and Baby — Episiotomy
     url: https://www.pregnancybirthbaby.org.au/labour-and-birth/labour-complications/episiotomy
-related: [perineal-massage, perineal-tears]
-checked: 2026-10-29
+related: [perineal-massage, perineal-tears, episiotomy]
+checked: 2026-12-12
 ---
-It's your choice. Pregnancy, Birth and Baby says most people can start perineal massage around week 34 or 35, once or twice a week, and it may reduce the risk of tears, especially in a first birth. Don't do it if you're less than 34 weeks pregnant, or have a low-lying placenta, a short cervix, bleeding from the vagina, an infection such as thrush or herpes, or severe blood pressure problems. Check with your midwife or doctor before you start.
+From week 34 or 35, and not before. Perineal massage is stretching the perineum, the skin between your vagina and anus, by hand: up to 5 minutes at a time, once or twice a week, until the baby is born. You can do it yourself, or your partner can if you're both comfortable with that.
+
+The reason to bother is that it may reduce the risk of a [tear](perineal-tears), especially in a first birth, and can lower the chance of needing an [episiotomy](episiotomy).
+
+It's your choice, and it isn't for everyone. Don't do it before 34 weeks, or with a low-lying placenta, a short cervix, bleeding from the vagina, an infection such as thrush or herpes, or severe blood pressure problems. Check with your midwife or doctor before you start. [Perineal massage](perineal-massage) has how to do it.

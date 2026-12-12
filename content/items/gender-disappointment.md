@@ -4,35 +4,47 @@ title: "Feeling let down by the baby's sex"
 type: guide
 topic: mental-health
 ask: "We found out and I'm disappointed. I feel awful for feeling it."
-aliases: [gender disappointment, wanted a girl, wanted a boy, guilt about the sex, NIPT result]
+aliases: [gender disappointment, wanted a girl, wanted a boy, guilt about the sex, NIPT result, disappointed at the scan]
 weeks: [10, 24]
 stakes: low
-summary: Gender disappointment is real and hard to talk about; it doesn't mean you'll be a poor parent or won't love your child.
+summary: "Being disappointed by the baby's sex is common and hard to say out loud; it doesn't mean you'll be a poor parent or won't love your child, and it usually eases with time and one safe person to talk to."
 sources:
   - title: Gidget Foundation — Gender disappointment
     url: https://www.gidgetfoundation.org.au/fact-sheets/gender-disappointment
-related: [bonding-before-birth, antenatal-depression]
+  - title: Gidget Foundation — How to access counselling
+    url: https://www.gidgetfoundation.org.au/fact-sheets/how-to-access-counselling
+related: [card-gender-disappointment-real, bonding-before-birth, mixed-feelings-about-being-pregnant, antenatal-depression, perinatal-mental-health-help]
 discreet: true
-checked: 2026-10-29
+checked: 2026-12-12
 ---
-Imagining your child, the things you'll do together and how they might look is part of becoming a parent, and it's hard not to imagine their gender too. The Gidget Foundation says having a preference is common, and gender disappointment is the distress some parents feel when their child's sex isn't what they'd hoped. It can happen to any parent, and at any stage: at conception, during pregnancy or at the birth. It's real, but can be hard to talk about.
+You're not awful. Imagining your child, what you'll do together and who they'll be, is part of becoming a parent, and it is hard to imagine a child without imagining a boy or a girl. Having a preference is common. When the scan or the test says otherwise, what you feel is the loss of the child you had pictured, and that can sit right beside love for the one who is coming.
 
-For some, the feeling is temporary. For others it's unsettling and lasts. Many feel shame or fear of being judged, or guilt that they should be more grateful. The Gidget Foundation says the experience doesn't mean you won't be a good parent or can't love your child. It says early testing and gender reveal parties may make it harder to come to terms with, because you start to build a relationship with the pregnancy much earlier.
+It doesn't mean you won't be a good parent, or that you won't or can't love this baby.
 
-## What can help
+## Why it can hit hard
 
-The Gidget Foundation suggests:
+For some people the hope ran deep: a family full of boys and a wish for a girl, a meaning that comes from culture or faith, or something in your own past that made one sex feel safer to raise. Finding out early, from a test or at a reveal with people watching, can make it harder, because you start building a relationship with the pregnancy much sooner.
 
-- Remind yourself you can be happy about being pregnant and disappointed at the same time.
-- Find a safe person to talk to, and allow yourself space to grieve the child you imagined. This doesn't take away from the child you'll have.
-- Give yourself time. Bonds take time to develop, and with time and talking it through, the distress will most likely lessen as you get to know your newborn.
-- If you're pregnant, decide where and when you want to find out the sex. For some, finding out at the birth helps; for others, working through feelings beforehand does.
-- Try journalling or something creative, and take a break from social media, which can feed the cycle of loss.
+For some the feeling is temporary. For others it lingers and unsettles. Shame keeps most people silent: fear of being judged, or guilt at not being more grateful. You might be teary, angry, or feel cut off from the pregnancy for a while.
 
-## If you're supporting someone
+## What helps
 
-Be supportive, validate their feelings, give them time, and avoid "but at least..." statements.
+- Let both things be true. You can be happy to be pregnant and sad about this.
+- Tell one safe person. There's no right way through this, but saying it to someone who won't flinch helps.
+- Let yourself grieve the child you imagined. It takes nothing away from the child you'll have.
+- Work out, if you can, what the hope was really about.
+- Step back from social media for a while. You'll notice only the families that have what you wanted, and it feeds the feeling.
+- Write it down, or make something, if that is how you think.
+- Give it time. A bond grows as you get to know someone, and the distress will most likely ease as you get to know your baby.
 
-## Getting help
+If you haven't found out yet and suspect you'd mind, think about when you want to know: some people find it easier to learn at the birth, with the baby in their arms, and others would sooner know early and work through it beforehand.
 
-The Gidget Foundation provides free individual psychological therapy for expectant, new and potential parents, in person or by telehealth, up to 10 individual sessions per calendar year, subject to Medicare eligibility. It isn't a crisis service.
+## Between the two of you
+
+It may be only one of you who feels it, and that can be lonely on both sides. If it's your partner: don't argue them out of it, and leave out "at least it's healthy". You don't have to understand why it matters to them to accept that it does. Listen, give it time, and say you're not going anywhere.
+
+If it's you and your partner is delighted, tell them anyway. Carrying it alone is the harder road.
+
+## If it doesn't ease
+
+If the feeling isn't lifting, or it is getting between you and the pregnancy, talk to your GP or midwife, or to a counsellor. Gidget Foundation offers free counselling for expectant and new parents, in person or by video call, with a referral from your GP; its number is 1300 851 758, and [Where to get help](perinatal-mental-health-help) has the steps. It isn't a crisis service: if you're ever in crisis, Lifeline is on 13 11 14 at any hour.

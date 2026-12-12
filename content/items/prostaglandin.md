@@ -7,7 +7,7 @@ ask: What is the gel or pessary they use to induce?
 aliases: [Prostin, Cervidil, prostaglandin gel, pessary induction, cervical ripening]
 weeks: [37, 42]
 stakes: medium
-summary: "Prostaglandin is a synthetic hormone put in the vagina as a gel or a tampon-like pessary to soften and open the cervix at the start of an induction; you stay in hospital once it's in."
+summary: "A synthetic hormone put in your vagina as a gel or a tampon-like pessary, to soften and open the cervix at the start of an induction; it works over 12 to 24 hours, and you stay in hospital once it's in."
 sources:
   - title: Pregnancy, Birth and Baby — Induced labour
     url: https://www.pregnancybirthbaby.org.au/labour-and-birth/labour-complications/induced-labour
@@ -15,34 +15,41 @@ sources:
     url: https://ranzcog.edu.au/wp-content/uploads/Induction-Labour.pdf
   - title: The Royal Women's Hospital — Induction of labour
     url: https://www.thewomens.org.au/health-information/pregnancy-and-birth/labour-birth/induction-of-labour
-related: [induction, balloon-catheter, breaking-the-waters, oxytocin-drip, vbac]
-checked: 2026-10-29
+related: [induction, balloon-catheter, breaking-the-waters, oxytocin-drip, card-induction-takes-time, vbac, term-effacement]
+checked: 2026-12-12
 ---
-Prostaglandin is a hormone that gets your body ready for labour. In an induction, a synthetic version is placed in your vagina to ripen the cervix: to soften it and open it. Pregnancy, Birth and Baby says it's often the preferred way to induce, because it's the closest to natural labour. Which method you're offered is decided after a vaginal examination to see how ready your cervix is.
+It's a synthetic version of prostaglandin, the hormone that gets your body ready for labour, placed in your vagina to "ripen" the cervix: soften it and start it opening. It's the first step of an [induction](induction) when the cervix isn't ready yet, and it's often the preferred one because it's the closest to how labour starts by itself. It comes as:
 
-## The gel and the pessary
+- **a gel,** in one, two or three doses, 6 to 8 hours apart
+- **a pessary on a tape,** like a tampon, which releases the hormone slowly over 12 to 24 hours
 
-- **A gel**, which may be given in several doses (one, two or three), every 6 to 8 hours.
-- **A pessary on a tape**, like a tampon, which slowly releases the hormone over 12 to 24 hours.
-
-An oral prostaglandin tablet has also recently been approved and may be used in some situations.
+A prostaglandin tablet you swallow is also approved and is used in some situations.
 
 ## What happens
 
-After it's put in, you'll be asked to lie down and rest, usually on your left side, for 30 to 40 minutes. The baby is monitored for 20 minutes, then every 4 hours, or more often once contractions begin. After 12 to 18 hours you're checked to see whether the cervix is soft and open enough for your waters to be broken. You need to stay in hospital until the baby is born.
+1. A vaginal examination first, to see how ready your cervix is. That decides which method you're offered.
+2. The gel or pessary goes in, and you lie down and rest, usually on your left side, for 30 to 40 minutes.
+3. The baby's heartbeat is monitored for 20 minutes, then every 4 hours, and more often once contractions begin.
+4. After 12 to 18 hours you're examined again, to see whether the cervix is soft and open enough for your [waters to be broken](breaking-the-waters).
 
-When it works, the next steps vary: some people need their waters broken, some need an oxytocin drip, and for some the waters break by themselves. Occasionally more than one dose is needed. If the cervix doesn't open enough, your doctor talks with you about the options, which may include going home until a later date, another method, or a caesarean.
+**You stay in hospital from the time it goes in until the baby is born**, so pack for a wait ([An induction can take more than a day](card-induction-takes-time)).
+
+## What comes next
+
+It varies. For some, the waters break by themselves; some need them broken; some then need an [oxytocin drip](oxytocin-drip) to bring on contractions. Occasionally a second dose is needed.
+
+If the cervix still hasn't opened enough, your doctor will talk through trying a different method, a caesarean, or going home and coming back on a later date, which is the one case where you'd leave hospital part-way.
 
 ## Who it doesn't suit
 
-Prostaglandins aren't suitable for everyone, for example if you've had a previous caesarean or a reaction to prostaglandins before. A balloon catheter may be recommended instead.
+It isn't suitable for everyone: for example, if you've had a caesarean before or have reacted to prostaglandins. A [balloon catheter](balloon-catheter) may be recommended instead.
 
 ## The risks
 
-- a sore vagina; the Royal Women's Hospital says there's no evidence the labour will be more painful than one that started naturally
-- nausea, vomiting or diarrhoea (rare, says the Royal Women's Hospital), low blood pressure or a fast heart rate
-- fetal distress
-- **contractions too strong or too frequent**, which can stress you and the baby and change the pattern of the baby's heartbeat. You'll be asked to lie on your left side, may be given medicine to relax the uterus, and a pessary may be removed.
+- **A sore vagina.** There's no evidence the labour itself is more painful than one that started naturally.
+- **Nausea, vomiting or diarrhoea.** Rare.
+- **Low blood pressure or a fast heart rate.**
+- **Contractions that are too strong or too close together.** This happens very occasionally. It can stress you and the baby (fetal distress) and change the baby's heartbeat, which is what the monitoring is watching for. You'll be asked to lie on your left side, a pessary can be taken out, and there's a medicine to relax the uterus.
 
 ## When to get help
 

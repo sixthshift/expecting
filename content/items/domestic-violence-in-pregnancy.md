@@ -21,13 +21,13 @@ sources:
     url: https://1800respect.org.au/help-and-support/safety-planning
   - title: 1800RESPECT — Supporting someone
     url: https://1800respect.org.au/help-and-support/supporting-someone
-related: [reproductive-coercion, arguments-and-stress, partner-learning-the-signs, perinatal-mental-health-help]
+related: [reproductive-coercion, card-asked-about-safety, arguments-and-stress, partner-learning-the-signs, perinatal-mental-health-help]
 private: true
 checked: 2026-10-29
 ---
 **If you are in immediate danger, call 000** for police and ambulance.
 
-Yes, it is a thing. Family violence (also called domestic violence) can begin, or get worse, during pregnancy and after the birth. It is never okay, and it is always dangerous, for you and for your baby.
+Yes, it is a thing. Family violence (also called domestic violence) can begin, or get worse, during pregnancy and after the birth. It is never okay, and it is always dangerous, for you and for your baby. Midwives and doctors [ask about home](card-asked-about-safety) at antenatal visits, so an appointment is one place you can say it, and what you say there is confidential.
 
 ## It isn't only hitting
 
@@ -36,7 +36,7 @@ Family violence is behaviour that coerces or controls you, or makes you afraid. 
 - **emotional or verbal:** blaming, name-calling, yelling, making you feel guilty or that you're imagining things
 - **financial:** taking control of the money, stopping you working, restricting your access to bank accounts
 - **social:** keeping you from family and friends, controlling who you see, checking your phone and messages
-- **reproductive:** pressuring you to get pregnant, or to end a pregnancy
+- **reproductive:** pressuring you to get pregnant, or to end a pregnancy ([reproductive coercion](reproductive-coercion))
 - **physical or sexual:** pushing, hitting, driving dangerously, hurting a pet, any unwanted sexual activity
 
 Warning signs include a partner becoming more jealous, possessive and controlling, checking up on you, accusing you of being unfaithful, or making you nervous to say no. Some people feel that unless there's physical violence, they must put up with it. You don't.

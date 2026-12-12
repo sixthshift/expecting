@@ -13,16 +13,21 @@ sources:
     url: https://www.pregnancybirthbaby.org.au/pregnancy/nutrition-and-lifestyle/complementary-therapy-during-pregnancy
   - title: Pregnancy, Birth and Baby — Medicines during pregnancy
     url: https://www.pregnancybirthbaby.org.au/pregnancy/nutrition-and-lifestyle/medicines-during-pregnancy
-related: [herbal-supplements, melatonin]
-checked: 2026-10-29
+  - title: MotherSafe (Royal Hospital for Women) — Insomnia in pregnancy and breastfeeding
+    url: https://www.seslhd.health.nsw.gov.au/sites/default/files/groups/Insomnia%20inpregnancy%20and%20breastfeedingJMarch72022F.pdf
+related: [herbal-supplements, melatonin, nausea-medicines, insomnia]
+checked: 2026-12-12
 ---
-Ask your doctor or pharmacist first. Pregnancy, Birth and Baby says there is currently no reliable evidence that homeopathy is effective for any health condition.
+Ask your doctor or pharmacist first. There is no reliable evidence that homeopathy works for any health condition.
 
 ## Why
 
-Homeopathy is based on the idea that a tiny dose of a substance thought to cause symptoms in a healthy person can treat those symptoms in someone who is unwell. Pregnancy, Birth and Baby lists homeopathy products among complementary medicines. It says these are often described as natural, but that doesn't mean they are safe, especially in pregnancy, and we often don't know much about their safety.
+Homeopathy is based on the idea that a tiny dose of a substance thought to cause symptoms can treat those symptoms. The doses are very small: homeopathic melatonin, for example, contains only minute amounts, so it isn't expected to cause the baby problems, and isn't expected to help you sleep either.
+
+That doesn't make every product sold as homeopathic or "natural" safe. Complementary medicines often haven't been studied in pregnancy, and not much is known about their safety. No Australian pregnancy source covers arnica, Rescue Remedy or Bach flower remedies by name.
 
 ## What to do
 
-- **Talk to your doctor or pharmacist** before you use a complementary medicine in pregnancy. They can advise which are safe to use.
-- **Check the cost.** Homeopathy is among the complementary therapies that are no longer claimable on private health insurance, so you would pay the full fee.
+- **Show the pharmacist the bottle** and ask what is in it, before you take it.
+- **Don't use it in place of a treatment that works.** For nausea see [medicines for nausea](nausea-medicines); for sleep see [can't sleep](insomnia).
+- **For herbal products,** which do contain active ingredients, see [herbal medicines and supplements](herbal-supplements).

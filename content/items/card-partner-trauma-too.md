@@ -8,15 +8,17 @@ aliases: [partner birth trauma, witnessed birth, dad PTSD after birth]
 weeks: [30, 42]
 who: partner
 stakes: medium
-summary: "A partner can experience psychological trauma after watching a difficult birth, and may not realise they're struggling."
+summary: "Watching a difficult birth can traumatise the partner too, and partners often don't realise they're struggling; see your GP, who can refer you for counselling."
 sources:
   - title: Pregnancy, Birth and Baby — Postpartum PTSD
     url: https://www.pregnancybirthbaby.org.au/womens-health/mental-health/postpartum-ptsd
   - title: Birth Trauma Australia — Fathers and partners
     url: https://birthtrauma.org.au/fathers-and-partners/
-related: [birth-trauma, birth-support-person]
-checked: 2026-10-29
+related: [birth-trauma, birth-support-person, partner-mental-health-support, seeing-a-psychologist, emergency-caesarean]
+checked: 2026-12-12
 ---
-The non-pregnant partner can also experience psychological trauma after the birth. If it was a difficult one, such as heavy bleeding, fear for the baby's or the birthing parent's life, an emergency caesarean or a baby in special care, you watched someone you love go through it, often fully aware while they weren't, and sometimes left alone for hours without news.
+You can be traumatised by a birth you didn't give. If it was a difficult one, such as heavy bleeding, fear for your partner's life or the baby's, an [emergency caesarean](emergency-caesarean) or a baby in special care, you watched someone you love go through it, often fully aware while they weren't, and sometimes left alone for hours without news.
 
-Signs include reliving it through memories or nightmares, feeling on edge, avoiding reminders, and feeling numb. Partners may not realise they're struggling, or feel they have to be strong because they didn't give birth. You matter too: see your GP, who can refer you for counselling.
+It can show up as reliving it in memories or nightmares, feeling on edge, avoiding anything that reminds you of it, or feeling numb. Partners often don't realise they're struggling, or feel they have to be the strong one because they didn't give birth.
+
+See your GP, who can refer you for counselling ([Seeing a psychologist](seeing-a-psychologist) has how that works). Birth Trauma Australia has a page for fathers and partners, with the services that take them, and you can talk to Perinatal Anxiety & Depression Australia (PANDA) on 1300 726 306. [Birth trauma](birth-trauma) is the entry for both of you.

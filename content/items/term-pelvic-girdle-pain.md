@@ -17,4 +17,4 @@ checked: 2026-10-29
 ---
 Pelvic girdle pain (PGP) is pain or discomfort in the bones and joints of your pelvis during pregnancy, most often at the back (the sacro-iliac joints) or the front (the pubic symphysis). It used to be called symphysis pubis dysfunction (SPD). It usually starts between 14 and 30 weeks.
 
-Softened ligaments and the growing weight at the front play a part. PGP isn't dangerous for you or your baby. Your doctor may refer you to a physiotherapist for exercises and advice.
+Softened ligaments and the growing weight at the front play a part. PGP isn't dangerous for you or your baby. Your doctor may refer you to a physiotherapist for exercises and advice. What helps day to day is in [pelvic girdle pain](pelvic-girdle-pain).

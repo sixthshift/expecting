@@ -11,12 +11,12 @@ stakes: medium
 summary: "Night cramps in the calf affect up to 3 in 10 pregnant people and stretching eases them, but leg pain that won't go away, or a red, warm or swollen leg, can be a blood clot: see your doctor immediately."
 sources:
   - title: healthdirect — Warning signs during pregnancy
-    url: https://www.healthdirect.gov.au/warning-signs-during-pregnancy
+    url: https://www.healthdirect.gov.au/life-stages/pregnancy-and-post-natal-health/warning-signs-during-pregnancy
   - title: Pregnancy, Birth and Baby — Leg cramps during pregnancy
     url: https://www.pregnancybirthbaby.org.au/pregnancy/health-conditions-and-complications/leg-cramps-during-pregnancy
   - title: The Royal Women's Hospital — Coping with common discomforts of pregnancy (fact sheet, April 2018)
     url: https://www.thewomens.org.au/images/uploads/fact-sheets/Common-discomforts-pregnancy-2018.pdf
-related: [painful-swollen-leg, restless-legs, insomnia]
+related: [painful-swollen-leg, restless-legs, insomnia, calcium, paracetamol]
 appointment:
   - What else could help with my leg cramps?
 checked: 2026-10-29
@@ -34,11 +34,11 @@ During a cramp:
 
 Nothing prevents cramps completely, but these might help: stretch your calves before bed, drink plenty of water, avoid stretching your leg with your toes pointed, have a warm bath before bed and eat a balanced diet.
 
-Some people take magnesium or calcium supplements for cramps. Pregnancy, Birth and Baby says there's no clear evidence they work; the Royal Women's Hospital says studies of calcium have shown no improvement or relief. Talk to your doctor or midwife before trying any supplement.
+Some people take magnesium or calcium for cramps. There's no good evidence that either works. Talk to your doctor or midwife before trying a supplement.
 
 ## Contact your hospital now
 
-Leg pain can sometimes be a sign of a blood clot. Contact your doctor, midwife or hospital immediately if you have pain or swelling in one leg, pain that doesn't go away, or your leg is red or warm.
+A cramp lets go. Leg pain that doesn't can be a blood clot: contact your doctor, midwife or hospital immediately if you have pain or swelling in one leg, pain that doesn't go away, or a leg that's red or warm. See [One painful, red or swollen leg](painful-swollen-leg).
 
 ## See your doctor or midwife
 

@@ -1,20 +1,20 @@
 ---
 id: pram
-title: The pram and the safety standard
+title: Choosing a pram
 type: guide
 topic: gear
 ask: What should we check when buying a pram?
 aliases: [pram, stroller, AS/NZS 2088, five-point harness, tether strap, pram cover]
 weeks: [24, 36]
 stakes: medium
-summary: "Prams and strollers should meet the Australian Product Safety Standard, based on the Australian/New Zealand Standard (AS/NZS) 2088: a 5-point harness, a tether strap, red parking brakes and clear warning labels; and never cover one with a dry cloth in the heat."
+summary: "Check for a 5-point harness, a wrist tether strap, red parking brakes and, for a newborn, a seat that lies flat. In the heat, never cover a pram with a dry cloth."
 sources:
   - title: ACCC Product Safety — Prams and strollers mandatory standard
     url: https://www.productsafety.gov.au/business/search-mandatory-standards/prams-and-strollers-mandatory-standard
   - title: Pregnancy, Birth and Baby — Prams and strollers
     url: https://www.pregnancybirthbaby.org.au/babies/daily-care/prams-and-strollers
-related: [second-hand-baby-gear, baby-capsule-hire]
-checked: 2026-10-31
+related: [second-hand-baby-gear, baby-carrier, baby-capsule-hire, what-you-need-for-the-baby, safe-sleep, pets-and-the-baby]
+checked: 2026-12-12
 lines:
   - id: get-pram
     title: Pram
@@ -22,11 +22,15 @@ lines:
     section: out-and-about
     rank: 2
 ---
-A pram is for a baby too young to sit up: it usually keeps them lying flat. A stroller is usually for older babies and toddlers who can sit upright, though many adjust to lie flat too. Most carry a child up to 9 kg. A baby under 6 months should only go in a stroller if it reclines to at least 130°.
+Four things in the shop: a 5-point harness, a tether strap on the handle, red parking brakes the child can't reach, and, for a newborn, a seat or bassinet that lies flat. The rest is how it pushes, how it folds and whether it fits your car boot, so take the car. There's no deadline as there is for [the car seat](car-seat), but most people want one ready for the first weeks, and it's one of the things you can borrow or [buy second-hand](second-hand-baby-gear).
+
+## Pram or stroller
+
+A pram is for a baby too young to sit up: it usually keeps them lying flat. A stroller is usually for older babies and toddlers who can sit upright, though many adjust to lie flat too, and plenty of models convert from one to the other. A baby under 6 months should only go in a stroller if it reclines to at least 130°, so for a newborn, check how far the seat goes back before anything else.
 
 ## The safety standard
 
-Prams and strollers should meet the Australian Product Safety Standard, which is based on the Australian/New Zealand Standard (AS/NZS) 2088:2000. Look for:
+A pram or stroller sold in Australia comes under a mandatory safety standard, based on the Australian/New Zealand Standard (AS/NZS) 2088. Look for:
 
 - a 5-point harness that goes around your baby's waist and through their legs
 - simple, clearly visible safety warnings and information labels
@@ -55,7 +59,7 @@ Also check it hasn't been recalled, on the Product Safety Australia recalls list
 - Always strap your child in.
 - Put the brakes on whenever you take your hands off the handle.
 - Use the tether strap around your wrist when walking or jogging, and if you run, use a stroller made for running.
-- Never leave your baby unsupervised in a pram. It isn't a substitute for a safe cot.
+- Never leave your baby unsupervised in a pram. It isn't a substitute for [a safe cot](cot-and-safe-sleep-standards).
 - Don't hang heavy bags on the handles: the pram can tip, especially as you lift your child out. Use the tray underneath.
 
 ## In the heat

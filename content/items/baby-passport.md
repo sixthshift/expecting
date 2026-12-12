@@ -7,7 +7,7 @@ ask: How do we get the baby a passport?
 aliases: [child passport, baby passport photo, parental consent passport, travel with newborn]
 weeks: [38, 42]
 stakes: medium
-summary: "You'll need the full birth certificate, proof of citizenship, two photos, a guarantor and consent from everyone with parental responsibility, lodged at a participating post office; allow at least 6 weeks after lodging."
+summary: "Register the birth, order the full birth certificate, then lodge at a post office with proof of a parent's citizenship, two photos, a guarantor and both parents' consent. It costs $213 (2026) and takes at least 6 weeks from lodging, so allow about three months from the birth."
 sources:
   - title: Australian Passport Office — Child passport
     url: https://www.passports.gov.au/child-passport
@@ -17,15 +17,21 @@ sources:
     url: https://www.passports.gov.au/help/processing-times
   - title: Australian Passport Office — Photo guidelines
     url: https://www.passports.gov.au/help/passport-photos
-related: [birth-certificate, registering-the-birth]
-checked: 2026-10-29
+  - title: Australian Passport Office — Fees
+    url: https://www.passports.gov.au/help/fees
+  - title: Australian Passport Office — Citizenship
+    url: https://www.passports.gov.au/getting-passport-how-it-works/documents-you-need/citizenship
+related: [birth-certificate, registering-the-birth, naming-and-registering-the-baby]
+checked: 2026-12-12
 ---
-If you're planning to travel overseas in the baby's first months, the passport is a chain of steps, and the first link is the [birth certificate](birth-certificate). A passport for a child aged 0 to 15 is valid for up to 5 years.
+A baby needs their own passport to leave the country, and getting one is a chain: [register the birth](registering-the-birth), wait for the full [birth certificate](birth-certificate), then lodge the passport application and wait again. The certificate takes anything from two to six weeks depending on the state, and the passport at least 6 weeks after that, so plan on about three months from the birth and don't book flights until the passport is confirmed.
+
+A child's passport costs **$213** (from 1 January 2026) and lasts 5 years.
 
 ## What you'll need
 
 - your baby's **full, original birth certificate**, showing the parents' names and the baby's full name at birth
-- documents proving your baby's **Australian citizenship**
+- proof of your baby's **Australian citizenship**. Being born here doesn't prove it on its own. For a baby, it's the baby's full birth certificate plus one document for a parent: the parent's full Australian birth certificate if they were born here before 20 August 1986, their Australian passport (issued before the baby was born and valid at least 2 years), or their citizenship certificate. If the parent was born here after that date and has neither a passport nor a certificate, you'll need a grandparent's document as well
 - **2 passport photos** that meet the photo guidelines
 - documents for any change of name (the baby's, yours or the other parent's), and any court orders about the baby
 - your own photo ID showing your photo, signature and current address
@@ -34,7 +40,7 @@ You bring the originals when you lodge.
 
 ## The photos
 
-No one else can be visible in the photo. Children under 3 may have their mouth open. Anyone over 3 must face the camera straight on, with eyes open and a neutral expression.
+The baby must be alone in the picture: no hands, no parent's shoulder. A child under 3 is allowed to have their mouth open.
 
 ## A guarantor
 
@@ -42,8 +48,8 @@ A guarantor confirms who the baby is. For a baby under one, it's an adult Austra
 
 ## Consent from both parents
 
-Everyone with parental responsibility, usually each parent on the birth certificate, should consent by completing sections 12 to 15 of the form, each signature witnessed by an adult who isn't related or living with you. Without full consent or a relevant Australian court order, you can ask for an assessment under special circumstances, but it can take much longer, there's no faster processing, and the passport may not be approved. The Passport Office recommends not booking travel until it has confirmed the passport.
+Everyone with parental responsibility, usually each parent on the birth certificate, should consent by completing sections 12 to 15 of the form, each signature witnessed by an adult who isn't related or living with you. Without full consent or a relevant Australian court order, you can ask for an assessment under special circumstances, but it can take much longer, faster processing isn't recommended, and the passport may not be approved. Don't book travel until the passport is confirmed.
 
 ## Lodging, and how long it takes
 
-Fill in the form online and print it, or pick up the purple paper form at a post office. Lodge it in person at a participating post office and pay the fee there. Allow **at least 6 weeks** from lodging to the passport arriving. Priority and Fast Track processing cost extra and are only for complete applications with full parental consent; with delivery, they take up to 11 and 14 business days.
+Fill in the form online and print it, or pick up the purple paper form at a post office. Lodge it in person at a participating post office and pay the fee there. Allow **at least 6 weeks** from lodging to the passport arriving. If you're short of time, two faster services cost extra and aren't recommended without full parental consent: **Fast Track** ($107) is processed in 5 business days and arrives within 14, and **Priority** ($308) is processed in 2 and arrives within 11.

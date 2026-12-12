@@ -1,6 +1,6 @@
 ---
 id: private-health-waiting-periods
-title: Private health cover and the 12-month wait
+title: "Health fund waiting periods: is this pregnancy covered?"
 type: guide
 topic: money
 ask: We've just taken out health insurance. Does it cover this pregnancy?
@@ -8,43 +8,42 @@ aliases: [waiting period pregnancy, 12 month wait obstetrics, Gold cover, hospit
 weeks: [1, 8]
 who: together
 stakes: high
-summary: "Health funds can make you wait up to 12 months before they pay pregnancy and birth benefits, counted from when the cover or upgrade started, and only Gold policies must include pregnancy and birth."
+summary: "Probably not, if you joined or upgraded after you conceived: funds can make you wait 12 months for pregnancy and birth, and you must have served it all before you're admitted. Check the date your pregnancy cover started against your due date."
 sources:
   - title: privatehealth.gov.au — Waiting periods
-    url: https://www.privatehealth.gov.au/health_insurance/howitworks/waiting_periods.htm
+    url: https://privatehealth.gov.au/health_insurance/howitworks/waiting_periods.htm
   - title: privatehealth.gov.au — Product tiers
-    url: https://www.privatehealth.gov.au/health_insurance/howitworks/producttiers.htm
+    url: https://privatehealth.gov.au/health_insurance/howitworks/producttiers.htm
   - title: privatehealth.gov.au — Government surcharges and incentives
-    url: https://www.privatehealth.gov.au/health_insurance/surcharges_incentives/index.htm
+    url: https://privatehealth.gov.au/health_insurance/surcharges_incentives/index.htm
   - title: Pregnancy, Birth and Baby — Private health insurance and pregnancy
     url: https://www.pregnancybirthbaby.org.au/healthcare-and-services/medicare-insurance-and-digital-services/private-health-insurance-and-pregnancy
-  - title: healthdirect — Planning for your pregnancy
-    url: https://www.healthdirect.gov.au/planning-for-your-pregnancy
-related: [cost-of-having-a-baby, adding-baby-to-private-health-cover, medicare-safety-net]
-checked: 2026-11-02
+related: [private-health-insurance-and-pregnancy, cost-of-having-a-baby, adding-baby-to-private-health-cover, medicare-levy-surcharge-and-rebate, private-patient-in-a-public-hospital, medicare-safety-net, obstetrician-out-of-pocket-costs]
+checked: 2026-12-12
 ---
-If you're already pregnant and only just took out private health insurance, or upgraded it, it may not pay for this pregnancy. Here's how to tell, and what your options are.
+Probably not, if the cover started after you conceived. A fund can make you wait up to **12 months** before it pays anything for pregnancy and birth, counted from the day you joined or upgraded, and you must have served the whole of it **before you're admitted to hospital** for the birth. A pregnancy is about nine months, so cover taken out once you're pregnant runs out of time.
 
-## The 12-month wait
+## Check your own dates
 
-When you start a new policy or increase your level of cover, you have to serve waiting periods before you can claim benefits at the new level. The maximum waiting period for pregnancy and birth is 12 months. The pregnant parent needs to have served the full waiting period before being admitted to hospital to claim benefits.
+Whoever holds the policy rings the fund, or looks at the membership statement, and asks three things:
 
-Pregnancy, Birth and Baby says most policies have a 12-month waiting period for pregnancy, and during it you can't claim any pregnancy-related health expenses. For private obstetric care, you'd need to have bought or upgraded relevant cover at least 12 months before becoming pregnant, or pay for private care yourself.
+1. **Does this policy include pregnancy and birth at all?** It's only guaranteed on Gold hospital cover. Silver and Bronze policies may include it as an extra (a "Plus" policy); Basic policies only on a restricted basis. Some policies pay restricted benefits, which only cover you as a private patient in a public hospital.
+2. **On what date did that cover start?** If you upgraded from a lower policy, the 12 months runs from the upgrade, not from when you first joined the fund.
+3. **Is that date 12 months or more before the due date, with room to spare?** Babies come early, and the test is the day you're admitted. If the wait ends a week before the due date and labour starts three weeks before it, you aren't covered.
 
-If you're upgrading before you start trying (for a next pregnancy, say), allow for it taking a while: healthdirect says most healthy couples become pregnant within 6 to 12 months of trying. Budget for the higher premium from the upgrade until the birth, not just for the 12-month wait.
+## If the wait won't be served in time
 
-If the baby is due inside the waiting period, that leaves public care, which everyone with a Medicare number can get in a public hospital or birth centre, fully covered by Medicare, or paying privately.
+You have two options, and both are fine:
 
-## Does your policy cover pregnancy at all?
+- **Public care.** Anyone with a Medicare card can have their baby as a public patient in a public hospital or birth centre, with the stay and treatment free.
+- **Private care, paying the hospital yourself.** Medicare still pays part of the doctors' fees, but the hospital's charges are yours, and they are high: get them in writing first. See [what having a baby costs](cost-of-having-a-baby).
 
-Hospital policies come in four tiers: Gold, Silver, Bronze and Basic. Pregnancy and birth is a minimum requirement only for Gold. Silver and Bronze policies may include it as an option, and Basic policies only on a restricted basis. Many less expensive covers don't include obstetrics, or pay restricted benefits that cover you only as a private patient in a public hospital. Check the policy carefully, and check with your fund.
+Upgrading now won't help this pregnancy, but it starts the clock for the next one.
 
-## Why people hold cover anyway
+## The baby's cover is a separate deadline
 
-- **The rebate.** Most people are eligible for the Private Health Insurance Rebate on their premiums.
-- **Lifetime Health Cover loading.** If you take out hospital cover after the 1 July following your 31st birthday, you pay a loading on top of your premium, which increases for every year you're over 30.
-- **The Medicare Levy Surcharge.** If you don't have private hospital cover and earn above a certain income threshold, you may have to pay it when you lodge your tax return.
+If you're on a single policy, or you're a dependant on someone else's, the baby isn't covered unless you move to a family or single parent policy, and to have them covered from birth with no waiting period you may have to make that change several months before the birth. Every fund sets its own date: ring and ask now. [Adding the baby to your health fund](adding-baby-to-private-health-cover) has what to ask.
 
-## Cover for the baby
+## Is the cover still worth having?
 
-Covering the baby is a separate question. If you're on a single membership, or a dependant on a family policy, you'll need to move to a family or single parent membership for your newborn to be covered. Funds have different rules about how far ahead you need to change, and some ask for months; contact your insurer.
+What a policy does and doesn't pay for in a pregnancy is in [private health insurance and pregnancy](private-health-insurance-and-pregnancy). The tax reasons people hold hospital cover whether or not it pays for a birth are in [the Medicare Levy Surcharge and the rebate](medicare-levy-surcharge-and-rebate).

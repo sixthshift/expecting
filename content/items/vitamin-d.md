@@ -7,7 +7,7 @@ ask: Do I need vitamin D?
 aliases: [vitamin D, vitamin D3, cholecalciferol, Ostelin, 1000IU, vitamin D deficiency, sunlight, dark skin vitamin D, covered clothing]
 who: carrying
 stakes: medium
-summary: "Ask if you have a reason to be low: the national pregnancy care guidelines (August 2026) recommend against routine vitamin D tests and supplements in pregnancy, because the evidence they help is weak; supplements at recommended doses haven't been shown to cause harm."
+summary: "Not routinely: the national pregnancy care guidelines (August 2026) recommend against vitamin D tests and supplements for everyone, so ask only if you have a reason to be low."
 verdict: ask
 sources:
   - title: Pregnancy, Birth and Baby — Vitamins and supplements during pregnancy
@@ -18,14 +18,16 @@ sources:
     url: https://www.thewomens.org.au/health-information/pregnancy-and-birth/a-healthy-pregnancy/food-nutrition-in-pregnancy
   - title: Australian Pregnancy Care Guidelines — Vitamin D
     url: https://app.magicapp.org/#/guideline/jm83RE/section/L0qN60
-related: [calcium, pregnancy-multivitamins]
+related: [calcium, pregnancy-multivitamins, sunscreen]
+appointment:
+  - Do I have a reason to be tested for vitamin D?
 checked: 2026-11-01
 ---
-Ask your midwife or doctor. Vitamin D helps your body take up and use calcium, for your bones and your baby's. Your skin makes most of it in sunlight.
+Not as a matter of routine. The national pregnancy care guidelines recommend against testing everyone for vitamin D or giving everyone a supplement. If you have a reason to be low, or a test has shown you are, ask your midwife or doctor for the dose.
 
 ## Why
 
-Many pregnant people in Australia are low in vitamin D, and if you're low, your baby will be low at birth too.
+Vitamin D helps your body take up and use calcium, for your bones and the baby's. Your skin makes most of it in sunlight. If you're low, the baby will be low at birth too.
 
 You're more likely to be low if you:
 
@@ -34,12 +36,11 @@ You're more likely to be low if you:
 - wear clothes that leave little skin exposed
 - have obesity or gut absorption problems, or take some medicines
 
-But many people are low without any of these.
-
-**The national position.** The national pregnancy care guidelines (approved by the National Health and Medical Research Council (NHMRC) in August 2026) recommend against routine vitamin D testing and routine supplements in pregnancy. Low levels may be common, but the evidence that testing or supplements improve outcomes is low to very low certainty. Some services still test people who are likely to be low, and suggest a supplement depending on the result. Ask your midwife what applies to you.
+Low levels are common in pregnancy in Australia. Even so, the evidence that testing or supplements improve outcomes is weak (low to very low certainty), which is why the guidelines, approved by the National Health and Medical Research Council in August 2026, came down against doing either routinely. Some services still test people who are likely to be low and suggest a supplement depending on the result.
 
 ## What to do
 
-- **Check your multivitamin.** Most pregnancy multivitamins contain some vitamin D, though the amount varies. MotherSafe says 1000 international units (IU) a day can be taken on its own if you aren't on one, or yours has 200 IU or less.
-- **Higher doses** are often recommended if you're at high risk or a test shows you're low. Check the dose with your doctor or midwife.
-- **Supplements at recommended doses** haven't been shown to harm you or your baby.
+- **If one of the reasons above fits you, ask** whether you should be tested or take a supplement.
+- **If you've been told you're low,** take the dose you were given. Higher doses are often used after a low result.
+- **Check your multivitamin.** Most [pregnancy multivitamins](pregnancy-multivitamins) contain some vitamin D, though the amount varies. Older advice, written before the guidelines, was that 1000 international units (IU) a day could be taken on its own if yours has 200 IU or less.
+- **Supplements at recommended doses** haven't been shown to harm you or the baby.

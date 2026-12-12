@@ -21,23 +21,23 @@ sources:
     url: https://www.thewomens.org.au/health-information/pregnancy-and-birth/labour-birth/induction-of-labour
   - title: Pregnancy, Birth and Baby — Induced labour
     url: https://www.pregnancybirthbaby.org.au/labour-and-birth/labour-complications/induced-labour
-related: [term-ctg, term-fetal-distress, epidural, induction, positions-for-labour, water-birth]
+related: [term-ctg, ctg-monitoring, term-fetal-distress, term-pinard, epidural, induction, oxytocin-drip, positions-for-labour, water-birth]
 appointment:
   - Which kind of monitoring in labour would you suggest for me, and why?
   - Does my hospital have wireless CTG?
-checked: 2026-10-29
+checked: 2026-12-12
 ---
-Your baby's heart rate is checked through labour to see how they're coping. Most babies cope well; changes in the heartbeat pattern can show one who isn't. You have a choice about how it's done, and decisions are made with you and with your consent.
+Not usually. In an uncomplicated labour the baby's heartbeat is listened to for about a minute every 15 to 30 minutes in the early stages, and more often once you're pushing. Monitoring the whole time is for when there's a concern, or you have an [epidural](epidural) or an [oxytocin drip](oxytocin-drip). The point of either is to see how the baby is coping: most cope well, and a change in the heartbeat pattern can show one who isn't. How it's done is a choice, made with you and with your consent.
 
 ## The options
 
-**Intermittent auscultation (listening at intervals).** A hand-held doppler or a Pinard (a small trumpet-shaped stethoscope) is held on your tummy for about a minute, every 15 to 30 minutes in early labour, and every 5 minutes or after every contraction once you're pushing. It's the usual approach when you're well and labour is uncomplicated.
+**Listening at intervals** (intermittent auscultation). A hand-held doppler or a [Pinard](term-pinard), a small trumpet-shaped stethoscope, is held on your tummy for about a minute: every 15 to 30 minutes in the early stages of labour, and every 5 minutes or after every contraction once you're pushing. It's the usual approach when you're well and labour is uncomplicated.
 
-**Continuous cardiotocograph (CTG).** Two discs on your tummy, held by belts, record the baby's heart rate and your contractions the whole time. It's recommended when something has been found in the pregnancy or labour that might affect how the baby copes. You'll need it with an epidural, and with an oxytocin drip during an induction.
+**Continuous monitoring** ([CTG](term-ctg), cardiotocograph). Two discs on your tummy, held by belts, record the baby's heart rate and your contractions the whole time. It's recommended when something has been found in the pregnancy or labour that might affect how the baby copes. You'll need it with an epidural, and with an oxytocin drip during an [induction](induction).
 
-**Admission CTG.** Some hospitals offer a CTG when you first arrive in labour, stopped if the pattern is normal. Studies haven't shown that doing this for everyone without problems reduces risks to the baby, and it may increase the chance of further interventions.
+**A CTG when you arrive** (admission CTG). Some hospitals offer one when you first come in, stopped if the pattern is normal. Studies haven't shown that doing this for everyone without problems reduces risks to the baby, and it may increase the chance of further interventions.
 
-**Fetal scalp electrode.** If a clear reading can't be got through your tummy, a small wire can be placed on the baby's scalp through your vagina during a vaginal examination. Your waters need to be broken, and there must be no infection risks.
+**A clip on the baby's scalp** (fetal scalp electrode). If a clear reading can't be got through your tummy, a small wire can be placed on the baby's scalp through your vagina during a [vaginal examination](vaginal-examinations). Your waters need to be broken, and there must be no infection risks.
 
 ## Things to weigh
 
@@ -48,12 +48,12 @@ Your baby's heart rate is checked through labour to see how they're coping. Most
 | Picking up changes | Less readily | More readily, which may help some babies |
 | Interventions | May mean fewer | Routine use hasn't been shown to prevent serious, rare complications; whether its "false alarms" increase caesareans is debated |
 
-Pregnancy, Birth and Baby says routine CTG is not recommended in an uncomplicated (low-risk) labour, because it can lead to unplanned interventions.
+Routine CTG is not recommended in an uncomplicated (low-risk) labour, because it can lead to unplanned interventions.
 
 ## If there are concerns
 
-You might be asked to switch from listening to CTG, or to change position, or the contractions may be slowed. A fetal scalp blood sample or scalp stimulation can give more information. If concerns continue, your team may recommend the baby is born sooner, by caesarean or with forceps or a vacuum.
+You might be asked to switch from listening to CTG, or to change position, or the contractions may be slowed. A blood sample from the baby's scalp, or rubbing the baby's head during an examination to see the heart rate respond, can give more information. If concerns continue ([fetal distress](term-fetal-distress) is the term you may hear), your team may recommend the baby is born sooner, by caesarean or with [forceps or a vacuum](assisted-birth).
 
 ## When to decide
 
-Your midwife or doctor will talk with you about monitoring before labour, often in the third trimester, and again as labour starts and progresses. If a suggested option doesn't feel right, talk with them about it.
+Your midwife or doctor will talk with you about monitoring before labour, often in the third trimester, and again as labour starts and progresses. If a suggested option doesn't feel right, say so and talk it through with them: it needs your consent. If continuous monitoring is recommended and you'd hoped to move about, ask for wireless sensors.

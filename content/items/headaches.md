@@ -13,8 +13,8 @@ sources:
   - title: Pregnancy, Birth and Baby — Headaches during pregnancy
     url: https://www.pregnancybirthbaby.org.au/pregnancy/health-conditions-and-complications/headaches-during-pregnancy
   - title: healthdirect — Headaches
-    url: https://www.healthdirect.gov.au/headaches
-related: [severe-headache, vision-changes, signs-of-pre-eclampsia]
+    url: https://www.healthdirect.gov.au/symptoms/aches-and-pains/headaches
+related: [severe-headache, vision-changes, signs-of-pre-eclampsia, paracetamol, migraine-medicines, ibuprofen-and-nsaids]
 appointment:
   - Can we talk about how often I'm getting headaches?
 checked: 2026-10-29
@@ -25,18 +25,21 @@ Mild headaches are common in pregnancy, most of all in the first few months, whe
 
 If you get migraines, pregnancy may change them: up to 7 in 10 people who get migraines find they improve, usually in the second and third trimesters.
 
-Try rest and fluids first: a drink of water, a nap or rest with your eyes closed, a cold or heat pack on your forehead or neck, a walk in fresh air. If it doesn't settle, you can take paracetamol, for the shortest time you can. It's best not to take anti-inflammatories such as ibuprofen or aspirin; check with your doctor, pharmacist or midwife before taking any medicine.
+Try rest and fluids first: a drink of water, a nap or rest with your eyes closed, a cold or heat pack on your forehead or neck, a walk in fresh air. If it doesn't settle, yes, you can take [paracetamol](paracetamol), for the shortest time you can. It's best not to take [anti-inflammatories such as ibuprofen](ibuprofen-and-nsaids) or aspirin. If you use something stronger for migraines, check it before your next one: see [Migraine medicines](migraine-medicines).
 
 ## Call 000 or go to emergency
 
-Call triple zero (000) and ask for an ambulance, or go to your nearest hospital emergency department, if you have a sudden, severe headache, or a headache with vomiting, confusion, a stiff neck, fever, loss of balance, a seizure or changes in your vision.
+Call 000, or go to your nearest emergency department, if you have:
+
+- a sudden, severe headache
+- a headache with vomiting, confusion, a stiff neck, a fever, loss of balance, a seizure or changes in your vision
 
 ## Contact your hospital now
 
-After 20 weeks, a headache can be a sign of pre-eclampsia. Call your doctor or midwife straightaway if you have a very bad headache, blurred vision, pain below your ribs, vomiting, or sudden swelling of your face, hands or feet.
+Seek medical help immediately for a severe headache that isn't usual for you, at any stage.
 
-If you have a severe headache that isn't usual for you, seek medical help immediately.
+After 20 weeks a headache can be a sign of pre-eclampsia, and the test is paracetamol: contact your doctor, midwife or hospital immediately about a headache it doesn't shift, or one that comes with blurred vision, pain below your ribs, vomiting, or sudden swelling of your face, hands or feet. [A severe headache that won't go](severe-headache) has the detail.
 
 ## See your doctor or midwife
 
-Tell your doctor or midwife if you start getting frequent headaches. If your headaches are different to your past headaches, speak to your doctor.
+Tell your doctor or midwife if you're getting headaches often, or they're different from the ones you used to get.

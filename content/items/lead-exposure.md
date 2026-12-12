@@ -3,38 +3,43 @@ id: lead-exposure
 title: Lead
 type: can-i
 topic: activities
-ask: How would I be exposed to lead, and does it reach the baby?
-aliases: [lead, lead paint, lead poisoning, old pipes, lead in soil, Broken Hill, Mount Isa, Port Pirie, lead crystal, imported ceramics, shooting range]
+ask: Should I worry about lead in our old house?
+aliases: [lead, lead paint, lead poisoning, old pipes, lead in soil, Broken Hill, Mount Isa, Port Pirie, imported cosmetics, lead lighting, shooting range, fishing sinkers]
 who: carrying
 stakes: high
-summary: "Keep it as low as you can: there's no safe level of lead, it crosses the placenta, and unborn babies are among those at highest risk."
+summary: "Only if something puts you near it: a house built before about 1970 that's being sanded or stripped, old plumbing, a lead-using job or hobby, or living in Broken Hill, Mount Isa or Port Pirie. Then keep exposure as low as you can, because lead crosses the placenta and no level is safe."
 verdict: avoid
 sources:
   - title: healthdirect — Lead exposure and poisoning
     url: https://www.healthdirect.gov.au/healthy-living/toxins-and-poisoning/lead-poisoning
   - title: Pregnancy, Birth and Baby — Toxic household products to avoid during pregnancy
     url: https://www.pregnancybirthbaby.org.au/pregnancy/nutrition-and-lifestyle/toxic-household-products-to-avoid-during-pregnancy
-related: [painting-and-renovating, gardening, chemicals-at-work]
-checked: 2026-10-29
+related: [painting-and-renovating, gardening, chemicals-at-work, safe-job-and-no-safe-job-leave]
+appointment:
+  - Should I have a blood test for lead?
+checked: 2026-12-12
 ---
-Keep your exposure as low as you can. Lead is a poison, there's no safe level of exposure, and the risk of lead poisoning is highest for unborn babies, infants and children. If you're pregnant, lead can cross the placenta to your baby.
+For most people, no: lead is a risk when something disturbs it or your work or hobby uses it. It matters if any of these is you:
+
+- your home was built before about 1970 and old paint is being sanded, stripped or is flaking
+- the plumbing is old
+- you work with lead (batteries, lead-based spray paint) or have a hobby that uses it (lead lighting, pottery glazes, shooting, fishing weights)
+- you use imported cosmetics, or traditional Chinese or Indian herbal medicines
+- you live in Broken Hill, Mount Isa or Port Pirie, the three cities where lead is mined
+
+If so, the aim is to keep your exposure as low as you can.
 
 ## Why
 
-Lead gets in when you breathe in or swallow contaminated dust, soil, food or water. In Australia it can be found in:
-
-- house paint in homes built before about 1970
-- old plumbing, which can contaminate water
-- imported toys and cosmetics, and some traditional Chinese and Indian herbal medicines
-- hobbies such as lead lighting, pottery glazes, shooting and fishing weights
-- some jobs, such as work with batteries or lead-based spray paint
-- the mining cities of Broken Hill, Mount Isa and Port Pirie
+Lead is a poison with no safe level, and it gets in when you breathe in or swallow contaminated dust, soil, food or water. In pregnancy it crosses the placenta, and the risk of lead poisoning is highest for unborn babies, infants and children.
 
 ## What to do
 
-- **Avoid renovations that involve lead-based paint.** Have old paint tested, and removed by a professional if needed.
-- **Have your water tested** if your pipes are old.
-- **Dust and mop with a damp cloth**, and wash your hands regularly.
-- **Check imported cosmetics** before you buy.
-- **Iron, calcium and vitamin C** in your diet help reduce lead absorption.
+- **Don't sand or strip old paint, and stay away while anyone else does.** Have the paint tested first, and removed by a professional if it contains lead. See [painting and renovating](painting-and-renovating).
+- **Old pipes:** you can have your water tested for lead.
+- **Keep dust down:** dust and mop with a damp cloth, and wash your hands regularly.
+- **A lead job or hobby:** cut it back or put it away for now, and if it's your job, tell your employer you're pregnant: see [chemicals at work](chemicals-at-work).
+- **Check imported cosmetics and toys** before you buy.
+- **Eat well:** iron, calcium and vitamin C in your diet reduce how much lead you absorb.
+- **In Broken Hill, Mount Isa or Port Pirie,** tell your doctor or midwife you live there; they can arrange a blood test.
 - **See your doctor** if you think you've been exposed. They can arrange a blood test. The Poisons Information Centre is on 13 11 26.

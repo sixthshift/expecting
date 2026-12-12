@@ -1,11 +1,15 @@
 ---
 id: thank-you-notes
-title: Thank-you notes without the stress
+title: Thank-you notes
+ask: How do we keep track of gifts and thank people without it becoming a job?
+aliases: [thank-you cards, gift list, who gave what, thank you notes for baby gifts, baby shower thank yous]
 summary: "Keep one list of who gave what from now on, and get the cards ready before the birth so thanking people is quick."
 weeks: [28, 40]
 type: moment
 topic: celebrations
+stakes: low
 extra: thank-you-notes
+related: [baby-shower, birth-announcement, help-network, meal-train]
 tasks:
   - id: start-gift-list
     title: Start a shared list of gifts and who gave them
@@ -18,7 +22,7 @@ tasks:
 ---
 Gifts start arriving well before the baby: at the shower, in the post, dropped at the door. Thanking people is lovely; trying to remember months later who gave the tiny knitted hat is not.
 
-**One list, from now on.** Keep it somewhere you can both add to from your phones:
+**One list, from now on.** Keep it somewhere you can both add to from your phones. Gifts, under Your people in the Drawer, is made for it:
 
 - **Who** it came from.
 - **What** it was (and if it was a group gift, who was in on it).

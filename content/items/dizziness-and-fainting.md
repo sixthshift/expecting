@@ -8,37 +8,43 @@ aliases: [lightheaded, faint, fainting, passing out, low blood pressure, hypoten
 weeks: [1, 42]
 who: carrying
 stakes: high
-summary: "Blood pressure normally drops in pregnancy and can leave you light-headed, but in early pregnancy fainting or dizziness can be a sign of an ectopic pregnancy and needs emergency care."
+summary: "Yes: blood pressure drops in pregnancy, and going light-headed as you stand up is the usual result. In early pregnancy, though, fainting, dizziness, bleeding or belly pain can be a sign of an ectopic pregnancy and needs emergency care."
 sources:
   - title: Pregnancy, Birth and Baby — Low blood pressure during pregnancy
     url: https://www.pregnancybirthbaby.org.au/pregnancy/health-conditions-and-complications/low-blood-pressure-during-pregnancy
   - title: The Royal Women's Hospital — Common concerns in early pregnancy
     url: https://www.thewomens.org.au/health-information/pregnancy-and-birth/a-healthy-pregnancy/common-concerns-in-early-pregnancy
   - title: healthdirect — Ectopic pregnancy
-    url: https://www.healthdirect.gov.au/ectopic-pregnancy
+    url: https://www.healthdirect.gov.au/life-stages/pregnancy-and-post-natal-health/ectopic-pregnancy
   - title: healthdirect — Warning signs during pregnancy
-    url: https://www.healthdirect.gov.au/warning-signs-during-pregnancy
-related: [cramping-and-pain-in-early-pregnancy, shoulder-tip-pain, racing-heartbeat, heavy-bleeding]
+    url: https://www.healthdirect.gov.au/life-stages/pregnancy-and-post-natal-health/warning-signs-during-pregnancy
+related: [cramping-and-pain-in-early-pregnancy, shoulder-tip-pain, racing-heartbeat, heavy-bleeding, ectopic-pregnancy, sleeping-on-your-back, anaemia-in-pregnancy, standing-up-quickly]
 appointment:
   - Can we talk about my blood pressure?
-checked: 2026-10-29
+checked: 2026-12-12
 ---
 ## What's usual
 
-It's common for blood pressure to fall below normal in the first trimester and keep falling in the second; it rises back towards your pre-pregnancy level by the time the baby is born. Low blood pressure can leave you tired and feeling faint (syncope: feeling faint and passing out). It's common and not usually a cause for concern, but in rare cases it can be dangerous.
+Yes, it's normal. Blood pressure commonly falls in the first trimester and keeps falling in the second, then climbs back towards where it started by the time the baby is born. Low blood pressure can leave you tired and light-headed, and now and then someone passes out. It's common and not usually a cause for concern.
 
-You're most likely to feel faint when you get up quickly from a chair or a hot bath, or stand for too long. In late pregnancy, lying on your back can make you feel faint; turning onto your side helps.
+The usual pattern is a wave of faintness when you get up quickly from a chair, the bed or a hot bath, or after standing a long time, that clears once you sit or lie down. In late pregnancy lying flat on your back can do it too; turning onto your side helps.
 
-To avoid it: drink plenty of water, stand up slowly after sitting or when getting out of bed or the bath, have something to eat at regular intervals, lie on your side instead of your back, and try not to stand for long periods (if you need to stand, leg exercises and support stockings can improve your blood flow). At the first sign of feeling faint, sit or lie down until it passes.
+To head it off:
+
+- stand up slowly
+- drink plenty of water, and eat at regular intervals
+- lie on your side, not your back
+- try not to stand for long; if you have to, move your legs, and support stockings help the blood back up
+- at the first sign, sit or lie down until it passes
+
+**For the partner:** if your partner says they feel faint, get them sitting or lying down until it passes.
 
 ## Call 000 or go to emergency
 
-If you're in early pregnancy and you faint, feel dizzy, or have bleeding or abdominal pain, it could be a sign of an ectopic pregnancy. Go straight to your nearest emergency department, or call triple zero (000) for an ambulance (Pregnancy, Birth and Baby; healthdirect's ectopic pregnancy page says the same for dizziness or fainting).
+If you're in early pregnancy and you faint, feel dizzy, or have bleeding or abdominal pain, it could be a sign of an [ectopic pregnancy](ectopic-pregnancy). Go straight to your nearest emergency department, or call triple zero (000) for an ambulance. [Pain in the tip of your shoulder](shoulder-tip-pain) is another of its signs.
 
 ## See your doctor or midwife
 
-Later in pregnancy, contact your doctor or midwife if you have frequent dizziness or fainting. If you feel dizzy or faint, call your midwife, or the Pregnancy, Birth and Baby helpline on 1800 882 436.
+Later in pregnancy, contact your doctor or midwife if you're often dizzy or you faint.
 
-## Mention it at your next visit
-
-If you notice symptoms of low blood pressure, let your midwife or doctor know; you can also discuss your blood pressure at your regular antenatal checks.
+At any stage, tell your midwife or doctor that you've been feeling faint; they can check your blood pressure at your next visit. If you feel dizzy and want to talk it through now, call your midwife, or the Pregnancy, Birth and Baby helpline on 1800 882 436.

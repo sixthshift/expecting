@@ -4,30 +4,38 @@ title: Phones, wifi, microwaves and laptops
 type: can-i
 topic: activities
 ask: Is my phone, the wifi or the microwave bad for the baby?
-aliases: [mobile phone, phone on belly, wifi, 5G, EMF, radiation from phone, microwave oven, laptop on belly, headphones on bump, Bluetooth, induction cooktop, power lines, electric blanket EMF]
+aliases: [mobile phone, phone on belly, wifi, 5G, EMF, radiation from phone, microwave oven, laptop on belly, Bluetooth, phone in pocket]
 who: carrying
 stakes: low
-summary: "Yes, they're fine: a review by the Australian Radiation Protection and Nuclear Safety Agency (ARPANSA) found no or little association between radiofrequency exposure and pregnancy outcomes, and microwave ovens used according to the manufacturer's instructions and in good working order have no established health effect."
+summary: "No. Australia's radiation safety agency finds no established evidence that phones, wifi or a working microwave oven harm health, and its review of the pregnancy studies found little or no link with pregnancy outcomes."
 verdict: yes
 sources:
   - title: ARPANSA — Effects of radiofrequency electromagnetic field exposure on adverse pregnancy outcomes
     url: https://www.arpansa.gov.au/effects-radiofrequency-electromagnetic-field-exposure-adverse-pregnancy-outcomes-human-observational-studies
+  - title: ARPANSA — Mobile phones and health
+    url: https://www.arpansa.gov.au/understanding-radiation/radiation-sources/more-radiation-sources/mobile-phones
+  - title: ARPANSA — Wi-fi and health
+    url: https://www.arpansa.gov.au/understanding-radiation/radiation-sources/more-radiation-sources/wi-fi
   - title: ARPANSA — Microwave ovens and health
     url: https://www.arpansa.gov.au/understanding-radiation/radiation-sources/more-radiation-sources/microwave-ovens
-related: [computer-screens, airport-scanners, medical-x-rays-and-ct, electric-blankets]
-checked: 2026-10-29
+related: [computer-screens, airport-scanners, medical-x-rays-and-ct, electric-blankets, plastics-and-bpa]
+checked: 2026-12-12
 ---
-Yes. A review by the Australian Radiation Protection and Nuclear Safety Agency (ARPANSA) found no or little association between radiofrequency exposure, such as from mobile phones, and pregnancy outcomes, and microwave ovens have no established health effect when used and kept as they should be. There's no specific Australian advice on wifi or laptops in pregnancy.
+No. Use them as you always have.
+
+- **Your phone,** in your hand, your pocket or resting on the bump: no established evidence that it causes any health effect.
+- **Wifi:** the same. Wifi devices are low-powered, and ARPANSA's measurements in schools found exposure much lower than the public limit.
+- **The microwave:** no established evidence of any health effect when it's used as the maker says and is in good working order.
+- **A laptop:** see [screens, laptops and office work](computer-screens).
 
 ## Why
 
-ARPANSA, Australia's radiation protection agency, reviewed 18 studies (a 2024 review) of radiofrequency electromagnetic field exposure and pregnancy outcomes, mostly self-reported mobile phone use, distance from mobile base stations and some jobs. Overall it found "no or little association" between exposure and pregnancy outcomes. ARPANSA notes the evidence was low to very low certainty, and the studies had limits, such as relying on people reporting how much they used their phone.
+These devices all use radio waves. Australia's radiation safety agency has reported on a review of the pregnancy research in particular: 18 studies, of phone use, living near phone towers and exposure at work, against preterm birth, small babies, miscarriage and stillbirth. The conclusion: little or no association, and no substantiated evidence that exposure below the safety limits causes harm in pregnancy.
 
-One finding to know about: in the general-public studies, phone use wasn't linked to preterm birth or low birth weight, but there was an association with a baby being small for gestational age (relative risk 1.13).
-
-On microwave ovens, ARPANSA says there is "no established evidence" that they cause any health effects when used according to the manufacturer's instructions and kept in good working order. The fact sheet isn't specific to pregnancy.
+It is honest about the limits of that. The evidence is of low to very low certainty, partly because the studies rely on people reporting how much they used their phones. Phone use wasn't linked to preterm birth or low birth weight; one pooled result did show a small association with babies who were small for their dates. The agency weighed that with the rest and its overall finding is the one above.
 
 ## What to do
 
-- **Use the microwave as the manufacturer says.** Check that the door isn't damaged, fits squarely and opens and closes smoothly. If it doesn't fit squarely or shows damage or corrosion, ARPANSA says to have it repaired by a qualified technician or replace it.
-- **Keep the door and seals clean.** Use water and a mild detergent, not abrasive pads.
+- **Nothing you have to.** If you'd feel better with less, distance is what cuts exposure most: keep the phone a little away from your head and body.
+- **The microwave:** use it if the door closes squarely and the door, hinges and seals are clean and undamaged. If the door is bent, corroded or doesn't shut properly, have it repaired or replace it. That goes for everyone, pregnant or not.
+- **What you heat the food in** matters more than the oven: see [plastics](plastics-and-bpa).

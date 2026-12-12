@@ -4,10 +4,10 @@ title: My Health Record and the baby's health record book
 type: guide
 topic: paperwork
 ask: What is the baby's blue book, and should we set up My Health Record?
-aliases: [blue book, child health record, infant health record, My Health Record newborn, red book, green book]
+aliases: [blue book, child health record, infant health record, My Health Record newborn, red book, green book, purple book, yellow book]
 weeks: [36, 42]
 stakes: low
-summary: "The coloured infant health record book comes in the hospital's newborn pack and goes to every appointment; you can also get a My Health Record for your baby."
+summary: "The coloured book in the hospital's newborn pack is the baby's paper health record: take it to every appointment. My Health Record is the digital one, and yes, set it up: it's one tick on the Newborn Child Declaration you're already filling in."
 sources:
   - title: Pregnancy, Birth and Baby — Your baby's infant health record
     url: https://www.pregnancybirthbaby.org.au/healthcare-and-services/medicare-insurance-and-digital-services/infant-health-record
@@ -15,23 +15,23 @@ sources:
     url: https://www.pregnancybirthbaby.org.au/healthcare-and-services/medicare-insurance-and-digital-services/my-health-record
   - title: Services Australia — Enrolling your baby in Medicare
     url: https://www.servicesaustralia.gov.au/enrolling-your-baby-medicare
-related: [medicare-enrol-baby]
-checked: 2026-10-29
+related: [medicare-enrol-baby, proof-of-birth, newborn-checks, immunisation-requirements-for-payments, pregnancy-health-record]
+checked: 2026-12-12
 ---
-Two different records start when your baby is born: a paper book and a digital record. They do different jobs.
+Two records start when your baby is born: a paper book you carry, and a digital record you don't have to. You want both, and neither takes any work.
 
-## The infant health record book
+## The book
 
-It's a coloured book that records your baby's growth and development, vaccinations and health issues, from birth to when they start school. It's in the newborn information pack you get in hospital. Its colour depends on where you live, according to Pregnancy, Birth and Baby: blue in the ACT, NSW, SA and Tasmania; red in Queensland; green in Victoria; purple in WA; yellow in the NT.
+It's a coloured book in the newborn information pack the hospital gives you, and what colour depends on where the baby is born: **blue** in NSW, the ACT, SA and Tasmania; **red** in Queensland; **green** in Victoria; **purple** in WA; **yellow** in the NT. People call it by its colour.
 
-Take it to every appointment: doctor, midwife, child health nurse, specialists, dentist, immunisation clinic, hospital, and childcare or school. Health professionals record weight and measurements in it, and you can add things yourself, such as medicines or milestones. It also has tips on registering the birth and a place for your family's health history. Keep it safe, as it's a permanent record. If you lose it, ask your doctor or child health nurse how to get a new one.
+It holds the details of the birth, the baby's growth and development, vaccinations, when the health checks are due, and any illnesses or injuries, from birth until they start school. The nurse or doctor writes the weight and measurements in it at each visit, and you can write in it too: medicines, milestones, your family's health history.
 
-## My Health Record for your baby
+**Take it to every appointment:** the GP, the child health nurse, a specialist, the immunisation clinic, hospital. It's a permanent record, so keep it somewhere it won't get lost. If it does, ask your doctor or child health nurse how to get another.
 
-My Health Record is a secure digital record that you and your healthcare providers can add to. You can get one for your newborn by completing the Newborn Child Declaration form in your newborn information pack, or by registering your newborn when you enrol your baby for Medicare. Providers can add immunisations, allergies and other health issues, and you can add developmental milestones.
+## My Health Record
 
-## Your own record
+My Health Record is the government's secure digital health record, kept for life. For the baby, set it up: it means the vaccinations, test results and hospital summaries are in one place that any doctor treating them can see, including one who has never met them, in an emergency or away from home.
 
-Pregnancy Birth and Baby says that during pregnancy, with many providers, tests and scans, My Health Record helps your doctor see relevant information. It can store test and scan reports and pathology reports.
+You don't apply separately. Say yes to it on the [Newborn Child Declaration](proof-of-birth) form from the hospital, or when you [enrol the baby in Medicare](medicare-enrol-baby). After that, their doctors add to it, and you can add milestones yourself. You control who sees it, and you can delete it at any time. From 14, it becomes theirs to manage.
 
-The Newborn Child Declaration form is also the proof of birth you use to enrol your baby in Medicare; a doctor or midwife must sign its last page.
+It doesn't replace the book, or the records your doctors keep: the book still goes to every appointment.

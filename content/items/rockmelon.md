@@ -18,18 +18,22 @@ sources:
     url: https://www.foodstandards.gov.au/consumer/prevention-of-foodborne-illness/Food-safety-for-vulnerable-populations
   - title: Pregnancy, Birth and Baby — Foods to avoid when pregnant
     url: https://www.pregnancybirthbaby.org.au/pregnancy/nutrition-and-lifestyle/foods-to-avoid-when-pregnant
-related: [pre-cut-fruit-and-salads, fruit-and-vegetables]
-checked: 2026-10-29
+  - title: NSW Food Authority — Rockmelons
+    url: https://www.foodauthority.nsw.gov.au/consumer/food-extra-care/rockmelons
+related: [pre-cut-fruit-and-salads, fruit-and-vegetables, canned-food, listeria-foods]
+checked: 2026-12-12
 ---
-No. Rockmelon (cantaloupe) is on the avoid list from Food Standards Australia New Zealand (FSANZ), Pregnancy, Birth and Baby and the NSW Food Authority alike. The NSW Food Authority calls it "do not eat (high risk)".
+No. Rockmelon (cantaloupe) is the one whole fruit on the pregnancy avoid list.
 
 ## Why
 
-The rough rind can trap bacteria, and cutting the melon can carry them into the flesh. Rockmelon may contain listeria or salmonella. Listeria can grow even in the fridge, and in pregnancy it can cause miscarriage, premature birth or stillbirth.
+Its rough, netted rind can trap bacteria, and the knife carries them into the flesh as you cut. Rockmelon has been linked to outbreaks of both salmonella and [listeria](listeria-foods) in Australia. Listeria can grow even in the fridge, and in pregnancy it can cause miscarriage, premature birth or stillbirth.
 
 ## What to do
 
-- **Choose other fruit.** FSANZ suggests tree fruits such as mango, orange and apple, or tinned fruit, instead.
-- **Wash whole fruit well** before eating it, and keep any cut leftovers in the fridge and eat them within a day.
-- **Skip pre-cut fruit from a shop**, including fruit salads: pre-prepared or pre-packaged fruit salads are on the avoid list too.
-- **Already eaten some?** Listeria symptoms can be mild, like the flu: fever, headache, tiredness, aches. FSANZ says to seek medical attention immediately if you have them while pregnant. If you're worried about something you've eaten, call your maternity care provider or doctor.
+- **A whole rockmelon you wash and cut yourself** is still rockmelon: the advice is to avoid it, with no exception for home.
+- **Honeydew and watermelon** aren't named on any of the lists. Bought whole, they come under the rule for all whole fruit: fine, washed well before you cut. Bought already cut, any melon is [pre-cut fruit](pre-cut-fruit-and-salads), which is on the avoid list.
+- **Easy swaps:** mango, oranges, apples, or tinned fruit.
+- **At a fruit platter,** take the whole fruit and leave the cut melon.
+
+If you've already eaten some, listeriosis is rare. Symptoms usually start about 3 weeks later, though it can be anywhere from 3 to 70 days, and can look like a mild flu: fever, headache, tiredness, aches. They may seem mild in pregnancy, but if you get them, seek medical attention immediately. If you're only worried about something you ate, call your midwife or doctor.

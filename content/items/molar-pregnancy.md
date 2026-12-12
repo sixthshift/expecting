@@ -4,42 +4,60 @@ title: Molar pregnancy
 type: guide
 topic: loss
 ask: "They said it's a molar pregnancy. What is that and why the follow-up?"
-aliases: [molar pregnancy, hydatidiform mole, gestational trophoblastic disease, GTD, hCG follow-up, choriocarcinoma]
+aliases: [molar pregnancy, hydatidiform mole, gestational trophoblastic disease, GTD, GTN, hCG follow-up, choriocarcinoma, contraception after molar pregnancy]
 weeks: [4, 16]
 stakes: high
-summary: "A rare pregnancy loss where abnormal cells grow instead of a baby; the tissue must be removed, then weekly human chorionic gonadotropin (hCG) blood tests until normal and monthly for another 6 months, and you wait for your doctor's all-clear before trying again."
+summary: "A rare pregnancy loss in which the cells that should form the placenta grow abnormally and no baby can develop; the tissue is removed, then blood tests track your pregnancy hormone until it is normal, and you are advised not to get pregnant until your doctor gives the all-clear, because a new pregnancy would make the tests hard to read."
 sources:
   - title: Pregnancy, Birth and Baby — Molar pregnancy
-    url: https://www.pregnancybirthbaby.org.au/pregnancy-and-infant-loss/pregnancy-loss/molar-pregnancy
-related: [miscarriage, loss-support-services, pregnancy-after-loss]
-checked: 2026-10-29
+    url: https://www.pregnancybirthbaby.org.au/pregnancy-and-infant-loss/pregnancy-loss-and-miscarriage/molar-pregnancy
+  - title: Pregnancy, Birth and Baby — Pregnancy loss and miscarriage support services
+    url: https://www.pregnancybirthbaby.org.au/pregnancy-and-infant-loss/pregnancy-loss-and-miscarriage/miscarriage-and-pregnancy-loss-support-services
+related: [miscarriage, term-hcg, miscarriage-management-options, loss-support-services, partner-after-a-loss, pregnancy-after-loss]
+checked: 2026-12-12
 ---
-A molar pregnancy is a rare type of pregnancy loss. An egg is fertilised but a baby doesn't develop; instead, the cells that normally form the placenta grow into a clump of abnormal cells. It's also called a hydatidiform mole or gestational trophoblastic disease (GTD). It wasn't caused by anything you did or didn't do.
+A molar pregnancy is a rare kind of pregnancy loss. An egg is fertilised, but the cells that would normally form the placenta grow into a cluster of abnormal cells instead, and a baby can't develop. You may see it written as a hydatidiform mole; it is one of a group of conditions called gestational trophoblastic disease (GTD). It wasn't caused by anything you did or didn't do.
+
+It is a strange thing to be told: most people have never heard of it, and it comes with a loss and with months of follow-up at once.
 
 ## Complete or partial
 
 - In a **complete** molar pregnancy, no embryo develops at all.
-- In a **partial** molar pregnancy, a fetus can develop but is abnormal and cannot survive.
+- In a **partial** molar pregnancy, a fetus can begin to develop, but it is abnormal and cannot survive.
+
+Which one you had decides how long the follow-up is, so ask if you haven't been told.
 
 ## How it's found
 
-The pregnancy hormone human chorionic gonadotropin (hCG) is still made, often at higher-than-normal levels, so you can feel pregnant, with sore breasts and morning sickness that can be severe. Other signs can include vaginal bleeding, a dark discharge, or a uterus that's larger than expected. Some people have no symptoms and find out at a routine ultrasound, or after a miscarriage or termination when the tissue is examined. Your doctor may order an ultrasound and a blood test for your hCG level.
+Your body still makes the pregnancy hormone, [hCG](term-hcg), often more of it than usual, so you can feel very pregnant: sore breasts, and morning sickness that can be severe. The most common signs are vaginal bleeding, heavy or light, severe nausea and vomiting, and tummy pain or swelling. Your doctor or midwife may notice your uterus is larger than expected for your dates. Some people also have thyroid problems, shortness of breath, or pre-eclampsia.
+
+Some have no symptoms and find out at their first routine scan. Others find out after a miscarriage or termination, when the tissue is examined. It is confirmed with an ultrasound and a blood test for hCG.
 
 ## Treatment
 
-A molar pregnancy needs to be removed to avoid complications. A specialist removes the tissue with a dilatation and curettage (D&C), usually under general anaesthetic, and you can usually go home the same day. The tissue is tested in a laboratory. For most people, that's enough treatment.
-
-Sometimes some molar tissue stays and grows deeper into the uterus and spreads (an invasive mole), which needs more treatment. Rarely, it turns into a cancer called choriocarcinoma, which also needs more treatment.
+The tissue has to be removed, to avoid complications. A specialist does this in a hospital or clinic with a curette, usually under general anaesthetic, like the [operation after a miscarriage](miscarriage-management-options), and you can usually go home the same day. The cells are tested in a laboratory. For most people that is all the treatment needed.
 
 ## Why the follow-up
 
-The follow-up checks that the molar tissue has completely gone:
+Sometimes a little molar tissue stays behind and keeps growing. This is called gestational trophoblastic neoplasia (GTN) and it needs treatment. In some cases it grows deeper into the uterus and spreads (an invasive mole); rarely, it becomes a cancer called choriocarcinoma. Both are treated.
 
-- **weekly blood tests** for your hCG level until it returns to normal
-- then **monthly blood tests for another 6 months**
+The sign of it is hCG that stays high. So you have blood tests to watch it fall:
 
-A molar pregnancy doesn't affect your chances of getting pregnant again, but you'll be advised to wait for your doctor's all-clear before trying. Ask your specialist about the best contraception while you wait.
+- **After a partial molar pregnancy:** weekly blood tests until your hCG is back to normal.
+- **After a complete molar pregnancy:** weekly blood tests until your hCG is back to normal, then monthly tests for another 6 months.
+
+## Why you can't try again yet
+
+A new pregnancy makes hCG too. If you conceived during the follow-up, your level would rise, and nobody could tell whether that was a pregnancy or molar tissue growing back. That is the whole reason for the wait: it is very important to use contraception until your doctor gives you the all-clear. Ask them which contraception is best for you in the meantime.
+
+A molar pregnancy doesn't affect your chance of getting pregnant again. The chance of another molar pregnancy is slightly higher, so when you are pregnant or trying, tell your doctor you've had one.
+
+## When to get help
+
+Keep every blood test, even when you feel well: the tests are how a problem is found. See your doctor or midwife about any symptom that worries you between tests. The pages cited here don't list warning signs for after the procedure, so ask your specialist before you go home what bleeding to expect, what should bring you back, and who to call after hours.
 
 ## The waiting
 
-Losing a pregnancy can be devastating however it happens, and the long follow-up can make it hard to move forward. You may feel sad, shocked and confused, especially if you'd never heard of this before, and anxious about the future. Give yourself time to grieve, and talk with supportive family and friends.
+You have lost a pregnancy, and instead of being left to grieve you are sent for blood tests, month after month, and told to put the next one off. Feeling sad, shocked, worried about your health and anxious about the future, all at once, is what this does to people. Your partner is waiting through it too; the appointments are easier with two.
+
+The Pink Elephants pregnancy loss line, delivered by PANDA, is 1300 726 306, and Red Nose Grief and Loss is on 1300 308 307, 24 hours a day. More in [Who to call after a loss](loss-support-services).

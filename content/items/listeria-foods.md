@@ -3,8 +3,8 @@ id: listeria-foods
 title: Listeria and the foods that carry it
 type: can-i
 topic: food
-ask: What is listeria and why does everyone keep mentioning it?
-aliases: [listeriosis, listeria, food poisoning in pregnancy]
+ask: What is listeria, and which foods do I avoid because of it?
+aliases: [listeriosis, listeria, food poisoning in pregnancy, foods to avoid, what can't I eat]
 who: carrying
 stakes: high
 summary: "Listeria grows in the fridge and can cause miscarriage, premature birth or stillbirth; avoid chilled ready-to-eat foods, and eat food freshly cooked and hot."
@@ -14,8 +14,12 @@ sources:
     url: https://www.foodstandards.gov.au/consumer/prevention-of-foodborne-illness/bacteria-foodborne-illness/listeria
   - title: NSW Food Authority — Why avoid certain foods
     url: https://www.foodauthority.nsw.gov.au/consumer/food-risk-you/pregnancy/why-avoid-certain-foods
-related: [soft-cheese, deli-meats, pate, sushi, pre-cut-fruit-and-salads, leftovers]
-checked: 2026-10-29
+  - title: Food Standards Australia New Zealand — Food safety for vulnerable people
+    url: https://www.foodstandards.gov.au/consumer/prevention-of-foodborne-illness/Food-safety-for-vulnerable-populations
+  - title: NSW Food Authority — Foods to eat or avoid when pregnant
+    url: https://www.foodauthority.nsw.gov.au/consumer/food-risk-you/pregnancy/foods-to-eat-or-avoid-when-pregnant
+related: [listeria, soft-cheese, deli-meats, pate, sushi, pre-cut-fruit-and-salads, leftovers, takeaway-and-eating-out, christmas-barbecues-and-parties]
+checked: 2026-12-12
 ---
 ## Why
 
@@ -27,14 +31,16 @@ What makes listeria different is that it keeps growing in the fridge. So the ris
 
 Avoid, especially:
 
-- cold meats from deli counters and sandwich bars, and packaged sliced meats
-- cold cooked chicken
-- raw oysters, sashimi, sushi, smoked seafood and cooked ready-to-eat prawns
-- soft cheeses like brie, camembert, ricotta, blue and feta, unless thoroughly cooked
-- refrigerated pâté and meat spreads
-- pre-prepared or pre-packaged salads, pre-cut fruit, rockmelon and raw seed sprouts
-- soft-serve ice cream and unpasteurised juice
+- [cold meats](deli-meats) from deli counters and sandwich bars, and packaged sliced meats
+- [cold cooked chicken](cold-cooked-chicken)
+- raw [oysters](oysters), [sashimi](sashimi-and-raw-fish), shop-bought [sushi](sushi), [smoked seafood](smoked-salmon) and cooked ready-to-eat [prawns](prawns)
+- [soft cheeses](soft-cheese) like brie, camembert, ricotta, blue and feta, unless thoroughly cooked
+- refrigerated [pâté](pate) and meat spreads
+- [pre-prepared or pre-packaged salads and pre-cut fruit](pre-cut-fruit-and-salads), including from [buffets and salad bars](salad-bars-and-buffets), [rockmelon](rockmelon) and raw [seed sprouts](sprouts)
+- [pre-made sandwiches and wraps](pre-packaged-sandwiches)
+- [soft-serve ice cream](soft-serve), [unpasteurised juice](unpasteurised-juice) and [raw milk](raw-milk)
+- [hummus and tahini](hummus-and-tahini), and raw or lightly cooked [enoki mushrooms](enoki-mushrooms)
 
-The rule underneath it all: freshly cooked and eaten hot is safe. Reheat food until it's steaming hot (75°C), keep your fridge at 5°C or colder, and eat leftovers within a day.
+The rule underneath it all: freshly cooked and eaten hot is safe. Reheat food until it's steaming hot (75 °C), keep your fridge at 5 °C or colder, and eat [leftovers](leftovers) within a day. Out of the house, the same rule turns into [what to order](takeaway-and-eating-out).
 
 Symptoms usually start about 3 weeks after eating, but can start anywhere from 3 to 70 days, and they can be as mild as a flu: fever, headache, tiredness, aches. If you're pregnant and get them, seek medical attention immediately.

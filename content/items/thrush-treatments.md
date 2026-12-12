@@ -16,21 +16,21 @@ sources:
     url: https://www.seslhd.health.nsw.gov.au/sites/default/files/groups/Royal_Hospital_for_Women/Mothersafe/documents/Factsheets/ThrushinPregnancyJuly152024.pdf
   - title: KEMH — Commonly used medicines and safety in pregnancy
     url: https://kemh.health.wa.gov.au/Pregnancy-and-Birth/After-your-pregnancy/Pharmacy/Medicines-in-pregnancy
-related: [antibiotics, probiotics]
+related: [thrush, antibiotics, steroid-creams, probiotics]
 checked: 2026-10-29
 ---
 Yes. Vaginal creams and pessaries containing clotrimazole (such as Canesten) or nystatin are safe in pregnancy and the treatments of choice.
 
 ## Why
 
-Thrush is twice as common in pregnancy, because of higher oestrogen and other changes in your body. It isn't harmful to the baby, but it's uncomfortable and sometimes painful, so it's worth treating.
+[Thrush](thrush) is twice as common in pregnancy, because of higher oestrogen and other changes in your body. It isn't harmful to the baby, but it's uncomfortable and sometimes painful, so it's worth treating.
 
-The single-dose oral tablet (fluconazole) is different. MotherSafe says it isn't a recommended treatment in the first trimester; after that it's a second-line option if creams haven't worked or you can't use them. Don't use it unless your doctor tells you to. If you took a single 150 mg dose before you knew, MotherSafe is reassuring about it.
+The single-dose oral tablet (fluconazole) is different. It isn't a recommended treatment in the first trimester; after that it's a second-line option if creams haven't worked or you can't use them. Don't use it unless your doctor tells you to. If you took a single 150 mg dose before you knew, the advice is reassuring.
 
 ## What to do
 
 - **See your doctor first,** even though these are sold without a prescription. Other infections, such as genital herpes or a urinary tract infection (UTI), can cause similar symptoms, and a swab may be needed.
 - **Choose the longer course.** A 6-day course of clotrimazole, or 14 days of nystatin, works better than the shorter ones.
 - **Pessaries are best inserted without the applicator.**
-- **For itch,** a low-strength hydrocortisone cream applied sparingly to the vulva for a short time is considered safe.
+- **For itch,** a low-strength hydrocortisone cream applied sparingly to the vulva for a short time is considered safe: see [steroid creams](steroid-creams).
 - **See your doctor again** if symptoms continue after treatment.

@@ -8,29 +8,38 @@ aliases: [epilepsy medicine, blood pressure tablets, thyroid medicine, thyroxine
 weeks: [1, 12]
 who: carrying
 stakes: high
-summary: "Don't stop a prescription medicine until you've spoken with your doctor: some must not be taken in pregnancy, but stopping some treatments can harm you and the baby."
+summary: "Don't stop a prescription medicine until you've spoken with your doctor, and book that conversation this week: some must not be taken in pregnancy, but stopping some treatments can harm you and the baby."
 verdict: ask
 sources:
   - title: healthdirect — Medicines during pregnancy
     url: https://www.healthdirect.gov.au/medicines/medicines-during-pregnancy
   - title: KEMH — Commonly used medicines and safety in pregnancy
     url: https://kemh.health.wa.gov.au/Pregnancy-and-Birth/After-your-pregnancy/Pharmacy/Medicines-in-pregnancy
-related: [medicines-in-pregnancy, antidepressants, asthma-inhalers, isotretinoin]
+related: [medicines-in-pregnancy, antidepressants, asthma-inhalers, epilepsy-pointer, thyroid-pointer, blood-thinners, weight-loss-injections, isotretinoin, medicines-information-lines, pre-existing-diabetes]
 appointment:
   - Does the dose of my regular medicine need to change now?
 checked: 2026-10-29
 ---
-If you take a medicine for an ongoing condition, such as asthma, depression, diabetes, epilepsy or high blood pressure, the answer is the same: don't stop taking it until you have spoken with your doctor.
+No: don't stop it until you've spoken with your doctor. Book the GP, or the specialist who prescribes it, this week, and say when you book that you're pregnant and on a regular medicine. That conversation comes before your [booking visit](booking-visit), not at it.
 
 ## Why
 
-Some prescription medicines must not be taken when you're pregnant, and others should be used carefully. But stopping some treatments can also cause problems that affect you and your baby. Your doctor weighs the medicine against the condition: if they think the medicine will cause more harm than the condition itself, they may change the medicine, change the dose or stop it altogether. They may also leave it as it is.
+A few prescription medicines must not be taken in pregnancy, and others need care. But stopping some treatments causes problems of its own, for you and the baby. Your doctor weighs the medicine against the condition: they may change the medicine, change the dose, stop it, or leave it exactly as it is.
 
-Pregnancy itself can change how your body processes medicines, which can change the amount you need.
+Pregnancy also changes how your body handles medicines, so the dose you need can change as the months go on.
 
 ## What to do
 
-- **Talk before you change anything.** King Edward Memorial Hospital's (KEMH) advice is that starting, continuing, changing or stopping a medicine in pregnancy should be discussed with a doctor, pharmacist or midwife, and the decision made with them.
-- **If you're planning a pregnancy,** it's a good idea to talk to your doctor then, if you take regular medicines.
-- **Already pregnant?** Your doctor, pharmacist or midwife can advise on what you take.
-- **For questions in between,** healthdirect's nurses are on 1800 022 222, 24 hours a day.
+- **Keep taking it until you've had the conversation,** with two exceptions that are stopped straight away: [isotretinoin (Roaccutane)](isotretinoin) and [Ozempic, Wegovy and Mounjaro](weight-loss-injections). Ring the doctor the same day for those.
+- **Take a list** of everything: prescriptions, what you buy at the pharmacy, vitamins and herbal products, with doses.
+- **Find your condition:**
+  - asthma: [inhalers and preventers](asthma-inhalers)
+  - depression or anxiety: [antidepressants](antidepressants), and [other mental health medicines](mental-health-medication)
+  - epilepsy: [pregnant with epilepsy](epilepsy-pointer)
+  - a thyroid condition: [pregnant with a thyroid condition](thyroid-pointer)
+  - blood clots or a heart valve: [blood thinners](blood-thinners)
+  - high blood pressure: [high blood pressure in pregnancy](high-blood-pressure-in-pregnancy)
+  - migraine: [migraine medicines](migraine-medicines)
+  - an autoimmune condition: [pregnant with an autoimmune condition](autoimmune-pointer)
+  - diabetes: no entry here covers insulin or metformin; your doctor or diabetes team will review them now.
+- **Questions between appointments:** ring [the medicines line for your state](medicines-information-lines), or healthdirect's nurses on 1800 022 222, 24 hours a day.

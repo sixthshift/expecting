@@ -1,6 +1,6 @@
 ---
 id: card-upright-helps
-title: Lying flat on your back isn't the best position for labour
+title: You don't have to give birth on your back
 type: card
 topic: labour
 ask: Does it matter what position I give birth in?
@@ -11,7 +11,9 @@ summary: There's no single best position, but research shows an upright position
 sources:
   - title: Pregnancy, Birth and Baby — Positions for labour and birth
     url: https://www.pregnancybirthbaby.org.au/labour-and-birth/labour/positions-for-labour-and-birth
-related: [positions-for-labour, second-stage]
+related: [positions-for-labour, second-stage, epidural]
 checked: 2026-10-29
 ---
-Pregnancy, Birth and Baby says there's no one best position, and unless there's a medical reason you can choose what's comfortable and move as you like. It used to be common to encourage giving birth lying on your back in bed, but research shows an upright position has benefits for you and your baby. In the first stage, it says lying on your back is generally not a good idea, as it can reduce your baby's blood supply and could lead to a longer labour. With an epidural you may be more limited, but you might still benefit from lying on your side rather than your back.
+It can. There's no one best position, and unless there's a medical reason you can choose what's comfortable and move as you like. But the picture from television, flat on your back on a bed, is a habit, not a rule. It used to be common to encourage it; research shows being upright has benefits for you and your baby.
+
+In the first stage, lying on your back is generally not a good idea: lying flat can reduce your baby's blood supply, and it could lead to a longer labour. With an [epidural](epidural) you may be more limited, but you might still benefit from lying on your side rather than your back. [Positions for labour](positions-for-labour) has ones to try, and to practise beforehand.

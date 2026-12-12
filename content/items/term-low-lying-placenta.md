@@ -6,15 +6,17 @@ topic: body
 ask: My scan says low-lying placenta. Is that praevia?
 aliases: [low-lying placenta, low placenta, placenta near cervix]
 stakes: medium
-summary: "A placenta within 2 cm of the cervix without covering it; one found on the 18 to 20 week scan often resolves before the baby is due."
+summary: "Not necessarily: low-lying means within 2 cm of the cervix without covering it, praevia means covering it, and a placenta found low at the morphology scan has often moved up by the time the baby is due."
 sources:
   - title: Pregnancy, Birth and Baby — About the placenta
     url: https://www.pregnancybirthbaby.org.au/pregnancy/body-changes-and-anatomy/about-the-placenta
   - title: Pregnancy, Birth and Baby — Placenta praevia
     url: https://www.pregnancybirthbaby.org.au/pregnancy/health-conditions-and-complications/placenta-praevia
-related: [term-placenta-praevia, the-placenta]
-checked: 2026-10-29
+related: [low-lying-placenta, term-placenta-praevia, bleeding-after-20-weeks, morphology-scan, the-placenta]
+checked: 2026-12-12
 ---
-A low-lying placenta is one close to your cervix (within 2 cm) without covering it. Placenta praevia is when the placenta is attached close to the cervix or covers it entirely, and it's sometimes called a low-lying placenta too.
+Not necessarily. A low-lying placenta is close to your cervix (within 2 cm) without covering it; [placenta praevia](term-placenta-praevia) is a placenta that covers the cervix. You may hear "placenta praevia" used loosely for both.
 
-One found on your 18 to 20 week ultrasound often resolves before your baby is due: as your uterus expands and your baby grows, the placenta can "move up" away from your cervix. If it is low or covering your cervix, you'll be offered extra ultrasounds, around 32 to 34 weeks, to check its final position.
+A placenta found low at the [morphology scan](morphology-scan) often resolves before your baby is due: as your uterus expands, the placenta can "move up" away from the cervix. You'll be offered another ultrasound at around 32 to 34 weeks to check where it has ended up.
+
+Until then, contact your midwife or doctor straight away about any vaginal bleeding, and tell them you have a low-lying placenta. If the bleeding is heavy, or comes with pain or contractions, call 000 and ask for an ambulance or go to your nearest hospital emergency department. More in [a low-lying placenta](low-lying-placenta).

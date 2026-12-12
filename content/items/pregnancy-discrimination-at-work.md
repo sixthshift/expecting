@@ -10,17 +10,19 @@ stakes: high
 summary: "No: the Fair Work Act bans an employer from firing you, changing your job to your disadvantage or treating you differently because you're pregnant, breastfeeding or have family responsibilities, and if you're dismissed you have 21 days to apply to the Fair Work Commission."
 sources:
   - title: Fair Work Ombudsman — Protection from discrimination at work
-    url: https://www.fairwork.gov.au/employee-entitlements/protections-at-work/protection-from-discrimination-at-work
+    url: https://www.fairwork.gov.au/employment-conditions/protections-at-work/protection-from-discrimination-at-work
   - title: Fair Work Ombudsman — Protections at work
     url: https://www.fairwork.gov.au/employment-conditions/protections-at-work
   - title: Fair Work Ombudsman — Workplace discrimination fact sheet
-    url: https://www.fairwork.gov.au/tools-and-resources/fact-sheets/rights-and-obligations/workplace-discrimination
+    url: https://www.fairwork.gov.au/tools-and-resources/fact-sheets/rights-and-responsibilities/workplace-discrimination
   - title: Fair Work Ombudsman — Returning to work from parental leave
     url: https://www.fairwork.gov.au/leave/parental-leave/after-parental-leave/returning-to-work-from-parental-leave
-related: [telling-your-employer, safe-job-and-no-safe-job-leave, returning-to-work, flexible-work-request]
+related: [telling-your-employer, safe-job-and-no-safe-job-leave, returning-to-work, flexible-work-request, changing-jobs-and-redundancy, unpaid-parental-leave]
 checked: 2026-10-29
 ---
-Under the Fair Work Act, an employer can't take adverse action against you, or against someone applying for a job, because of pregnancy, breastfeeding, or family or carer's responsibilities. The protection applies from the job application, before you start, and at any time while you work there.
+No. An employer can't take adverse action against you, or against someone applying for a job, because of pregnancy, breastfeeding, or family or carer's responsibilities. The protection applies from the job application, before you start, and at any time while you work there.
+
+If something feels off, start a written record today: dates, who said what, and the emails. It's what every body below will ask for.
 
 ## What counts as adverse action
 
@@ -40,7 +42,7 @@ Adverse action isn't always discrimination. It can be lawful when it has nothing
 
 Parental leave and the rest of your entitlements under the Fair Work Act are workplace rights. It's unlawful to take adverse action against you because you have, use or plan to use one. It's also unlawful to misrepresent them: telling a part-time employee that only full-timers get parental leave, knowing that isn't true, is against the law.
 
-After unpaid parental leave you're entitled to come back to the job you had before, even if someone else has been doing it. If you moved to a safe job or cut your hours because of the pregnancy, you return to the job you had before that. You also can't be discriminated against for breastfeeding at work.
+After unpaid parental leave you're entitled to [come back to the job you had before](returning-to-work), even if someone else has been doing it. If you moved to [a safe job](safe-job-and-no-safe-job-leave) or cut your hours because of the pregnancy, you return to the job you had before that. You also can't be discriminated against for breastfeeding at work.
 
 Separately, under the Sex Discrimination Act, employers have a positive duty to eliminate, as far as possible, discrimination on the ground of sex and sex-based harassment at work.
 

@@ -4,46 +4,41 @@ title: Being told your pregnancy is higher risk
 type: guide
 topic: special-circumstances
 ask: They've called me 'high risk'. What does that actually mean?
-aliases: [high risk pregnancy, higher risk, obstetric care, extra monitoring, complicated pregnancy]
+aliases: [high risk pregnancy, higher risk, extra monitoring, complicated pregnancy, just told high risk]
 weeks: [4, 42]
 stakes: medium
-summary: "It means there's a greater chance of problems, so your team watches more closely: more tests, scans and specialist appointments, and possibly a hospital with the right staff and equipment for the birth."
+summary: "It means a greater chance of a problem, not that one is happening: you'll be watched more closely. Ask what put you on the list and what changes from here; the detail of the care is in the higher-risk guide."
 sources:
   - title: Pregnancy, Birth and Baby — What is a high risk pregnancy?
     url: https://www.pregnancybirthbaby.org.au/pregnancy/health-conditions-and-complications/what-is-a-higher-risk-pregnancy
-related: [glucose-tolerance-test, epilepsy-pointer, thyroid-pointer, autoimmune-pointer, older-parent-35, twins-and-multiples-support]
+related: [higher-risk-pregnancy, pre-eclampsia, high-blood-pressure-in-pregnancy, gestational-diabetes, older-parent-35, twins-found-at-a-scan, your-rights-in-pregnancy-care, changing-your-care]
 appointment:
   - What makes my pregnancy higher risk?
   - What extra tests or appointments will I need?
   - Will I need to give birth somewhere with particular staff or equipment?
 checked: 2026-10-29
 ---
-A high-risk pregnancy means you or your baby has a greater chance of problems during the pregnancy or birth. It's about chances: the specific risks depend on your situation and are different in every case.
+It means that you or your baby has a greater chance of a problem during the pregnancy or the birth than most, and so your midwife or doctor will watch more closely. It is a statement about chances. It doesn't say that anything is wrong today, and what the chances are is different in every case.
 
-## What can put you there
+## What usually puts someone on the list
 
-**Your health and background**, such as:
+One of three things: your own health or circumstances (your age, your blood pressure, your weight, a condition you already see a doctor for, your mental health), something about this baby (twins or more, measuring small, signs of coming early), or something that happened in a pregnancy before (a loss, an early birth, diabetes in pregnancy, pre-eclampsia). The full list, and what each one changes in the care, is in [What a "high-risk" pregnancy means for your care](higher-risk-pregnancy).
 
-- being under 17 or over 35
-- pre-existing conditions such as epilepsy, diabetes, asthma, kidney disease, heart disease, autoimmune disease, or any condition you have ongoing care for
-- high blood pressure or a high risk of pre-eclampsia
-- living with obesity
-- mental health conditions
-- drinking alcohol, smoking or using drugs
-- limited social support, isolation or past experiences of violence
+## What to ask, if you weren't told
 
-**Your baby**, such as twins or more, a baby measuring small, or signs you may give birth early.
+The word is often said in passing or written on a form. You're entitled to the reason, so ask at the next visit, or ring the clinic before it:
 
-**A previous pregnancy** with a loss, a preterm birth, diabetes in pregnancy or pre-eclampsia.
+- What is it about me, or the baby, that makes this pregnancy higher risk?
+- What changes now: more blood tests, more scans, a specialist?
+- Does it change where I can give birth, or who looks after me?
+- What should I watch for, and who do I ring if I see it?
 
-## What changes
+Whatever is recommended from here, your midwife or doctor should explain why, and the risks and benefits of having it or not, so that the decision is still yours.
 
-Your midwife or doctor watches the pregnancy more closely and may be more involved. That can mean more blood tests, more ultrasounds, or appointments with obstetricians who specialise in high-risk pregnancies, such as maternal-fetal medicine specialists. You may need to start a medicine. With high blood pressure, you'll go to hospital or a health centre for blood tests, blood pressure checks and monitoring of your baby's heart rate.
+## What it changes, in short
 
-## The birth
+More blood tests, scans or appointments, sometimes with an obstetrician who specialises in higher-risk pregnancies. Sometimes a medicine. Sometimes a recommendation to give birth in a hospital with the right staff and equipment, or to bring the birth forward. The guides for the commonest reasons say what to expect: [high blood pressure](high-blood-pressure-in-pregnancy), [pre-eclampsia](pre-eclampsia), [gestational diabetes](gestational-diabetes), [twins](twins-found-at-a-scan), [being 35 or over](older-parent-35).
 
-The type and timing of birth depend on your needs. You may need to give birth in a hospital or birth unit with the right staff and equipment for your or your baby's condition. Your team may recommend an induction if continuing the pregnancy adds risk, or a caesarean, planned or in an emergency. They should explain why, and the risks and benefits of having or not having it, so you can give informed consent.
+## If you'd like to talk it through tonight
 
-## What to do
-
-Have your first antenatal visit before 10 weeks if you can: early care may be linked to better health for you and your baby. Bring your questions to each appointment; Pregnancy, Birth and Baby's maternal child health nurses are on 1800 882 436, 7am to midnight Australian Eastern Time, every day.
+Pregnancy, Birth and Baby's maternal child health nurses are on 1800 882 436, 7am to midnight (AET), every day.

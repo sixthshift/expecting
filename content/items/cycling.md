@@ -7,7 +7,7 @@ ask: Can I ride my bike while pregnant?
 aliases: [cycling, bike, bicycle, commuting by bike, mountain biking, spin class, stationary bike, exercise bike, e-bike]
 who: carrying
 stakes: medium
-summary: "An exercise bike is a recommended way to stay fit. Riding outdoors is best avoided: cycling is listed among activities with a risk of falling, and a fall can injure you and your baby."
+summary: "An exercise bike or spin class: yes. Riding outdoors: the sources differ, and the reason for caution is the fall, which matters more from the second trimester as your balance shifts and the bump is exposed."
 verdict: limit
 sources:
   - title: Pregnancy, Birth and Baby — Exercising during pregnancy
@@ -20,22 +20,28 @@ sources:
     url: https://www.seslhd.health.nsw.gov.au/sites/default/files/groups/Royal_Hospital_for_Women/Mothersafe/documents/dietexercise2020.pdf
   - title: Pregnancy, Birth and Baby — Playing sport during pregnancy
     url: https://www.pregnancybirthbaby.org.au/pregnancy/nutrition-and-lifestyle/playing-sport-during-pregnancy
-related: [exercise-in-pregnancy, motorbikes-and-scooters, horse-riding]
+  - title: Better Health Channel — Pregnancy and exercise
+    url: https://www.betterhealth.vic.gov.au/health/healthyliving/pregnancy-and-exercise
+related: [exercise-in-pregnancy, falls-and-knocks, motorbikes-and-scooters, air-pollution, horse-riding]
 appointment:
   - Is riding outdoors okay for me?
-checked: 2026-10-31
+checked: 2026-12-12
 ---
-A stationary bike, yes: Pregnancy, Birth and Baby calls it a great moderate activity that puts little stress on your joints. On the road or trail, it's the risk of falling that matters.
+On a stationary bike, yes: it's one of the recommended ways to stay fit, and easy on your joints. On the road or the trail it's less settled.
 
 ## Why
 
-Cycling, with horse riding and skiing, is an activity with a risk of falling that should be avoided, because a fall can injure you and your baby.
+The pedalling is good for you. The risk is coming off, because a fall can injure you and the baby.
 
-As the bump grows your centre of gravity moves forward, which changes your balance and raises the chance of a fall. From the second trimester the baby is no longer protected by your pelvis.
+The sources split on how much that should rule out. The obstetricians' college, the NSW medicines-in-pregnancy service and one Pregnancy, Birth and Baby page put cycling with horse riding and skiing as activities to avoid because you could fall. Another Pregnancy, Birth and Baby page recommends cycling as moderate exercise, and Victoria's health department lists riding "outdoors or on a stationary bicycle" as generally safe. We've taken the cautious reading and called it a "with care".
+
+What changes with the weeks: in the first trimester the baby sits low inside your pelvis. From the second, it has grown up out of that protection, and the bump moves your centre of gravity forward, so you're less steady and a fall lands harder on what matters.
 
 ## What to do
 
-- **Indoors is the easy answer:** an exercise bike at a moderate pace, where you can still hold a conversation.
-- **If you're weighing outdoor riding,** talk it over with your doctor or midwife.
+- **The bike commute:** no source gives a week to stop. If you want to keep commuting, talk it over with your doctor or midwife, and decide ahead of time what will make you stop: feeling unsteady, not fitting the bike, or a route with traffic you can't avoid.
+- **If you do ride outdoors,** choose paths and quiet streets, which also means [cleaner air](air-pollution), ride upright and slower, and leave the mountain bike trails and bunch rides for later.
+- **An e-bike** takes the effort out of hills but not the fall; the same thinking applies. See also [motorbikes and scooters](motorbikes-and-scooters).
+- **Indoors is the easy answer:** an exercise bike or spin class at a pace you can talk at. In a spin class, tell the instructor, keep the room cool and sit out the all-out sprints.
 - **Stop if you feel unsteady** or uncomfortable.
-- Keep cool, stay well hydrated, and cut back on hot or humid days.
+- **Came off?** Any knock to your abdomen needs checking straight away: see [a fall or a knock to the bump](falls-and-knocks).

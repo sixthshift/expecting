@@ -14,7 +14,7 @@ sources:
     url: https://www.pregnancybirthbaby.org.au/pregnancy/health-conditions-and-complications/asthma-and-pregnancy
   - title: MotherSafe (Royal Hospital for Women) — Asthma in pregnancy and breastfeeding
     url: https://www.seslhd.health.nsw.gov.au/sites/default/files/groups/Asthma%20in%20pregnancy%20and%20breastfeedingMarch72022F.pdf
-related: [prescription-medicines-ongoing, nasal-sprays]
+related: [prescription-medicines-ongoing, nasal-sprays, antihistamines, flu-vaccine, breathlessness, medicines-information-lines, asthma-in-pregnancy]
 appointment:
   - Is my asthma well enough controlled?
   - Which vaccines do I need, with my asthma?
@@ -30,9 +30,9 @@ If your asthma is well controlled, it won't affect your baby.
 
 ## What to do
 
-- **A severe attack:** if you have severe trouble breathing, call triple zero (000) immediately or go to your nearest emergency department.
+- **A severe attack:** if you have severe trouble breathing, call 000 immediately or go to your nearest emergency department.
 - **Keep to your asthma action plan,** and see your doctor every 4 to 6 weeks in pregnancy: asthma can get better or worse.
 - **See your doctor as soon as possible if your breathing is getting worse:** symptoms wake you at night, make usual activities hard, or you need your reliever more than twice a week.
 - **In an attack,** take your reliever as your plan says. See your doctor straight away or go to your local hospital emergency department if you're not better after two doses. Steroid tablets like prednisolone, if you need them, are safe in pregnancy.
-- **Stay up to date with vaccinations.** Asthma can increase the risk of complications from some illnesses; MotherSafe names the flu vaccine and COVID-19 vaccination. Ask your doctor which you need.
-- **Unsure about a medicine?** Call MotherSafe: Sydney metro (02) 9382 6539, NSW non-metro 1800 647 848.
+- **Stay up to date with vaccinations.** Asthma can increase the risk of complications from some illnesses, so the [flu vaccine](flu-vaccine) and [COVID-19 vaccination](covid-vaccine-in-pregnancy) matter more. Ask your doctor which you need.
+- **Unsure about a medicine?** Ask your doctor or pharmacist, or ring [the medicines line for your state](medicines-information-lines).

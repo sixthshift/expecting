@@ -7,7 +7,7 @@ ask: Can I use essential oils or an oil diffuser?
 aliases: [essential oils, aromatherapy, diffuser, lavender oil, peppermint oil, clary sage, tea tree, oil burner, doTERRA]
 who: carrying
 stakes: low
-summary: "Ask first: the sources don't give a verdict on specific oils, but they list aromatherapy among complementary medicines, which aren't safe just because they're natural."
+summary: "No Australian source says which essential oils are safe in pregnancy, or whether diffusing differs from putting them on your skin. They count as complementary medicines: natural doesn't mean safe, so ask before using one."
 verdict: ask
 sources:
   - title: Pregnancy, Birth and Baby — Medicines during pregnancy
@@ -16,17 +16,17 @@ sources:
     url: https://www.pregnancybirthbaby.org.au/pregnancy/nutrition-and-lifestyle/complementary-therapy-during-pregnancy
   - title: Pregnancy, Birth and Baby — Pregnancy massage
     url: https://www.pregnancybirthbaby.org.au/pregnancy/nutrition-and-lifestyle/pregnancy-massage
-related: [massage, deodorant-and-perfume, acupuncture]
+related: [massage, herbal-supplements, deodorant-and-perfume, medicines-information-lines]
 checked: 2026-10-29
 ---
-Ask first. The Australian pages we checked don't say whether particular essential oils, or a diffuser, are safe or unsafe in pregnancy.
+No Australian source gives a list. None says which oils are fine and which aren't, none names lavender, peppermint, clary sage or tea tree, and none says whether an oil in a diffuser is any different from one rubbed on your skin or swallowed.
 
 ## Why
 
-Pregnancy, Birth and Baby lists aromatherapy among complementary medicines. It says these are often described as natural, but that doesn't mean they are safe, especially in pregnancy, and we often don't know much about their safety.
+What they do say is where aromatherapy sits: with the complementary medicines, beside herbal medicines and vitamins. These are often described as natural, which doesn't mean they're safe, in pregnancy least of all, and often not much is known about their safety. That is an honest "we don't know", not a finding of harm.
 
 ## What to do
 
-- **Talk to your doctor or pharmacist** before using one. They can advise which are safe to use.
-- **At a massage,** check with the therapist that they only use creams or oils that are safe in pregnancy.
-- **Check the cost.** Aromatherapy is among the complementary therapies that are no longer claimable on private health insurance.
+- **Ask before you use one,** naming the oil and how you'd use it. Your pharmacist is the person most likely to know, or the [medicines information line](medicines-information-lines) for your state.
+- **At a massage,** tell the therapist you're pregnant and check that they only use creams or oils that are safe in pregnancy. See [massage](massage).
+- **Oils sold to swallow** are [herbal supplements](herbal-supplements) by another name, and the same caution applies.

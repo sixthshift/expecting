@@ -7,11 +7,15 @@ ask: Is an episiotomy routine?
 aliases: [routine episiotomy, will I be cut]
 weeks: [34, 42]
 stakes: low
-summary: An episiotomy isn't recommended for every vaginal birth, and is only done with your consent.
+summary: "An episiotomy isn't routine and needs your consent: in a first birth about 1 in 5 have one without instruments, and about 4 in 5 with forceps or a vacuum."
 sources:
   - title: Pregnancy, Birth and Baby — Episiotomy
     url: https://www.pregnancybirthbaby.org.au/labour-and-birth/labour-complications/episiotomy
-related: [episiotomy, perineal-tears]
-checked: 2026-10-29
+  - title: Australian Institute of Health and Welfare — National Core Maternity Indicators, episiotomy
+    url: https://www.aihw.gov.au/reports/mothers-babies/ncmi-data-visualisations/contents/labour-and-birth-indicators/episiotomy
+related: [episiotomy, perineal-tears, assisted-birth]
+checked: 2026-12-12
 ---
-An episiotomy is a cut in the perineum to widen the vaginal opening, and Pregnancy, Birth and Baby says it's not recommended for every vaginal birth. It may be recommended to prevent a severe tear during an assisted birth with forceps or vacuum, because your baby is distressed and needs to be born quickly, or because a severe tear is likely. It's only done with your consent, and the page suggests talking it over with your doctor or midwife before labour so you can make informed decisions.
+Whether you're cut depends mostly on one thing: whether instruments are needed. Among people having their first baby in Australia in 2023, about 1 in 5 had an episiotomy when the baby was born without forceps or a vacuum, and about 4 in 5 when one of them was used. It isn't recommended for every vaginal birth, and it can only be done with your consent.
+
+So the useful conversation, before labour, is less "will I be cut?" than "what would you recommend if I needed forceps or a vacuum?". [Episiotomy](episiotomy) has why it's offered and what recovery is like.

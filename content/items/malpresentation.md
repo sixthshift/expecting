@@ -7,7 +7,7 @@ ask: What if the baby is lying sideways?
 aliases: [transverse lie, oblique lie, unstable lie, malpresentation, brow presentation, face presentation]
 weeks: [36, 40]
 stakes: high
-summary: "Any position other than head-first is a malpresentation; most babies in one close to birth are born by caesarean, and if your waters break when your baby isn't head-first, call 000."
+summary: "A baby lying sideways or diagonally near the due date is usually born by caesarean unless they turn or can be turned, and you may be asked to stay in hospital from 37 weeks. If your waters break when your baby isn't head first, call 000."
 sources:
   - title: RANZCOG — Breech Presentation at the End of Your Pregnancy (patient information)
     url: https://ranzcog.edu.au/wp-content/uploads/Breech-Presentation-End-of-Pregnancy.pdf
@@ -17,38 +17,46 @@ sources:
     url: https://www.pregnancybirthbaby.org.au/labour-and-birth/labour-complications/malpresentation
   - title: Pregnancy, Birth and Baby — Umbilical cord prolapse
     url: https://www.pregnancybirthbaby.org.au/labour-and-birth/labour-complications/umbilical-cord-prolapse
-related: [breech-birth, ecv, cord-prolapse, planned-caesarean, term-posterior]
+  - title: RANZCOG — Caesarean Section (patient information)
+    url: https://ranzcog.edu.au/wp-content/uploads/Caesarean-Section.pdf
+related: [breech, breech-birth, the-babys-position, ecv, cord-prolapse, planned-caesarean, term-posterior, term-malpresentation]
 appointment:
   - Is my baby lying head-first?
-checked: 2026-10-29
+checked: 2026-12-12
 ---
 ## When to get help
 
-**If your waters break and you've been told your baby isn't head-first, call triple zero (000) and ask for an ambulance.** There's a risk of cord prolapse, which is a medical emergency.
+**If your waters break and you've been told your baby isn't head first, call 000 and ask for an ambulance.** There's a risk of [cord prolapse](cord-prolapse), which is a medical emergency. If you think labour is starting, go to hospital urgently.
 
-## What it is
+## If the baby is lying sideways
 
-The ideal way for a baby to lie for birth is head-first, chin tucked, with the crown of the head against the cervix. Any other way is called a malpresentation, and it raises the chance of complications for you and the baby, a more complex vaginal birth, or a caesarean. More than 9 in 10 babies in Australia are head-first at birth.
+Many babies lie other ways during pregnancy and turn head first as it goes on. It starts to matter from about 36 weeks, when your midwife or doctor feels your belly to check which way the baby lies, with an ultrasound if they aren't sure. A baby lying across you (a transverse lie) or diagonally (an oblique lie) has their back, a shoulder, an arm or a leg where the head should be, or nothing against the cervix at all, and that makes a vaginal birth riskier for both of you. So one of three things happens:
 
-## The positions
+- **The baby turns head first** by themselves, and the birth goes ahead as usual.
+- **The baby is turned**, if your doctor thinks they can be. Turning a baby from the outside is described in [Turning a breech baby (ECV)](ecv); ask whether it's an option for you.
+- **A planned caesarean.** A baby who is lying sideways and can't be turned is one of the usual reasons for [a planned caesarean](planned-caesarean), and most babies who aren't head first close to the birth are born that way.
 
-- **Breech:** bottom or feet first, the most common.
-- **Face:** head-first but with the neck stretched back, so the face is against the cervix.
-- **Transverse lie:** lying sideways, so the back, shoulders, arms or legs may enter the birth canal first.
+## Staying in hospital from 37 weeks
+
+If your baby is lying sideways or diagonally, or keeps changing position (an unstable lie), your midwife or doctor may recommend staying in hospital from 37 weeks. The reason is the cord. When no firm part of the baby is sitting snugly in your pelvis, the cord can slip down first when your waters break, and with you already in hospital, help is at hand the moment they do or labour starts. If you're both asked to plan for this, ask how long it's likely to be, and what would let you go home.
+
+## The words on your notes
+
+More than 9 in 10 babies in Australia are head first at birth, crown down and chin tucked in. Anything else is called a malpresentation:
+
+- **Breech:** bottom or feet first, the most common. It has its own entries: [Breech, and turning the baby](breech), and the choice of birth in [A breech baby](breech-birth).
+- **Transverse lie:** lying sideways.
 - **Oblique lie:** lying diagonally, with no particular part against the cervix.
-- **Unstable lie:** the baby keeps changing position after 36 weeks.
-- **Cord presentation:** the cord lies against the cervix, between the baby and the birth canal.
+- **Unstable lie:** still changing position after 36 weeks.
+- **Face presentation:** head first, but with the neck stretched back so the face, not the crown, is against the cervix. A **brow presentation** is the forehead coming first. Like the other positions, they make a vaginal birth more complex and can mean a caesarean, so if one is on your notes, ask your doctor what it means for your birth.
+- **Cord presentation:** the cord is lying against the cervix, between the baby and the birth canal.
 
-It's more likely with a low-lying placenta, too much or too little fluid, an unusually shaped uterus or large fibroids, many previous pregnancies, twins or more, a first baby, a past breech, or preterm labour. Often no cause is found. Your midwife or doctor finds it by feeling your belly, confirmed by ultrasound if they're unsure.
+A baby who is head first but facing your front is a different thing, a malposition ([Posterior](term-posterior)).
 
-## What can be done
+## Why it happens
 
-If the baby is still breech at 36 weeks they're less likely to turn by themselves, and your obstetrician may recommend an external cephalic version (ECV) to gently turn the baby head-first. There's no good evidence that different postures, acupuncture or moxibustion work. Talk to your maternity carer before trying them.
+Often no cause is found. It's more likely with a low-lying placenta, too much or too little fluid, an unusually shaped uterus or large fibroids, many previous pregnancies (the muscles of the uterus are less firm), twins or more, a first baby, a past breech, or labour that starts early. If you've had a baby who wasn't head first before, the chance of it happening again is higher.
 
-If your baby is lying sideways or keeps changing position, your midwife or doctor may recommend staying in hospital from 37 weeks, so help is at hand when your waters break or labour starts.
+## Things people try
 
-## The birth
-
-Most babies with a malpresentation close to birth are born by caesarean. A breech baby may be born vaginally in a hospital that can offer specialised care; whether that's safe for you depends on the baby's size and position, any past caesarean, and your hospital's expertise.
-
-If you had a malpresentation in one pregnancy, you have a higher chance of it happening again.
+Some people try different postures, acupuncture or moxibustion to get a baby to turn. RANZCOG says there's no evidence that they work; Pregnancy, Birth and Baby says the evidence is limited, with some that moxibustion before 37 weeks may reduce the chance of a baby being breech at birth. Talk to your midwife or doctor before trying any of them.

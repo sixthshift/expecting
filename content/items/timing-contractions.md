@@ -20,8 +20,8 @@ sources:
     url: https://ranzcog.edu.au/wp-content/uploads/Labour-Birth.pdf
   - title: Pregnancy, Birth and Baby — The role of a birth support partner
     url: https://www.pregnancybirthbaby.org.au/labour-and-birth/preparing-for-birth/being-a-birth-support-partner
-related: [contractions, when-to-go-to-hospital, support-person-role, early-labour]
-checked: 2026-10-29
+related: [contractions, when-to-go-to-hospital, labour-has-started, birth-support-person, support-person-role, early-labour, false-labour, signs-of-preterm-labour]
+checked: 2026-12-12
 ---
 Timing contractions is one of the jobs you can take on as the support person in early labour. When you call, the midwife will ask how often they come, how long they last and how strong they feel, and that helps them know how far labour has progressed.
 
@@ -35,11 +35,11 @@ A watch, a clock or a contraction timer app all work. Start timing when they fee
 
 ## What you're looking for
 
-Contractions usually start spaced apart and become regular, stronger, longer and closer together as labour establishes. In active labour they usually come every 2 to 4 minutes and last about 50 to 60 seconds.
+Contractions usually start spaced apart and become regular, stronger, longer and closer together as labour establishes. In active labour they come about every 3 to 4 minutes, lasting around 60 seconds, getting closer and stronger. If they fade when the position or activity changes, they were probably [practice contractions](false-labour).
 
 ## When to call
 
-Contact your birth unit, planned place of birth or midwife when the contractions become painful and regular, 2 or more in 10 minutes (about five minutes apart), or when you can no longer manage at home or feel ready to come in.
+Contact the birth unit or midwife when contractions are painful and regular, 2 or more in 10 minutes (about 5 minutes apart), or when they can no longer manage at home or feel ready to come in. Your hospital may give you its own rule: follow theirs. When to actually leave is in [When to go to hospital](when-to-go-to-hospital).
 
 If you're not sure or you're worried, call the hospital anyway; sometimes just talking it through helps.
 
@@ -49,4 +49,6 @@ Also call, whatever the timing, if the waters break (note the time, colour and a
 
 **Call 000** and ask for an ambulance if you think you may not make it to the planned place of birth before the baby is born, or there's heavy bleeding from the vagina, a severe headache or blurred vision.
 
-Contractions or other signs of labour **before 37 weeks**: call the midwife or doctor for advice and go straight to hospital.
+Contractions or other signs of labour **before 37 weeks**: contact the midwife, doctor or birth unit immediately, and go straight to hospital ([Signs of labour before 37 weeks](signs-of-preterm-labour)).
+
+Everything else the birth unit will ask is in [Labour has started](labour-has-started).

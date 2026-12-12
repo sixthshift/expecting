@@ -1,11 +1,24 @@
 ---
 id: freezer-meals
 title: Freezer meals
+ask: What should we cook and freeze before the baby comes?
+aliases: [batch cooking, meal prep before baby, nesting cooking, frozen dinners, stocking the freezer]
+who: together
+stakes: low
 summary: "A freezer full of easy meals is one of the most useful things you can do for the first weeks home, so plan it and cook it in the last month or two."
 weeks: [32, 39]
 type: moment
 topic: after-the-birth
 extra: freezer-meals
+sources:
+  - title: NSW Food Authority — Leftovers
+    url: https://www.foodauthority.nsw.gov.au/consumer/food-extra-care/leftovers
+  - title: Food Standards Australia New Zealand — Listeria in food
+    url: https://www.foodstandards.gov.au/consumer/prevention-of-foodborne-illness/bacteria-foodborne-illness/listeria
+  - title: Pregnancy, Birth and Baby — Being at home with your baby after giving birth
+    url: https://www.pregnancybirthbaby.org.au/labour-and-birth/after-birth/being-at-home-with-your-baby-after-giving-birth
+related: [meal-train, help-network, leftovers, going-home, partner-after-the-birth]
+checked: 2026-12-12
 tasks:
   - id: plan-freezer-meals
     title: Plan the freezer meals and clear space in the freezer
@@ -57,12 +70,15 @@ The first weeks with a newborn leave little time or energy for cooking. A stock 
 **Cooking**
 
 - Cook in double batches over a few weekends rather than all at once.
-- Cool food quickly, then freeze it in portions that suit how you'll eat: single serves for lunches, family sizes for dinners.
+- Split each batch into portions straight away, which also cools it faster: single serves for lunches, family sizes for dinners. Cover them and have them in the fridge or freezer within 2 hours of cooking.
+- Start about two months out, not earlier: frozen meals keep for up to 3 months.
 - Label every container with what it is and the date.
 - Write a list of what's in the freezer and stick it on the door.
 
 **Eating**
 
-- Thaw meals in the fridge, not on the bench, and reheat until steaming hot all the way through.
+- Thaw meals in the fridge, not on the bench, and eat them within 24 hours of thawing.
+- Reheat until steaming hot all the way through, at least 75 °C, and stir food in the microwave so it's hot all the way through.
+- While you're still pregnant, the stricter rules for [leftovers](leftovers) apply to anything you eat from the batch.
 
-If friends and family ask how they can help, a frozen meal is a good answer.
+If friends and family ask how they can help, a frozen meal is a good answer, and a [meal train](meal-train) is the organised version.

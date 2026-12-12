@@ -16,10 +16,10 @@ sources:
     url: https://www.arpansa.gov.au/understanding-radiation/radiation-sources/more-radiation-sources/flying-and-health
   - title: Pregnancy, Birth and Baby — Radiation exposure during pregnancy
     url: https://www.pregnancybirthbaby.org.au/pregnancy/nutrition-and-lifestyle/radiation-exposure-during-pregnancy
-related: [medical-x-rays-and-ct, dental-x-rays, flying, working-while-pregnant]
+related: [medical-x-rays-and-ct, dental-x-rays, flying, working-while-pregnant, safe-job-and-no-safe-job-leave, telling-your-employer, chemicals-at-work]
 checked: 2026-10-29
 ---
-Yes, you can. The Australian Radiation Protection and Nuclear Safety Agency (ARPANSA) says that if proper guidelines are followed, the risk to your unborn child is negligible.
+Yes, you can. If the proper guidelines are followed, the risk to the baby is negligible, and you don't have to stop working with radiation. What changes is that your employer has to know, and has to keep the baby's dose under a set limit.
 
 ## Why
 
@@ -29,7 +29,11 @@ Your personal dosimeter (badge) may overestimate your baby's dose: from external
 
 ## What to do
 
-- **Tell your employer as soon as possible**, so extra protections can be considered.
-- **Talk through your duties** with your employer or radiation safety officer. The usual options are no change, a move to an area with lower exposure, or a job with no radiation exposure. You don't have to stop working with radiation altogether.
-- **Ask about closer monitoring**, such as monthly instead of three-monthly readings, or an electronic dosimeter set to alarm.
-- **Aircrew**: the unborn child is treated as a member of the public, with the public limit of 1 mSv. People who fly very often, such as 10 to 20 hours a week on long-haul flights, can approach and exceed 1 mSv a year.
+- **Tell your employer as soon as possible.** The limit only starts to protect you once the pregnancy is declared, so this is a job where [telling work](telling-your-employer) early is worth it.
+- **Talk through your duties** with your employer or radiation safety officer. The usual options are no change, a move to an area with lower exposure, or a job with no radiation exposure. If a move is needed, it's your right as a pregnant employee: [a safe job](safe-job-and-no-safe-job-leave).
+- **Ask about closer monitoring,** such as monthly instead of three-monthly readings, or an electronic dosimeter set to alarm.
+- **Ask what your readings have been,** so you know how your usual dose sits against the limit.
+
+## If you fly for work
+
+For pilots and cabin crew the same thinking applies: the baby is treated as a member of the public, and the public limit is 1 mSv. One long flight is a small fraction of that (see [flying](flying)), but people who fly 10 to 20 hours a week on long-haul routes can reach 1 mSv in a year, so the hours over the pregnancy are what to look at. Tell your employer early and ask how your roster will be managed against the limit.

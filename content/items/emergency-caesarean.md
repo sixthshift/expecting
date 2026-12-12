@@ -7,28 +7,30 @@ ask: What happens if it becomes a caesarean during labour?
 aliases: [emergency c-section, unplanned caesarean, category 1 caesarean, crash caesarean, caesarean under general anaesthetic]
 weeks: [37, 42]
 stakes: high
-summary: "An emergency caesarean is one decided on during labour or late pregnancy, when there's concern for you or the baby or labour isn't progressing; you're usually awake, and one support person can usually be with you."
+summary: "An emergency caesarean is any caesarean that wasn't booked: your doctor explains why and asks for your consent, how fast it happens depends on how urgent it is, you're usually awake, and one support person can usually be with you."
 sources:
   - title: Pregnancy, Birth and Baby — Emergency caesarean
     url: https://www.pregnancybirthbaby.org.au/labour-and-birth/caesarean/emergency-caesarean
+  - title: Pregnancy, Birth and Baby — Planned or elective caesarean (support person in theatre)
+    url: https://www.pregnancybirthbaby.org.au/labour-and-birth/caesarean/planned-or-elective-caesarean
   - title: RANZCOG — Caesarean Section (patient information)
     url: https://ranzcog.edu.au/wp-content/uploads/Caesarean-Section.pdf
   - title: The Royal Women's Hospital — Caesarean birth
     url: https://www.thewomens.org.au/health-information/pregnancy-and-birth/labour-birth/caesarean-birth
-related: [caesarean-what-happens, term-fetal-distress, slow-progress, support-person-role, caesarean-recovery]
-checked: 2026-10-29
+  - title: Better Health Channel — Caesarean section
+    url: https://www.betterhealth.vic.gov.au/health/healthyliving/caesarean-section
+related: [caesarean-what-happens, general-anaesthetic-for-a-caesarean, partner-at-a-caesarean, term-fetal-distress, slow-progress, cord-prolapse, caesarean-recovery, birth-trauma, card-partner-trauma-too, vbac]
+checked: 2026-12-12
 ---
-Even when you plan a vaginal birth, things don't always go as expected. An emergency caesarean is one that needs to happen quickly: either your doctor recommends it once you're in labour, or you need one urgently when you're not in labour. Knowing what happens can make it less frightening, for both of you.
+Your doctor tells you why they're recommending it and asks for your consent, and then you're taken to theatre, quickly or within the hour or so, depending on how urgent it is. "Emergency" here means unplanned: a caesarean recommended once you're in labour, or needed urgently before labour. Not all are a race. Knowing what happens can make it less frightening, for both of you.
 
 ## Why it happens
 
-Your doctor may recommend one if:
-
-- there's concern for your health or your baby's health or wellbeing
-- your labour isn't progressing normally
-- you have severe bleeding
-- you have severe pre-eclampsia
-- there's a life-threatening emergency for you or your baby
+- **The baby is showing signs of distress** ([Fetal distress](term-fetal-distress)).
+- **Labour isn't progressing:** contractions aren't opening the cervix, or the baby's head isn't moving down through the pelvis ([Slow progress](slow-progress)).
+- **Severe bleeding.**
+- **Severe pre-eclampsia,** or another health problem that makes labour riskier for you.
+- **The cord has come down ahead of the baby** ([Cord prolapse](cord-prolapse)).
 
 Your doctor will explain why, talk through the risks, and ask you to sign a consent form. If it's very urgent and there's no time, you may be asked to give verbal consent. You can still ask questions.
 
@@ -45,16 +47,20 @@ If more than one emergency caesarean is needed at once, the most urgent goes fir
 
 ## In theatre
 
-You're usually awake, with a spinal or epidural anaesthetic: you'll feel tugging but no pain. A screen goes across your chest. You'll be in theatre for about an hour; the operation takes 30 to 40 minutes and the baby is often born in the first 10.
+The operation itself is the same as a planned one, and [What happens in a caesarean](caesarean-what-happens) walks through it: the screen, the tugging without pain, the baby usually born in the first 10 minutes, about an hour in theatre, sometimes more.
 
-Usually one support person, such as the partner, can be in theatre with you. Sometimes a general anaesthetic is needed; then the partner isn't in the operating room, because you'll be asleep. Most hospitals have a midwife stay with you and the baby in theatre and in recovery.
+What differs is the lead-up. You'll be asked when you last ate or drank. If you already have an epidural that's working well, it can be topped up for the operation; otherwise a spinal or epidural is given in theatre. Sometimes a general anaesthetic is needed, for instance because the baby has to be born very quickly, and you're asleep for the birth ([A general anaesthetic for a caesarean](general-anaesthetic-for-a-caesarean)).
 
 If the baby is well, you can have skin-to-skin contact while you're still on the operating table. If the baby has trouble breathing or there are other worries, the paediatrician will care for them, and some babies go to special or intensive care.
 
+## If you're the support person
+
+Usually one support person can be in theatre. They'll be given scrubs and a theatre hat to wear, and must wear closed-in shoes. If it's a general anaesthetic, you won't be in the room. Either way you may be the one who holds the baby first. [The partner at a caesarean](partner-at-a-caesarean) has all of it.
+
 ## Afterwards
 
-You may feel a range of emotions, especially because it was unexpected. Emergency caesareans can happen very quickly and may be traumatic for some parents and support people, partners included. Talk to a midwife about what happened soon after the birth, and to your doctor, midwife or child health nurse about how you feel. Ask friends and family for practical and emotional support.
+It may have happened very fast, and it wasn't what you planned. That can leave either of you shaken, and it can be traumatic for some parents and support people. Talk to a midwife about what happened soon after the birth, and to your doctor, midwife or child health nurse about how you feel. Ask friends and family for practical and emotional support.
 
-If you have negative feelings about the birth, seek help as early as possible: a traumatic birth can lead to post-traumatic stress or postnatal depression, and your doctor can guide you to support. If you, your partner or your support person need to talk, you can call Perinatal Anxiety & Depression Australia (PANDA) on 1300 726 306, Beyond Blue on 1300 22 4636 or Lifeline on 13 11 14.
+If you have negative feelings about the birth, seek help as early as possible: a traumatic birth can lead to post-traumatic stress or postnatal depression, and your doctor can guide you to support ([When the birth was traumatic](birth-trauma)). If you, your partner or your support person need to talk, you can call Perinatal Anxiety & Depression Australia (PANDA) on 1300 726 306, Beyond Blue on 1300 22 4636 or Lifeline on 13 11 14.
 
-After one caesarean, you may still be able to have a vaginal birth next time; talk through the options with your doctor.
+Recovery is the same as after any caesarean: [The first days after a caesarean](caesarean-recovery). And one caesarean doesn't decide the next birth: you may still be able to have [a vaginal birth next time](vbac).

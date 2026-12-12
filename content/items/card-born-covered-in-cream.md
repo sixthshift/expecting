@@ -4,18 +4,22 @@ title: "Babies are born covered in a white cream, and it's good for them"
 type: card
 topic: baby
 ask: "What is the white stuff on a newborn?"
-aliases: [vernix, white coating]
+aliases: [vernix, white coating, white stuff on newborn, do you wash vernix off, dry skin overdue baby]
 weeks: [19, 42]
 stakes: low
-summary: "From about 19 weeks your baby's skin is covered in vernix, a white sticky coating that protects it; you will probably still see it at birth."
+summary: "It's vernix, a white, sticky coating that has protected your baby's skin from infection and from the fluid since about 19 weeks; a baby born past the due date is likely to have much less, and may have dry, cracked skin."
 sources:
   - title: Pregnancy, Birth and Baby — Pregnancy at week 19
     url: https://www.pregnancybirthbaby.org.au/pregnancy/pregnancy-stages/pregnancy-at-week-19
   - title: Pregnancy, Birth and Baby — Pregnancy at week 38
     url: https://www.pregnancybirthbaby.org.au/pregnancy/pregnancy-stages/pregnancy-at-week-38
-related: [term-vernix]
-checked: 2026-10-29
+  - title: Pregnancy, Birth and Baby — Baby's first 24 hours
+    url: https://www.pregnancybirthbaby.org.au/labour-and-birth/after-birth/babys-first-24-hours
+related: [term-vernix, baby-first-days, skin-to-skin, card-baby-is-furry, overdue]
+checked: 2026-12-12
 ---
-By 19 weeks, your baby's skin is becoming covered in a white sticky substance called vernix. It provides a barrier over their skin to protect against infection and from the amniotic fluid they are surrounded by.
+It's vernix, and it isn't mess. From about 19 weeks your baby's skin is coated in this white, sticky cream, which keeps out infection and protects the skin from months of sitting in fluid.
 
-It is very common for vernix to be covering your baby right up until birth, although if you go past your due date it's likely that there will be much less.
+Most babies still have some at the birth, along with a little blood, so the baby handed to you won't look like the one on the nappy packet. How much depends on timing: if you go past your due date there's likely to be much less, because it has been absorbed, and the skin may be a little dry and cracked without it.
+
+If you have a view on whether it's wiped off or left to soak in, tell your midwife and put it in your [birth preferences](birth-preferences). [The first days](baby-first-days) has what else a newborn looks like.

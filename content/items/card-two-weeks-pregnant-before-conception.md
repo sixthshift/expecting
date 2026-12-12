@@ -1,21 +1,19 @@
 ---
 id: card-two-weeks-pregnant-before-conception
-title: "You were \"two weeks pregnant\" before you conceived"
+title: "Your due date can move after a scan"
 type: card
 topic: body
-ask: "Why are the weeks counted from my period?"
-aliases: [counting from LMP, weeks 1 and 2]
+ask: "Why did the scan change my due date?"
+aliases: [counting from LMP, due date changed, scan dates, irregular cycle due date, weeks 1 and 2]
 weeks: [4, 12]
 stakes: low
-summary: "Pregnancy weeks are counted from the first day of your last period, about two weeks before you conceive."
+summary: "A due date counted from your last period assumes a 28-day cycle; an early scan measures the baby instead, and if the two differ your doctor or midwife will tell you which date stands."
 sources:
   - title: Pregnancy, Birth and Baby — Working out your due date
     url: https://www.pregnancybirthbaby.org.au/pregnancy/antenatal-care-and-tests/working-out-your-due-date
-  - title: Pregnancy, Birth and Baby — Early signs of pregnancy
-    url: https://www.pregnancybirthbaby.org.au/pregnancy/pregnancy-stages/early-signs-of-pregnancy
-related: [dating-scan]
-checked: 2026-10-29
+related: [dating-scan, estimated-due-date, card-two-weeks-before-you-existed, card-only-five-percent-on-the-day]
+checked: 2026-12-12
 ---
-Your pregnancy is counted in weeks since the start of your last period, not since conception. Most babies are born about 38 weeks after conception, and because it is common to conceive about 2 weeks after a period, the pregnancy adds up to 40 weeks from the start of your last period.
+The first due date you're given is arithmetic: the first day of your last period, plus 7 days, plus 9 months. ([Why the count starts before you conceived](card-two-weeks-before-you-existed) is its own story.) The sum assumes a 28-day cycle. If yours is longer, you ovulated later and the baby is due later; if it's shorter, earlier; and if it's irregular, or you're not sure of the date, the sum is harder to get right.
 
-So when a due date is worked out from your last period, it counts 40 weeks from the first day of that period. This works best if your cycle is regular; if it isn't, an ultrasound can work out the dates.
+A scan measures the baby instead. Before 13 weeks the sonographer measures from the baby's head to its bottom and reads the age off that, and early scans are generally very accurate at dating a pregnancy. So the date can shift after a [dating scan](dating-scan), and nothing has gone wrong when it does. If the two dates differ, your doctor or midwife will tell you which one stands, and that is [the due date](estimated-due-date) to use from then on, here as well.

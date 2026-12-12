@@ -4,37 +4,43 @@ title: Stress
 type: symptom
 topic: mental-health
 ask: "Is my stress harming the baby?"
-aliases: [stressed, overwhelmed, work stress, burnout, cortisol]
+aliases: [stressed, overwhelmed, work stress, burnout, cortisol, stress and the baby]
 weeks: [1, 42]
 stakes: medium
-summary: "Stress is a normal reaction to a big change like pregnancy; it's chronic, unmanaged stress that can affect you and the baby, so if you still feel overwhelmed after trying to ease it, talk to your doctor or midwife."
+summary: "Ordinary stress, even a bad few weeks, is a normal reaction and not what the warnings are about; it is stress that goes on and on, unmanaged, that can affect you and the baby, so if you still feel overwhelmed after trying to ease it, talk to your doctor or midwife."
 sources:
   - title: Pregnancy, Birth and Baby — Stress and pregnancy
     url: https://www.pregnancybirthbaby.org.au/pregnancy/nutrition-and-lifestyle/stress-and-pregnancy
-related: [antenatal-anxiety, arguments-and-stress, worry-and-sleep]
+related: [antenatal-anxiety, worry-and-sleep, arguments-and-stress, mood-swings, alcohol, perinatal-mental-health-help]
 discreet: true
-checked: 2026-10-29
+checked: 2026-12-12
 ---
 ## What's usual
 
-Stress is a normal response to a major change like pregnancy. It can come from an unplanned or unwanted pregnancy, previous negative experiences with a pregnancy, birth or parenthood (such as a miscarriage or the death of a baby), waiting for test results, relationship difficulties, money, moving house or changing jobs.
+A stressful day, or a rough few weeks, is not what the warnings are about. Stress is the body's normal response to something new or hard, and a pregnancy is both. A deadline, a row, a scare that came to nothing: these are ordinary life, and they are not what the evidence about harm describes.
 
-If you're worrying that your worry is hurting the baby: what Pregnancy, Birth and Baby describes is **chronic** stress, the ongoing kind that wears down your quality of life or leaves you overwhelmed and unable to cope. When chronic stress isn't managed well, there may be effects on the baby's growth and the length of the pregnancy, and a higher risk of problems in the child's later development and behaviour.
+The concern is with chronic stress: the kind that goes on for a long time, wears down your life, and leaves you overwhelmed and unable to cope. When that is left unmanaged, it may affect the baby's growth and how long the pregnancy lasts, and may raise the chance of problems in the child's later development and behaviour. "May" is as far as it goes, and no figures are given for how likely. The useful thing to take from it is that long, heavy stress is worth doing something about, for your sake first.
 
-Where stress tips into a problem differs for everyone. Clues include feeling overwhelmed or on edge, not being able to stop worrying, mood changes or anger, changes in sleep or appetite, headaches or muscle tension, pulling away from people, or leaning on alcohol to cope.
+Plenty can cause it. A pregnancy that wasn't planned, or one that follows a loss. Waiting for test results. A body that is changing or a pregnancy with complications. Money, work, moving house, doing this on your own, trouble in your relationship. Several at once is harder than any one.
 
-What can help:
+Where it tips over is different for everyone. Signs that it has: feeling overwhelmed or unable to cope, being on edge or unable to stop worrying, snapping at people, not concentrating, sleeping or eating differently, headaches or tight muscles or an upset stomach, pulling away from friends and family, or [drinking](alcohol) or using something else to get through.
 
-- slow down, rest, and don't put too much pressure on yourself
-- talk to someone you trust
-- regular pregnancy-safe exercise, yoga, meditation or breathing exercises
-- time with people who make you feel calm
-- accept offers of help
+What helps is mostly taking load off, not adding tasks:
+
+- Notice what sets it off, and drop or hand over what you can.
+- Slow down, rest, and ask less of yourself.
+- Tell someone you trust what's going on.
+- Move: regular pregnancy-safe exercise, yoga, or slow breathing.
+- Say yes when people offer help.
+
+**If you're the partner:** much of what causes stress is practical, and practical things can be taken on. Pick up the bills, the bookings, the housework, without being asked. If the stress is between the two of you, see [Arguments and stress](arguments-and-stress).
 
 ## Call 000 or go to emergency
 
-If you're having thoughts of self-harm or suicide and are in danger, call triple zero (000). For immediate support, call Lifeline on 13 11 14.
+If you're having thoughts of suicide or of harming yourself, call Lifeline on 13 11 14 now, at any hour, or call 000. If you or anyone is in immediate danger, call 000.
 
 ## See your doctor or midwife
 
-If you've tried relaxation and talking to someone you trust but still feel overwhelmed, check in with your doctor, midwife or a mental health professional. Stress isn't a diagnosis but a sign that something else is going on; chronic stress could point to depression, anxiety or another condition, and your GP can refer you to a psychologist or counsellor. Perinatal Anxiety & Depression Australia (PANDA) is on 1300 726 306 and Beyond Blue on 1300 22 4636.
+If you've tried easing it and talking to someone and you still feel overwhelmed, tell your doctor, midwife or a mental health professional, and mention it at your antenatal appointments. Stress that won't shift can be a sign of something else going on, such as [anxiety](antenatal-anxiety) or [depression](antenatal-depression), and your GP can refer you to a psychologist or counsellor.
+
+You can also call the Perinatal Anxiety & Depression Australia (PANDA) helpline on 1300 726 306 (weekdays 9am to 7.30pm, weekends 9am to 4pm) or Beyond Blue on 1300 22 4636 at any hour. If the stress comes from feeling unsafe at home, 1800RESPECT is on 1800 737 732.

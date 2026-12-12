@@ -8,34 +8,36 @@ aliases: [cord blood, cord blood donation, private cord blood bank, stem cells f
 weeks: [28, 36]
 who: together
 stakes: low
-summary: "Public donation is free but only at participating hospitals, and has to be arranged before the birth; private banking costs fees and is for your family's own use."
+summary: "For most couples the real choice is between collecting cord blood and letting the cord finish pulsing, because collection needs an early clamp. Donating is free but only possible at hospitals that collect for the three public banks (Sydney, Brisbane, Melbourne); private storage charges fees."
 sources:
   - title: Pregnancy, Birth and Baby — Giving birth, third stage of labour
     url: https://www.pregnancybirthbaby.org.au/labour-and-birth/labour/giving-birth-third-stage-of-labour
   - title: Pregnancy, Birth and Baby — Cord blood banking
     url: https://www.pregnancybirthbaby.org.au/labour-and-birth/after-birth/cord-blood-banking
-related: [delayed-cord-clamping, birth-preferences]
+related: [delayed-cord-clamping, cord-blood, the-umbilical-cord, birth-preferences]
 appointment:
   - Could we donate cord blood at the hospital we're booked into?
   - If we collect cord blood, would that change when the cord is clamped?
-checked: 2026-10-29
+checked: 2026-12-12
 ---
-Cord blood is the blood left in the placenta and umbilical cord after your baby is born, a rich source of stem cells. It's normally thrown away, but in Australia it can be collected and stored.
+Two things decide this for most couples before any weighing starts. First, collecting cord blood means clamping the cord early, so you give up [the usual wait](delayed-cord-clamping) while the cord finishes pulsing. Second, you can only donate if you give birth at a hospital that collects for a public bank, and Australia's public network, AusCord, has three banks: in Sydney, Brisbane and Melbourne. If you're booked somewhere else, donating isn't on offer, and the choice is private storage or nothing.
+
+Cord blood is the blood left in the placenta and umbilical cord after your baby is born. It's rich in stem cells, and it's normally thrown away.
 
 ## The options
 
-- **Donate to a public bank** (an AusCord bank). It's free, and the blood goes to patients in Australia and overseas who need a stem cell transplant. You won't find out who receives it. In special cases you may be able to donate to a family member who needs treatment.
-- **Store in a private bank.** Private companies charge fees, and the blood can only be used by your baby or other family members. If you're considering it, ask about all the fees involved.
-- **Neither,** and the cord blood is thrown away.
+- **Donate to a public bank.** It's free, and you receive no payment. The blood goes to patients in Australia and overseas who need a stem cell transplant; you'll never find out who, and they won't know who you are. In special cases you may be able to donate to a family member who needs stem cell treatment.
+- **Store in a private bank.** Private companies charge fees, and the blood can only be used by your baby or other family members. No Australian health source gives a price, so ask each company for all its fees, collection and every year of storage, before you sign.
+- **Neither.** The cord is left to stop pulsing in the usual way, and the cord blood is thrown away with the placenta.
 
 ## Things to weigh
 
-- **Collection.** It's done after the baby is born and the cord is cut, takes about 3 minutes and doesn't hurt you or your baby. There are no risks to your baby. Risks to you are small and come from the blood sample you give, such as discomfort and bruising.
-- **Cord clamping.** You can't do cord blood banking if you delay cord clamping, because the cord must be clamped early to capture as many stem cells as possible. Talk it through with your midwife if you want both.
-- **Use.** Stem cells from cord blood are an alternative to bone marrow for stem cell transplants, which treat diseases such as blood cancers, blood disorders and severe immune deficiencies.
-- **Your birth plan.** Deciding to bank cord blood makes no difference to your birth plan.
-- **Donating isn't guaranteed.** You may not be able to donate because of health factors, whether collection staff are available at the delivery, or technical factors.
+- **The clamp.** You can't bank cord blood and delay clamping, because the cord must be clamped early to capture as many stem cells as possible. Waiting lets your baby receive more blood from the placenta, which may reduce the chance of iron deficiency later.
+- **What it's used for.** Stem cells from cord blood are an alternative to bone marrow for transplants, which treat blood cancers such as leukaemia and lymphoma, blood disorders such as aplastic anaemia and thalassaemia, and severe immune deficiencies.
+- **Collection.** It's done after the baby is born and the cord is cut, before or after the placenta comes. A trained staff member draws the blood from the cord and placenta. It takes about 3 minutes and doesn't hurt you or your baby, and there are no risks to your baby. You give a blood sample too, and the small risks to you come from that: discomfort and bruising.
+- **Donating isn't guaranteed.** It can fall through because of your health, your baby's or your family's, because collection staff aren't available when the baby comes, or for technical reasons.
+- **Afterwards.** You fill in a questionnaire about your medical history. When your baby is 6 months old, the bank contacts you to check that you, your baby and your family are healthy; if all is well, the blood can be used.
 
 ## When to decide
 
-To donate you need to arrange cord blood banking before the birth and give birth in a participating collection hospital, and you'll give consent for collection, processing, testing and storage. Talk to your doctor or midwife.
+Before the birth: collection has to be arranged ahead, and you sign consent for the collection, processing, testing and storage. No source gives a week, so raise it at a visit early in the third trimester. Ask your midwife or doctor whether your hospital collects for a public bank; if it does, ask how to arrange it. Then write the answer, and what you want done with the cord, in your [birth preferences](birth-preferences).

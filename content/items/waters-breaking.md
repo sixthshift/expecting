@@ -4,47 +4,35 @@ title: Waters breaking
 type: guide
 topic: labour
 ask: My waters broke, what now?
-aliases: [waters broke, rupture of membranes, PROM, amniotic fluid leaking, gush or trickle]
+aliases: [waters broke, rupture of membranes, PROM, amniotic fluid leaking, gush or trickle, is it wee or waters]
 weeks: [37, 42]
 stakes: high
-summary: "Put on a pad, look at the colour, and contact your midwife, doctor or birth centre; green, brown or blood-coloured fluid means calling immediately, and waters breaking before 37 weeks means contacting your midwife or doctor and going to hospital."
+summary: "Put on a pad, note the time and the colour, and call your midwife, doctor or birth unit. Green, brown or blood-coloured fluid means calling immediately; a baby who isn't head-first means 000; before 37 weeks means calling and going to hospital."
 sources:
   - title: Pregnancy, Birth and Baby — Breech pregnancy
     url: https://www.pregnancybirthbaby.org.au/labour-and-birth/labour-complications/breech-pregnancy
   - title: Pregnancy, Birth and Baby — Giving birth, waters breaking
     url: https://www.pregnancybirthbaby.org.au/labour-and-birth/labour/giving-birth-waters-breaking
-related: [waters-before-labour, waters-breaking-early, term-meconium, group-b-strep-swab, when-to-go-to-hospital]
-checked: 2026-10-29
+  - title: Pregnancy, Birth and Baby — Contractions
+    url: https://www.pregnancybirthbaby.org.au/labour-and-birth/labour/giving-birth-contractions
+  - title: RANZCOG — Labour and Birth (patient information)
+    url: https://ranzcog.edu.au/wp-content/uploads/Labour-Birth.pdf
+related: [labour-has-started, waters-before-labour, waters-breaking-early, cord-prolapse, card-waters-colour, card-waters-not-first, term-meconium, group-b-strep-swab, when-to-go-to-hospital, breaking-the-waters, fluid-leaking, chorioamnionitis, term-amniotic-sac]
+checked: 2026-12-12
 ---
-Your waters breaking means the amniotic sac around your baby has broken and the fluid is leaking out of your vagina. It's a normal, healthy part of late pregnancy or early labour, and it means your baby is getting ready to be born. For most people it happens during labour; for some it happens before labour starts.
+Three things, now:
 
-## What it's like
+1. **Put on a pad.**
+2. **Note the time, the colour and how much.** Clear, pale yellow, straw-coloured or pink is usual.
+3. **Call your midwife, doctor or birth unit.** They'll tell you whether to come in to be checked, and when.
 
-The fluid may come as a gush or a trickle. You may feel as if you've wet yourself. It usually isn't painful, and you may not feel anything at all.
+## Call 000 or call immediately
 
-Check the colour. It's usually clear, but it can be yellow, straw-coloured or pink.
+**If you've been told the baby isn't head-first (breech, for example), call 000** and ask for an ambulance: there's a higher risk of the cord slipping down ([Cord prolapse](cord-prolapse)).
 
-## What to do
+**If you're less than 37 weeks,** contact your midwife or doctor and go to the hospital: there's a higher chance of an early birth or infection ([Waters breaking before 37 weeks](waters-breaking-early)).
 
-Put on a sanitary pad and contact your midwife, doctor or birth centre. They'll tell you when to stop what you're doing and go to the place you plan to give birth. If you're out in public, stay calm and ask for help if you need it.
-
-If your midwife or doctor thinks your waters have broken, they'll examine you with a speculum. If they're still not sure, they can test the vaginal fluid for amniotic proteins.
-
-## If labour hasn't started
-
-When waters break before labour, it's called pre-labour rupture of membranes (PROM). From 37 weeks, most people go into labour on their own within 24 to 96 hours, and most give birth within 24 to 48 hours of their waters breaking. Your midwife or doctor will talk through your options: waiting for labour to start on its own, or an induction to reduce the risk of infection. Your choices and preferences will be respected.
-
-If you've tested positive for group B strep (GBS), your team will recommend antibiotics during labour, which lowers the chance of passing it to your baby, and may recommend an induction as soon as possible.
-
-If your waters break 18 hours or more before the birth, your baby will need their vital signs checked for their first 24 hours.
-
-## When to get help
-
-**If your waters break and you've been told the baby isn't head-first, call triple zero (000)** and ask for an ambulance: there's a higher risk of cord prolapse.
-
-**If your waters break before 37 weeks,** contact your midwife or doctor and go to the hospital. There's a higher chance of early birth or infection.
-
-**If the fluid is green, brown or blood-coloured,** call your doctor, midwife or birthing unit immediately for advice, or go to hospital. Green or brown may mean your baby has passed meconium and may be distressed; blood-coloured could be a sign of placental abruption, which is very rare.
+**If the fluid is green, brown or blood-coloured,** call your doctor, midwife or birth unit immediately for advice, or go to hospital. Green or brown may mean the baby has passed [meconium](term-meconium) and may be distressed; blood-coloured could be a sign of the placenta coming away, which is very rare.
 
 **Call your midwife, doctor or hospital immediately** if your waters break and:
 
@@ -52,5 +40,26 @@ If your waters break 18 hours or more before the birth, your baby will need thei
 - you're bleeding from your vagina
 - you have a temperature of 37.5°C or above
 - you feel unwell or have flu-like symptoms
-- you notice a change in your baby's movements
-- you're having regular painful contractions or pain in your belly
+- you notice a change in your baby's movements ([The baby is moving less](baby-moving-less))
+- you're having regular painful contractions, or pain in your belly
+
+## What it's like
+
+Your waters breaking means the sac of fluid around the baby has opened and the fluid is coming out through your vagina. It can be a gush or a slow trickle, and it's easy to mistake for wee. It usually isn't painful, and you may feel nothing at all.
+
+For most people it happens during labour, not before it ([Waters often don't break first](card-waters-not-first)). It's a normal part of late pregnancy or early labour.
+
+If it isn't clear whether they've broken, your midwife or doctor can look with a speculum, and test the fluid if they're still unsure.
+
+## If labour hasn't started
+
+Waters breaking before contractions, from 37 weeks, is called pre-labour rupture of membranes (PROM). You'll usually be checked, and if you and the baby are well you may go home to wait. Most people go into labour on their own within 24 to 96 hours.
+
+An induction lowers the risk of infection, so you'll be offered a choice between waiting for labour to start and being induced. That decision is in [Waters broken, no labour: wait or induce](waters-before-labour).
+
+Two things change the plan:
+
+- **If you carry group B strep** ([the swab](group-b-strep-swab)), antibiotics in labour are recommended, and an induction as soon as possible may be too.
+- **If your waters have been broken 18 hours or more** by the time the baby is born, the baby's vital signs are checked for their first 24 hours.
+
+If your midwife or doctor breaks them for you, that's [breaking the waters](breaking-the-waters).

@@ -243,7 +243,7 @@ test("the Library's search is at the top of every page in it, and typing in it k
     await expect(box).toHaveValue("fish");
     await expect(box).toBeFocused();
     await expect(page).toHaveURL(/[?&]q=fish/);
-    await expect(page.getByRole("region", { name: "Results" }).getByRole("link", { name: /^Fish and mercury/ })).toBeVisible();
+    await expect(page.getByRole("region", { name: "Results" }).getByRole("link", { name: /^Salmon, barramundi and other fish/ })).toBeVisible();
   }
   // From an entry's page, the search is a step: Back is to the entry.
   await page.goBack();
@@ -255,7 +255,7 @@ test("the Library's search is at the top of every page in it, and typing in it k
   await page.keyboard.type("fish", { delay: 80 });
   await page
     .getByRole("region", { name: "Results" })
-    .getByRole("link", { name: /^Fish and mercury/ })
+    .getByRole("link", { name: /^Salmon, barramundi and other fish/ })
     .click();
   await expect(page).toHaveURL(/fish-and-mercury|fish/);
   const back = (await page.viewportSize())!.width >= 1024 ? 1 : 2;

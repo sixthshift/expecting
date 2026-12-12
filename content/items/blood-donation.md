@@ -4,26 +4,27 @@ title: Giving blood and plasma
 type: can-i
 topic: care
 ask: Can I still donate blood?
-aliases: [blood donation, donate blood, plasma donation, Lifeblood, Red Cross, giving blood, iron levels, donating after birth]
+aliases: [blood donation, donate blood, plasma donation, Lifeblood, Red Cross, giving blood, donating after birth]
 who: carrying
 stakes: low
-summary: "No, not right now: Lifeblood says you can't donate while pregnant, to protect your health and your baby's circulation."
+summary: "Not while you're pregnant, and not for nine months after the birth: it protects your iron and the baby's circulation."
 verdict: avoid
 sources:
   - title: Australian Red Cross Lifeblood — I am pregnant. Can I donate?
     url: https://www.lifeblood.com.au/faq/eligibility/pregnancy-and-reproductive-health/pregnancy
-related: [flu-vaccine]
-checked: 2026-10-29
+related: [anaemia-in-pregnancy, iron, third-trimester-bloods]
+checked: 2026-12-12
 ---
-Not right now.
+Not while you're pregnant, and not for nine months after the birth. Lifeblood won't take a donation of blood or plasma from you until then.
 
 ## Why
 
-Lifeblood's answer to "I am pregnant. Can I donate?" is "Not right now, no." This is to protect your health and avoid causing stress to you and your baby's circulation.
+Giving blood while pregnant would put stress on your circulation and the baby's. Afterwards, your body needs time to rebuild its iron, which pregnancy and birth draw down: see [Anaemia and low iron](anaemia-in-pregnancy).
 
 ## What to do
 
-- **After the birth,** you'll need to wait another nine months from the delivery date to allow your body enough time to replenish its iron.
-- **While breastfeeding,** there are also donation restrictions.
-- **Donate breast milk instead.** Lifeblood says that even if you can't donate blood for now, you may be able to donate breast milk.
-- **If you're a donor trying to become pregnant,** Lifeblood recommends taking a break from donation to help build and maintain healthy iron levels, to support the increased iron requirements of a pregnancy.
+- **If you have a booking, cancel it,** and tell Lifeblood you're pregnant so they stop calling.
+- **After the birth,** wait nine months from the day the baby was born. Breastfeeding has its own donation rules, so ask Lifeblood before you book.
+- **You may be able to donate breast milk** in the meantime. Lifeblood runs a milk bank.
+- **Trying for another baby later?** Lifeblood suggests regular donors take a break while trying, to build up iron for the pregnancy.
+- **The partner** isn't affected by any of this, and it's something they can do while you can't.

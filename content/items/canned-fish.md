@@ -16,20 +16,20 @@ sources:
     url: https://www.foodauthority.nsw.gov.au/consumer/food-risk-you/pregnancy/foods-to-eat-or-avoid-when-pregnant
   - title: Pregnancy, Birth and Baby — Foods to avoid when pregnant
     url: https://www.pregnancybirthbaby.org.au/pregnancy/nutrition-and-lifestyle/foods-to-avoid-when-pregnant
-related: [safe-fish, high-mercury-fish, canned-food]
+related: [safe-fish, high-mercury-fish, canned-food, pre-packaged-sandwiches, sashimi-and-raw-fish]
 checked: 2026-10-29
 ---
-Yes. The NSW Food Authority says it's generally safe in pregnancy to eat 2 to 3 serves a week of any type of tuna or salmon, canned or fresh.
+Yes. Tinned tuna and tinned salmon are both fine in pregnancy, 2 to 3 serves a week, and the same goes for fresh tuna and salmon.
 
 ## Why
 
-**Mercury.** Canned tuna usually has lower mercury levels than other tuna, because the tuna used for canning are smaller species caught when less than a year old. Canned salmon and canned tuna in oil are on NSW's list of fish low in mercury and high in omega-3 fatty acids.
+**Mercury.** Tuna has a reputation for mercury, but canned tuna usually has less than other tuna, because the fish that go into tins are smaller species caught at under a year old. Canned salmon, sardines and canned tuna in oil are all low in mercury and high in omega-3.
 
-**Listeria.** Canning is heat processing, which kills harmful organisms, so an unopened tin is shelf-stable and safe to eat. Once it's open, fish is a non-acidic food that can grow listeria if it gets contaminated.
+**Listeria.** Canning heats the fish enough to kill anything harmful, so an unopened tin is safe from the cupboard. Once it's open, fish is the kind of food listeria can grow in if it gets contaminated.
 
 ## What to do
 
-- **Count it as fish.** A serve is 150 g, and canned tuna or salmon counts toward your 2 to 3 serves of fish a week.
-- **Best eaten straight after opening.** Put any you don't use in a clean, sealed container in the fridge and use it within a day.
-- **Fresh tuna** sits under the same 2 to 3 serves a week. Cook it to at least 63 °C and eat it straight away; raw tuna in sushi or sashimi is a separate question.
-- **Tuna sandwiches:** a pre-prepared or pre-packaged sandwich is on the NSW "do not eat (high risk)" list: see pre-made sandwiches.
+- **Count it as fish.** A serve is 150 g, and tinned tuna or salmon counts toward your [2 to 3 serves of fish a week](safe-fish).
+- **Eat it straight after opening.** Tip any you don't use into a clean, sealed container in the fridge and use it within a day: see [canned food](canned-food).
+- **Fresh tuna** sits under the same 2 to 3 serves. Cook it to at least 63 °C and eat it straight away; raw tuna is a [sashimi](sashimi-and-raw-fish) question.
+- **A tuna sandwich** you make yourself from a fresh tin is fine. One from a shop fridge is a [pre-made sandwich](pre-packaged-sandwiches), which is on the avoid list whatever the filling.

@@ -3,53 +3,74 @@ id: neonatal-death
 title: When a baby dies after birth
 type: guide
 topic: loss
-ask: "Our baby was born alive and died. What is this called and who helps?"
-aliases: [neonatal death, newborn death, died in NICU, first 28 days, baby died after birth]
+ask: "Our baby was born alive and died. What happens now, and who helps?"
+aliases: [neonatal death, newborn death, died in NICU, first 28 days, baby died after birth, perinatal palliative care, SIDS, SUDI]
 weeks: [20, 42]
 stakes: high
-summary: "A neonatal death is when a baby dies in the first 28 days after birth; you take the time you need with your baby, a hospital social worker can guide you through registering the birth and death and the funeral, and support is there for both parents."
+summary: "Take as long as you want with your baby; nothing has to be decided today. A hospital social worker guides you through registering the birth and the death and the funeral, there are payments and leave for both of you, and Red Nose answers 1300 308 307 at any hour."
 sources:
   - title: Pregnancy, Birth and Baby — What is a neonatal death?
     url: https://www.pregnancybirthbaby.org.au/pregnancy-and-infant-loss/stillbirth-and-neonatal-death/how-to-deal-with-a-neonatal-death
+  - title: Pregnancy, Birth and Baby — Your body after stillbirth or neonatal death
+    url: https://www.pregnancybirthbaby.org.au/pregnancy-and-infant-loss/stillbirth-and-neonatal-death/your-body-after-stillbirth-or-neonatal-death
   - title: Gidget Foundation — Baby and infant loss
     url: https://www.gidgetfoundation.org.au/fact-sheets/baby-infant-loss
   - title: Miracle Babies — Supporting bereaved families
     url: https://www.miraclebabies.org.au/content/supporting-bereaved-families/gon1s8
-related: [stillbirth, baby-in-the-nicu, loss-support-services]
-checked: 2026-10-29
+  - title: Services Australia — What help there is when a child dies
+    url: https://www.servicesaustralia.gov.au/what-help-there-when-child-dies?context=60101
+related: [payments-when-a-baby-dies, leave-after-loss, milk-after-a-loss, autopsy-after-a-loss, registering-the-birth, remembering-the-baby, telling-people-after-a-loss, partner-after-a-loss, stillbirth, baby-in-the-nicu, loss-support-services, grief-and-anniversaries]
+checked: 2026-12-12
 ---
-A neonatal death, or newborn death, is when a baby dies within the first 4 weeks (28 days) after birth; most happen in the first week. It's different from a stillbirth, when a baby dies between 20 weeks of pregnancy and birth. It's not common, about 700 babies a year in Australia, and it can be devastating for the whole family. However and whenever your baby died, your baby matters, your loss matters, and **your baby's death was not your fault**.
-
-## Why it happens
-
-It's not always known. The risk is higher for babies born prematurely, with a low birthweight or with a congenital condition, and with complications in pregnancy or labour. Some parents ask for an autopsy; it can't be done without your consent unless the death is referred to a coroner, and you can decide how detailed it is. Sometimes no cause is found, even then.
+We're so sorry. However and whenever your baby died, your baby matters, your loss matters, and **your baby's death was not your fault**. You don't need to do anything quickly. The people who can sit with you in this are on 1300 308 307, Red Nose Grief and Loss, at any hour of the day or night, for either of you.
 
 ## Time with your baby
 
-This time is precious; take as long as you like. You can hold and cuddle your baby, take lots of photos, keep a lock of hair, and make handprints or footprints. You can ask to take your baby home, or visit them at the funeral home. Do whatever feels right for you. Miracle Babies gives bereaved families a memory box.
+Take as long as you like. You can hold and cuddle your baby, bathe and dress them, introduce them to family, take as many photographs as you want, keep a lock of hair, and make handprints and footprints. Ask about professional remembrance photography services such as Heartfelt. You can ask to take your baby home, or to visit them at the funeral home, where your state or territory allows it. Miracle Babies gives bereaved families a memory box, which the hospital may already hold.
 
-## What has to be done
+The staff can help arrange a blessing, a naming, or any ritual that matters in your family. Do what feels right to you, and nothing that doesn't.
 
-- **Registration.** By law you must register both the birth and the death with Births, Deaths and Marriages in your state or territory.
-- **The funeral.** Burial, cremation or a memorial, when you're ready.
+## What has to be done, and who does it with you
 
-A hospital social worker or maternal child health nurse can guide you through these, and family and friends can help. Some parents can get a Family Tax Benefit bereavement payment for up to 14 weeks; Services Australia has the details.
+Two things need doing, and neither today.
+
+- **Registration.** By law the birth and the death are both registered with Births, Deaths and Marriages in your state or territory. [Registering the birth](registering-the-birth) has each registry.
+- **A funeral.** A burial, a cremation or a memorial, when you are ready.
+
+Ask for the hospital's social worker. This is their work: they guide you through both. Let family and friends carry what they can. One trusted person who passes on news for you means you say it once ([Telling people after a loss](telling-people-after-a-loss)).
+
+## Money and leave
+
+There are payments for a family whose baby has died soon after birth, and each of you keeps your leave from work. [Payments when a baby dies](payments-when-a-baby-dies) sets out what to claim and by when, and [Leave from work after a loss](leave-after-loss) what your employer owes you. Nothing has to be claimed this week: the deadline is 52 weeks from the birth.
+
+## Wanting to know why
+
+It isn't always known. Babies born prematurely, with a low birth weight or with a congenital condition are more at risk, as are those born after complications in pregnancy or labour, and sometimes no cause is found even after a full investigation.
+
+You can talk to the doctors and midwives who cared for you both, if you want to. You can ask for an autopsy. One can't be done without your consent, unless the death is referred to the coroner, and you can choose how detailed it is. [Finding out why](autopsy-after-a-loss) explains it.
 
 ## Your body
 
-If you gave birth, your milk will still come in, which can hurt physically and emotionally. A midwife, child health nurse or lactation consultant can help, and you may choose to donate expressed milk to a milk bank. **See your doctor** if your breasts become painful, swollen and warm, or you develop a fever.
+If you gave birth, your body recovers from the birth while you grieve, and your milk will still come in, which can hurt in every sense. What you can do about it is in [Milk after a loss](milk-after-a-loss). **See your doctor** if your breasts become painful, swollen and hot to the touch, or you develop a fever: these may be signs of mastitis.
 
-## Grief
+**Seek help from your doctor or midwife** if, more than 24 hours after the birth, the bleeding suddenly increases, doesn't stop or soaks more than one pad every 1 to 2 hours, you pass large clots, you feel dizzy, weak or sweaty or have trouble breathing, you have a high temperature, or you're worried the bleeding isn't normal.
 
-Shock, devastation, loneliness, guilt, anxiety and disbelief are common, and grief can bring headaches, tummy aches, insomnia and loss of appetite. It comes in waves and returns around anniversaries and due dates. You and your partner may grieve differently, and it doesn't mean either of you loved the baby less. Talk openly and support each other. It's okay to grieve in private and to see people when you're ready.
+A check with your GP, obstetrician or midwife is usual at about 6 weeks. Go together if you can.
 
-Gidget suggests asking one trusted person to update family and friends, and accepting help with meals, transport and paperwork. If it feels unmanageable or affects your ability to function or feel safe, seek support.
+## Grief, for both of you
+
+It comes in waves, and in the body too: no appetite, headaches, a heavy chest, nights without sleep. It comes back around birthdays, due dates and anniversaries. You may grieve very differently from each other, one needing to talk and the other needing quiet or something to do; that doesn't mean either of you loved your baby less. It is fine to grieve in private and to see people when you are ready, and fine to say "I'm not ready to talk about this today".
+
+## If your baby was older
+
+A baby who dies after the first 28 days isn't called a neonatal death, but nearly everything here still holds, and the same services are for you. When a baby dies suddenly and unexpectedly, a coroner may need to be involved.
 
 ## Who helps
 
-- Red Nose Grief and Loss: 1300 308 307, 24/7, including groups for non-birthing parents
-- Miracle Babies Nurture Line: 1300 622 243, a free 24/7 family support helpline
-- Gidget Foundation, for parents' mental health after loss
-- Beyond Blue: 1300 22 4636; ForWhen: 1300 24 23 22
+- **Red Nose Grief and Loss, 1300 308 307**, 24 hours a day, with support groups including for the parent who didn't give birth.
+- **Miracle Babies Nurture Line, 1300 622 243**, free, 24 hours, and there for bereaved families.
+- **Gidget Foundation, 1300 851 758:** psychological therapy for parents.
+- **Beyond Blue, 1300 22 4636**, if you feel depressed or anxious, and **ForWhen, 1300 24 23 22**, to find services near you.
+- **13YARN, 13 92 76**, for Aboriginal and Torres Strait Islander people.
 
-If you or someone close to you is in crisis or at immediate risk of harm, call 000. To talk to someone now, call Lifeline on 13 11 14.
+If your feelings seem overwhelming or you are worried you are not coping, speak with your doctor, midwife or another trusted health professional. If you or someone close to you is in crisis or at immediate risk of harm, call 000. To talk to someone now, call Lifeline on 13 11 14.

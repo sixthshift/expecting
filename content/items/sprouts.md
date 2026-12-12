@@ -4,7 +4,7 @@ title: Bean sprouts and seed sprouts
 type: can-i
 topic: food
 ask: Can I eat bean sprouts?
-aliases: [bean sprouts, alfalfa, mung bean sprouts, snow pea sprouts, broccoli sprouts, microgreens, sprouts on pho, raw sprouts]
+aliases: [bean sprouts, alfalfa, mung bean sprouts, snow pea sprouts, broccoli sprouts, sprouts on pho, raw sprouts]
 who: carrying
 stakes: high
 summary: "Don't eat sprouts raw or lightly cooked in pregnancy: they can carry E. coli, listeria and salmonella. Thoroughly cooked sprouts are fine."
@@ -18,17 +18,24 @@ sources:
     url: https://www.foodstandards.gov.au/consumer/prevention-of-foodborne-illness/Food-safety-for-vulnerable-populations
   - title: Pregnancy, Birth and Baby — Foods to avoid when pregnant
     url: https://www.pregnancybirthbaby.org.au/pregnancy/nutrition-and-lifestyle/foods-to-avoid-when-pregnant
-related: [enoki-mushrooms, fruit-and-vegetables]
-checked: 2026-10-29
+  - title: NSW Food Authority — Sprouts
+    url: https://www.foodauthority.nsw.gov.au/consumer/food-extra-care/sprouts
+  - title: Food Standards Australia New Zealand — Salmonella in food
+    url: https://www.foodstandards.gov.au/consumer/prevention-of-foodborne-illness/bacteria-foodborne-illness/salmonella
+related: [enoki-mushrooms, fruit-and-vegetables, pies-pizza-kebabs-and-yum-cha, listeria-foods]
+checked: 2026-12-12
 ---
-Not raw. Pregnancy, Birth and Baby says not to eat any type of raw or lightly cooked bean sprouts, and the NSW Food Authority calls them "do not eat raw or lightly cooked (high risk)".
+Not raw, and not lightly cooked. Sprouts of every kind are fine only once they're cooked right through.
 
 ## Why
 
-The way sprouts are grown means they can be contaminated with E. coli, listeria and salmonella. That covers alfalfa, broccoli, onion, sunflower, clover, radish, snow pea, mung bean and soybean sprouts. In pregnancy, listeria can cause miscarriage, premature birth or stillbirth, and salmonella can cause miscarriage, though this is rare.
+Sprouts are grown warm and damp, which suits bacteria as well as it suits the seed, and they can carry E. coli, listeria and salmonella. Even very clean growing doesn't guarantee they're free of them. That goes for all of them: alfalfa, broccoli, onion, sunflower, clover, radish, snow pea, mung bean and soybean sprouts. In pregnancy, listeria can cause miscarriage, premature birth or stillbirth, and salmonella can cause miscarriage, though this is rare.
 
 ## What to do
 
-- **Cook them thoroughly.** Food Standards Australia New Zealand (FSANZ) lists thoroughly cooked sprouts as the safer alternative. Eat them straight away, or cool and refrigerate leftovers, use them within a day, and reheat them thoroughly.
-- **Watch for raw sprouts in a dish.** Leave them off, or ask for them to be left out.
-- **Already eaten some?** If you're worried about something you've eaten, call your maternity care provider or doctor.
+- **Cooked means no longer crunchy.** Stir-fried until soft and steaming counts. A handful dropped on top of a pho or a pad thai, or wilted for a few seconds, is still lightly cooked.
+- **When you order,** ask for the sprouts to be left off.
+- **In sandwiches and salads,** leave them out.
+- **Leftover cooked sprouts** are cooled, kept in the fridge, used within a day and reheated thoroughly.
+
+If you've already eaten some and you're worried, call your midwife or doctor. Salmonella usually shows within 12 to 36 hours, as diarrhoea, cramps, vomiting and fever; the signs of listeria, which can come weeks later, are under [listeria](listeria-foods).

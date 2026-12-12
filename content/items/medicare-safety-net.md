@@ -5,11 +5,11 @@ type: payment
 topic: money
 core: true
 ask: Is there a cap on what we pay out of pocket for scans and specialists?
-aliases: [safety net, Extended Medicare Safety Net, EMSN, register as a family, gap, out of pocket, extended Medicare safety net]
+aliases: [safety net, Extended Medicare Safety Net, EMSN, register as a family, gap, out of pocket, extended Medicare safety net, safety net threshold]
 weeks: [6, 42]
 who: together
 stakes: medium
-summary: "Once your out-of-hospital medical costs pass a threshold in a calendar year, Medicare pays you more back; a couple can register as a family to combine their costs."
+summary: "Not a cap, but a threshold: once your out-of-hospital gaps pass $2,699.10 in a calendar year (2026; $861.20 if you get Family Tax Benefit Part A), Medicare pays back up to 80% of the rest. A couple has to register as a family to count their costs together."
 sources:
   - title: Services Australia — Medicare Safety Nets
     url: https://www.servicesaustralia.gov.au/medicare-safety-nets
@@ -21,29 +21,40 @@ sources:
     url: https://www.servicesaustralia.gov.au/before-birth-your-baby
   - title: Pregnancy, Birth and Baby — Private health insurance and pregnancy
     url: https://www.pregnancybirthbaby.org.au/healthcare-and-services/medicare-insurance-and-digital-services/private-health-insurance-and-pregnancy
-related: [cost-of-having-a-baby, private-health-waiting-periods, medicare-enrol-baby, what-medicare-covers, obstetrician-out-of-pocket-costs]
-checked: 2026-10-29
+related: [cost-of-having-a-baby, obstetrician-out-of-pocket-costs, what-medicare-covers, private-health-waiting-periods, medicare-enrol-baby, family-tax-benefit-a, health-care-card, seeing-a-psychologist]
+checked: 2026-12-12
 tasks:
   - id: register-medicare-safety-net-family
     title: Register as a Medicare Safety Net family
     due: 12
 ---
-The Medicare Safety Nets can lower your out-of-pocket costs for **out-of-hospital services**, such as seeing a doctor or specialist, and some tests and scans like blood tests.
+There's no cap: a doctor's visit or a scan costs the same all year. But there is a threshold. Once your family has paid a set amount in gaps in a calendar year, Medicare pays back much more of each bill for the rest of that year. It's worth five minutes now, because **a couple's costs are only added together if you've registered as a family**.
 
-## How it works
+## The thresholds for 2026
 
-When you spend over a certain amount in a calendar year, Medicare gives you a higher amount back. The tally runs from **1 January to 31 December**, and the threshold amounts are set each year from 1 January, so check the current figures on the Services Australia thresholds page.
+They're set each 1 January, and the tally runs 1 January to 31 December.
 
-There are three thresholds:
+- **$594.40 in gap amounts** (the Original Safety Net): after this, Medicare pays 100% of the schedule fee for out-of-hospital services. A doctor who charges above the schedule fee still leaves you the difference.
+- **$2,699.10 in out-of-pocket costs** (the Extended Safety Net): after this, Medicare pays back 80% of your out-of-pocket cost for out-of-hospital services, or the benefit cap for that service where there is one.
+- **$861.20 instead of $2,699.10** if you hold a concession card or your family is eligible for [Family Tax Benefit Part A](family-tax-benefit-a). A year with months of leave in it can make you eligible when you usually aren't.
 
-- **Original Medicare Safety Net**, for everyone in Medicare: once your gap amounts reach it, you get back 100% of the schedule fee for out-of-hospital services.
-- **Extended Medicare Safety Net (general)**, for everyone in Medicare: once your out-of-pocket amounts reach it, you get back 80% of out-of-pocket costs, or up to the benefit caps.
-- **Extended Medicare Safety Net (concessional and Family Tax Benefit (FTB) Part A)**: a lower threshold for concession cardholders and families eligible for FTB Part A.
+## What counts in a pregnancy
 
-**Only verified payments count**: ones you've paid in full before you claim from Medicare. Unpaid accounts count only once you've paid them.
+Only **out-of-hospital** services with a Medicare benefit: GP and specialist visits, including a private obstetrician's appointments in their rooms, and some tests and scans. In a private pregnancy that's where many of the gaps fall.
 
-## Register as a family
+What doesn't count: anything while you're admitted to hospital (the birth itself, the hospital's charges), and services Medicare doesn't cover at all.
 
-If you're on your own with no dependants, you're registered automatically. **A couple can register as a family to combine your costs**, so you're more likely to reach the thresholds sooner. Even if you're both on the same Medicare card, you still need to register. You only register once, with the Medicare Safety Net couples and families registration form or by calling the Medicare program line.
+Two catches:
 
-When your baby is born, you can add them to your Safety Net family when you enrol them in Medicare. If your family situation changes, such as having a child, let Medicare know.
+- **Only bills you've paid in full before claiming count.** An account you claim on first and pay later counts once it's paid.
+- **Some services have a cap** on what the Extended Safety Net pays back, so 80% is the most, not a promise. Ask your obstetrician's rooms which of their fees are capped.
+
+A pregnancy also usually runs across two calendar years, and the tally starts again each January.
+
+## Register as a family, today
+
+A single person with no dependants is registered automatically. A couple isn't, even on the same Medicare card.
+
+1. One of you fills in the **Medicare Safety Net couples and families registration and amendment form** from Services Australia's website, listing both of you, or calls the Medicare program line. You only ever do it once.
+2. When the baby is born, add them to the Safety Net family as you [enrol them in Medicare](medicare-enrol-baby).
+3. When you get close to a threshold, Medicare lets you know: confirm your family members when asked, or the higher benefit doesn't start.

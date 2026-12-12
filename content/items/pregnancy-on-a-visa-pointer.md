@@ -7,35 +7,20 @@ ask: We're on a temporary visa. Can we even use the public hospital?
 aliases: [visa, no Medicare, overseas visitor, reciprocal health care, student visa pregnancy, temporary resident, OVHC, OSHC]
 weeks: [1, 42]
 stakes: high
-summary: "On a visa you can still get care for yourself and your baby, but whether Medicare, a reciprocal agreement or private insurance covers you decides what you pay, and without cover you pay the full cost."
+summary: "Yes, you can have your care and give birth in a public hospital on a visa; what you pay depends on whether you have Medicare, a reciprocal agreement or insurance, and with none of them you pay the full cost."
 sources:
   - title: Pregnancy, Birth and Baby — Pregnancy and newborn care on a visa in Australia
     url: https://www.pregnancybirthbaby.org.au/healthcare-and-services/healthcare-professionals-and-services/pregnancy-care-on-a-visa-in-australia
-related: [family-overseas, pregnancy-care-without-medicare, what-medicare-covers]
-checked: 2026-10-29
+related: [pregnancy-care-without-medicare, medicare-own-card, what-medicare-covers, family-overseas, private-health-insurance-and-pregnancy]
+checked: 2026-12-12
 ---
-Yes. If you're on a visa, you can get care for yourself and your baby during and after pregnancy and birth. What it costs depends on your visa and your health insurance.
+Yes. On a visa you can get care for yourself and your baby through the pregnancy, at the birth and afterwards, in the public or the private system. Whether you can use the hospital isn't the question; what it will cost you is, and that depends on which of these you have:
 
-## Medicare
+- **Medicare.** Permanent residents and many people on humanitarian or protection visas can enrol, and so can some temporary visa holders. Most people on temporary visas can't. Services Australia decides, so check with them first: [getting your own Medicare card](medicare-own-card) has how to enrol.
+- **A reciprocal health care agreement** with your home country. It covers urgent or medically necessary treatment, not routine pregnancy appointments.
+- **Overseas visitor or student health cover.** It can pay for pregnancy and birth, often only after a waiting period of up to 12 months.
+- **None of these.** You can still have your care, but you pay the full cost for you and the baby, and some hospitals want part or all of it before the care.
 
-Medicare covers many pregnancy and newborn costs: doctor and midwife appointments, ultrasounds, blood tests, birth in a public hospital, hospital care for your baby and your baby's vaccinations. You can enrol if you're an Australian or New Zealand citizen, a permanent resident, applying for permanent residency, or on some temporary visas. Services Australia lists which visas are included.
+Do this now, whichever applies: ring the hospital's finance or patient accounts team before your first appointment and ask what the fees are and when they must be paid. If paying will be hard, ask to speak to the hospital's social work or financial support team.
 
-## A reciprocal healthcare agreement
-
-Belgium, Finland, the Republic of Ireland, Italy, Malta, the Netherlands, New Zealand, Norway, Slovenia, Sweden and the United Kingdom have reciprocal agreements with Australia. If you're from one of them, you should be able to get free urgent medical treatment and can apply for limited Medicare cover. Each agreement is different: for example, people on student visas from Finland, Malta, Norway or the Republic of Ireland aren't included. You'll need private insurance for anything non-urgent, ambulances and private care.
-
-## Private insurance
-
-If you can't get a Medicare card, you may have to pay the full cost of any treatment, so take out Overseas Visitors Health Cover (OVHC), even if your visa doesn't require it. Some policies don't cover pregnancy and birth, and there can be a waiting period of up to 12 months, so check before you become pregnant. Students need Overseas Student Health Cover (OSHC) for their whole stay; it can cover pregnancy and birth, usually after a 12-month wait, though emergencies are covered.
-
-## With no insurance
-
-You can still get care in pregnancy, at the birth and afterwards, but you'll pay the full cost for you and your baby. Call your local hospital to find out its fees.
-
-## Your baby
-
-A baby born in Australia is an Australian citizen if at least one parent is a citizen or permanent resident. If you and the other parent are on visas, your baby automatically has the same visas as you, and you need to tell the Department of Home Affairs about the birth. If your baby can't get Medicare, add them to your health insurance as soon as you can: treatment after the birth could cost a lot without it.
-
-## Language help
-
-The Translating and Interpreting Service (TIS National) on 131 450 provides interpreters for healthcare appointments, usually free.
+The countries with agreements, the waiting periods, your baby's visa, Medicare and insurance, and interpreters are all in [Pregnancy care on a visa, without Medicare](pregnancy-care-without-medicare).

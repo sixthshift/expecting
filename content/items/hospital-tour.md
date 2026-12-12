@@ -8,13 +8,13 @@ aliases: [maternity tour, birth unit tour, virtual tour, orientation, hospital o
 weeks: [28, 36]
 who: together
 stakes: low
-summary: "A tour of the maternity hospital or birth centre helps you and your birth partner know what to expect; every facility has its own policies, so ask yours whether it runs one."
+summary: "Usually, yes: ask your hospital or birth centre how its tour runs (in person, online, or as part of the classes) and go together, with a list of what you want to find out."
 sources:
   - title: Pregnancy, Birth and Baby — Going to hospital
     url: https://www.pregnancybirthbaby.org.au/labour-and-birth/preparing-for-birth/going-to-hospital
   - title: Pregnancy, Birth and Baby — Choosing where to give birth
     url: https://www.pregnancybirthbaby.org.au/labour-and-birth/preparing-for-birth/choosing-where-to-give-birth
-related: [getting-to-hospital, when-to-go-to-hospital, antenatal-classes, choosing-a-hospital]
+related: [getting-to-hospital, when-to-go-to-hospital, antenatal-classes, choosing-a-hospital, support-person, water-birth, hospital-stay, hospital-bag]
 tasks:
   - id: ask-about-hospital-tour
     title: Ask your hospital or birth centre whether you can tour the maternity unit
@@ -22,11 +22,22 @@ tasks:
     due: 32
 checked: 2026-10-29
 ---
-Pregnancy, Birth and Baby says it's often useful for expecting parents and birth support partners to have a tour of the maternity hospital or birth centre, to know what to expect. Every health facility is different and has its own policies.
+Ask: "Can we tour the maternity facilities before the birth?" is a fair question to put to any hospital or birth centre. A tour is useful for both of you, the support person as much as the one giving birth, because every place is different and has its own policies, and knowing what to expect makes the day easier.
 
 ## What to do
 
-- **Ask.** "Can we tour the maternity facilities before the birth?" is one of the questions Pregnancy, Birth and Baby suggests asking when you're choosing a hospital or birthing centre.
-- **Work out the trip.** Labour often starts unexpectedly, so it helps to know where you're going. Pregnancy, Birth and Baby suggests a practice run in your third trimester, being clear where you can park, and talking over the route with your partner, including whether it changes with traffic or the time of day. It also says not to drive yourself when you're in labour.
+Ring the maternity unit, or ask at your next visit, how its tour runs and how to book. It may be a walk through, an online tour, or part of the [antenatal classes](antenatal-classes): no source says which yours offers, so ask. Go together if you can.
 
-Ask your hospital how its tours run and when to book.
+## What to find out
+
+Each hospital answers these differently, which is the reason to ask:
+
+- When can we talk through our [birth preferences](birth-preferences) with someone?
+- What pain relief can I use here? Is there a bath, and can I [give birth in it](water-birth)?
+- What birthing aids are there, such as a birthing chair, balls or bean bags?
+- How many [support people](support-person) can be in the room?
+- How long will the baby and I be in hospital ([How long you stay in hospital](hospital-stay))? Can my partner stay overnight?
+- From a birth centre: what happens if I need to be transferred to the hospital?
+- Where do we come in, and where do we park, in the day and at night?
+
+That last one is half of a different job, the practice run: [Getting to the hospital](getting-to-hospital) has the route, the parking and who drives.

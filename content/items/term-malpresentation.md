@@ -14,9 +14,13 @@ sources:
     url: https://www.pregnancybirthbaby.org.au/labour-and-birth/labour-complications/malpresentation
   - title: Pregnancy, Birth and Baby — Presentation and position of baby through pregnancy and at birth
     url: https://www.pregnancybirthbaby.org.au/labour-and-birth/labour/presentation-and-position-of-baby-through-pregnancy-and-at-birth
-related: [term-breech, term-transverse-lie]
-checked: 2026-10-29
+related: [malpresentation, term-breech, term-transverse-lie, cord-prolapse, term-presentation, term-vertex, breech]
+checked: 2026-12-12
 ---
-Malpresentation is when your baby isn't head first, with the crown of their head against the cervix (vertex presentation), as birth approaches. Breech is the most common kind; others are face and brow presentation, a transverse (sideways) or oblique (diagonal) lie, and an unstable lie, where the baby keeps changing position after 36 weeks.
+Malpresentation means that, as the birth approaches, your baby isn't head first with the crown of their head against the cervix ([vertex](term-vertex)). [Breech](term-breech) is the most common kind. The others are a face presentation (head first, but with the neck stretched so the face is against the cervix) or a brow presentation, a [transverse or oblique lie](term-transverse-lie) (sideways or diagonal), and a cord presentation (the cord lying between the baby and the cervix).
 
-More than 9 in 10 babies in Australia are head first at birth. Malpresentation makes a more complex vaginal birth or a caesarean more likely. If your waters break and you have been told that your baby is not in a head-first position, seek medical help immediately by calling triple zero (000) and asking for an ambulance; there is a serious risk of cord prolapse.
+An unstable lie is a baby who keeps changing position after 36 weeks.
+
+More than 9 in 10 babies in Australia are head first at birth. For the rest, a malpresentation makes a more complex vaginal birth or a caesarean more likely. [Other positions](malpresentation) has what happens.
+
+**If your waters break and you've been told your baby isn't head first, call 000 and ask for an ambulance.** There is a serious risk of [cord prolapse](cord-prolapse).

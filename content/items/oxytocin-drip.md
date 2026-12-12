@@ -7,7 +7,7 @@ ask: What is the drip they use to start or speed up labour?
 aliases: [Syntocinon drip, oxytocin infusion, the drip, Pitocin]
 weeks: [37, 42]
 stakes: medium
-summary: "The drip is synthetic oxytocin (Syntocinon) through a drip in your arm, turned up until contractions are strong and regular, with the baby's heart rate monitored on a cardiotocograph (CTG) throughout."
+summary: "Synthetic oxytocin (Syntocinon) through a drip in your arm, turned up until contractions are strong and regular; once it's on, the baby's heart is monitored continuously and you stay close to the bed until the birth."
 sources:
   - title: The Royal Women's Hospital — Induction of labour
     url: https://www.thewomens.org.au/health-information/pregnancy-and-birth/labour-birth/induction-of-labour
@@ -15,24 +15,26 @@ sources:
     url: https://www.pregnancybirthbaby.org.au/labour-and-birth/labour-complications/induced-labour
   - title: RANZCOG — Induction of Labour (patient information)
     url: https://ranzcog.edu.au/wp-content/uploads/Induction-Labour.pdf
-related: [induction, term-syntocinon, breaking-the-waters, slow-progress, monitoring-in-labour, epidural]
+related: [induction, term-syntocinon, breaking-the-waters, slow-progress, monitoring-in-labour, ctg-monitoring, epidural, pain-relief, positions-for-labour, term-oxytocin]
 checked: 2026-10-29
 ---
-Oxytocin is the hormone your body makes in labour to cause contractions. A synthetic version, Syntocinon, is given through a drip in your arm to stimulate contractions.
+Oxytocin is the hormone your body makes in labour to cause contractions. A synthetic version, [Syntocinon](term-syntocinon), is given through a drip in your arm to start contractions in an [induction](induction), or to strengthen them when labour has [slowed](slow-progress).
+
+The practical consequence: once the drip is on, you're attached to it and to a monitor, and close to the bed, until the baby is born. Ask whether your hospital has a mobile monitor.
 
 ## When it's used
 
-You're only given oxytocin once your cervix is ripened and your waters have broken. It's often the next step when the waters have been broken but contractions haven't started.
+You're only given oxytocin once your cervix is ripened and your waters have broken. It's often the next step when the [waters have been broken](breaking-the-waters) but contractions haven't started.
 
 ## What happens
 
-The drip is slowly increased until you're having strong, regular contractions. Then the rate is adjusted so they keep coming regularly until the baby is born, which can take several hours. The Royal Australian and New Zealand College of Obstetricians and Gynaecologists (RANZCOG) says the infusion continues until after the baby is born.
+The drip is slowly increased until you're having strong, regular contractions. Then the rate is adjusted so they keep coming regularly until the baby is born, which can take several hours. The drip stays in until after the baby is born.
 
-Once it's started, the baby's heart rate is monitored throughout labour with a cardiotocograph (CTG) machine. Being attached to the drip and the monitor makes it hard to move around: the Royal Women's Hospital says you can stand up or sit down, but you can't have a bath or move from room to room.
+Once it's started, the baby's heart rate is monitored throughout labour with a [CTG](ctg-monitoring) machine. Being attached to the drip and the monitor makes it hard to move around. You can stand up or sit down ([Positions for labour](positions-for-labour)), but a bath is usually out; hospitals differ on the detail, so ask yours.
 
 ## What it can feel like
 
-In an induced labour, contractions can become stronger quickly, where in a natural labour they usually build up slowly, and an induced labour can be more intense and painful. Pregnancy, Birth and Baby says there's usually no restriction on the type of pain relief you can have.
+In an induced labour, contractions can become stronger quickly, where in a natural labour they usually build up slowly, and an induced labour can be more intense and painful. There's usually no restriction on the [pain relief](pain-relief) you can have, apart from the bath.
 
 ## When contractions come too often
 

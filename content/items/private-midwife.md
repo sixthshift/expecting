@@ -19,14 +19,14 @@ sources:
     url: https://www.pregnancybirthbaby.org.au/healthcare-and-services/healthcare-professionals-and-services/maternity-models-of-care
   - title: The Royal Women's Hospital — Pregnancy care and birthing options
     url: https://www.thewomens.org.au/health-information/pregnancy-and-birth/now-you-are-pregnant/pregnancy-care-birthing-options
-related: [home-birth, birth-centre, choosing-your-model-of-care, what-medicare-covers]
-checked: 2026-10-29
+related: [home-birth, birth-centre, midwifery-group-practice, choosing-your-model-of-care, what-medicare-covers, booking-in, medicare-safety-net]
+checked: 2026-12-12
 ---
-Some midwives work privately rather than for a hospital. The Royal Women's calls them midwives in private practice (MIPP). You can employ one for the whole of your pregnancy, labour, birth and postnatal care, or for a one-off consultation before pregnancy or after the birth.
+Yes. Some midwives work for themselves, not for a hospital; you'll see them called privately practising midwives, or midwives in private practice (MIPP). You can employ one for the whole of your pregnancy, labour, birth and postnatal care, or for a one-off consultation before pregnancy or after the birth.
 
 ## Why people choose one
 
-Mostly for continuity: the same midwife through the pregnancy, at the birth, at home or in hospital, and afterwards. Others want to choose their own carer, or a service a private midwife offers. People choosing private midwife-led care are often low risk, want more choice, and are sometimes planning a home birth or a birth-centre birth.
+Mostly for continuity: the same midwife through the pregnancy, at the birth, at home or in hospital, and afterwards. Others want to choose their own carer, or a service a private midwife offers. People choosing private midwife-led care are often low risk, want more choice, and are sometimes planning [a home birth](home-birth) or a birth-centre birth.
 
 ## What a midwife can do
 
@@ -36,11 +36,15 @@ Some private midwives work jointly with a private obstetrician through pregnancy
 
 ## Referral
 
-You don't need a referral to see a private midwife. You do need a referral from your doctor to see a midwife based in a public hospital, including one working in a maternity group practice.
+You don't need a referral to see a private midwife: you ring and book. (A midwife based in a public hospital is different: for one of those, including [a midwifery group practice](midwifery-group-practice), you need a referral from your doctor.)
+
+## When to make contact
+
+As soon as you know you want one. No source gives a week. Ring in the first weeks, alongside [the first GP visit](first-antenatal-visit), so there's time to meet before you commit.
 
 ## What it costs
 
-You pay a fee, so ask about costs before your first appointment. Some private midwives are registered Medicare providers, so you may get a rebate. For a home birth, Medicare covers some of the care given by a midwife with a Medicare provider number: pregnancy and postnatal care may be covered, the birth itself isn't. If you have private health insurance, check what it pays towards your pregnancy care.
+You pay a fee, and no official source says what a typical one is: ask for the whole fee in writing before your first appointment, with what it includes and what Medicare will pay back. Some private midwives are registered Medicare providers, so you may get a rebate. For a home birth, Medicare covers some of the care given by a midwife with a Medicare provider number: pregnancy and postnatal care may be covered, the birth itself isn't. If you have private health insurance, check what it pays towards your pregnancy care.
 
 ## Hospital back-up
 
@@ -48,4 +52,4 @@ If complications arise in pregnancy, labour or birth, you may need to see an obs
 
 ## Finding one
 
-You can find a midwife on the Australian Health Practitioner Regulation Agency (AHPRA) website, or ask your doctor to recommend one. Ask whether they're registered with the Nursing and Midwifery Board of Australia. In Victoria, the Royal Women's notes, all midwives, including those in private practice, must have professional indemnity insurance, which private midwives arrange themselves.
+Ask your doctor to recommend one, use Pregnancy, Birth and Baby's service finder, or look on the Australian Health Practitioner Regulation Agency (AHPRA) website, where you can also check a midwife is registered. Midwives must hold professional indemnity insurance to be registered, and a private midwife arranges their own, so it's fair to ask about it.

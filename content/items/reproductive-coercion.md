@@ -15,11 +15,15 @@ sources:
     url: https://www.pregnancybirthbaby.org.au/parenting-and-family/family-violence-and-abuse/family-violence-during-pregnancy
   - title: Pregnancy, Birth and Baby — Domestic violence and abusive relationships
     url: https://www.pregnancybirthbaby.org.au/parenting-and-family/family-violence-and-abuse/domestic-violence-and-abusive-relationships
+  - title: Fair Work Ombudsman — Family and domestic violence leave
+    url: https://www.fairwork.gov.au/leave/family-and-domestic-violence-leave
 related: [domestic-violence-in-pregnancy, unplanned-pregnancy]
 private: true
-checked: 2026-10-29
+checked: 2026-12-12
 ---
-Yes, it can. Reproductive abuse, also called reproductive violence or reproductive coercion, happens when you are stopped from making your own choices about your reproductive system and health. It can be a form of domestic or family violence, and it can happen in any relationship: a partner or ex-partner, a family member, a carer, or someone you live with.
+Yes. Being made or pressured to get pregnant is abuse. So is being pressured to keep a pregnancy, or to end one. It has a name, reproductive abuse (also called reproductive coercion or reproductive violence): someone stopping you from making your own choices about your body and whether you have a child. It is a form of family violence, and it is not your fault.
+
+It can come from a partner or an ex-partner, a family member, a carer, or someone you live with.
 
 ## What it can look like
 
@@ -51,4 +55,6 @@ It is never your fault, and it is OK to ask for help. The same supports that hel
 
 It may help to bring someone you trust to appointments about your body and your health, as long as it isn't the person pressuring you; you can always ask to be seen on your own. You should never feel pressured to make a decision when you are confused or unsure.
 
-If you work, you're also entitled to 10 days of paid family and domestic violence leave each year, whether you're full-time, part-time or casual.
+If he comes to every appointment and you can't speak to your midwife or doctor alone, it matters all the more to reach 1800RESPECT; if there's nowhere safe at home to call from, try the car, a supermarket or a friend's phone. More on that, and on making a safety plan, is in [Family violence during pregnancy](domestic-violence-in-pregnancy).
+
+If you work, you're also entitled to 10 days of paid family and domestic violence leave each year, in full from your first day, whether you're full-time, part-time or casual.

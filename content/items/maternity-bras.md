@@ -8,12 +8,18 @@ aliases: [maternity bra, nursing bra, breastfeeding bra, bra fitting, underwire,
 weeks: [14, 38]
 who: carrying
 stakes: low
-summary: "Get fitted once your breasts have mostly changed, often around 16 weeks; skip rigid underwires, which can press on full breast tissue, and look for cups you can open with one hand for feeding."
+summary: "Get fitted once your breasts have mostly changed, often around 16 weeks; two or three with cups that open one-handed will do for pregnancy and feeding, and skip rigid underwires, which can press on full breast tissue."
 sources:
   - title: Australian Breastfeeding Association — Choosing a maternity bra
     url: https://www.breastfeeding.asn.au/resources/choosing-maternity-bra
-related: [sore-breasts, leaking-colostrum, feeding-plan]
-checked: 2026-11-30
+  - title: Pregnancy, Birth and Baby — Maternity clothes
+    url: https://www.pregnancybirthbaby.org.au/maternity-clothes
+  - title: Pregnancy, Birth and Baby — Changes to your body during pregnancy
+    url: https://www.pregnancybirthbaby.org.au/pregnancy/body-changes-and-anatomy/changes-to-your-body-during-pregnancy
+  - title: healthdirect — Breast checks to detect breast cancer
+    url: https://www.healthdirect.gov.au/procedures/health-screenings/breast-checks-to-detect-breast-cancer
+related: [maternity-clothes, sore-breasts, leaking-colostrum, breast-lump, mastitis-and-sore-nipples, feeding-plan, hospital-bag]
+checked: 2026-12-12
 lines:
   - id: get-maternity-bras
     title: Maternity or nursing bras
@@ -21,7 +27,11 @@ lines:
     section: for-you
     rank: 3
 ---
-The Australian Breastfeeding Association (ABA) says there's no single right time to buy one. Breasts start changing early in pregnancy and most of the change has usually happened by around 16 weeks, so that can be a good time to be fitted. Don't buy a bra to grow into: one that's too big can be as uncomfortable as one that's too small. A well-fitted bra can make a big difference to how you feel day to day, and a professional fitting helps, especially if a good fit is hard to find.
+Around 16 weeks is a good time to be fitted, though there's no single right time: breasts start changing early in pregnancy, and most of the change has usually happened by then. Don't buy a bra to grow into: one that's too big can be as uncomfortable as one that's too small. A well-fitted bra can make a big difference to how you feel day to day, and a professional fitting helps, in a shop or by video, especially if a good fit is hard to find.
+
+## One lot or two
+
+You don't need pregnancy bras and then nursing bras. Most maternity bras have cups that open for feeding, so the ones you're fitted for now can be the ones you feed in. Two or three is a sensible number, because leaking milk means changing them more often. If the ones you have stop fitting, get fitted again; the extra hooks on the band are there to get you through the changes in between.
 
 ## What to look for
 
@@ -31,3 +41,5 @@ The Australian Breastfeeding Association (ABA) says there's no single right time
 - **Cups you can open with one hand,** for feeding. Clip-down cups are the most common for breastfeeding; pull-aside and crop-top styles suit sleep or smaller cups but may give less support for fuller breasts. A sleep bra can hold breast pads in place overnight.
 
 Straps that dig in, irritated skin or pressure from a wire mean it doesn't fit.
+
+[Sore breasts](sore-breasts) and [leaking](leaking-colostrum) are usual in pregnancy. [A new lump](breast-lump) is different: show a doctor as soon as possible, and don't leave it until after the birth.

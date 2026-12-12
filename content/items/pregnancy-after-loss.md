@@ -7,7 +7,7 @@ ask: We're pregnant again after the miscarriage and I'm terrified.
 aliases: [pregnancy after miscarriage, pregnancy after stillbirth, rainbow baby, anxious pregnancy, after loss]
 weeks: [4, 42]
 stakes: high
-summary: "Fear in a pregnancy after loss is expected, not a flaw; extra care and support exist, so tell your doctor what worries you."
+summary: "Of course you are: fear in a pregnancy after a loss is expected, not a flaw. Tell your doctor or midwife about the loss and what worries you at the first visit, and ask what extra care they can offer; after a stillbirth there is a good deal."
 sources:
   - title: Pregnancy, Birth and Baby — Pregnancy after a stillbirth or neonatal death
     url: https://www.pregnancybirthbaby.org.au/pregnancy-and-infant-loss/stillbirth-and-neonatal-death/pregnancy-after-a-stillbirth-or-neonatal-death
@@ -21,28 +21,28 @@ sources:
     url: https://www.gidgetfoundation.org.au/fact-sheets/stillbirth
   - title: Pink Elephants — Peer support, private online communities
     url: https://www.pinkelephants.org.au/page/74/peer-support-private-support-groups
-related: [something-has-happened, antenatal-anxiety, bonding-before-birth, loss-support-services]
+related: [antenatal-anxiety, grief-and-anniversaries, recurrent-miscarriage, autopsy-after-a-loss, bonding-before-birth, loss-support-services, something-has-happened, partner-after-a-loss]
 discreet: true
 appointment:
   - Would more frequent appointments or extra scans suit me?
   - Can I contact you between appointments if I'm worried?
 checked: 2026-10-29
 ---
-Being pregnant after a miscarriage, stillbirth or the death of a baby can bring joy and fear in the same breath. Becoming pregnant after a loss is a known source of stress in pregnancy. Whatever you feel is valid, and you don't need to justify it.
+Of course you are. Being pregnant after a miscarriage, a stillbirth or the death of a baby can bring joy and fear in the same breath, and the fear is not a sign that something is wrong with you or with this pregnancy. You don't have to justify it to anyone, and you don't have to wait for it to pass before asking for help with it: tell your GP or midwife about the loss at the very first visit, and say plainly that you're frightened.
 
-## Deciding when
-
-Trying again is a complex decision. Some people want to try straight away; others need more time. Listen to what feels right for you. Sometimes there's a medical reason to wait, for example until the results of medical or genetic tests are back. If your doctor has advised you to wait a certain time, follow that advice.
+The weeks before the point where the last pregnancy ended can be the hardest. It can help to take this pregnancy one appointment at a time, to agree with your midwife or doctor who you can ring between visits, and to let one or two people know which week you're dreading.
 
 ## The feelings that come back
 
-Grief isn't a straight line. It can return around due dates, birthdays, anniversaries, medical appointments and other people's pregnancy announcements. Planning or carrying a new pregnancy can bring up anxiety, grief and even conflict between you. Anxiety and fear about a future pregnancy or medical care may come too.
+Grief isn't a straight line. It can return around [due dates and anniversaries](grief-and-anniversaries), medical appointments and other people's pregnancy announcements. Planning or carrying a new pregnancy can bring up anxiety, grief and even conflict between you. Anxiety and fear about a future pregnancy or medical care may come too.
 
-For the partner: if you set your own grief aside last time to be the support, it may surface now, while you plan for or carry another baby.
+For the partner: if you set your own grief aside last time to be the support, it may surface now, while you plan for or carry another baby. [The partner's grief](partner-after-a-loss) is for you.
 
-## Extra care
+## What changes in the care
 
-After a stillbirth or neonatal death, you may be offered extra antenatal care, and there are specialist clinics throughout Australia for pregnancy after loss. Your doctor may suggest:
+**After a miscarriage,** the Australian sources describe no routine change: the visits and tests are the usual ones. That doesn't mean you can't ask. Ask your GP or midwife what they can offer you, such as an earlier first visit or scan, or someone to ring between appointments. After two or more miscarriages there are tests worth asking about: see [Recurrent miscarriage](recurrent-miscarriage).
+
+**After a stillbirth or the death of a newborn,** you may be offered extra antenatal care, and there are specialist clinics around Australia for pregnancy after loss; ask your doctor whether there is one you can be referred to. If tests or [an autopsy](autopsy-after-a-loss) were done last time, the results are part of planning this pregnancy. Your doctor may suggest:
 
 - more frequent and flexible appointments
 - extra ultrasounds to check the baby's growth and pick up complications
