@@ -1,0 +1,407 @@
+morning-sickness -> nausea-medicines | the new entry on nausea medicines (B6, doxylamine, the prescription ones); link from the medicines paragraph and related
+severe-vomiting -> nausea-medicines | the medicines by name
+ginger -> nausea-medicines | where ginger sits among the nausea medicines
+pregnancy-rash -> steroid-creams | new entry answers its appointment question on steroid creams
+itchy-skin -> steroid-creams | new entry on steroid creams and hydrocortisone
+dvt-and-compression-stockings -> blood-thinners | new entry on blood thinners (warfarin, heparin injections)
+gestational-diabetes -> weight-loss-injections | new entry on Ozempic and similar found-out-on-it
+weight-gain-in-pregnancy -> weight-loss-injections | new entry on Ozempic, Wegovy, Mounjaro
+existing-mental-illness -> prescription-medicines-ongoing | regular medicines hub (ADHD medicines have no entry: no Australian source for parents)
+its-time (app page) / hospital-bag -> labour-has-started | the one screen for the night labour starts
+numbers-to-save -> labour-has-started | what the saved birth-unit number is for
+birth-support-person -> labour-has-started | the partner makes the call; what the birth unit asks
+support-person-role -> timing-contractions | body mentions timing without a link
+card-sent-home -> when-to-go-to-hospital | card to its guide (body link)
+signs-of-preterm-labour -> baby-coming-now | its 000 line for the baby coming before you get there
+rural-and-remote -> baby-coming-now | far from hospital: what to do if labour is fast
+second-stage -> baby-coming-now | urge to push at home
+pain-relief -> tens-machine | its TENS exclusions and "gas wears off in about a minute" differ from tens-machine / nitrous-oxide-gas (a few minutes)
+water-birth -> water-and-showers | pain relief in water without the birth
+card-sterile-water -> sterile-water-injections | card to its guide
+card-labour-can-take-days -> length-of-labour | durations live in length-of-labour now
+card-nobody-knows-how-long -> length-of-labour | same
+term-overdue -> overdue | definition to guide
+card-overdue-is-42 -> overdue | card to guide
+braxton-hicks-contractions -> false-labour | the side-by-side test
+term-transition -> active-labour | term to guide
+listeria -> listeria-foods | the moment names the full list in plain text; link it, and its foods (soft-cheese, deli-meats, cold-cooked-chicken, pre-cut-fruit-and-salads)
+eating-well-in-pregnancy -> eggs | new plain-yes entry on cooked eggs; also link soy-foods, safe-fish and milk-and-yoghurt where it names them
+eating-well-in-pregnancy -> christmas-barbecues-and-parties | new guide to eating at shared meals
+overdue -> pineapple-dates-and-labour | its "linked to bringing on labour" paragraph; new entry on the food versions
+heartburn -> spicy-food | spicy food as a trigger
+when-to-tell-people -> christmas-barbecues-and-parties | turning down food and drink before people know
+cat-litter -> rare-meat | toxoplasmosis from undercooked meat; also fruit-and-vegetables for soil
+iodine -> seaweed | kelp tablets and the brown seaweed limit
+fish-oil -> liver | cod liver oil and vitamin A
+kombucha-and-fermented-drinks -> milk-and-yoghurt | kefir is answered from the dairy entry too
+anti-diarrhoea-medicines -> raw-eggs | salmonella signs after raw egg; also listeria-foods for food poisoning in pregnancy
+calcium -> soy-foods | calcium-fortified alternatives
+gestational-diabetes -> fasting | fasting with gestational diabetes
+induction -> pineapple-dates-and-labour | natural ways to start labour
+pregnancy-after-loss -> grief-and-anniversaries | the due date and anniversaries return in a new pregnancy
+pregnancy-after-loss -> autopsy-after-a-loss | results and planning the next pregnancy
+special-maternity-leave -> leave-after-loss | leave-after-loss owns leave after a loss (call)
+preterm-birth -> when-the-baby-comes-early | how it feels and the support lines
+special-care-nursery -> baby-in-the-nicu | the parents' side: leave on hold, what to ask people for, the partner
+spotting-and-bleeding-in-early-pregnancy -> miscarriage-signs-what-to-do | same frightened question; link both ways
+when-to-tell-people -> telling-people-after-a-loss | what happens if you have to un-tell
+siblings -> telling-people-after-a-loss | telling an older child about a loss
+high-chance-result -> termination-for-medical-reasons | the choices after a diagnosis, including continuing
+genetic-counselling -> termination-for-medical-reasons | the choices after a diagnosis
+parental-leave-pay -> payments-when-a-baby-dies | Parental Leave Pay when a baby dies
+parental-leave-pay -> stillborn-baby-payment | the choice after a stillbirth
+unpaid-parental-leave -> leave-after-loss | leave stands after stillbirth or a baby's death
+registering-the-birth -> neonatal-death | registering a birth and death together
+partner-mental-health-support -> partner-after-a-loss | partner's grief after a loss
+baby-moving-less -> stillbirth | what happens, for a reader who needs it
+single-and-solo-parents -> single-parent-payments | the money side of doing it alone (payments, child support) now has its own entry
+private-health-insurance-and-pregnancy -> private-health-waiting-periods | twin entry: waiting periods and the upgrade deadline live there now; link back both ways
+private-health-insurance-and-pregnancy -> medicare-levy-surcharge-and-rebate | the tax reasons for holding cover
+what-medicare-covers -> ambulance-cover | Medicare doesn't cover ambulances
+when-to-go-to-hospital -> ambulance-cover | check cover before the day
+choosing-names -> naming-and-registering-the-baby | registry name rules and who signs
+unpaid-parental-leave -> employer-leave-notice | its closing "See Telling your employer about parental leave" is unlinked
+partner-reserved-days -> parental-leave-pay-when-to-start | placing the partner's 20 days
+employer-paid-parental-leave -> parental-leave-pay-when-to-start | stacking employer pay with Parental Leave Pay
+returning-to-work -> child-care-subsidy-claim | drop its own restatement of the 28-day backdating and link
+twins-and-multiples -> parental-leave-pay-days-together | multiple birth exemption
+stillborn-baby-payment -> parental-leave-pay-days-together | both parents can take days together after a loss
+alcohol-before-you-knew -> medicines-information-lines | gives only MotherSafe's NSW number; link each state's medicines line
+dental-work -> medicines-information-lines | gives only MotherSafe's NSW number; link each state's medicines line
+cooking-with-alcohol -> medicines-information-lines | gives only MotherSafe's NSW number; link each state's medicines line
+kombucha-and-fermented-drinks -> medicines-information-lines | gives only MotherSafe's NSW number; link each state's medicines line
+morning-sickness -> medicines-information-lines | gives only MotherSafe's NSW number; link each state's medicines line
+saunas -> medicines-information-lines | gives only MotherSafe's NSW number; link each state's medicines line
+spas-and-hot-tubs -> medicines-information-lines | gives only MotherSafe's NSW number; link each state's medicines line
+heartburn -> reflux-medicines | the stronger medicines when antacids fail (now carries the same pre-eclampsia line)
+haemorrhoids -> haemorrhoid-treatments | the creams and the seven-day limit
+constipation -> laxatives | the steps and brands
+insomnia -> sleeping-pills | medicines for sleep
+urinary-tract-infection -> antibiotics | which antibiotics are used and avoided
+acne-treatments -> isotretinoin | on Roaccutane when you found out
+cold-or-flu -> cold-and-flu-tablets | why not the all-in-one tablets
+back-pain -> anti-inflammatory-gels | Voltaren gel rule
+mental-health-medication -> antidepressants | the full entry (per calls)
+first-antenatal-visit -> prescription-medicines-ongoing | regular medicines: see the GP before the booking visit
+term-occiput-posterior -> term-posterior | the same term's labour side (back pain, what's done); term-posterior now links back
+term-dilation -> term-dilated | the pair link both ways; term-dilated points to it for the definition
+term-effacement -> term-effaced | the pair link both ways
+third-stage-placenta -> postpartum-haemorrhage | new guide on heavy bleeding after the birth; link from its Bleeding bullet and related
+retained-placenta -> postpartum-haemorrhage | new guide; link from its When to get help
+first-days-mum -> postpartum-haemorrhage | new guide; link from its Heavy bleeding line
+term-lochia -> postpartum-haemorrhage | when bleeding is more than lochia
+card-bleed-six-weeks -> postpartum-haemorrhage | card to the guide on bleeding too much
+heavy-bleeding -> postpartum-haemorrhage | heavy bleeding after the birth has its own guide now
+second-stage -> card-poo-in-labour | new card; link where pressure in the bottom is described
+eating-and-drinking-in-labour -> card-vomiting-and-shaking-in-labour | new card on vomiting and shaking in labour
+active-labour -> card-vomiting-and-shaking-in-labour | transition: shaking legs and nausea
+epidural -> card-epidural-package | card to its guide (body link)
+morphine-and-opioids -> card-morphine-drowsy | card and guide link both ways
+positions-for-labour -> card-upright-helps | card retitled "You don't have to give birth on your back"
+perineal-massage -> card-perineal-massage-from-34 | card and guide link both ways
+birth-preferences -> pain-relief | pain-relief no longer has decide_by (no source gives a week); birth-preferences is where the choice is written down
+working-with-children -> slapped-cheek | new entry; its aliases name slapped cheek and parvovirus but the body has nothing
+working-with-children -> hand-foot-and-mouth | new entry; alias names it, body has nothing
+siblings -> slapped-cheek | what an older child brings home (also hand-foot-and-mouth, cmv)
+pregnancy-rash -> slapped-cheek | a rash with joint pain after contact with a child with slapped cheek
+cold-sore-treatments -> genital-herpes | new entry on genital herpes and the birth
+sti-screening -> genital-herpes | herpes isn't in the routine screen; tell the midwife
+rubella-immunity -> measles-and-mumps | new entry on measles or mumps contact (antibody medicine within 6 days)
+live-vaccines-to-avoid -> measles-and-mumps | what to do if exposed when MMR can't be given
+group-b-strep-swab -> group-a-strep | the other strep, so readers don't confuse them
+feeling-very-unwell -> group-a-strep | invasive group A strep after the birth; also chorioamnionitis
+fever -> chorioamnionitis | fever after waters break or in labour
+waters-breaking -> chorioamnionitis | infection after the waters break
+vaginal-discharge -> chorioamnionitis | smelly or discoloured discharge with fever or pain
+non-birth-parent -> trans-and-non-binary-pregnancy | new entry for a trans or non-binary pregnant parent
+when-to-tell-people -> mocktails-and-not-drinking | what to order and say at a party before anyone knows
+christmas-barbecues-and-parties -> mocktails-and-not-drinking | its Drinks bullet; also zero-alcohol-drinks
+caffeine-and-alcohol -> zero-alcohol-drinks | the swap, and the 0.0% label check; also mocktails-and-not-drinking
+partner-role-first-trimester -> mocktails-and-not-drinking | the partner's part at parties (not drinking too, getting the drinks)
+morning-sickness -> sports-and-electrolyte-drinks | keeping fluids up; rehydration drinks and icy poles
+severe-vomiting -> sports-and-electrolyte-drinks | sips of a sugar or electrolyte drink every 15 minutes
+insomnia -> chamomile-tea | the bedtime tea question; also coffee-and-caffeine (caffeine affects sleep)
+gestational-diabetes -> artificial-sweeteners | diet drinks and sweeteners; also soft-drink-and-sugar
+eating-well-in-pregnancy -> water | its "2.3 L (10 cups)" differs from water's "at least 7 to 8 glasses" (PBB constipation page): needs one figure
+milk-and-yoghurt -> zero-alcohol-drinks | none needed; kombucha-and-fermented-drinks now links milk-and-yoghurt for kefir (done)
+unpasteurised-juice -> mocktails-and-not-drinking | fresh juice in mocktails
+herbal-supplements -> ginger | ginger tablets: about 1 g a day (MotherSafe) now in ginger
+antidepressants -> mental-health-medication | twin entry (call): the wider question for other psychiatric medicines; link back both ways
+racing-heartbeat -> panic-attacks | new entry: when a pounding heart is panic, and that it still needs checking
+breathlessness -> panic-attacks | new entry on panic attacks
+weight-gain-in-pregnancy -> body-image-in-pregnancy | new entry on hating the changes and disordered eating
+how-your-body-changes -> body-image-in-pregnancy | how it feels, not only what happens
+unplanned-pregnancy -> mixed-feelings-about-being-pregnant | the wanted-pregnancy counterpart
+partner-mental-health-support -> seeing-a-psychologist | the GP plan and rebate work the same for partners
+partner-perinatal-depression -> seeing-a-psychologist | how to get a referral and what it costs
+partner-supporting-her-mental-health -> seeing-a-psychologist | the practical step to offer to book
+medicare-safety-net -> seeing-a-psychologist | psychology gaps as an out-of-hospital cost
+insomnia -> worry-and-sleep | the thoughts side of not sleeping (worry-and-sleep links to insomnia)
+partner-feeling-left-out -> bonding-before-birth | partner's side of not feeling bonded yet
+loss-support-services -> seeing-a-psychologist | ordinary GP-plan route to a psychologist after a loss
+vitamin-b12 -> vegetarian-and-vegan-eating | new guide to the eating itself (meals, iron, calcium); B12 entry keeps the supplement
+soy-foods -> vegetarian-and-vegan-eating | new guide for people eating no meat
+iron -> vegetarian-and-vegan-eating | iron without meat
+exercise-in-pregnancy -> staying-active-in-pregnancy | now the "why your body changes exercise" entry; also keep its stop list as call 20 has it (body-guides entries repeat that wording)
+water -> eating-well-in-pregnancy | PBB's weight-gain page says "about 2.3L (10 cups) of water each day"; water says 7 to 8 glasses from another PBB page: the two differ at source
+food-cravings-and-aversions -> how-much-more-to-eat | cravings were cut from it to a link; it now holds the quantity
+higher-risk-pregnancy -> told-higher-risk | twin entry (call): "you've just been told" is the short one; also link pre-existing-diabetes, asthma-in-pregnancy, higher-bmi-in-pregnancy, epilepsy-pointer, autoimmune-pointer, thyroid-pointer where it lists the conditions
+pregnancy-care-without-medicare -> pregnancy-on-a-visa-pointer | pointer now points here; also its interpreter line says "usually free" where the source says there may be a cost (ask the service)
+vbac -> previous-caesarean-pointer | pointer now sends readers to vbac; link back in related
+signs-of-preterm-labour -> preterm-birth | what the hospital does once you've called
+signs-of-preterm-labour -> short-cervix-and-cervical-stitch | new entry: a short cervix, a stitch, progesterone
+term-short-cervix -> short-cervix-and-cervical-stitch | term to its new guide (guide says progesterone "until 36 weeks" from its page; term says 34 to 36)
+asthma-inhalers -> asthma-in-pregnancy | new guide to asthma in pregnancy
+prescription-medicines-ongoing -> pre-existing-diabetes | its "no entry here covers insulin or metformin" line now has an entry; also asthma-in-pregnancy
+gestational-diabetes -> pre-existing-diabetes | diabetes from before the pregnancy
+term-bmi -> higher-bmi-in-pregnancy | what a higher BMI changes in care
+weight-gain-in-pregnancy -> higher-bmi-in-pregnancy | what a higher BMI changes in care
+high-dose-folic-acid -> higher-bmi-in-pregnancy | BMI over 30; also pre-existing-diabetes
+the-uterus-in-pregnancy -> uterine-differences | bicornuate, septate; also fibroids
+working-with-children -> slapped-cheek | new entries: slapped-cheek, hand-foot-and-mouth, measles-and-mumps
+siblings -> slapped-cheek | a toddler's infections: slapped-cheek, hand-foot-and-mouth
+cmv -> hand-foot-and-mouth | same hygiene steps
+rubella-immunity -> measles-and-mumps | the other two in the MMR
+live-vaccines-to-avoid -> measles-and-mumps | exposure when you can't have the vaccine
+cold-sore-treatments -> genital-herpes | herpes and the birth
+group-b-strep-swab -> group-a-strep | the other strep, not the one the swab looks for
+fever -> chorioamnionitis | fever with waters broken; also group-a-strep
+waters-breaking -> chorioamnionitis | infection after the waters break
+twins-found-at-a-scan -> twins-and-multiples-support | the club, the money, help; and card-twins-more-appointments for the scan schedule (AMBA: every 4 weeks from 20 with a placenta each, up to every 2 weeks from the second trimester when shared)
+twins-and-multiples -> twins-and-multiples-support | support side; also twins-birth
+non-birth-parent -> trans-and-non-binary-pregnancy | new entry; lgbtqia-families now carries the hospital and paperwork
+seizure-in-pregnancy -> epilepsy-pointer | known epilepsy: the plan, and why it's still 000
+unplanned-pregnancy -> adoption-pointers | placing a baby for adoption, by state
+registering-the-birth -> lgbtqia-families | two mothers on the certificate; surrogacy for a parentage order
+parental-leave-pay -> surrogacy | gaining parents in a surrogacy: claim within 52 weeks with proof of the arrangement
+morphology-scan -> morphology-scan-findings | its results section sends a finding to high-chance-result; the new entry is the one for a scan finding or a call-back
+bleeding-after-20-weeks -> placental-abruption | new guide to abruption (signs, what happens at hospital); also placenta-accreta
+term-placental-abruption -> placental-abruption | term to its new guide
+term-placenta-accreta -> placenta-accreta | term to its new guide
+the-placenta -> placental-abruption | and placenta-accreta, low-lying-placenta: the placenta problems each have a guide now
+abdominal-pain -> placental-abruption | constant tummy pain with or without bleeding
+previous-caesarean-pointer -> placenta-accreta | a low placenta after a caesarean
+term-fgr -> small-for-dates | term to guide (now also covers SGA vs FGR)
+term-sga -> small-for-dates | term to guide
+breech -> breech-baby | breech-baby is now the short "just been told: what happens next"; link both ways
+twins-and-multiples -> twins-found-at-a-scan | the first week after being told (care, hospital, costs); link both ways
+flu-vaccine -> partner-flu-vaccine | the partner's and grandparents' vaccine
+whooping-cough-vaccine -> partner-whooping-cough-booster | the household's booster, 2 weeks before the baby
+iron -> anaemia-in-pregnancy | already linked; anaemia now points to iron and iron-infusion for the how
+first-trimester-screening -> second-trimester-serum-screening | missed the 12-week windows: the two ways back in
+travel-vaccines -> live-vaccines-to-avoid | which travel vaccines are live
+hair-and-nails-in-pregnancy -> card-body-hair | new card on hair in new places (belly, lower back, thighs); its aliases name body hair
+anti-diarrhoea-medicines -> gastro-and-food-poisoning | new symptom entry: when a stomach bug needs a call, dehydration signs
+listeria -> gastro-and-food-poisoning | food poisoning as a symptom; pregnant people should speak to a doctor
+raw-eggs -> gastro-and-food-poisoning | salmonella signs after raw egg
+covid-vaccine-in-pregnancy -> covid-19-in-pregnancy | new entry on catching COVID while pregnant
+stillbirth -> cholestasis-of-pregnancy | new guide to cholestasis (tests, treatment, earlier birth)
+induction -> cholestasis-of-pregnancy | a reason an earlier birth is suggested
+baby-moving-less -> cholestasis-of-pregnancy | with cholestasis, don't wait until the next day
+maternity-bras -> breast-lump | new entry: any lump is shown now, not after the birth
+term-engagement -> pelvic-pressure | what the baby dropping feels like, and when pressure is a call
+term-lightening -> pelvic-pressure | same
+pre-eclampsia -> signs-of-pre-eclampsia | the hub for the five sign entries; one ladder (severe headache or blurred vision: 000 or emergency)
+ectopic-pregnancy -> cramping-and-pain-in-early-pregnancy | the symptom door; also shoulder-tip-pain
+abdominal-muscles-and-separation -> abdominal-separation | the symptom twin ("there's a gap when I sit up")
+posture-and-back-care -> back-pain | symptom entry with the 000 list
+sleep-in-pregnancy -> insomnia | symptom twin; also vivid-dreams, snoring
+hot-weather -> feeling-hot-and-overheating | symptom twin (heat exhaustion, heatstroke 000 list)
+waters-breaking -> fluid-leaking | "is it wee, discharge or waters?"
+waters-breaking-early -> fluid-leaking | same; the 4-hourly temperature check now sits with PPROM only
+dental-work -> bleeding-gums | symptom entry
+partner-going-to-appointments -> time-off-for-antenatal-appointments | its "Time off" paragraph; the new entry says what leave each of you can use
+antenatal-visit-schedule -> time-off-for-antenatal-appointments | getting time off work for the visits
+parental-leave-pay-work-test -> changing-jobs-and-redundancy | "planning a job change" in its What to do; also parental-leave-pay-self-employed is rewritten with the hours rule
+partner-parental-leave -> changing-jobs-and-redundancy | what a new job does to the partner's 12 months
+employer-leave-notice -> changing-jobs-and-redundancy | "If you have less than 12 months" paragraph
+leave-after-loss -> special-maternity-leave | twin: special-maternity-leave now gives loss two sentences and points to leave-after-loss
+chickenpox-exposure -> working-with-children | childcare and school staff: the workplace side
+cmv -> working-with-children | already related; body link where it names childcare workers
+getting-to-hospital -> long-drives | long-drives now says who drives in labour and points here; link back for driving late in pregnancy
+insect-repellent -> malaria | DEET strength is stated in malaria, camping-and-the-bush and here; link both ways
+nausea-medicines -> boats-and-ferries | seasickness: boats-and-ferries and cruise-ships now point to nausea-medicines for hyoscine and antihistamines
+ambulance-cover -> remote-travel-in-australia | cover for an evacuation on a remote trip
+rural-and-remote -> remote-travel-in-australia | twin: living there vs a trip; remote-travel now points to rural-and-remote
+skiing -> altitude | its altitude paragraph; altitude now places Kosciuszko (2,228 m) against the 2,000 and 2,500 m lines
+cycling -> motorbikes-and-scooters | both carry the alias e-bike; motorbikes now says a pedalled e-bike follows cycling
+higher-risk-pregnancy -> travel-in-pregnancy | who should ask before travelling
+paying-for-scans -> booking-a-scan-or-blood-test | new entry: the request form, where to go, how to book; paying-for-scans keeps the bill
+first-blood-tests -> booking-a-scan-or-blood-test | how the form becomes a blood test
+third-trimester-bloods -> booking-a-scan-or-blood-test | same
+numbers-to-save -> who-to-ring-between-appointments | who to ring with a worry during the pregnancy (numbers-to-save is the late-pregnancy list)
+baby-movements -> who-to-ring-between-appointments | saving the hospital's number before it's needed
+my-health-record-for-baby -> pregnancy-health-record | the record carried in pregnancy, and My Health Record for the pregnant parent
+term-fifths -> pregnancy-health-record | names Queensland's record; link the record's own entry
+term-gravida-para -> pregnancy-health-record | same
+told-higher-risk -> changing-your-care | when care moves to doctors or another hospital
+rural-and-remote -> changing-your-care | transferring care when you relocate for the birth
+partner-going-to-appointments -> partner-at-appointments | card: the three visits not to miss
+doulas -> doula | the booking: finding, questions, bringing them to appointments (doula now leaves "what a doula does" to doulas)
+cord-blood-banking -> cord-blood | the arranging and its tasks
+the-babys-heartbeat -> fetal-heartbeat-check | when it's heard at a visit, and home dopplers
+overdue -> past-your-due-date-appointment | the 41-week visit itself
+pregnancy-on-a-visa-pointer -> pregnancy-care-without-medicare | keeper of the subject (call)
+private-health-waiting-periods -> obstetrician-out-of-pocket-costs | the bills cover doesn't pay
+cost-of-having-a-baby -> obstetrician-out-of-pocket-costs | now has the Medicare item and rebate for the planning and management fee
+birth-support-person -> partner-at-a-caesarean | new guide for the partner in theatre; link from "If it becomes a caesarean"
+caesarean-recovery -> general-anaesthetic-for-a-caesarean | new guide; link where a general anaesthetic is mentioned
+breastfeeding-after-caesarean -> general-anaesthetic-for-a-caesarean | new guide; link where feeding has to wait
+hospital-bag -> before-a-planned-caesarean | new guide on the run-up to a planned caesarean
+breech -> breech-birth | breech-birth is now the decision only and points to breech for the rest
+the-umbilical-cord -> delayed-cord-clamping | rewritten: waiting is the default
+cord-blood -> cord-blood-banking | keeper of the decision; now says the three public banks and the clamp trade-off
+card-no-lotus-no-capsules -> third-stage-placenta | the decision entry now agrees with and links to the card
+doula -> doulas | doulas now answers "is it worth it" and points to doula for booking
+tokophobia -> caesarean-on-request | rewritten with what happens when you ask
+skin-to-skin -> card-skin-to-skin-in-theatre | card and guide link both ways
+round-ligament-pain -> card-round-ligament-stab | card now points to it for what eases the pain; link back
+moles-changing -> cosmetic-surgery | mole removal in pregnancy (second trimester for a skin cancer); also card-skin-tags
+leaking-colostrum -> card-colostrum-leaking | card and symptom link both ways
+vivid-dreams -> card-vivid-dreams | card and symptom link both ways
+dizziness-and-fainting -> standing-up-quickly | the "why it happens and how to stop it" half
+how-much-more-to-eat -> card-eating-for-two | card now carries PBB's "350 to 450 extra calories" (myths page); the guide says no Australian source gives a figure: needs one position
+swimming -> spas-and-hot-tubs | "heated pools" now read as pools at high temperatures (Women's wording); keep the two the same
+estimated-due-date -> card-two-weeks-pregnant-before-conception | card is now "why a scan can move your due date"
+skin-darkening -> card-everything-gets-darker | card and symptom link both ways
+feeding-plan -> breast-formula-or-both | the decision it asks for now has an entry; also formula-feeding, breast-pumps, breastfeeding-help for its bullets (its source pregnancybirthbaby.org.au/baby-feeding is a hub page: see calls)
+partner-after-the-birth -> partner-and-feeding | the partner's part in feeding in full; also who-does-what
+term-meconium -> card-first-poo-black | "dark green" should read "black and sticky, turning greenish-brown" (call 8); card now has the nappy counts
+term-colostrum -> breastfeeding-first-week | colostrum then milk coming in; also antenatal-expressing
+leaking-colostrum -> antenatal-expressing | expressing from 36 weeks with the midwife's yes
+baby-in-the-nicu -> breast-pumps | hiring a hospital-grade pump when the baby can't feed yet
+term-apgar -> card-apgar-is-quick | why the usual top score is 9
+sex-and-intimacy -> contraception-after-the-birth | fertility returns from 3 weeks; contraception from day 21
+the-pelvic-floor -> six-week-check | where bladder, bowel and prolapse are checked
+perineal-tears -> six-week-check | stitches checked at 6 weeks; also first-days-mum
+postpartum-haemorrhage -> term-lochia | normal bleeding and its stages; lochia now carries the same contact-immediately list
+after-the-birth-mood-heads-up -> parenting-helplines | state parent lines and early-parenting services; also six-week-check
+baby-gp -> child-health-nurse | the nurse and the GP each have a job; also six-week-check for the first vaccinations
+building-your-village -> child-health-nurse | "maternal health centres" is a Victorian name; link the child health nurse; also help-network
+hospital-bag -> formula-feeding | what to pack if formula feeding; also antenatal-expressing for frozen colostrum
+hospital-tour -> hospital-stay | the questions to ask (partner overnight, single rooms, visiting)
+birth-preferences -> vitamin-k | decide before the birth; also skin-to-skin, hepatitis-b-birth-dose
+rsv-vaccine -> hepatitis-b-birth-dose | the things offered for the baby in the first days sit together (vitamin-k, hepatitis-b-birth-dose, the RSV antibody)
+car-seat -> going-home | fitted before labour: home can be 4 to 6 hours after the birth
+gestational-diabetes -> antenatal-expressing | who expressing colostrum helps most
+jaundice (any entry mentioning newborn jaundice) -> newborn-warning-signs | when yellow skin is urgent
+safe sleep entry (gear-celebrations, when written) -> baby-first-days | baby-first-days links cot-and-safe-sleep-standards for now; should link the safe sleep entry
+support-person -> support-person-role | retitled "Agreeing the support person's job": now the before-the-day conversation only
+siblings -> preparing-an-older-child | the fuller guide; now links back to siblings
+siblings -> blended-families | new entry: a baby when one of you already has children
+telling-people -> when-to-tell-people | the reasoning and the miscarriage figure; links back
+pets -> pets-and-the-baby | preparing the pet; links back
+visitors -> grandparents-and-boundaries | staying, turning up, the birth room
+warning-signs -> partner-learning-the-signs | the same list written for the partner
+single-and-solo-parents -> relationship-breakdown | break-up in pregnancy, with a section for the other parent
+lgbtqia-families -> non-birth-parent | the non-birth parent's own guide
+mood-swings -> card-mood-swings-not-personal | the partner's card
+partner-at-a-caesarean -> birth-support-person | the whole labour, for the partner
+partner-and-feeding -> partner-after-the-birth | the rest of the partner's first weeks
+time-off-for-antenatal-appointments -> partner-going-to-appointments | already linked; confirm wording agrees
+staying-active-in-pregnancy -> exercise-in-pregnancy | the hub now holds the one stop list, how much, and what changes by trimester
+remote-travel-in-australia -> bushwalking-and-hiking | new entry for day walks and hikes
+camping-and-the-bush -> bushwalking-and-hiking | new entry for day walks and hikes
+nursery -> ladders-and-climbing-on-things | setting up the room: hand over anything up a ladder
+card-nesting -> ladders-and-climbing-on-things | the nesting fall
+nursery -> painting-and-renovating | now covers asbestos (pre-1990 houses) as well as lead
+pets-and-the-baby -> pets-and-health | now the infections entry (reptiles, birds, bites, hand-washing)
+pets -> pets-and-health | now the infections entry
+spas-and-hot-tubs -> swimming | same wording on heated pools
+sleeping-on-your-back -> exercise-lying-on-your-back | 16 weeks for exercise vs 28 for sleep, each explains the other
+heavy-lifting -> weights | gym lifting; 'heavy' has no number
+leaking-urine -> exercise-in-pregnancy | leaking during exercise is on the stop list
+second-hand-baby-gear -> mothballs-and-naphthalene | hand-me-downs stored with mothballs: air and wash
+working-while-pregnant -> loud-noise | noise at work: no source, employer assesses
+computer-screens -> microwaves-and-devices | phones and wifi
+baby-first-days -> safe-sleep | the safe sleep entry now exists (the six steps, bed sharing, wrapping and rolling); link it from "Safe sleep from the first night"
+going-home -> safe-sleep | the first night at home
+going-home -> car-seat-fitting | who fits the seat in each state, and what it costs
+antenatal-classes -> safe-sleep | where the classes mention safe sleep
+when-to-tell-people -> telling-people | telling-people is retitled "Sharing the news" (the two had the same title): update the link text in the last line
+card-first-poo-black -> nappies | cloth or disposable, how many, changing safely
+baby-budget -> nappies | cloth costs about half as much as disposables over time (PBB); also baby-clothes for sizes
+twins-birth -> car-seat-fitting | "count back for the bag, the car seats": the fitting needs booking
+sore-breasts -> maternity-bras | fitting at about 16 weeks, two or three (if not already linked)
+body-image-in-pregnancy -> maternity-clothes | what to buy and when, cheaply
+feeling-hot-and-overheating -> maternity-clothes | loose clothes in natural fibres
+breastfeeding-first-week -> nappies | nappy counts sit with the feeding entries; nappies is the gear side
+overdue -> card-babies-dont-slow-down | new card: a healthy baby keeps moving to the birth; moving less late on is a call, not "no room"
+stillbirth -> card-babies-dont-slow-down | the myth that keeps people from calling
+term-single-umbilical-artery -> the-umbilical-cord | the guide no longer carries the SUA detail and points to the term
+fundal-height -> baby-size-and-growth | how growth is followed overall (tape, scans, what "measuring small or big" leads to)
+fetal-heartbeat-check -> card-home-dopplers | the card owns home dopplers
+numbers-to-save -> baby-movements | the birth unit number is the one baby-movements asks you to save
+term-bp-and-urine -> term-blood-pressure-reading | new term: what the two numbers mean
+high-blood-pressure-in-pregnancy -> term-blood-pressure-reading | new term: reading "140 over 90"
+cholestasis-of-pregnancy -> term-bile-acids | new term for the test it is diagnosed by
+itchy-palms-and-soles -> term-bile-acids | same
+early-diabetes-test -> term-hba1c | new term: what HbA1c measures
+first-blood-tests -> term-hba1c | same
+first-blood-tests -> term-ferritin | new term: the iron-stores test
+anaemia-in-pregnancy -> term-ferritin | new term; also term-haemoglobin for "Hb"
+iron -> term-ferritin | new term (ferritin is one of its aliases)
+fundal-height -> term-fundal-height | the pair link both ways; the term now points to the guide
+skin-darkening -> term-melasma | guide to its term
+linea-nigra -> term-linea-nigra | guide to its term
+stretch-marks -> term-stretch-marks | guide to its term
+term-monozygotic -> term-zygote | the root word; term-zygote links both twin terms
+term-dizygotic -> term-zygote | same
+term-syntocinon -> term-oxytocin | the hormone it copies; term-oxytocin links back
+oxytocin-drip -> term-oxytocin | same
+term-posterior -> term-posterior-placenta | not the same thing: the placenta's position, not the baby's
+term-quickening -> term-anterior-placenta | why first movements can come later
+folic-acid -> term-folate | folate or folic acid: the difference
+contractions -> term-contraction | guide to its term
+the-uterus-in-pregnancy -> term-uterus | guide to its term
+waters-breaking -> term-amniotic-sac | "membranes" on the notes
+dating-scan -> term-lmp | why the period date is asked for
+spotting-and-bleeding-in-early-pregnancy -> term-implantation | implantation bleeding
+round-ligament-pain -> term-round-ligament | symptom to its term
+pelvic-girdle-pain -> term-pelvic-girdle-pain | PGP and SPD decoded
+breastfeeding-first-week -> term-prolactin | the hormone that makes the milk
+growth-scans -> term-efw | new term: EFW and BPD/HC/AC/FL as they appear on the report
+growth-scans -> term-centile | new term: what the centile on the report means (also term-sga, term-fgr, which it doesn't link)
+small-for-dates -> term-centile | "below the 10th percentile" is explained there
+large-for-dates -> term-centile | "above the 90th centile" is explained there; also term-lga and term-efw (note: term-efw gives Mater's "as much as 20%" for how far out an estimate can be, large-for-dates gives "about 10%" from Queensland: one call needed)
+baby-size-and-growth -> term-efw | "they measure the head, the thigh bone and the abdomen to estimate the baby's size": the term names the measurements
+viability-and-prematurity -> term-corrected-age | guide says corrected age is used "until at least age 2"; PBB's corrected-age page says "at least 2 to 3 years of age" (the term follows the page)
+newborn-warning-signs -> term-fontanelles | PBB's "newborn baby's health, head to toe" lists a bulging soft spot among the call-000 signs; the entry doesn't mention the fontanelle
+the-babys-position -> term-presentation | the term now defines lie (longitudinal, transverse, oblique)
+morphology-scan-findings -> term-single-umbilical-artery | a finding with its own term
+morphology-scan-findings -> term-neural-tube-defect | the term now says what follows a finding
+neural-tube-defect-screening -> term-neural-tube-defect | guide to its term
+late-miscarriage -> term-stillbirth | what the 20-week line changes (registration, leave, payment)
+miscarriage -> term-stillbirth | same
+leave-after-loss -> term-stillbirth | same
+remembering-the-baby -> term-stillbirth | same
+miscarriage -> term-viable | "not viable" is explained there and points back
+ectopic-pregnancy -> term-viable | same
+preterm-birth -> term-premature | guide to its term
+large-for-dates -> term-lga | guide to its term
+ecv -> term-ecv | guide to its term
+malpresentation -> term-malpresentation | guide to its term; also term-transverse-lie
+baby-movements -> term-quickening | the word for first movements
+dating-scan -> term-crown-rump-length | CRL is an alias of the guide; link the term. Its alias "viability scan" has no source on PBB's dating-scan page: answer it or drop it
+vaginal-examinations -> term-station | the term (no Australian source gives the scale; the guide should not either unless it has one)
+first-blood-tests -> term-thalassaemia | new term for the "Thalassaemia" line in its only-if-they-apply list (the other parent is tested if you carry it)
+anaemia-in-pregnancy -> term-thalassaemia | names thalassaemia as a cause of anaemia
+carrier-screening -> term-thalassaemia | the haemoglobin carrier test done with the first bloods
+term-hba1c -> term-thalassaemia | "if you have iron deficiency or thalassaemia"
+thyroid-pointer -> term-tsh | new term for the blood test it says you'll have regularly
+iodine -> term-tsh | the thyroid test, if it mentions one
+first-blood-tests -> term-tsh | sometimes on the first form; who is referred for it
+monitoring-in-labour -> ctg-monitoring | the CTG in pregnancy (reasons, how long); term-ctg is now the word only
+the-babys-heartbeat -> ctg-monitoring | same
+term-fetal-distress -> term-ctg | the trace it is read from
+growth-scans -> term-doppler | already linked; the term now explains the umbilical artery Doppler it names
+small-for-dates -> term-doppler | Doppler on the scan report is now explained there
+fetal-heartbeat-check -> term-pinard | the Pinard it names
+amniocentesis -> term-amniocentesis | the pair link both ways; the term now points to the guide
+cvs -> term-cvs | same
+nipt -> term-nipt | same
+rhd-negative -> blood-group-and-antibodies | the test that finds it; both now say 17 in 100
+hepatitis-b-birth-dose -> hepatitis-b-screening | the test that decides whether the baby also needs immunoglobulin
+gestational-diabetes -> early-diabetes-test | who is tested before 24 weeks
+glucose-tolerance-test -> early-diabetes-test | same
+flu-vaccine -> vaccines-in-one-visit | all three can be one appointment between 28 and 32 weeks (also whooping-cough-vaccine, rsv-vaccine)

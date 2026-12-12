@@ -1,0 +1,434 @@
+# Fact check: every finding
+
+370 entries were checked against their cited sources on 2026-12-10 by Sonnet agents: every high-stakes entry (267), the remaining money, work and paperwork entries (38), and a random 65 of the rest. 288 were clean. Findings below, most serious first. Each is the checker's reading of the cited page and should be confirmed against the page before the entry is changed.
+
+Kinds: `wrong` the page contradicts the entry; `unsupported` no cited page says it; `softer` / `stronger` the urgency or certainty differs from the source; `missing-red-flag` the source gives a warning or condition the entry leaves out; `stale` the page has changed since the entry was checked; `dead-link`; `could-not-load` the page would not load for an automated reader; `doubt` the checker doubts the source itself.
+
+## High (5)
+
+- **`alcohol`** (missing-red-flag): The entry never says that someone who drank regularly should not stop suddenly and should see a doctor first (withdrawal), which the cited page does.
+  - Entry: Finding it hard to stop? Talk to your doctor or midwife. / Drank before you knew? ... Stop now, and talk to your doctor or midwife if you're worried.
+  - Source: If you consumed alcohol regularly before becoming pregnant, you should not stop drinking suddenly. It is important that talk to your doctor. They can help you to safely stop drinking and manage any withdrawal symptoms.
+  - https://www.pregnancybirthbaby.org.au/pregnancy/nutrition-and-lifestyle/alcohol-and-pregnancy
+- **`alcohol-before-you-knew`** (missing-red-flag): Bare 'Stop now' omits the source's caution that regular drinkers should not stop suddenly but get medical help to stop safely.
+  - Entry: **Stop now.** Once you know you're pregnant, it's safest to stop drinking.
+  - Source: If you consumed alcohol regularly before becoming pregnant, you should not stop drinking suddenly. It is important that talk to your doctor. They can help you to safely stop drinking and manage any withdrawal symptoms.
+  - https://www.pregnancybirthbaby.org.au/pregnancy/nutrition-and-lifestyle/alcohol-and-pregnancy
+- **`miscarriage-management-options`** (stale): The expectant-management timings in the entry are no longer on the rewritten source page.
+  - Entry: Bleeding and cramping usually start within 7 to 14 days of the pregnancy ending ... The pain and bleeding should ease within 1 to 2 days ... Your doctor will want to see you within 7 to 10 days for a blood test
+  - Source: Page (reviewed November 2026, after the entry's checked date) now says: "It's hard to predict when bleeding and cramping will begin. It may happen within days, but it can take a few weeks." No 7-14 day, 1-2 day or 7-10 day figures.
+  - https://www.pregnancybirthbaby.org.au/pregnancy-and-infant-loss/miscarriage/expectant-management-of-miscarriage
+- **`miscarriage-management-options`** (missing-red-flag): The entry's emergency list leaves out shoulder-tip pain (a possible ectopic sign) and the source's plain 'a fever' wording.
+  - Entry: At any point, call 000 or go to the nearest emergency department if you're soaking 1 or more pads an hour, pass clots the size of a golf ball, have strong pain, a fever of 38°C or more or chills, smelly discharge, or feel dizzy, lightheaded or faint.
+  - Source: All three management pages open with: "Call triple zero (000) or go to your nearest hospital emergency department immediately if you have heavy vaginal bleeding ..., severe abdominal pain, shoulder-tip pain, smelly vaginal discharge, a fever, or feel faint, dizzy or unwell."
+  - https://www.pregnancybirthbaby.org.au/pregnancy-and-infant-loss/miscarriage/medical-management-of-miscarriage
+- **`warning-signs`** (softer): Entry's 000 list is narrower than healthdirect: chest pain that lasts 10 minutes or is tight/crushing or comes with other symptoms, and headache with vomiting, confusion or neck stiffness, are not listed as 000.
+  - Entry: Call triple zero (000) for ... severe chest pain, ... or a sudden, severe headache or a headache with changes in your vision.
+  - Source: healthdirect chest pain: call 000 if 'severe, getting worse or has lasted longer than 10 minutes', 'heavy, crushing or tight', or with 'breathlessness, nausea, dizziness or a cold sweat', jaw or left arm pain, palpitations. Headaches: 'sudden, severe headache or ... headache with vomiting, confusion, neck stiffness or changes in your vision, call triple zero (000)'.
+  - https://www.healthdirect.gov.au/chest-pain
+
+## Medium (41)
+
+- **`adding-baby-to-private-health-cover`** (wrong): The source puts the switch 1 to 3 months (some funds up to 12 months) before the birth, roughly weeks 27 to 35 at the latest, but the task is not due until week 42, the end of the pregnancy, so the prompt to ask the fund comes after the usual cut-off.
+  - Entry: task add-baby-to-health-fund, due: 42 (week 42); body: "Many funds ask you to upgrade to a family policy 1 to 3 months before the baby is born. Some ask up to 12 months before"
+  - Source: "Many funds will ask you to upgrade your policy to a family policy 1 to 3 months before your baby is born. Some funds may ask you to upgrade up to 12 months before"
+  - https://www.pregnancybirthbaby.org.au/healthcare-and-services/medicare-insurance-and-digital-services/private-health-insurance-and-pregnancy
+- **`after-a-miscarriage`** (stale): The cited source for 'Your body' and 'Trying again' no longer contains those claims; the 6-week check-up and post-D&C wait advice are not on any cited page.
+  - Entry: You may bleed for up to 2 weeks ... Book a check-up with your doctor within 6 weeks ... wait a few months for your cycle to settle ... your health team may suggest waiting for one normal period
+  - Source: The cited URL now serves a page titled "Remembering your pregnancy after loss" (ways to remember, funerals, state certificates) with no body-recovery, check-up or trying-again content.
+  - https://www.pregnancybirthbaby.org.au/pregnancy-and-infant-loss/miscarriage/what-happens-after-miscarriage
+- **`antibiotics`** (missing-red-flag): The entry never names the kidney-infection signs (fever over 38, back pain, vomiting) that both sources give.
+  - Entry: See your midwife or doctor if you have any symptoms of a UTI, such as pain or burning when you wee, needing to go more often, or a fever.
+  - Source: PBB: "If the infection has moved to your kidneys, you may also have: a fever (temperature above 38℃) back pain vomiting"; MotherSafe: kidney infection symptoms are "fever, back pain or nausea and vomiting".
+  - https://www.pregnancybirthbaby.org.au/pregnancy/health-conditions-and-complications/urinary-tract-infections-utis-during-pregnancy
+- **`aspirin`** (could-not-load): Dose and timing for low-dose aspirin could not be checked; other claims (healthdirect, MotherSafe, PBB 'Aspirin is not safe to use if you are breastfeeding') check out.
+  - Entry: the national pregnancy care guidelines recommend 150 mg a day, started before 16 weeks where possible, taken in the evening if you can, and usually stopped between 34 and 36 weeks.
+  - Source: app.magicapp.org is a JavaScript app that returns only a loading page
+  - https://app.magicapp.org/#/guideline/jm83RE/section/E85GAz
+- **`bassinet`** (could-not-load): The 250 mm height, the warning wording, and the bassinet and second-hand/imported coverage could not be checked against any loadable cited page.
+  - Entry: Since 19 January 2026, bassinets sold new in Australia must meet the mandatory safety standard ... sides must be at least 250 mm high ... Second-hand bassinets aren't covered by the standard, unless they're imported
+  - Source: HTTP 403 Access Denied on curl and WebFetch; the NSW Education page loads but only says the standards "come into effect on 19 January 2026" for "infant sleep products" and never mentions bassinets, 250 mm or second-hand/imported items
+  - https://www.productsafety.gov.au/business/search-mandatory-standards/infant-sleep-products-mandatory-standards
+- **`bassinet`** (doubt): A cited page reviewed after the January 2026 start date still says there is no bassinet standard; it may be out of date, but the two sources disagree.
+  - Entry: Since 19 January 2026, bassinets sold new in Australia must meet the mandatory safety standard for infant sleep products
+  - Source: PBB Safe sleep (last reviewed March 2026): "Unlike cots, there are no current safety standards for bassinets in Australia."
+  - https://www.pregnancybirthbaby.org.au/babies/sleep-and-settling/safe-sleep-for-babies
+- **`bleeding-after-20-weeks`** (doubt): Cited sources give different thresholds; entry follows the more cautious one and drops the 'golf balls' clot size, so it is not wrong but is not what the main page says.
+  - Entry: heavy bleeding: soaking 1 or more pads in an hour, passing clots, or bleeding you can't contain
+  - Source: Cited Bleeding during pregnancy page: 'soaking 2 pads per hour or passing blood clots the size of golf balls'; cited miscarriage page: 'soaking 1 or more sanitary pads in an hour'.
+  - https://www.pregnancybirthbaby.org.au/pregnancy/health-conditions-and-complications/bleeding-during-pregnancy
+- **`card-late-miscarriage-labour`** (missing-red-flag): The card is stakes: high and about a bleeding loss, but leaves out the source's call-000 / go-to-emergency list.
+  - Entry: A late miscarriage is a loss between 13 and 20 weeks. If it happens, you will usually need to go through labour and birth ... (no urgent-care warning)
+  - Source: Page banner: 'Call triple zero (000) or go to your nearest hospital emergency department immediately if you have heavy vaginal bleeding (soaking 1 or more sanitary pads in an hour, or bleeding you can't catch or contain), severe abdominal pain, shoulder-tip pain, smelly vaginal discharge, a fever, or feel faint, dizzy or unwell.'
+  - https://www.pregnancybirthbaby.org.au/pregnancy-and-infant-loss/miscarriage/what-is-a-late-miscarriage
+- **`card-miscarriage-not-your-fault`** (unsupported): The headline figure (and the 14-week cut-off) is not on either cited source; the 50-80% chromosomal figure and the 'unlikely you did something' line are supported.
+  - Entry: Up to 1 in 4 pregnancies end in miscarriage before 14 weeks.
+  - Source: Neither cited page contains '1 in 4' or '14 weeks': the Pregnancy, Birth and Baby page is a hub of links with no figures, and Miscarriage Australia says only 'around 50-80% of miscarriages result from random chromosomal abnormalities'.
+  - https://www.pregnancybirthbaby.org.au/pregnancy-and-infant-loss/miscarriage/miscarriage
+- **`cmv`** (could-not-load): Figures and the valaciclovir claim rest on the Australian Pregnancy Care Guidelines page, which would not load, so they are unverified.
+  - Entry: About 6 in every 1,000 babies in Australia are born with CMV; awareness among people who are pregnant at 10% to 50%; valaciclovir treatment (guidelines, December 2025); 'as early as possible in the first trimester'
+  - Source: MAGICapp guideline page is a JavaScript app and returns only 'Loading Please Wait....'; Pregnancy, Birth and Baby page itself checks out for the rest.
+  - https://app.magicapp.org/#/guideline/jm83RE/section/j1O041
+- **`cot-and-safe-sleep-standards`** (could-not-load): The ACCC source would not load, so the 19 January 2026 start date and the list of accepted standards are unverified; every other figure (bar gaps 5 to 9.5 cm, depth 60/40 cm, mattress gap 2 cm/4 cm) matches Pregnancy, Birth and Baby.
+  - Entry: Since 19 January 2026, every cot sold new in Australia must meet the mandatory safety standard for infant sleep products. A household cot meets it by meeting one of three standards: the Australian/New Zealand Standard (AS/NZS) 2172:2013, or its US or European equivalent.
+  - Source: productsafety.gov.au returned 'Access Denied' (Akamai) on two attempts; the date, the three accepted standards, and 'second-hand cots aren't covered unless imported' could not be checked. The Red Nose and Pregnancy, Birth and Baby pages say only that cots must meet the safety standard to be sold in Australia.
+  - https://www.productsafety.gov.au/business/search-mandatory-standards/infant-sleep-products-mandatory-standards
+- **`isotretinoin`** (dead-link): The cited Roaccutane CMI is gone, so the urgent 'stop and tell your doctor immediately' and the one-month-before/after rules cannot be checked against any loaded source.
+  - Entry: The Roaccutane consumer medicine information (CMI) says ... if you fall pregnant while taking it there is an extremely high risk of having a baby that is severely deformed ... the CMI says to stop taking it and tell your doctor immediately ... strict birth control starting at least 1 month before ... and for 1 month after
+  - Source: Page returns HTTP 404. The healthdirect page only says: "This medicine is not considered safe during pregnancy. You should discuss this medicine with your doctor or pharmacist." (the CMI is only a link there)
+  - https://www.safetyandquality.gov.au/medicine-finder/roaccutane
+- **`isotretinoin`** (stronger): The source says OTC retinol products are acceptable; 'best paused' is the entry's own advice, attributed to MotherSafe.
+  - Entry: Over-the-counter retinol products are best paused too, though they're minimally absorbed, so past use isn't a concern.
+  - Source: MotherSafe: "Vitamin A (or retinol) that is present in cosmetics is generally in insignificant quantities and is minimally absorbed through the skin. It is therefore acceptable to use over the counter skin products that contain vitamin A."
+  - https://www.seslhd.health.nsw.gov.au/sites/default/files/groups/Royal_Hospital_for_Women/Mothersafe/documents/skinhaircareandcosmetictreatmentsapril2021.pdf
+- **`migraine-medicines`** (stronger): The entry escalates to triple zero where the cited page says call the doctor or midwife straightaway or seek medical help immediately.
+  - Entry: A headache with changes in your vision is a 000 call.
+  - Source: PBB: "Call your doctor or midwife straightaway if you have: a very bad headache, problems with your vision — blurred vision ... These can all be signs of pre-eclampsia"; banner: "If you have a severe headache during pregnancy that is not usual for you, seek medical help immediately." No 000 instruction for this symptom.
+  - https://www.pregnancybirthbaby.org.au/pregnancy/health-conditions-and-complications/headaches-during-pregnancy
+- **`miscarriage-management-options`** (wrong): Onset time after misoprostol differs from the current source (2 to 4 hours, not 4 to 6).
+  - Entry: For most people the tissue starts to pass about 4 to 6 hours later
+  - Source: "Cramping can begin as soon as 30 to 60 minutes after taking misoprostol. Bleeding often starts within 2 to 4 hours"
+  - https://www.pregnancybirthbaby.org.au/pregnancy-and-infant-loss/miscarriage/medical-management-of-miscarriage
+- **`miscarriage-management-options`** (unsupported): These specific figures are not on any of the cited pages as they now stand.
+  - Entry: You'll have a follow-up and a blood test a week later ... plan a follow-up with your doctor 4 to 6 weeks after the miscarriage ... A dilatation and curettage (D&C) ... takes about 10 minutes ... up to 3 in 100 get an infection
+  - Source: Current surgical page: "The procedure itself is usually quick"; lists infection as a possible risk with no figure; gives no 10-minute, 3-in-100, one-week or 4-6 week follow-up figures.
+  - https://www.pregnancybirthbaby.org.au/pregnancy-and-infant-loss/miscarriage/surgical-management-of-miscarriage
+- **`miscarriage-management-options`** (missing-red-flag): The source's current reasons a option may not suit (IUD, bleeding disorder, blood thinners, severe asthma, anaemia, distance from hospital) are missing and high blood pressure is not listed by the source; anti-D for RhD negative is also not mentioned.
+  - Entry: Medical management ... It is usually not recommended if you've already lost a lot of blood, have an infection or high blood pressure, or are allergic to the medicines. [Waiting] ... Which are open to you depends on your situation
+  - Source: Medical: "may not be suitable if you have: heavy bleeding, signs of infection, an IUD in place, a bleeding disorder or take blood-thinning medicine, severe asthma, an allergy ..."; expectant: unsuitable with "a bleeding disorder, anaemia ... blood-thinning medicine or live a long way from a hospital".
+  - https://www.pregnancybirthbaby.org.au/pregnancy-and-infant-loss/miscarriage/expectant-management-of-miscarriage
+- **`molar-pregnancy`** (wrong): Entry applies the 6 months of monthly tests to everyone; the source applies it only to a complete mole.
+  - Entry: The follow-up checks that the molar tissue has completely gone: weekly blood tests for your hCG level until it returns to normal; then monthly blood tests for another 6 months
+  - Source: "If you had a partial molar pregnancy, you will be asked to have weekly blood tests until your hCG level returns to normal. If you had a complete molar pregnancy, you will be asked to have weekly blood tests until your hCG level returns to normal. You will then need monthly blood tests for another 6 months."
+  - https://www.pregnancybirthbaby.org.au/pregnancy-and-infant-loss/pregnancy-loss/molar-pregnancy
+- **`nicotine-replacement`** (could-not-load): The guideline claim could not be checked; note MotherSafe says "Consider first the use of gum, inhalers or lozenges", which sits oddly with 'patches first'.
+  - Entry: The national pregnancy care guidelines (December 2025) say that if you choose nicotine replacement, you should be offered patches as early as possible in the pregnancy.
+  - Source: app.magicapp.org is a JavaScript app that returns only a loading page
+  - https://app.magicapp.org/#/guideline/jm83RE/section/nBMGr0
+- **`parental-leave-pay`** (missing-red-flag): The entry gives only the 52-week limit and leaves out the 14 weeks or 100 days of the birth within which to claim and give proof of birth to be paid from the birth date, so a late claim would lose days (up to 100 days back-pay).
+  - Entry: "After the birth, at least one parent must claim within 52 weeks, and all the days must be used within 2 years of the birth."
+  - Source: "To get Parental Leave Pay from your child's date of birth or adoption, you need to do both of the following within 14 weeks or 100 days of their birth or adoption: submit your claim, provide proof of birth or adoption." ... "We can pay you up to 100 days in the past." (52 weeks is the outer limit for at least one parent; other parents have 2 years)
+  - https://www.servicesaustralia.gov.au/claiming-timeframes-for-parental-leave-pay
+- **`partner-reserved-days`** (unsupported): The eligibility and 'reserved days limit still applies' sentences are not in the entry's only source (the 2-year window is on the claiming-timeframes page, which is not cited); the 20 of 130 days and the 20 days at the same time are confirmed.
+  - Entry: To get the full number of days, you both need to be eligible and both need to make a claim. If only one of you is eligible, the reserved days limit still applies. / Days can be taken any time within 2 years of the birth
+  - Source: The cited page says only "If you have a partner, some of your Parental Leave Pay will be reserved for them to use" and lists 20 days from 1 July 2026; it has nothing on both parents needing to be eligible or claim, what happens if only one is eligible, or the 2-year window
+  - https://www.servicesaustralia.gov.au/how-much-parental-leave-pay-you-can-get
+- **`pre-eclampsia`** (could-not-load): The aspirin dose, start and stop weeks and the calcium advice rest only on this source, which could not be loaded; none of the other cited pages gives them.
+  - Entry: the national pregnancy care guidelines strongly recommend aspirin 150 mg a day, started before 16 weeks where possible, taken in the evening if you can, and usually stopped between 34 and 36 weeks; and, if your diet is low in calcium, a calcium supplement
+  - Source: app.magicapp.org is a JavaScript app that returns only a loading page
+  - https://app.magicapp.org/#/guideline/jm83RE/section/E85GAz
+- **`pregnancy-care-without-medicare`** (stronger): The page says 'may be covered', never 'free', and states routine maternity appointments are excluded, which the entry leaves out.
+  - Entry: you should be able to get free **urgent** treatment: emergencies and conditions that must be treated before you can go home.
+  - Source: you may be covered for some medically necessary care ... Urgent treatment means emergencies and health conditions that need treatment before you can safely return to your home country. ... It does not include routine maternity care appointments.
+  - https://www.pregnancybirthbaby.org.au/healthcare-and-services/healthcare-professionals-and-services/pregnancy-care-on-a-visa-in-australia
+- **`pregnancy-on-a-visa-pointer`** (wrong): The source says hospital interpreters may carry a cost and to ask; the entry says usually free.
+  - Entry: The Translating and Interpreting Service (TIS National) on 131 450 provides interpreters for healthcare appointments, usually free.
+  - Source: "There may be a cost for this service. If you need an interpreter for healthcare appointments, tell the hospital or healthcare service when you make your appointment. They can usually arrange a qualified interpreter. Ask the service if there will be a cost." TIS National is given as a number "for help contacting a service"; the free interpreters are for dealing with Services Australia.
+  - https://www.pregnancybirthbaby.org.au/healthcare-and-services/healthcare-professionals-and-services/pregnancy-care-on-a-visa-in-australia
+- **`pregnancy-supplements`** (missing-red-flag): A cited source still tells everyone to take vitamin D 400 IU, which the entry does not mention, so the entry presents only one side of conflicting sources.
+  - Entry: Vitamin D: The national pregnancy care guidelines (August 2026) recommend against routine vitamin D tests and supplements in pregnancy ... Some services still test people likely to be low.
+  - Source: Royal Women's Hospital (cited): 'There are three nutrients that everyone should take during pregnancy as a supplement ... Folic acid 500 mcg, Iodine 150 micrograms, Vitamin D: 400 international units'. PBB: 'Some women also need a vitamin D supplement'.
+  - https://www.thewomens.org.au/health-information/pregnancy-and-birth/a-healthy-pregnancy/food-nutrition-in-pregnancy
+- **`pregnancy-supplements`** (could-not-load): Iron, vitamin D and calcium guideline claims and their dates could not be checked against their cited sources.
+  - Entry: A draft national recommendation (December 2025) is to offer iron to everyone who is pregnant; guidelines (August 2026) recommend against routine vitamin D; strongly recommend calcium if at risk of high blood pressure
+  - Source: All three MAGICapp guideline URLs return only 'Loading Please Wait....'
+  - https://app.magicapp.org/#/guideline/jm83RE/section/jDYppq
+- **`registering-the-birth`** (could-not-load): Tasmania and NT deadline and fee claims could not be checked (nt.gov.au/law/bdm/register-a-birth is blocked the same way).
+  - Entry: Tasmania: register within 60 days. There's no fee, and you apply online. / NT: you must register within 60 days, a stillbirth included. It's free, online or on a form.
+  - Source: Both pages return only a Cloudflare 'Just a moment... Enable JavaScript and cookies' challenge
+  - https://www.justice.tas.gov.au/bdm/newborn/home-births
+- **`saunas`** (unsupported): The reassurance about a short session is not in the cited MotherSafe leaflet or any other cited page.
+  - Entry: MotherSafe says a short session is unlikely to raise your temperature enough to cause problems.
+  - Source: MotherSafe Fever and Pregnancy leaflet only says: 'Body temperature may also be raised by hot tubs, saunas, electric blankets and sustained exercise.'
+  - https://www.seslhd.health.nsw.gov.au/sites/default/files/groups/Royal_Hospital_for_Women/Mothersafe/documents/2020feverp.pdf
+- **`second-hand-baby-gear`** (wrong): Two cited pages say second-hand cots must also comply; the entry says they are not covered, attributing it to the ACCC page, which could not be loaded to confirm.
+  - Entry: New ones must meet the mandatory standard for infant sleep products; second-hand ones aren't covered by it, unless they're imported, according to the ... (ACCC) Product Safety site.
+  - Source: PBB Cots: "In Australia, all new and second-hand cots must comply with Australian Product Safety Standards (Standard AS/NZS 2172:2003)". Red Nose: "All new and second-hand cots sold in Australia must meet the Australian Standard for cots or portacots."
+  - https://www.pregnancybirthbaby.org.au/babies/sleep-and-settling/cots
+- **`soft-cheese`** (wrong): FSANZ, a cited source, lists mozzarella (pre-packaged and deli) as higher risk, and does not list it as a safer alternative; the entry calls it a safer cold choice.
+  - Entry: Safer choices cold are hard cheeses, mozzarella, and pasteurised cream cheese or plain cottage cheese eaten within 2 days of opening.
+  - Source: Higher risk foods: "Cheese - soft, semi soft and surface ripened cheeses Pre-packaged and delicatessen (e.g. brie, camembert, mozzarella, ricotta, feta and blue)"; safer alternatives: "Hard cheeses, pasteurised cream cheese, plain cottage cheese, baked soft cheeses"
+  - https://www.foodstandards.gov.au/consumer/prevention-of-foodborne-illness/Food-safety-for-vulnerable-populations
+- **`spas-and-hot-tubs`** (unsupported): The reassurance about a short soak is not in the cited MotherSafe leaflet or any other cited page.
+  - Entry: MotherSafe says a short soak is unlikely to raise your temperature enough to cause problems.
+  - Source: MotherSafe Fever and Pregnancy leaflet only says: 'Body temperature may also be raised by hot tubs, saunas, electric blankets and sustained exercise.'
+  - https://www.seslhd.health.nsw.gov.au/sites/default/files/groups/Royal_Hospital_for_Women/Mothersafe/documents/2020feverp.pdf
+- **`special-care-nursery`** (unsupported): A statistic in both the summary and the first line of the body with no cited support.
+  - Entry: Almost 1 in 5 babies in Australia is admitted to a special care nursery (SCN) or a neonatal intensive care unit (NICU).
+  - Source: None of the three cited pages (SCN, Having a baby with health problems at birth, kangaroo care) gives any proportion of babies admitted; no '1 in 5', percentage or similar figure appears.
+  - https://www.pregnancybirthbaby.org.au/babies/health-and-wellbeing/special-care-nursery
+- **`spicy-food`** (missing-red-flag): The entry leaves out the source's see-a-doctor-immediately signs and the pre-eclampsia warning, giving only 'if symptoms don't improve'.
+  - Entry: If symptoms don't improve, see your doctor: there are medicines to control heartburn.
+  - Source: "A serious pregnancy condition called pre-eclampsia can cause pain under your ribs and a feeling of heartburn. You should also see your doctor immediately if you: are vomiting up blood, are losing weight, have painful or difficult swallowing, feel short of breath, have chest pain"
+  - https://www.pregnancybirthbaby.org.au/pregnancy/body-changes-and-anatomy/indigestion-and-heartburn-in-pregnancy
+- **`stillbirth`** (wrong): The follow-up visit is at about 6 weeks in the source, not 8 to 12.
+  - Entry: Bleeding can last up to 6 weeks. See your doctor about 8 to 12 weeks after the birth.
+  - Source: "Vaginal bleeding ... may last for many weeks." and "A 6-week postnatal visit is usually done with your GP, obstetrician or midwife."
+  - https://www.pregnancybirthbaby.org.au/pregnancy-and-infant-loss/stillbirth-and-neonatal-death/your-body-after-stillbirth-or-neonatal-death
+- **`stillbirth`** (missing-red-flag): The entry's only 'when to get help' covers after the birth; the source's urgent advice on reduced movements is not stated here (the entry defers to other pages).
+  - Entry: This page is here so you know what happens, gently, if it is ever you. What lowers the risk (knowing your baby's movements ...) has its own pages
+  - Source: "Contact your doctor or midwife immediately if you are pregnant and you ... think your baby has stopped moving, is moving differently or less than usual ... Do not wait until the next day."
+  - https://www.pregnancybirthbaby.org.au/pregnancy-and-infant-loss/stillbirth-and-neonatal-death/what-is-a-stillbirth
+- **`stillborn-baby-payment`** (wrong): Two cited Services Australia pages disagree on the income limit; the entry uses the older/lower figure and could wrongly tell a family they are over the limit.
+  - Entry: Your family's adjusted taxable income must be no more than $77,177 in the 6 months after the delivery.
+  - Source: Who can get page (updated 1 July 2026): "The limit is an income of $79,955.00 in the 6 months after your baby's birth." The Deciding page (same date) still says "no more than $77,177.00".
+  - https://www.servicesaustralia.gov.au/who-can-get-stillborn-baby-payment?context=22221
+- **`term-fetal-distress`** (missing-red-flag): The source's lead warning and 'when should I see my doctor' advice (reduced or changed movements: act immediately) is absent from the entry text; only the green/brown waters sign is given.
+  - Entry: If your waters have broken and they're green or brown, tell your midwife or doctor straight away.
+  - Source: Warning: If you are pregnant and notice a decrease in your baby's movements, seek urgent medical attention. ... If you haven't felt your baby move, or the pattern of movements has changed, contact your doctor or midwife immediately, as this may be a sign of fetal distress.
+  - https://www.pregnancybirthbaby.org.au/labour-and-birth/labour-complications/fetal-distress
+- **`term-lochia`** (missing-red-flag): Entry gives only heavy bleeding, clots and smell; it omits fever/chills, worsening abdominal pain and sudden change in bleeding as reasons to contact the midwife or doctor immediately, and 'bad smell' is softer ('tell your midwife') than the source's 'immediately'.
+  - Entry: If you're bleeding heavily (soaking a pad every hour or two) or passing large clots, go to your hospital's emergency department straight away ... Tell your midwife if you notice a bad smell.
+  - Source: "Contact your doctor or midwife immediately if you: are unsure whether your bleeding is normal; have a temperature over 37.5°C or chills; notice any unusual ... have worsening abdominal pain have bad smelling blood loss"; also 'blood suddenly changes to bright red' and 'amount of blood loss suddenly increases'. RANZCOG: 'Contact your doctor or midwife earlier if ... High temperature or fever; pain, tenderness or warmth in your calf or thigh'
+  - https://www.pregnancybirthbaby.org.au/postpartum-haemorrhage
+- **`term-placenta-accreta`** (missing-red-flag): The source's bleeding warning and 000 line are left out, while the praevia and abruption entries carry theirs.
+  - Entry: (entry gives no advice on bleeding during pregnancy)
+  - Source: If you have any vaginal bleeding during pregnancy, see your doctor. If the bleeding and pain is severe, call triple zero (000) and ask for an ambulance. ... contact your doctor or midwife as soon as possible
+  - https://www.pregnancybirthbaby.org.au/pregnancy/health-conditions-and-complications/placenta-accreta
+- **`term-short-cervix`** (could-not-load): The progesterone and cerclage thresholds and timings could not be verified; the under-25 mm definition and 16 to 24 weeks check out against PBB.
+  - Entry: For a cervix of 10 to 25 mm, the national pregnancy care guidelines recommend vaginal progesterone, started as soon as possible between 16 and 24 weeks and continued until 34 to 36 weeks; for a cervix under 10 mm, a stitch in the cervix (cerclage) may be offered.
+  - Source: MAGICapp page is a JavaScript app that returns only 'Loading Please Wait'; its direct paths return NoSuchKey. The other two sources (PBB cervix, PBB premature baby) say nothing on progesterone or cerclage.
+  - https://app.magicapp.org/#/guideline/jm83RE/section/jMMrW8
+- **`zika`** (wrong): healthdirect gives 6 months only for males (8 weeks for females) and otherwise says to speak to a doctor first, so a flat 6-month wait for the person planning to conceive is not what the page says.
+  - Entry: Planning a pregnancy: wait 6 months after leaving the area before trying to conceive.
+  - Source: After returning from a Zika-affected area or being diagnosed with Zika virus, males should use condoms or avoid sex for 6 months, and females should use condoms or avoid sex for 8 weeks. / If you are planning a pregnancy and have travelled to a Zika-affected area, speak to your doctor before trying to get pregnant.
+  - https://www.healthdirect.gov.au/conditions/viral-infections/zika-virus
+
+## Low (59)
+
+- **`acne-treatments`** (stronger): The cited page (reviewed October 2025) says OTC retinol can be used; the entry says to pause it, which no cited page says.
+  - Entry: Over-the-counter retinol products are best paused too, though the small amounts absorbed mean past use isn't a concern.
+  - Source: Over-the-counter products containing vitamin A (or retinol) usually only have low concentrations so you can use them in pregnancy. Avoid retinols with stronger formulations (for example, compounded or prescription products).
+  - https://www.pregnancybirthbaby.org.au/pregnancy/nutrition-and-lifestyle/cosmetic-procedures-during-pregnancy-and-breastfeeding
+- **`after-a-miscarriage`** (unsupported): Threshold differs from the current PBB wording and is not on a cited page.
+  - Entry: If it happened close to 20 weeks, your breasts may make milk
+  - Source: Related PBB page: "After a pregnancy loss from about 16 weeks, your breasts may produce milk."
+  - https://www.pregnancybirthbaby.org.au/pregnancy-and-infant-loss/miscarriage/what-really-happens-during-a-miscarriage
+- **`assisted-birth`** (missing-red-flag): Both Pregnancy, Birth and Baby and RANZCOG list shoulder dystocia as a risk of assisted birth; the entry's risk list leaves it out.
+  - Entry: For the baby: a mark or bruise on the head or cheeks that soon fades, a collection of blood under the scalp ..., jaundice, and rarely weakness in the face from a nerve injury
+  - Source: During an assisted birth your baby may have shoulder dystocia (when your baby's shoulder gets stuck during birth). This is a medical emergency, and your baby will need to be born quickly if this happens.
+  - https://www.pregnancybirthbaby.org.au/labour-and-birth/labour-complications/assisted-delivery-forceps-or-ventouse
+- **`baby-gp`** (unsupported): Money and eligibility claim (referral for Medicare rebate) not found in any cited source.
+  - Entry: To claim a Medicare rebate for a private paediatrician you need a referral, usually from your GP, so most families start with a GP. ... free checks of growth and development through your state's child health service until school.
+  - Source: The cited pages say only 'If needed, your GP can refer your baby to other specialists' and 'regular check-ups with your GP or a child health nurse'; none mentions Medicare rebates needing a referral for a paediatrician, or free child health nurse checks until school.
+  - https://www.pregnancybirthbaby.org.au/what-does-your-GP-do-for-your-baby
+- **`bleeding-after-20-weeks`** (missing-red-flag): Smelly discharge with bleeding (possible infection) is an urgent sign on the source but absent from the entry.
+  - Entry: (emergency list: heavy bleeding, bleeding with pain or contractions, strong pain, dizzy/faint, short of breath)
+  - Source: Bleeding page: 'You should contact your doctor urgently, or visit the nearest emergency department, if ... your vaginal discharge smells bad'.
+  - https://www.pregnancybirthbaby.org.au/pregnancy/health-conditions-and-complications/bleeding-during-pregnancy
+- **`cannabis`** (missing-red-flag): The source's SUDI and sleeping-with-baby warning is left out of the entry.
+  - Entry: After the birth, some babies show withdrawal: irritability, unsettled behaviour and feeding trouble. ... (no mention of safe sleeping)
+  - Source: Women's fact sheet: "If you smoke, use drugs, alcohol or medicines that make you feel drowsy, sleeping with your baby is dangerous." and "Smoking during and after your pregnancy is linked with an increased risk of SUDI"
+  - https://thewomens.org.au/images/uploads/fact-sheets/YAYB-Cannabis-070918.pdf
+- **`card-first-poo-black`** (wrong): Colour word is reversed: the source says more brown, the entry says more yellow.
+  - Entry: formula-fed babies' stools are usually more yellow and formed
+  - Source: "Formula fed baby's stools are usually more brown and formed." (Your baby in the first few days)
+  - https://www.pregnancybirthbaby.org.au/labour-and-birth/after-birth/your-baby-in-the-first-few-days
+- **`card-free-counselling-exists`** (stronger): The card says no cost and omits the $60 late-cancellation and no-show fees and the current longer waits that the cited Gidget page states.
+  - Entry: Medicare bulk-billed counselling, at no cost to you: up to 10 sessions a calendar year
+  - Source: Gidget House page: "If you cancel an appointment with less than 48 hours' notice, you will be charged a Late Cancellation Fee of $60 ... No-Show Fee of $60"; also "Due to increased demand, response times and wait times for services are currently longer than usual"
+  - https://www.gidgetfoundation.org.au/support/gidget-house
+- **`card-red-nose-24-7`** (unsupported): 'Free' is not stated for Red Nose on the cited page; number and hours match.
+  - Entry: 24 hours a day, 7 days a week, and it's free
+  - Source: "Red Nose Grief and Loss Available 24 hours a day, 7 days a week. Call 1300 308 307" (no mention of cost)
+  - https://www.pregnancybirthbaby.org.au/pregnancy-and-infant-loss/pregnancy-loss-and-miscarriage/miscarriage-and-pregnancy-loss-support-services
+- **`carrier-screening`** (unsupported): decide_by of week 8 has no source (project rule: decide_by only from the entry's source); the entry's other facts, including the 1 Nov 2023 MBS items, match.
+  - Entry: decide_by: 8 (frontmatter); weeks: [4, 12]
+  - Source: Pregnancy, Birth and Baby: "The best time ... is before pregnancy"; "recommended that you consider carrier screening if you ... are in your first trimester of pregnancy"; results "about 2 to 8 weeks". No source gives week 8 as a deadline.
+  - https://www.pregnancybirthbaby.org.au/fertility-and-conception/pregnancy-planning/genetic-carrier-screening
+- **`casual-employees-parental-leave`** (unsupported): None of the four cited pages mentions long service leave for casuals; the rest of that section (no annual or sick leave) is consistent with the page.
+  - Entry: In some states and territories, long-serving casuals can get long service leave.
+  - Source: Casual employees get: access to a pathway to become a permanent employee, 2 days unpaid carer's leave per occasion, 2 days unpaid compassionate leave per occasion, 10 days paid family and domestic violence leave per year, unpaid community service leave.
+  - https://www.fairwork.gov.au/starting-employment/types-of-employees/casual-employees
+- **`combined-first-trimester-screening`** (wrong): Two cited sources differ on when the blood-test window opens (9 vs 10 weeks); the 13-week close matches both.
+  - Entry: a blood test between 10 and 13 weeks (task opens: 10)
+  - Source: Pregnancy, Birth and Baby: "a blood test between between 9 and week 13 of pregnancy" (RANZCOG pamphlet cited alongside says "blood test between 10 and 13 weeks")
+  - https://www.pregnancybirthbaby.org.au/pregnancy/antenatal-care-and-tests/screening-for-down-syndrome
+- **`doula`** (unsupported): The source gives no timing for finding or booking a doula; the third-trimester framing and the task due weeks (22, 28) are the entry's own.
+  - Entry: if you want one, find them by the third trimester so they can meet your care team
+  - Source: "There is no right or wrong time to introduce your doula to your pregnancy care provider."
+  - https://www.pregnancybirthbaby.org.au/healthcare-and-services/healthcare-professionals-and-services/what-does-a-birth-doula-do
+- **`employer-leave-notice`** (unsupported): The fact is true but sits on a page that is not in this entry's sources (claiming-timeframes-for-parental-leave-pay).
+  - Entry: Services Australia says you can take Parental Leave Pay before, during or after any paid or unpaid employer funded leave, including maternity or parental leave, annual leave and long service leave
+  - Source: The cited page https://www.servicesaustralia.gov.au/how-to-claim-parental-leave-pay does not say this; the wording is on 'Claiming timeframes for Parental Leave Pay' ("You can take Parental Leave Pay before, during or after any paid or unpaid employer funded leave")
+  - https://www.servicesaustralia.gov.au/how-to-claim-parental-leave-pay
+- **`farm-animals-and-lambing`** (could-not-load): The unloaded page may be the only support for the 4-day figure, the 'no symptoms in pregnancy' line, hot-wash and sanitiser advice; the urgent advice (see your doctor as soon as possible) matches healthdirect.
+  - Entry: Symptoms usually start 2 to 3 weeks after exposure, but can take from 4 days to 6 weeks. / It often causes no symptoms in pregnancy / once washed on a hot cycle, they're safe / Hand sanitiser isn't enough here
+  - Source: Darling Downs Health page returned HTTP 403 (Cloudflare 'Just a moment') twice; the other four sources load. healthdirect says symptoms 'usually start 1 to 3 weeks after you are infected'; NSW Health 'about 2-3 weeks'; neither gives '4 days' or says 'no symptoms in pregnancy' (healthdirect: 'About half of people with Q fever have no symptoms')
+  - https://www.darlingdowns.health.qld.gov.au/about-us/our-stories/news/darling-downs-and-south-west-communities-reminded-of-the-risk-of-q-fever
+- **`fluid-leaking`** (unsupported): The 4-hourly temperature advice is the source's advice for preterm rupture, not for waters breaking at term.
+  - Entry: At term (from 37 weeks), waters breaking before labour is normal: check your temperature every 4 hours while you wait
+  - Source: Check your temperature every 4 hours (in the PPROM page's infection-prevention list, i.e. waters broken before 37 weeks); the term page (giving-birth-waters-breaking) gives no temperature-checking interval
+  - https://www.pregnancybirthbaby.org.au/labour-and-birth/labour/waters-breaking-early
+- **`frequent-urination`** (could-not-load): One PDF source left unread for this entry and painful-urination; all checked claims matched the other sources.
+  - Entry: (second source, also cited by painful-urination)
+  - Source: Common-discomforts-pregnancy-2018.pdf could not be text-extracted (no pdf tool); not read, claims were checked against the PBB page only
+  - https://www.thewomens.org.au/images/uploads/fact-sheets/Common-discomforts-pregnancy-2018.pdf
+- **`heavy-bleeding`** (stronger): Sends chills or a fast heartbeat with bleeding to emergency, a step stronger than the 'contact immediately' the sources give for those signs.
+  - Entry: Go to your nearest emergency department immediately if you have chills or a fast heartbeat with bleeding.
+  - Source: No cited page says this. The bleeding page's emergency list is very heavy bleeding (2 pads/hour), strong pains, dizzy/faint, short of breath, smelly discharge; healthdirect warning-signs lists 'fever or chills' and 'a racing heartbeat' as contact your doctor, midwife or hospital immediately
+  - https://www.pregnancybirthbaby.org.au/pregnancy/health-conditions-and-complications/bleeding-during-pregnancy
+- **`high-blood-pressure-in-pregnancy`** (stronger): Putting a seizure under 000 is not in the cited page (clinically sensible, so low); no source is softer than the entry.
+  - Entry: Call 000 if you have a sudden, severe headache, or a headache with changes in your vision, vomiting or confusion, or a seizure.
+  - Source: healthdirect: call 000 for a sudden severe headache or one with vomiting, confusion, neck stiffness or vision changes; a seizure is listed under 'go immediately to your nearest hospital emergency department'
+  - https://www.healthdirect.gov.au/headaches
+- **`insect-repellent`** (unsupported): The piggery example and 'only highest risk' framing are not in any cited source.
+  - Entry: Japanese encephalitis vaccine is only recommended for people at highest risk, such as those living or working near affected piggeries.
+  - Source: MotherSafe: 'If you are pregnant and are deemed to be at high risk of exposure to JEV you should get vaccinated with the JEspect vaccine which is a killed vaccine and is considered safe to receive in pregnancy'. No cited page mentions piggeries.
+  - https://www.seslhd.health.nsw.gov.au/sites/default/files/groups/Royal_Hospital_for_Women/Mothersafe/documents/Factsheets/TravelInPregFeb23.pdf
+- **`iodine`** (could-not-load): Primary NHMRC page unreadable, but the entry's claims are supported by the FSANZ source.
+  - Entry: The National Health and Medical Research Council (NHMRC) recommends ... 150 micrograms (µg) each day.
+  - Source: nhmrc.gov.au returned a bot-check redirect page twice; FSANZ page (updated 26 Nov 2025) does state NHMRC recommends 150 µg daily, thyroid advice, and no kelp/seaweed tablets
+  - https://www.nhmrc.gov.au/about-us/publications/iodine-supplementation-pregnant-and-breastfeeding-women
+- **`loss-support-services`** (unsupported): The hours are not on any page checked.
+  - Entry: ForWhen: 1300 24 23 22, 9am to 4:30pm weekdays
+  - Source: Cited and related PBB pages give the number 1300 24 23 22 but no opening hours.
+  - https://www.pregnancybirthbaby.org.au/pregnancy-and-infant-loss/pregnancy-loss-and-miscarriage/miscarriage-and-pregnancy-loss-support-services
+- **`low-lying-placenta`** (stronger): Entry makes heavy bleeding or pain/contractions each enough for 000; the source reads as heavy bleeding with pain or contractions, but the entry's reading is the safer one.
+  - Entry: Call 000 and ask for an ambulance, or go to your nearest hospital emergency department, if the bleeding is heavy, or comes with pain or contractions.
+  - Source: Pregnancy, Birth and Baby: "If the bleeding is heavy and if you have pain or contractions with the bleeding call triple zero (000)"
+  - https://www.pregnancybirthbaby.org.au/pregnancy/health-conditions-and-complications/placenta-praevia
+- **`miscarriage`** (stale): Several cited sources no longer carry the detail; chemical-pregnancy wording is unsupported by what loads.
+  - Entry: A miscarriage is when a pregnancy ends before 20 weeks. It is common: up to 1 in 4 pregnancies end in miscarriage before 14 weeks ... Chemical pregnancy: a very early miscarriage, normally before 5 weeks
+  - Source: Two cited PBB URLs (miscarriage/miscarriage and experiencing-a-pregnancy-loss) now both return the same 'Pregnancy loss and miscarriage' hub page; the Pink Elephants types page loads only a JS shell. No cited page gives 'before 5 weeks' for a chemical pregnancy.
+  - https://www.pregnancybirthbaby.org.au/pregnancy-and-infant-loss/miscarriage/miscarriage
+- **`miscarriage`** (could-not-load): Source body did not load.
+  - Entry: (source: Pink Elephants - Types of pregnancy loss and miscarriage)
+  - Source: Page returned only a title and chat widget (no body text).
+  - https://www.pinkelephants.org.au/types-of-miscarriage
+- **`miscarriage-signs-what-to-do`** (unsupported): Page was reviewed November 2026 (after the entry's checked date); the entry's two-tier split and a few items no longer match it, though it errs on the safe side.
+  - Entry: If you are feeling unwell, dizzy or faint, or having trouble breathing, call triple zero (000) ... shortness of breath or a fast heartbeat ... any concerns about your health
+  - Source: Current page's emergency list: heavy bleeding, severe or worsening abdominal pain, shoulder-tip pain, smelly discharge, fever (38 °C or higher), faint, dizzy or very unwell; no breathing difficulty or fast heartbeat, and it says "Call triple zero (000) or go to your nearest hospital emergency department immediately" for all of them.
+  - https://www.pregnancybirthbaby.org.au/pregnancy-and-infant-loss/miscarriage/what-should-i-do-if-i-think-im-having-a-miscarriage
+- **`molar-pregnancy`** (missing-red-flag): Entry omits the other problems the source warns of and adds a sign the source does not give.
+  - Entry: Other signs can include vaginal bleeding, a dark discharge, or a uterus that's larger than expected.
+  - Source: Source also lists severe morning sickness, tummy pain or swelling, thyroid problems, shortness of breath and pre-eclampsia as possible problems; it does not mention a dark discharge.
+  - https://www.pregnancybirthbaby.org.au/pregnancy-and-infant-loss/pregnancy-loss/molar-pregnancy
+- **`nasal-sprays`** (doubt): Two cited sources give different limits (3 vs 5 days); the entry takes the stricter without saying so.
+  - Entry: Use them for no more than 3 days at a time: longer, and the congestion can come back worse.
+  - Source: KEMH: "should not be used for more than three days at a time"; but cited MotherSafe cold leaflet: "These preparations should not be used for longer than 5 days."
+  - https://www.seslhd.health.nsw.gov.au/sites/default/files/groups/Royal_Hospital_for_Women/docs/Cold%20in%20pregnancy%20and%20breastfeeding%20.pdf
+- **`nipt`** (doubt): The percentages are from a 2017 sheet and the second-trimester window is internally inconsistent in it; the figures do match the text.
+  - Entry: Second trimester serum screening. A blood test between 15 and 20 weeks; detects about 75%. / identifies about 99% ... combined ... about 85 to 90%
+  - Source: RANZCOG patient information is dated 09/2017; its text says "between 15 and 20 weeks" but its own table says "Blood test between 14-20 weeks".
+  - https://ranzcog.edu.au/wp-content/uploads/2022/06/Prenatal-Screening-for-Chromosomal-and-Genetic-Conditions.pdf
+- **`pain-relief`** (unsupported): The decide_by week of 35 is not from any cited source (the entry body itself says only 'Before labour begins').
+  - Entry: decide_by: 35
+  - Source: None of the three sources gives a week; RANZCOG says 'discuss your preferences for pain relief with your care providers and support-people before you go into labour', and Pregnancy, Birth and Baby gives no week either.
+  - https://ranzcog.edu.au/wp-content/uploads/Pain-Relief-Labour-Childbirth.pdf
+- **`partner-perinatal-depression`** (could-not-load): The symptom list could not be matched to the source text; the 1 in 10, 1 in 6, 1 in 5, PANDA number and male counsellors claims all check out.
+  - Entry: In partners it can look like: being short-tempered, resentful, frustrated or angry; withdrawing from people; using alcohol or drugs to escape or cope; physical stress, such as headaches and muscle tension
+  - Source: The PANDA signs-and-symptoms page loads but its symptom lists sit in collapsed tabs ('1 Emotional changes 2 Behavioural changes 3 Physical symptoms') with no text; the Gidget page confirms only headaches, irritability and difficulty concentrating
+  - https://www.panda.org.au/articles/perinatal-anxiety-and-depression-in-dads-signs-and-symptoms
+- **`partner-smoking`** (could-not-load): The guideline claim could not be checked; the other three sources load and support the rest of the entry.
+  - Entry: The national pregnancy care guidelines say partners who smoke or vape should be offered a referral to Quitline too.
+  - Source: app.magicapp.org returns only a JavaScript loading page
+  - https://app.magicapp.org/#/guideline/jm83RE/section/nBMGr0
+- **`pre-eclampsia`** (stronger): Same addition of 'seizure' to the 000 line as the source does not make; low because it errs towards urgency.
+  - Entry: Call triple zero (000) if you have a sudden, severe headache, or a headache with changes in your vision, vomiting or confusion, or a seizure.
+  - Source: healthdirect: seizure is listed under 'go immediately to your nearest hospital emergency department', not the 000 line
+  - https://www.healthdirect.gov.au/headaches
+- **`pregnancy-on-a-visa-pointer`** (wrong): The Home Affairs notification is stated for the case where the parent has a visa application in progress, not for the automatic same-visa case the entry attaches it to.
+  - Entry: If you and the other parent are on visas, your baby automatically has the same visas as you, and you need to tell the Department of Home Affairs about the birth.
+  - Source: "If you're applying for a visa for yourself in Australia when your baby is born, your baby will be added to your own visa application. You will need to tell the Australian Government Department of Home Affairs about your baby's birth."
+  - https://www.pregnancybirthbaby.org.au/healthcare-and-services/healthcare-professionals-and-services/pregnancy-care-on-a-visa-in-australia
+- **`preterm-birth`** (unsupported): Admission figure not in any cited source (the other claims in the entry check out).
+  - Entry: Almost 1 in 5 babies in Australia is admitted to one or the other.
+  - Source: Neither the Premature baby page nor the Special care nursery page gives an admission rate (no "1 in 5" or equivalent found).
+  - https://www.pregnancybirthbaby.org.au/babies/health-and-wellbeing/special-care-nursery
+- **`registering-the-birth`** (doubt): The entry follows the ACT registry's own page, but a cited source says 60 days everywhere; Services Australia's PLP/FTB timing may also assume 60 days, so a reader in the ACT may be better told to aim for 60 days.
+  - Entry: ACT: you must register within 6 months.
+  - Source: myGov (cited): "You need to register your baby's birth within 60 days of their birth. This is required by Births, Deaths and Marriages Registries in all states and territories." Access Canberra (cited): "You must register the birth within 6 months of birth."
+  - https://my.gov.au/en/services/raising-kids/having-a-baby/when-your-baby-is-born/register-your-baby-s-birth-and-get-their-birth-certificate
+- **`reproductive-coercion`** (unsupported): The 10-day figure is correct per fairwork.gov.au (10 days, full amount from day one, not pro-rated) but fairwork is not among the entry's sources.
+  - Entry: If you work, you're also entitled to 10 days of paid family and domestic violence leave each year, whether you're full-time, part-time or casual.
+  - Source: Pregnancy, Birth and Baby: "If you are employed, you may be entitled to paid family and domestic violence leave. See the Fair Work Ombudsman's website." No cited page gives 10 days.
+  - https://www.pregnancybirthbaby.org.au/parenting-and-family/family-violence-and-abuse/domestic-violence-and-abusive-relationships
+- **`rural-and-remote`** (could-not-load): Phone number is corroborated by the Pregnancy, Birth and Baby rural NSW page.
+  - Entry: NSW: IPTAAS, 1800 478 227 (and the NSW scheme's cover)
+  - Source: iptaas.health.nsw.gov.au returned HTTP 403
+  - https://iptaas.health.nsw.gov.au/for-patients
+- **`rural-and-remote`** (could-not-load): Phone number is corroborated by the Pregnancy, Birth and Baby rural SA page.
+  - Entry: South Australia: Patient Assistance Transport Scheme (PATS), 1300 341 684
+  - Source: pats.sa.gov.au did not respond to curl (HTTP code 000) on two tries
+  - https://www.pats.sa.gov.au/contact/
+- **`rural-and-remote`** (could-not-load): Scheme name is corroborated by the Pregnancy, Birth and Baby rural Tasmania page; the 'regional PTAS office' route is not.
+  - Entry: Tasmania: Patient Travel Assistance Scheme (PTAS), through your regional PTAS office
+  - Source: service.tas.gov.au returned HTTP 403
+  - https://www.service.tas.gov.au/services/health/health-payments-services-and-tools/apply-for-the-patient-travel-assistance-scheme-ptas
+- **`rural-and-remote`** (could-not-load): Scheme name is corroborated by the Pregnancy, Birth and Baby NT page; the 'regional hospital' office route is not.
+  - Entry: Northern Territory: Patient Assistance Travel Scheme (PATS), through the patient travel office at your regional hospital
+  - Source: nt.gov.au returned HTTP 403
+  - https://nt.gov.au/wellbeing/health-subsidies-support-and-home-visits/patient-assistance-travel-scheme/contacts
+- **`second-hand-baby-gear`** (could-not-load): The ACCC page the cot-standard and second-hand claims rest on could not be read.
+  - Entry: second-hand ones aren't covered by it, unless they're imported, according to the Australian Competition and Consumer Commission (ACCC) Product Safety site
+  - Source: HTTP 403 Access Denied on curl (twice) and WebFetch
+  - https://www.productsafety.gov.au/business/search-mandatory-standards/infant-sleep-products-mandatory-standards
+- **`seizure-in-pregnancy`** (unsupported): The word 'eclampsia' is not in either cited source (the Women's page, not cited, does say convulsions (eclampsia)); the PBB page's HELLP wording looks wrong, so the entry is right but sourced elsewhere.
+  - Entry: In pregnancy it can be eclampsia: seizures caused by pre-eclampsia, a condition that raises blood pressure from 20 weeks and in the first days after the birth.
+  - Source: healthdirect seizures page never mentions eclampsia; the cited PBB pre-eclampsia page says 'Very serious cases of pre-eclampsia can cause seizures, this is known as HELLP syndrome' and says risk stays 'for the first few days' after birth
+  - https://www.pregnancybirthbaby.org.au/pregnancy/health-conditions-and-complications/pre-eclampsia
+- **`severe-headache`** (softer): This cited page puts severe headache or blurred vision on its own at 000, whereas the entry treats blurred vision alone as a sign to watch and a non-sudden severe headache as 'contact your hospital'.
+  - Entry: If it comes with sudden swelling of your hands, feet or face, or pain under your ribcage, seek medical attention urgently or go to your local emergency department. (blurred vision is only listed as a sign to watch for; 000 is for a sudden, severe headache or one with changes in vision)
+  - Source: Call triple zero (000) and ask for an ambulance if ... you have heavy bleeding from your vagina, a severe headache or blurred vision (signs of pre-eclampsia)
+  - https://www.pregnancybirthbaby.org.au/labour-and-birth/labour/giving-birth-early-signs-of-labour
+- **`severe-vomiting`** (doubt): PBB (cited, reviewed July 2024) matches the entry but the newer cited Women's sheet gives different timings for ordinary nausea.
+  - Entry: It usually starts between 4 and 10 weeks and improves by about 20 weeks
+  - Source: Women's fact sheet (July 2026): 'These symptoms often begin around 6 weeks of pregnancy and usually improve by about 14 weeks' and 'For most people, hyperemesis improves between 13 and 20 weeks'
+  - https://www.thewomens.org.au/images/uploads/fact-sheets/Nausea_vomiting_hyperemesis_in_pregnancy_260721.pdf
+- **`sleep-in-pregnancy`** (unsupported): The 20-minute figure is not in any cited page.
+  - Entry: keep naps short (no more than 20 minutes)
+  - Source: Insomnia page: 'avoiding long naps, especially later in the day.'
+  - https://www.pregnancybirthbaby.org.au/pregnancy/health-conditions-and-complications/insomnia-in-pregnancy-and-breastfeeding
+- **`smoking`** (could-not-load): These specifics can only come from the Australian Pregnancy Care Guidelines page, which could not be loaded, so they are unchecked; the rest of the entry (no safe amount, Quitline 13 7848, NRT, vaping, Red Nose advice) matches the loaded pages.
+  - Entry: babies of people who smoke are about 175 to 200 grams lighter; problems with the placenta, including placental abruption and placenta praevia; The national pregnancy care guidelines count shisha, chewing tobacco and other tobacco products too; It can arrange an interpreter. Aboriginal and Torres Strait Islander counsellors are on the same number
+  - Source: app.magicapp.org returns only a JavaScript loading page; the Pregnancy, Birth and Baby page and the Red Nose page (both loaded) do not contain these particular claims
+  - https://app.magicapp.org/#/guideline/jm83RE/section/nBMGr0
+- **`something-has-happened`** (unsupported): 'More after a stillbirth' is not supported as compassionate leave.
+  - Entry: time off work: each of you can take 2 days' compassionate leave, and more after a stillbirth
+  - Source: Fair Work: "Employees are entitled to 2 days compassionate leave each time they meet the criteria" (stillbirth included); other leave is a separate parental-leave matter.
+  - https://www.fairwork.gov.au/leave/compassionate-and-bereavement-leave
+- **`something-has-happened`** (stale): Cited page no longer carries the body claims.
+  - Entry: Bleeding usually gets lighter and stops within about 2 weeks.
+  - Source: The cited PBB 'Experiencing a pregnancy loss' URL now returns the general 'Pregnancy loss and miscarriage' hub page, with no bleeding detail.
+  - https://www.pregnancybirthbaby.org.au/pregnancy-and-infant-loss/pregnancy-loss/experiencing-a-pregnancy-loss
+- **`spotting-and-bleeding-in-early-pregnancy`** (unsupported): The emergency-department instruction for chills/fast heartbeat is not in any cited source (it errs on the safe side).
+  - Entry: Go to your nearest emergency department immediately if you have chills or a fast heartbeat with bleeding.
+  - Source: No cited page (PBB bleeding, PBB miscarriage, Women's early bleeding) mentions chills or a fast heartbeat; PBB miscarriage lists 'a fever (temperature of 38 °C or higher)', and PBB bleeding lists feeling dizzy or faint and short of breath. (healthdirect Warning signs, not cited here, lists 'fever or chills' and 'a racing heartbeat' under contact your doctor, midwife or hospital immediately.)
+  - https://www.pregnancybirthbaby.org.au/pregnancy-and-infant-loss/miscarriage/what-should-i-do-if-i-think-im-having-a-miscarriage
+- **`surrogacy`** (unsupported): The year of the estimate is the page's review date, not stated for the figure, which may be older.
+  - Entry: Surrogacy Australia estimated (in 2024) around $55,000 to $75,000 over 2 years
+  - Source: "Surrogacy Australia estimates that surrogacy costs around $55,000 to $75,000 over 2 years of treatment." Page: "Last reviewed: June 2024"; no year is given for the estimate itself.
+  - https://www.pregnancybirthbaby.org.au/parenting-and-family/adoption-and-surrogacy/surrogacy
+- **`vbac`** (unsupported): The source gives when the topic is usually discussed, not a deadline to decide by; no cited source sets a decide-by week.
+  - Entry: decide_by: 26
+  - Source: Your midwife or doctor will usually discuss this with when you are around 26 weeks pregnant.
+  - https://www.thewomens.org.au/health-information/pregnancy-and-birth/labour-birth/caesarean-birth
+- **`vitamin-a-supplements`** (unsupported): The advice to pause skin-care retinol is the entry's own addition; the source says it is not anticipated to be a concern.
+  - Entry: Retinol in skin care: it's poorly absorbed through the skin, so past use isn't a concern, but it's best paused until after the birth.
+  - Source: MotherSafe: "Retinol in skin care products is poorly absorbed through the skin and is not anticipated to be a concern in pregnancy." No cited page says to pause it.
+  - https://www.seslhd.health.nsw.gov.au/sites/default/files/groups/Royal_Hospital_for_Women/Mothersafe/documents/VitaminsmineralspandbupdateSept19.pdf
+- **`warning-signs`** (stronger): Entry drops the after-20-weeks qualifier and the word 'severe' on swelling; contact-now urgency is kept, so low.
+  - Entry: Changes to your vision ... Sudden swelling of your hands, feet or face. Extreme itchiness ... Pain under your ribs. (listed for any time in pregnancy)
+  - Source: PBB: these are listed under 'Later pregnancy (after 20 weeks)': 'sudden, severe swelling in your hands, feet or face', 'pain under your ribs', 'extreme itchiness'.
+  - https://www.healthdirect.gov.au/warning-signs-during-pregnancy
+- **`waters-before-labour`** (stale): The guidance the entry leans on is overdue for review and may have been superseded; nothing in the file contradicts the entry.
+  - Entry: RANZCOG — Term Prelabour Rupture of Membranes (C-Obs 36) ... the Royal Australian and New Zealand College of Obstetricians and Gynaecologists (RANZCOG) recommends induction within 24 hours where practical
+  - Source: The PDF says 'Current: July 2021 / Review due: July 2026'; today is 2026-12-10, so the statement is past its review date. All figures in the entry (1 in 12, 70%/85%/95% at 24/48/96 h, 4-hourly temperature, GBS straight away) match the PDF as it stands.
+  - https://ranzcog.edu.au/wp-content/uploads/Term-PROM.pdf
+- **`when-to-go-to-hospital`** (wrong): The go-in threshold mixes two sources: 2 in 10 minutes is the call-the-hospital trigger and 3 in 10 minutes is the go-in trigger for a first labour; it errs early, not late.
+  - Entry: you have regular, painful contractions about 5 minutes apart (2 or more in 10 minutes), getting stronger and taking more of your focus
+  - Source: Pregnancy, Birth and Baby (going to hospital): 'having regular contractions — at least 3 contractions in 10 minutes for your first labour, they are getting stronger and they are taking more of your focus'. Better Health Channel: 'Once your contractions are 5 minutes apart ... go to the intended place of birth.' The '2 or more in 10 minutes' figure is from the contractions page, where it is the point to contact the birth unit, not to go in.
+  - https://www.pregnancybirthbaby.org.au/labour-and-birth/preparing-for-birth/going-to-hospital
+- **`whooping-cough-vaccine`** (unsupported): The 6-week figure is true for the Immunisation Handbook (dose due at 2 months, from 6 weeks) but is not on this entry's only source; the 20-32 weeks, free and can-be-given-until-birth claims match.
+  - Entry: they can't have their own first dose until 6 weeks of age
+  - Source: The cited Department of Health page says only that vaccination in pregnancy protects babies 'before they can receive some of their own vaccinations'; no age is given.
+  - https://www.health.gov.au/topics/immunisation/when-to-get-vaccinated/immunisation-for-pregnancy
+- **`zika`** (unsupported): Mexico is not named on any of the three cited sources; the list otherwise matches healthdirect.
+  - Entry: there's a possible risk in parts of Africa, South and Central America, Asia, the Caribbean, the Pacific Islands and Mexico.
+  - Source: There is a possible risk of Zika in parts of: Africa South and Central America Asia the Caribbean Pacific Islands
+  - https://www.healthdirect.gov.au/conditions/viral-infections/zika-virus
+- **`zika`** (unsupported): Intellectual disability is not stated by the cited pages (healthdirect, RANZCOG, MotherSafe).
+  - Entry: microcephaly: a small head and intellectual disability.
+  - Source: microcephaly — a condition that affects the growth and development of the baby's head and brain.
+  - https://www.healthdirect.gov.au/conditions/viral-infections/zika-virus

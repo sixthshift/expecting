@@ -1,0 +1,15 @@
+term-presentation
+term-quickening
+term-special-care-nursery
+term-station
+term-surfactant
+term-umbilical-cord
+term-vernix
+term-vertex
+term-ctg
+term-afi
+term-doppler
+term-pinard
+term-ultrasound
+vaccines-in-one-visit
+vitamin-d-test
