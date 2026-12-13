@@ -15,8 +15,10 @@ sources:
     url: https://www.servicesaustralia.gov.au/newborn-upfront-payment-and-newborn-supplement-amount-for-multiple-children?context=22186
   - title: Services Australia — Before the birth of your baby
     url: https://www.servicesaustralia.gov.au/before-birth-your-baby
+  - title: Services Australia — Exemptions to the limit for taking days of Parental Leave Pay at the same time
+    url: https://www.servicesaustralia.gov.au/exemptions-to-limit-for-taking-days-parental-leave-pay-same-time
 related: [family-tax-benefit-claim, family-tax-benefit-a, newborn-supplement-and-upfront-payment, twins-and-multiples, parental-leave-pay, parental-leave-pay-days-together]
-checked: 2026-10-29
+checked: 2026-12-13
 ---
 Multiple Birth Allowance is for people who get [Family Tax Benefit (FTB) Part A](family-tax-benefit-a) and are expecting or have had **triplets, quadruplets or more**. It's not for twins.
 

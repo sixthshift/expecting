@@ -14,7 +14,7 @@ sources:
   - title: Pregnancy, Birth and Baby — Epidural pain relief in labour
     url: https://www.pregnancybirthbaby.org.au/labour-and-birth/pain-relief/epidural
 related: [second-stage, card-upright-helps, massage-heat-and-movement, water-and-showers, epidural, monitoring-in-labour, birth-support-person, antenatal-classes, early-labour, active-labour]
-checked: 2026-10-29
+checked: 2026-12-13
 ---
 There is no one position that is best for labour and birth, and different people find different positions comfortable. Unless there is a medical reason, you can choose what makes you comfortable and move around throughout. Following your instincts can help you feel more in control, reduce pain and make the birth easier. You might like to practise some positions beforehand, and an [antenatal class](antenatal-classes) may teach you some.
 

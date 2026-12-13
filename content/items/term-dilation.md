@@ -15,7 +15,7 @@ sources:
   - title: "Pregnancy, Birth and Baby — Anatomy of pregnancy and birth, cervix"
     url: https://www.pregnancybirthbaby.org.au/pregnancy/body-changes-and-anatomy/anatomy-of-pregnancy-and-birth-cervix
 related: [term-dilated, term-effacement, term-vaginal-examination, term-cervix, active-labour]
-checked: 2026-10-29
+checked: 2026-12-13
 ---
 Dilation is the opening of your cervix, measured as its diameter in centimetres. Through pregnancy the cervix is closed. Labour contractions thin it ([effacement](term-effacement)) and open it, until it is fully open at about 10 cm: you are then "fully dilated" and the second stage of labour begins.
 

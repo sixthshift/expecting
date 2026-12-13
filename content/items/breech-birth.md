@@ -25,6 +25,13 @@ checked: 2026-12-12
 ---
 **If your waters break and you've been told the baby isn't head first, call 000 and ask for an ambulance.** There's a higher risk of [cord prolapse](cord-prolapse), which is an emergency.
 
+{% if equals($presentation, "breech") %}
+**You've said the baby isn't head first,** so the line above is for you on the night, and the decision below is yours now.
+{% /if %}
+{% if equals($presentation, "head-down") %}
+**You've said the baby is head down,** so there's nothing here for you to decide. It's here in case that changes.
+{% /if %}
+
 This is the decision once a baby has stayed breech: turn, caesarean or vaginal breech birth. What breech is, the three kinds, and why most babies turn by themselves before the last month are in [Breech, and turning the baby](breech). Nothing needs deciding before about 36 weeks, when your midwife or doctor checks the baby's position.
 
 ## The options

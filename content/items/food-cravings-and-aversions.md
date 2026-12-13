@@ -17,11 +17,11 @@ sources:
   - title: Royal Women's Hospital — Common concerns in early pregnancy
     url: https://www.thewomens.org.au/health-information/pregnancy-and-birth/a-healthy-pregnancy/common-concerns-in-early-pregnancy
 related: [morning-sickness, card-metallic-taste, anaemia-in-pregnancy, severe-vomiting, eating-well-in-pregnancy, how-much-more-to-eat]
-checked: 2026-10-29
+checked: 2026-12-13
 ---
 ## What's usual
 
-Normal, both of them. It's normal to lose your appetite or change what you like to eat, and this can change through pregnancy and between pregnancies. Aversions are more likely in the first trimester. Common ones are alcohol, coffee and tea, meat, fatty food, spicy food, eggs and strong smells. Food can taste different too, and some people get [a metallic taste](card-metallic-taste) in the mouth. If you go off something important to your diet, try it again later: it usually settles as pregnancy goes on.
+Normal, both of them. It's normal to lose your appetite or change what you like to eat, and this can change through pregnancy and between pregnancies. Aversions are more likely in the first trimester. Common ones are coffee and tea, meat, spicy food, and foods with strong smells or flavours. Food can taste different too. If you go off something important to your diet, try it again later: it usually settles as pregnancy goes on.
 
 Up to 9 in 10 pregnant people have food cravings at least once, mostly in the second trimester (weeks 13 to 27). Hormones, tiredness and emotions can all play a part. Eating regular healthy meals, drinking water and keeping balanced snacks around can help. Cravings can't predict the sex of your baby; that's an outdated idea not supported by science.
 

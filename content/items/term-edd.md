@@ -15,7 +15,7 @@ sources:
   - title: Better Health Channel — Baby due date
     url: https://www.betterhealth.vic.gov.au/health/healthyliving/baby-due-date
 related: [term-lmp, dating-scan, term-term, term-gestational-age]
-checked: 2026-10-29
+checked: 2026-12-13
 ---
 There is no difference: EDD, EBD and EDC are three names for one date. EDD is the estimated due date, EBD the estimated birth date, and EDC the estimated date of confinement, a medical term for the same day. Each is the day your baby is "due": about 40 weeks after the first day of your [last period](term-lmp), or the date an early ultrasound gives (the [dating scan](dating-scan)).
 

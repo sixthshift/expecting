@@ -15,7 +15,7 @@ sources:
   - title: MotherSafe (Royal Hospital for Women) — Pain in pregnancy
     url: https://www.seslhd.health.nsw.gov.au/sites/default/files/groups/Pain%20in%20Pregnancy.pdf
 related: [ibuprofen-and-nsaids, paracetamol, back-pain]
-checked: 2026-10-29
+checked: 2026-12-13
 ---
 Ask your doctor or pharmacist first, and don't use one in the last 3 months of pregnancy unless your doctor specifically tells you to. Voltaren and Nurofen gels are anti-inflammatories, the same family as [ibuprofen tablets](ibuprofen-and-nsaids), which aren't recommended in pregnancy.
 

@@ -15,7 +15,7 @@ sources:
 related: [nasal-sprays, antihistamines, nosebleeds, snoring, breathlessness, cold-or-flu]
 appointment:
   - Which nasal spray or antihistamine can I use?
-checked: 2026-10-29
+checked: 2026-12-13
 ---
 ## What's usual
 

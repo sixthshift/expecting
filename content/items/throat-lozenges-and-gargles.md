@@ -17,7 +17,7 @@ sources:
   - title: MotherSafe (Royal Hospital for Women) — The common cold in pregnancy and breastfeeding
     url: https://www.seslhd.health.nsw.gov.au/sites/default/files/groups/Royal_Hospital_for_Women/docs/Cold%20in%20pregnancy%20and%20breastfeeding%20.pdf
 related: [cold-or-flu, cough-medicines, cold-and-flu-tablets, honey]
-checked: 2026-10-29
+checked: 2026-12-13
 ---
 Yes, for most. Throat lozenges with antibacterial and anaesthetic (numbing) ingredients, the ordinary Strepsils kind, are considered safe in pregnancy at the recommended dose. Two ingredients are the exception: benzydamine (in Difflam) and povidone-iodine (in Betadine gargle).
 

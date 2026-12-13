@@ -17,11 +17,13 @@ sources:
     url: https://www.pregnancybirthbaby.org.au/pregnancy/nutrition-and-lifestyle/smoking-and-pregnancy
   - title: Australian Pregnancy Care Guidelines — Smoking, tobacco use and vaping
     url: https://app.magicapp.org/#/guideline/jm83RE/section/nBMGr0
+  - title: "Australian Pregnancy Care Guidelines — published guideline (PDF, version 9.1, 17 December 2025)"
+    url: https://files.magicapp.org/guideline/a2c4a374-3c0c-47aa-83a5-1560ec539f12/published_guideline_10837-9_1.pdf
   - title: Red Nose — Smoke free environment
     url: https://rednose.org.au/safe-sleep-and-safer-pregnancy/newborn-to-1-year/smoke-free-environment/
 related: [smoking, vaping, nicotine-replacement, cot-and-safe-sleep-standards, partner-prep]
 discreet: true
-checked: 2026-11-01
+checked: 2026-12-13
 ---
 Yes, it matters, even if you only smoke outside: the best thing you can do for the baby is to quit. Until you do, keep the smoke well away from the pregnant parent and the baby.
 

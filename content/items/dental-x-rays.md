@@ -15,7 +15,7 @@ sources:
   - title: Pregnancy, Birth and Baby — Things to avoid during pregnancy
     url: https://www.pregnancybirthbaby.org.au/pregnancy/nutrition-and-lifestyle/things-to-avoid-during-pregnancy
 related: [dental-work, medical-x-rays-and-ct]
-checked: 2026-10-29
+checked: 2026-12-13
 ---
 Yes, when your dentist needs one to treat you properly.
 

@@ -17,7 +17,7 @@ sources:
 related: [falls-and-knocks, skydiving, hot-weather, standing-all-day, seatbelt-position]
 appointment:
   - I'm going to a theme park. Is there any kind of ride I should stay off?
-checked: 2026-10-29
+checked: 2026-12-13
 ---
 There's no health advice on rides to pass on: no Australian source mentions them. What exists is the general rule, and the park's own sign at the gate of each ride, which is the thing to go by on the day.
 
@@ -31,7 +31,8 @@ The rule is to avoid activities with a risk of collision, and anything with sudd
 
 ## What to do
 
-- **Read the restrictions board at each ride** and take it at its word if it says the ride isn't suitable in pregnancy.- **Mind the day as much as the rides:** [heat](hot-weather), long queues on your feet, water and food.
+- **Read the restrictions board at each ride** and take it at its word if it says the ride isn't suitable in pregnancy.
+- **Mind the day as much as the rides:** [heat](hot-weather), long queues on your feet, water and food.
 - **After any knock to your abdomen,** go to the nearest hospital and tell staff you're pregnant. Even after a minor one, go straight away if the baby isn't moving as much as normal: see [The baby is moving less](baby-moving-less).
 - **Call 000** and say you're pregnant if, after an injury to your abdomen, you have pain in your abdomen, a firm or tightening uterus, or vaginal bleeding. The rest is in [a fall or a knock to the bump](falls-and-knocks).
 

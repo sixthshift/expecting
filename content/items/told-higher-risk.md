@@ -16,7 +16,7 @@ appointment:
   - What makes my pregnancy higher risk?
   - What extra tests or appointments will I need?
   - Will I need to give birth somewhere with particular staff or equipment?
-checked: 2026-10-29
+checked: 2026-12-13
 ---
 It means that you or your baby has a greater chance of a problem during the pregnancy or the birth than most, and so your midwife or doctor will watch more closely. It is a statement about chances. It doesn't say that anything is wrong today, and what the chances are is different in every case.
 

@@ -17,7 +17,7 @@ sources:
   - title: healthdirect — Chest pain
     url: https://www.healthdirect.gov.au/symptoms/aches-and-pains/chest-pain
 related: [antacids, reflux-medicines, spicy-food, pain-under-the-ribs, signs-of-pre-eclampsia, chest-pain, insomnia]
-checked: 2026-10-29
+checked: 2026-12-13
 ---
 ## What's usual
 

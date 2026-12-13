@@ -17,7 +17,7 @@ sources:
   - title: KEMH — Commonly used medicines and safety in pregnancy
     url: https://kemh.health.wa.gov.au/Pregnancy-and-Birth/After-your-pregnancy/Pharmacy/Medicines-in-pregnancy
 related: [thrush, antibiotics, steroid-creams, probiotics]
-checked: 2026-10-29
+checked: 2026-12-13
 ---
 Yes. Vaginal creams and pessaries containing clotrimazole (such as Canesten) or nystatin are safe in pregnancy and the treatments of choice.
 

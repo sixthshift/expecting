@@ -12,7 +12,7 @@ sources:
   - title: Pregnancy, Birth and Baby — Third stage of labour
     url: https://www.pregnancybirthbaby.org.au/labour-and-birth/labour/giving-birth-third-stage-of-labour
 related: [delayed-cord-clamping, cord-blood-banking, birth-support-person]
-checked: 2026-10-29
+checked: 2026-12-13
 ---
 You don't need to ask for delayed cord clamping. Waiting is what usually happens: the cord is left until it has stopped pulsating, about a minute after the birth, so the baby gets more blood from the placenta. The exception is when you or the baby is unwell at the birth, and the cord may be cut straight away.
 

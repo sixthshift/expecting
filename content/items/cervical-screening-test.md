@@ -19,7 +19,7 @@ related: [first-antenatal-visit, first-blood-tests, spotting-and-bleeding-in-ear
 appointment:
   - Am I due for my cervical screening test?
   - Can I collect the sample myself?
-checked: 2026-10-29
+checked: 2026-12-13
 tasks:
   - id: check-cervical-screening-due
     title: Check whether your cervical screening test is due, and ask for it if so

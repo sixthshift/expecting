@@ -14,8 +14,10 @@ sources:
     url: https://www.pregnancybirthbaby.org.au/pregnancy/nutrition-and-lifestyle/medicines-during-pregnancy
   - title: Australian Pregnancy Care Guidelines — Probiotics
     url: https://app.magicapp.org/#/guideline/jm83RE/section/EdJGGm
+  - title: Australian Pregnancy Care Guidelines (published PDF)
+    url: https://files.magicapp.org/guideline/a2c4a374-3c0c-47aa-83a5-1560ec539f12/published_guideline_10837-9_1.pdf
 related: [thrush-treatments, herbal-supplements, milk-and-yoghurt, kombucha-and-fermented-drinks, soft-cheese, group-b-strep-swab]
-checked: 2026-11-01
+checked: 2026-12-13
 ---
 Ask first. There isn't enough evidence yet to recommend probiotic supplements in pregnancy, for or against: that is the national pregnancy care guidelines' position, and no Australian source says more. That goes for taking them for thrush or for group B strep as well.
 

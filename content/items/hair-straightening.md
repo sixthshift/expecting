@@ -15,7 +15,7 @@ sources:
   - title: MotherSafe (Royal Hospital for Women) — Skin care, hair care and cosmetic treatments in pregnancy and breastfeeding
     url: https://www.seslhd.health.nsw.gov.au/sites/default/files/groups/Royal_Hospital_for_Women/Mothersafe/documents/skinhaircareandcosmetictreatmentsapril2021.pdf
 related: [hair-dye, hair-and-nails-in-pregnancy, hairdressing-and-nail-salon-work, nail-salons]
-checked: 2026-10-29
+checked: 2026-12-13
 ---
 Not one with formaldehyde in it. Some straightening and smoothing treatments contain it, and those are the ones to avoid.
 

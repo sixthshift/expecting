@@ -18,7 +18,7 @@ sources:
   - title: Pregnancy, Birth and Baby — Your first antenatal visit
     url: https://www.pregnancybirthbaby.org.au/pregnancy/antenatal-care-and-tests/your-first-antenatal-visit
 related: [antenatal-visit-schedule, fundal-height, fetal-heartbeat-check, term-bp-and-urine, pre-eclampsia, baby-movements, term-nad, questions-to-ask-at-appointments]
-checked: 2026-10-29
+checked: 2026-12-13
 ---
 A routine visit is much the same each time: a few checks on you, a few on the baby, and time for your questions.
 

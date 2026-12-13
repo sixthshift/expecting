@@ -17,7 +17,7 @@ sources:
   - title: healthdirect — Warning signs during pregnancy
     url: https://www.healthdirect.gov.au/life-stages/pregnancy-and-post-natal-health/warning-signs-during-pregnancy
 related: [urinary-tract-infection, antibiotics, fever, water]
-checked: 2026-10-29
+checked: 2026-12-13
 ---
 Not instead of seeing someone. Ural eases the burning but doesn't treat the infection, and a [urinary tract infection](urinary-tract-infection) (UTI) in pregnancy needs antibiotics: see your midwife or doctor, and don't wait, because an infection can develop quickly and cause problems for you and the baby.
 

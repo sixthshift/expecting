@@ -14,7 +14,7 @@ sources:
   - title: Australian Breastfeeding Association — Skin-to-skin contact and your baby's first feed
     url: https://www.breastfeeding.asn.au/resources/skin-to-skin-first-feed
 related: [skin-to-skin, first-feed, newborn-checks, birth-preferences]
-checked: 2026-10-31
+checked: 2026-12-13
 ---
 "The golden hour" is the common name for the first hour or so after the birth, when your baby lies [skin to skin](skin-to-skin) on your chest. It isn't a clinical term.
 

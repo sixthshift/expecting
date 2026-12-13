@@ -34,7 +34,7 @@ No Australian source puts a number on "enough from food". Fish is the food that 
 
 Some data suggest too much omega-3 may increase the risk of a premature birth.
 
-The national pregnancy care guidelines take the same line: a draft recommendation (August 2026, not yet approved by the National Health and Medical Research Council) is not to recommend omega-3 supplements to everyone, because people with low omega-3 levels may benefit and people with higher levels may not, or may even have a higher chance of a premature birth.
+The national pregnancy care guidelines take the same line: a draft recommendation (August 2025, not yet approved by the National Health and Medical Research Council) is not to recommend omega-3 supplements to everyone, because people with low omega-3 levels may benefit and people with higher levels may not, or may even have a higher chance of a premature birth.
 
 ## What to do
 

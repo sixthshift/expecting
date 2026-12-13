@@ -11,7 +11,7 @@ sources:
   - title: Pregnancy, Birth and Baby — Glossary of pregnancy and labour
     url: https://www.pregnancybirthbaby.org.au/glossary-of-pregnancy-and-labour
 related: [term-amniotic-fluid, amniotic-fluid, waters-breaking, term-arm-srom]
-checked: 2026-10-29
+checked: 2026-12-13
 ---
 The amniotic sac is the thin-walled bag of membrane that surrounds your baby through pregnancy and holds the [amniotic fluid](term-amniotic-fluid). Midwives and doctors call it the membranes. When they check whether the membranes are intact or broken, they're asking about this sac.
 

@@ -17,7 +17,7 @@ sources:
   - title: Pregnancy, Birth and Baby — Yoga and Pilates during pregnancy
     url: https://www.pregnancybirthbaby.org.au/pregnancy/nutrition-and-lifestyle/yoga-and-pilates-during-pregnancy
 related: [yoga, pilates, saunas, spas-and-hot-tubs, hot-weather, feeling-hot-and-overheating]
-checked: 2026-10-29
+checked: 2026-12-13
 ---
 No. Leave any class held in a deliberately heated room until after the birth, and keep going to the same class at room temperature.
 

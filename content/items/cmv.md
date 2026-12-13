@@ -14,11 +14,13 @@ sources:
     url: https://www.pregnancybirthbaby.org.au/pregnancy/health-conditions-and-complications/cytomegalovirus-cmv-during-pregnancy
   - title: Australian Pregnancy Care Guidelines — Cytomegalovirus
     url: https://app.magicapp.org/#/guideline/jm83RE/section/j1O041
+  - title: "Australian Pregnancy Care Guidelines — published guideline (PDF, version 9.1, 17 December 2025)"
+    url: https://files.magicapp.org/guideline/a2c4a374-3c0c-47aa-83a5-1560ec539f12/published_guideline_10837-9_1.pdf
 related: [working-with-children, siblings, cat-litter, listeria, first-blood-tests, fever, hand-foot-and-mouth]
 appointment:
   - Should I have a CMV blood test early in this pregnancy?
   - I've been unwell with a fever. Could it be CMV?
-checked: 2026-11-01
+checked: 2026-12-13
 ---
 Cytomegalovirus (CMV) is a common virus that young children carry in their saliva and urine. Most people who catch it never notice, and about half of adults in Australia have already had it. Catching it for the first time while pregnant is the concern: it can cross the placenta and infect the baby, most readily in the first half of pregnancy. There's no vaccine, so what you can do is hygiene.
 
@@ -58,7 +60,7 @@ You can pass CMV to the baby after a first infection, when an old infection beco
 
 ## If you have CMV in pregnancy
 
-You'll be referred to a doctor with expertise in CMV in pregnancy. On treatment, the sources differ. The national pregnancy care guidelines (December 2025) say there are treatments, such as the antiviral medicine valaciclovir, that lower the chance of the baby being infected, and that they may work better started earlier in pregnancy, which is why early testing and quick referral matter. Pregnancy, Birth and Baby (March 2026) says there's currently no treatment that clearly lowers that risk. Both lead to the same next step: see the specialist promptly and talk through the options.
+You'll be referred to a doctor with expertise in CMV in pregnancy. On treatment, the sources differ. The national pregnancy care guidelines (a December 2025 draft, not yet approved by NHMRC) say there are treatments, such as the antiviral medicine valaciclovir, that lower the chance of the baby being infected, and that they may work better started earlier in pregnancy, which is why early testing and quick referral matter. Pregnancy, Birth and Baby (March 2026) says there's currently no treatment that clearly lowers that risk. Both lead to the same next step: see the specialist promptly and talk through the options.
 
 You may be offered tests to see whether the baby has CMV too. Most babies who test positive during pregnancy won't have long-term problems. Your baby should be tested after the birth, and a baby with CMV may have regular hearing and eye checks.
 

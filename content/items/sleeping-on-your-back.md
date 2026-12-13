@@ -16,7 +16,7 @@ sources:
   - title: RANZCOG — Common questions in pregnancy
     url: https://ranzcog.edu.au/wp-content/uploads/Common-Questions-In-Pregnancy.pdf
 related: [card-sleep-on-your-side, sleep-in-pregnancy, baby-moving-less, exercise-lying-on-your-back, sleeping-on-your-stomach, stillbirth]
-checked: 2026-10-29
+checked: 2026-12-13
 ---
 From 28 weeks until the birth, the advice is to sleep on your side. That means going to sleep on your side at night and when you nap during the day. Either side is fine, or both. It matters because it helps reduce the chance of stillbirth.
 

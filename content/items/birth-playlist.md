@@ -14,6 +14,7 @@ sources:
     url: https://www.pregnancybirthbaby.org.au/labour-and-birth/preparing-for-birth/what-to-take-to-hospital-checklist
   - title: Pregnancy, Birth and Baby — Non-medical pain relief during labour
     url: https://www.pregnancybirthbaby.org.au/labour-and-birth/pain-relief/non-medical-pain-relief-during-labour
+checked: 2026-12-13
 related: [hospital-bag, birth-preferences, massage-heat-and-movement, tens-machine, birth-support-person, hospital-tour]
 tasks:
   - id: make-birth-playlist

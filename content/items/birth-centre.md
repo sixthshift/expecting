@@ -16,9 +16,13 @@ sources:
 related: [midwifery-group-practice, home-birth, choosing-a-hospital, choosing-your-model-of-care, booking-in, water-birth, hospital-tour, higher-risk-pregnancy]
 appointment:
   - Would I be suitable for a birth centre?
-checked: 2026-10-29
+checked: 2026-12-13
 ---
 A birth centre is an alternative to a hospital labour ward for your labour and birth. It treats pregnancy and birth as normal life events, takes a less medical approach, and often feels more relaxed and home-like than a hospital. Most are in a public hospital or close to one, so you can be transferred if you or your baby need more care.
+
+{% if equals($birthPlace, "birth-centre") %}
+**You've said you're planning to give birth at a birth centre.** Two things to ask before the night: which number to ring when labour starts, and what happens if you need to transfer to the hospital labour ward. Save the number in both phones.
+{% /if %}
 
 ## What it's like
 

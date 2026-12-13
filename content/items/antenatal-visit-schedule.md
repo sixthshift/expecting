@@ -7,7 +7,7 @@ ask: How often will I have appointments?
 aliases: [antenatal schedule, visit schedule, how many checkups, appointment plan, 28 week appointment, 36 week appointment]
 weeks: [10, 42]
 stakes: low
-summary: "About 10 appointments for a first baby and about 7 if you've had uncomplicated pregnancies before; more if anything complicates, and your doctor or midwife gives you your own plan at the first visit."
+summary: "About 8 to 10 appointments for a first baby and about 7 to 9 if you've had uncomplicated pregnancies before; more if anything complicates, and your doctor or midwife gives you your own plan at the first visit."
 sources:
   - title: Pregnancy, Birth and Baby — Antenatal care during your pregnancy
     url: https://www.pregnancybirthbaby.org.au/pregnancy/antenatal-care-and-tests/antenatal-care-during-your-pregnancy
@@ -15,13 +15,15 @@ sources:
     url: https://www.pregnancybirthbaby.org.au/pregnancy/antenatal-care-and-tests/your-first-antenatal-visit
   - title: Pregnancy, Birth and Baby — Checkups, tests and scans available during your pregnancy
     url: https://www.pregnancybirthbaby.org.au/pregnancy/antenatal-care-and-tests/checkups-and-scans-during-your-pregnancy
+  - title: Pregnancy, Birth and Baby — Having a baby in hospital
+    url: https://www.pregnancybirthbaby.org.au/labour-and-birth/preparing-for-birth/having-a-baby-in-hospital
 related: [what-happens-at-each-visit, booking-visit, third-trimester-bloods, babys-position-check, past-your-due-date-appointment, who-to-ring-between-appointments, time-off-for-antenatal-appointments]
 appointment:
   - How many appointments will I have, and when?
   - Is there anything that means I'll need extra visits?
-checked: 2026-10-29
+checked: 2026-12-13
 ---
-About 10 appointments for a first pregnancy with no problems, and about 7 if you've had an uncomplicated pregnancy before. The spacing isn't the same for everyone: it depends on your health, your stage of pregnancy and anything that comes up, and your own plan, with dates, is made at [the first visit](first-antenatal-visit).
+About 8 to 10 appointments for a first pregnancy with no problems, and about 7 to 9 if you've had an uncomplicated pregnancy before. The spacing isn't the same for everyone: it depends on your health, your stage of pregnancy and anything that comes up, and your own plan, with dates, is made at [the first visit](first-antenatal-visit).
 
 If the pregnancy becomes complicated, your midwife or doctor may add appointments, tests and scans. And the plan is a minimum, not a limit: you can see them whenever something worries you. [Who to ring between appointments](who-to-ring-between-appointments) covers the times that can't wait for a booking.
 

@@ -12,7 +12,7 @@ sources:
   - title: Pregnancy, Birth and Baby — Working out your due date
     url: https://www.pregnancybirthbaby.org.au/pregnancy/antenatal-care-and-tests/working-out-your-due-date
 related: [estimated-due-date, dating-scan, card-overdue-is-42, overdue, hospital-bag, term-edd]
-checked: 2026-10-29
+checked: 2026-12-13
 ---
 Not very: about 5 babies in 100 are born on the day. [The due date](estimated-due-date) is an estimate, and what it really marks is one day in a window. A baby is full term from 37 weeks, and most are born somewhere between 37 and 42.
 

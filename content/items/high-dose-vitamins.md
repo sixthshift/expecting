@@ -15,7 +15,7 @@ sources:
   - title: MotherSafe (Royal Hospital for Women) — Vitamins and minerals in pregnancy and breastfeeding
     url: https://www.seslhd.health.nsw.gov.au/sites/default/files/groups/Royal_Hospital_for_Women/Mothersafe/documents/VitaminsmineralspandbupdateSept19.pdf
 related: [vitamin-a-supplements, pregnancy-multivitamins, cold-or-flu, echinacea, folic-acid, iodine]
-checked: 2026-10-29
+checked: 2026-12-13
 ---
 Better not. High doses of vitamins A, C and E can be dangerous in pregnancy, and the advice is to take a high-dose vitamin only if your doctor recommends it. For a cold, vitamin C from food is enough.
 
@@ -23,7 +23,7 @@ Better not. High doses of vitamins A, C and E can be dangerous in pregnancy, and
 
 Your body needs only a small amount of each vitamin, and more isn't better. Very high doses of vitamin C can cause stomach cramps and diarrhoea. Too much [vitamin A](vitamin-a-supplements) may increase the chance of birth defects.
 
-No Australian source for parents gives a number for how much vitamin C or E is too much in pregnancy, so there is no figure to hold your tablet against. What can be said: a multivitamin made for pregnancy covers most vitamin needs, and a separate high-dose tablet is on top of that.
+No Australian source for parents gives a number for how much vitamin C or E is too much in pregnancy, so there is no figure to hold your tablet against. What can be said: a balanced diet gives you most of what you need, a multivitamin made for pregnancy adds extra folate, iodine and iron, and a separate high-dose tablet is on top of that.
 
 ## What to do
 

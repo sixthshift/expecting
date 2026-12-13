@@ -20,7 +20,7 @@ appointment:
   - Is the baby head down or breech right now?
   - Would trying to turn the baby (ECV) be suitable for me?
   - Can the hospital I'm booked into support a vaginal breech birth?
-checked: 2026-10-29
+checked: 2026-12-13
 ---
 You've been told at a check that the baby is lying bottom or feet first. Late in pregnancy that's a finding with a known path, and nothing has to be decided today. Most babies turn head down by themselves before the last month, and about 3 in 100 are still breech at the end. In an uncomplicated pregnancy, no extra care is needed until about 37 weeks.
 

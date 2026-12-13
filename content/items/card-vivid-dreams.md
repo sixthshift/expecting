@@ -14,7 +14,7 @@ sources:
   - title: Pregnancy, Birth and Baby — Sleep during pregnancy
     url: https://www.pregnancybirthbaby.org.au/pregnancy/nutrition-and-lifestyle/sleep-during-pregnancy
 related: [vivid-dreams, sleep-in-pregnancy, insomnia]
-checked: 2026-10-29
+checked: 2026-12-13
 ---
 Part of it is that you're catching more of them. Late in the second trimester and through the third, dreams can turn vivid and strange, which is put down to pregnancy hormones and to sleep that is more broken. And because you're up in the night, for the toilet if nothing else, you wake in the middle of dreams and remember them.
 

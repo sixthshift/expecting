@@ -7,7 +7,7 @@ ask: "I'm having this baby on my own. What's different?"
 aliases: [single mother, solo parent, single by choice, solo mum by choice, no partner, sole parent, on my own]
 weeks: [4, 42]
 stakes: medium
-summary: "The care is the same; the planning is different, because every job a second adult would do needs a name against it: who comes to the birth, who is on call from 37 weeks, who drives. The payments have a single parent's version, and some are larger."
+summary: "The care is the same; the planning is different, because every job a second adult would do needs a name against it: who comes to the birth, who is on call from 37 weeks, who drives. The payments have a single parent's version."
 sources:
   - title: Gidget Foundation — Support and connection for single parents
     url: https://www.gidgetfoundation.org.au/fact-sheets/support-and-connection-for-single-parents
@@ -18,7 +18,7 @@ sources:
   - title: Pregnancy, Birth and Baby — The role of a birth support partner
     url: https://www.pregnancybirthbaby.org.au/labour-and-birth/preparing-for-birth/being-a-birth-support-partner
 related: [single-parent-payments, birth-support-person, support-person, building-your-village, getting-to-hospital, numbers-to-save, naming-and-registering-the-baby, relationship-breakdown, perinatal-mental-health-help]
-checked: 2026-10-29
+checked: 2026-12-13
 ---
 The care is the same, and so is the baby. What's different is that every job a second adult would do needs someone's name against it, and it is much easier to put the names there now than at 38 weeks. People come to this by separation, by a partner's death, or by choosing to have a child on their own. Children raised by one parent are just as happy as children raised by two.
 
@@ -36,7 +36,7 @@ Tell your midwife you're doing this on your own. They can tell you about local s
 
 ## The money
 
-Nearly every family payment has a single parent's version, and some are more generous: all the Parental Leave Pay days are yours, Family Tax Benefit Part B is paid at the full rate, and Parenting Payment has a higher single rate. The figures, child support, and what to claim when are in [Payments when you're on your own](single-parent-payments). Do the claims before the birth, while you have two free hands.
+Services Australia can tell you what help is available to you as a single parent, such as Parenting Payment. The figures, child support, and what to claim when are in [Payments when you're on your own](single-parent-payments). Do the claims before the birth, while you have two free hands.
 
 ## The birth certificate
 

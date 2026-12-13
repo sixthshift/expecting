@@ -15,7 +15,7 @@ sources:
 related: [blocked-nose, bleeding-gums, nasal-sprays, ibuprofen-and-nsaids]
 appointment:
   - Can you check why I'm getting so many nosebleeds?
-checked: 2026-10-29
+checked: 2026-12-13
 ---
 ## What's usual
 

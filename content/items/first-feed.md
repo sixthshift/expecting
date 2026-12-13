@@ -16,7 +16,7 @@ sources:
   - title: Pregnancy, Birth and Baby — Baby's first 24 hours
     url: https://www.pregnancybirthbaby.org.au/labour-and-birth/after-birth/babys-first-24-hours
 related: [skin-to-skin, term-golden-hour, breastfeeding-first-week, breastfeeding-after-caesarean, formula-feeding, antenatal-expressing, feeding-plan, breastfeeding-help]
-checked: 2026-10-29
+checked: 2026-12-13
 ---
 If you've chosen to breastfeed, the first feed usually happens during [skin-to-skin](skin-to-skin) time soon after the birth. Your baby is placed straight onto your bare chest, and from there many babies can move towards the breast, attach and start feeding on their own. This is sometimes called baby-led attachment.
 
@@ -38,7 +38,7 @@ The first milk is colostrum: thick, yellow and made in only small amounts, which
 
 ## If you're formula feeding
 
-Skin to skin is for every baby, however they'll be fed: it still warms and settles them, and the hunger signs are the same. Tell your midwife your plan, and the first feed is a small bottle given while you hold the baby close. [Formula from birth](formula-feeding) has how much a newborn takes and what to bring.
+Skin to skin is encouraged for every baby in the first hour, however they'll be fed: it helps keep them warm and steady their heartbeat and breathing. Tell your midwife your plan. [Formula from birth](formula-feeding) has how much a newborn takes and what to bring.
 
 ## If the first feed is delayed
 

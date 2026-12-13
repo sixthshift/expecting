@@ -16,7 +16,7 @@ sources:
   - title: Pregnancy, Birth and Baby — Umbilical cord prolapse
     url: https://www.pregnancybirthbaby.org.au/labour-and-birth/labour-complications/umbilical-cord-prolapse
 related: [term-cord-prolapse, waters-breaking, waters-breaking-early, the-umbilical-cord, breech, breech-birth, malpresentation, emergency-caesarean, general-anaesthetic-for-a-caesarean, birth-trauma]
-checked: 2026-10-29
+checked: 2026-12-13
 ---
 ## When to get help
 

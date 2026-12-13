@@ -13,7 +13,7 @@ sources:
   - title: "Pregnancy, Birth and Baby — What happens to your body in childbirth"
     url: https://www.pregnancybirthbaby.org.au/labour-and-birth/preparing-for-birth/what-happens-to-your-body-in-childbirth
 related: [term-effaced, term-dilation, term-cervix, induction]
-checked: 2026-10-29
+checked: 2026-12-13
 ---
 Effacement is your cervix changing from long and firm to soft, thin and more elastic. It is also called ripening. It happens as labour gets closer and during labour, partly brought on by the contractions of your uterus, and it goes with [dilation](term-dilation), the opening. When labour is [induced](induction), treatment can be given to ripen the cervix.
 

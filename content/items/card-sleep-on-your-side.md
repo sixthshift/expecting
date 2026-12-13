@@ -12,7 +12,7 @@ sources:
   - title: Pregnancy, Birth and Baby — Sleep during pregnancy
     url: https://www.pregnancybirthbaby.org.au/pregnancy/nutrition-and-lifestyle/sleep-during-pregnancy
 related: [sleeping-on-your-back, sleep-in-pregnancy]
-checked: 2026-10-29
+checked: 2026-12-13
 ---
 From 28 weeks you'll be told to sleep on your side, because it can reduce the chance of stillbirth. Two things about that advice get lost.
 

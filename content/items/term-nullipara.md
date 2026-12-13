@@ -11,7 +11,7 @@ sources:
   - title: "Australian Institute of Health and Welfare — Mothers and babies glossary"
     url: https://www.aihw.gov.au/reports-data/population-groups/mothers-babies/glossary
 related: [term-gravida-para, term-primigravida, term-multipara]
-checked: 2026-10-29
+checked: 2026-12-13
 ---
 Nulliparous means you haven't given birth before: your parity, the P in [G and P](term-gravida-para), is 0. Parity counts earlier pregnancies that ended in a live birth or a stillbirth, so an earlier miscarriage doesn't change it; that pregnancy is counted in the G instead.
 

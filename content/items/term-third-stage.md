@@ -14,7 +14,7 @@ sources:
   - title: Pregnancy, Birth and Baby — Retained placenta
     url: https://www.pregnancybirthbaby.org.au/labour-and-birth/labour-complications/retained-placenta
 related: [third-stage-placenta, card-placenta-is-a-stage, delayed-cord-clamping, retained-placenta, postpartum-haemorrhage]
-checked: 2026-10-29
+checked: 2026-12-13
 ---
 The third stage of labour starts once your baby is born and ends when the placenta and membranes (the afterbirth) have come out. The cord is clamped and cut during it.
 

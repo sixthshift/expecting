@@ -12,7 +12,7 @@ sources:
   - title: Pregnancy, Birth and Baby — Fever in babies
     url: https://www.pregnancybirthbaby.org.au/babies/health-and-wellbeing/fever-in-babies
 related: [newborn-warning-signs, baby-first-aid-course, what-you-need-for-the-baby, baby-first-days, parenting-helplines]
-checked: 2026-11-30
+checked: 2026-12-13
 lines:
   - id: get-thermometer
     title: Digital thermometer, for under the arm

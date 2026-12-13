@@ -11,7 +11,7 @@ sources:
   - title: Pregnancy, Birth and Baby — Pregnant with twins
     url: https://www.pregnancybirthbaby.org.au/pregnancy/multiple-pregnancy/twin-pregnancy
 related: [twins-and-multiples, miscarriage, loss-support-services, twins-found-at-a-scan, partner-after-a-loss]
-checked: 2026-10-29
+checked: 2026-12-13
 ---
 "Vanishing twin" is what it's called when an early ultrasound shows twins and, by the next one, only one can be seen. It means one twin miscarried early in the pregnancy. That is a loss, however early it was, and you can grieve it as one while the pregnancy goes on. [Who to call after a loss](loss-support-services) has people to talk to, and it happened to the partner too ([The partner's grief](partner-after-a-loss)).
 

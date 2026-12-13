@@ -127,7 +127,11 @@ left 3:05 · there 3:40"), opening its contractions, and suggests the first
 line once there is one. Nothing here is about the birth itself: the weeks
 after the birth aren't built.
 
-## Not yet
+## Its two questions in the Library
 
-- **Tailoring the entries** by the two questions: `home-birth` and
-  `birth-centre` by where you're giving birth, `breech-birth` by head down.
+The two answers It's time asks for also tailor the entries they are about.
+`home-birth` and `birth-centre` open with what to settle before the night
+once that is where you've said you're giving birth; `breech-birth` says
+whether its emergency line and its decision are yours, by whether you've
+been told the baby is head down. Each adds a paragraph for those readers
+and changes nothing for anyone else.

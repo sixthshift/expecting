@@ -17,13 +17,13 @@ sources:
   - title: MotherSafe (Royal Hospital for Women) — Vitamins and minerals in pregnancy and breastfeeding
     url: https://www.seslhd.health.nsw.gov.au/sites/default/files/groups/Royal_Hospital_for_Women/Mothersafe/documents/VitaminsmineralspandbupdateSept19.pdf
 related: [folic-acid, pregnancy-multivitamins, thyroid-pointer, seaweed, vitamin-b12, term-tsh]
-checked: 2026-10-29
+checked: 2026-12-13
 ---
 Yes. Everyone who is pregnant, breastfeeding or considering pregnancy is recommended to take an iodine supplement of 150 micrograms (µg) each day. Many pregnancy multivitamins contain it, but not all, so check the label.
 
 ## Why
 
-The thyroid uses iodine to make hormones that are vital for the normal development of the baby's brain and nervous system, before birth and in the first years of life. Even mild to moderate iodine deficiency can cause learning difficulties and affect physical development and hearing.
+The developing baby, babies and young children are at greatest risk from a diet low in iodine. Even mild to moderate iodine deficiency can cause learning difficulties and affect physical development and hearing.
 
 Since 2009, bread in Australia (except organic) has been made with iodised salt. That's enough for most people, but pregnancy and breastfeeding bring the greatest need, which is why a supplement is recommended on top.
 

@@ -16,7 +16,7 @@ related: [laxatives, iron, haemorrhoids, abdominal-pain, water]
 appointment:
   - Could anything I'm taking be causing my constipation?
   - If fibre and fluids aren't enough, what can I take?
-checked: 2026-10-29
+checked: 2026-12-13
 ---
 ## What's usual
 

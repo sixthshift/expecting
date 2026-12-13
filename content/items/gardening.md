@@ -19,7 +19,7 @@ sources:
   - title: healthdirect — Legionnaires' disease
     url: https://www.healthdirect.gov.au/conditions/lung-and-respiratory-diseases/legionnaires-disease
 related: [cat-litter, pesticides, heavy-lifting, hot-weather, fruit-and-vegetables, bending-and-housework]
-checked: 2026-10-29
+checked: 2026-12-13
 ---
 Yes. Wear gloves and wash your hands well afterwards.
 
@@ -33,6 +33,6 @@ The gloves are for toxoplasmosis, a parasite that lives in cat faeces and so in 
 - **Wash what you grow** before you eat it: see [fruit and vegetables](fruit-and-vegetables).
 - **Cover sandpits** when they're not in use.
 - **Potting mix and compost** can carry Legionella bacteria. Follow the warnings on the bag, wet the mix to keep the dust down, wear gloves and wash your hands after.
-- **Weedkillers and insect sprays:** hand these to someone else: see [pesticides](pesticides).
+- **Weedkillers and insect sprays:** use as little as you can: see [pesticides](pesticides).
 - **Bags of soil, full watering cans and the wheelbarrow:** see [heavy lifting](heavy-lifting). For the heat, see [hot days](hot-weather).
 - **Contact your doctor or midwife** if you've had direct contact with cat faeces or contaminated soil, or have flu-like symptoms that could be toxoplasmosis. A blood test can check.

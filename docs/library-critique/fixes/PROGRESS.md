@@ -2,6 +2,10 @@
 
 **2026-12-12: every step below is done.** What is left is Jason's: the decisions in [todo.txt](todo.txt) and committing (e2e has not been run). The ten pages to open by hand were read in Chrome the same day (factcheck/log.md, "browser pass"); the calcium draft changed five places.
 
+## 2026-12-13: committed, and the rest re-checked
+
+The rewrite was committed on 2026-12-13 after the full gate (efbbdad, fa359a6). Then batches 35 to 45 re-checked the 230 entries the rewrite had reworded without recording a changed fact (Sonnet, one at a time): 179 ok, 45 corrected, 10 with no sources (the celebration ideas), 1 waiting on a page (`push-present`, the ACCC). The national guidelines can be read by an agent after all: their published PDF loads (URL in factcheck/PROMPT.md), and many of its recommendations are drafts not yet approved by NHMRC. `home-birth`, `birth-centre` and `breech-birth` are tailored by It's time's two answers. What is open is in content/REVIEW.md, Open.
+
 ## Resume here (2026-12-12, after the browser pass)
 
 A second session read the ten blocked pages in Jason's Chrome and finished them. What it did is logged in [factcheck/log.md](factcheck/log.md) under "browser pass". In short:

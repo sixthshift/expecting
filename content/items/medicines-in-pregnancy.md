@@ -19,7 +19,7 @@ sources:
 related: [medicines-information-lines, prescription-medicines-ongoing, medicines-before-you-knew, paracetamol]
 appointment:
   - Can you check every medicine and supplement I take?
-checked: 2026-10-29
+checked: 2026-12-13
 ---
 Ask before you take it: your pharmacist or doctor, or the medicines line for your state. Many medicines are safe in pregnancy and a small number can harm the baby, and you can't tell which from the shelf it's on.
 

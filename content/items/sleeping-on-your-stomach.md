@@ -14,7 +14,7 @@ sources:
   - title: Pregnancy, Birth and Baby — Sleep during pregnancy
     url: https://www.pregnancybirthbaby.org.au/pregnancy/nutrition-and-lifestyle/sleep-during-pregnancy
 related: [sleeping-on-your-back, sleep-in-pregnancy, sore-breasts]
-checked: 2026-10-29
+checked: 2026-12-13
 ---
 No Australian source says anything about sleeping on your stomach, for or against. There is no rule to follow early in pregnancy.
 

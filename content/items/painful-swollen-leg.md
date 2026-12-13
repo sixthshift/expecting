@@ -21,7 +21,7 @@ sources:
   - title: Pregnancy, Birth and Baby — Leg cramps during pregnancy
     url: https://www.pregnancybirthbaby.org.au/pregnancy/health-conditions-and-complications/leg-cramps-during-pregnancy
 related: [leg-cramps, swollen-feet-and-ankles, chest-pain, breathlessness, varicose-veins, dvt-and-compression-stockings, blood-thinners]
-checked: 2026-10-29
+checked: 2026-12-13
 ---
 ## What's usual
 

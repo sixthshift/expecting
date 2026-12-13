@@ -7,7 +7,7 @@ ask: Can I take Imodium?
 aliases: [Imodium, loperamide, Gastro-Stop, Lomotil, gastro, diarrhoea, food poisoning, Gastrolyte, Hydralyte, stomach bug]
 who: carrying
 stakes: medium
-summary: "Fluids first: diarrhoea usually goes away by itself. Avoid loperamide (Imodium) in the first trimester; after that, only for mild diarrhoea and on your doctor's or pharmacist's advice, never for moderate to severe."
+summary: "Fluids first: diarrhoea usually goes away by itself. Avoid loperamide (Imodium) in the first trimester; after that, only for mild diarrhoea and on your doctor's advice, never for moderate to severe."
 verdict: ask
 sources:
   - title: healthdirect — Medicines during pregnancy
@@ -17,9 +17,9 @@ sources:
   - title: healthdirect — Warning signs during pregnancy
     url: https://www.healthdirect.gov.au/life-stages/pregnancy-and-post-natal-health/warning-signs-during-pregnancy
 related: [sports-and-electrolyte-drinks, listeria, listeria-foods, fever, morning-sickness, medicines-information-lines, raw-eggs, gastro-and-food-poisoning]
-checked: 2026-10-29
+checked: 2026-12-13
 ---
-Ask first. Diarrhoea usually goes away without treatment, and what matters most is replacing the fluid you lose. Avoid loperamide (Imodium) in the first trimester. After that it can be used for mild diarrhoea on your doctor's or pharmacist's advice.
+Ask first. Diarrhoea usually goes away without treatment, and what matters most is replacing the fluid you lose. Avoid loperamide (Imodium) in the first trimester. After that it can be used for mild diarrhoea on your doctor's advice.
 
 ## Why
 

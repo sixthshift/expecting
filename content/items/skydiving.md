@@ -19,7 +19,7 @@ sources:
   - title: Pregnancy, Birth and Baby — Playing sport during pregnancy
     url: https://www.pregnancybirthbaby.org.au/pregnancy/nutrition-and-lifestyle/playing-sport-during-pregnancy
 related: [scuba-diving, roller-coasters, flying, falls-and-knocks]
-checked: 2026-10-29
+checked: 2026-12-13
 ---
 No. Both belong on the list for after the birth.
 

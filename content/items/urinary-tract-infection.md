@@ -15,7 +15,7 @@ sources:
   - title: healthdirect — Warning signs during pregnancy
     url: https://www.healthdirect.gov.au/life-stages/pregnancy-and-post-natal-health/warning-signs-during-pregnancy
 related: [painful-urination, uti-found-on-testing, antibiotics, back-pain, fever, frequent-urination, feeling-very-unwell]
-checked: 2026-10-29
+checked: 2026-12-13
 ---
 ## What's usual
 

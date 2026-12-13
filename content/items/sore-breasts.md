@@ -19,7 +19,7 @@ sources:
   - title: Royal Women's Hospital — Common concerns in early pregnancy
     url: https://www.thewomens.org.au/health-information/pregnancy-and-birth/a-healthy-pregnancy/common-concerns-in-early-pregnancy
 related: [leaking-colostrum, maternity-bras, skin-darkening, card-colostrum-leaking, breast-lump]
-checked: 2026-10-29
+checked: 2026-12-13
 ---
 ## What's usual
 

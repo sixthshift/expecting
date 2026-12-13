@@ -43,7 +43,7 @@ Folate lowers the chance of your baby being born with a neural tube defect, such
 [Iodine](iodine) is important for your baby's brain development. Take a supplement with **150 mcg a day**, before, during and while breastfeeding. Don't take kelp (seaweed) tablets, as they may contain too much iodine.
 ## Vitamin D
 
-This is the one where the advice has changed and the sources haven't all caught up. The national pregnancy care guidelines (August 2026) recommend against routine [vitamin D](vitamin-d) tests and supplements in pregnancy, because the evidence they help is weak. Pregnancy, Birth and Baby says only some people need it. The Royal Women's Hospital still advises 400 international units a day for everyone, and most pregnancy multivitamins contain some anyway. We follow the national guidelines: no need to add vitamin D on its own unless your midwife or doctor says so. Some services still include a vitamin D test in the first blood tests, so ask what applies to you.
+This is the one where the advice has changed and the sources haven't all caught up. The national pregnancy care guidelines, in a draft of August 2025, recommend against routine [vitamin D](vitamin-d) tests and supplements in pregnancy, because the evidence they help is weak. Pregnancy, Birth and Baby says only some people need it. The Royal Women's Hospital still advises 400 international units a day for everyone, and most pregnancy multivitamins contain some anyway. We follow the national guidelines: no need to add vitamin D on its own unless your midwife or doctor says so. Some services still include a vitamin D test in the first blood tests, so ask what applies to you.
 
 ## Iron, calcium, omega-3 and B12
 

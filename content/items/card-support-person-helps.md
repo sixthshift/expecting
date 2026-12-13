@@ -13,8 +13,8 @@ sources:
   - title: Pregnancy, Birth and Baby — The role of a birth support partner
     url: https://www.pregnancybirthbaby.org.au/labour-and-birth/preparing-for-birth/being-a-birth-support-partner
 related: [birth-support-person, support-person-role, support-person, card-partner-speaks]
-checked: 2026-10-29
+checked: 2026-12-13
 ---
-It does. Having the right support during labour can shorten it, reduce how much pain relief is needed, lower the chance of an assisted birth or a caesarean, and make the whole thing a better experience for the person giving birth. Few things anyone does in that room do as much.
+It does. Having the right support during labour can shorten it, reduce how much pain relief is needed, lower the chance of an assisted birth or a caesarean, and make the whole thing a better experience for the person giving birth.
 
-What makes the difference is plain: being there when labour starts and staying, being calm and positive, and helping instead of watching. You don't need to know anything medical. [Being the birth support person](birth-support-person) has what to do, hour by hour.
+What makes the difference is plain: being there when labour starts and staying, being calm and positive, and helping instead of watching. It helps to learn what to expect. [Being the birth support person](birth-support-person) has what to do, hour by hour.

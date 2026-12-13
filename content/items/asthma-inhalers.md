@@ -18,7 +18,7 @@ related: [prescription-medicines-ongoing, nasal-sprays, antihistamines, flu-vacc
 appointment:
   - Is my asthma well enough controlled?
   - Which vaccines do I need, with my asthma?
-checked: 2026-10-29
+checked: 2026-12-13
 ---
 Yes. Keep taking your usual asthma medicines, relievers and preventers both. Most asthma medicines are considered safe to take in pregnancy.
 

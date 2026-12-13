@@ -19,7 +19,7 @@ sources:
   - title: Births, Deaths and Marriages Victoria — Donor-conceived births
     url: https://www.bdm.vic.gov.au/donor-conceived-births
 related: [lgbtqia-families, trans-and-non-binary-pregnancy, registering-the-birth, partner-feeling-left-out, partner-after-a-loss, partner-mental-health-support, partner-and-feeding, partner-reserved-days]
-checked: 2026-10-29
+checked: 2026-12-13
 ---
 Here. In this app you're the partner, and every partner entry is written for you: [the appointments](partner-going-to-appointments), [the birth](birth-support-person), [your leave](partner-parental-leave) and [your 20 days of Parental Leave Pay](partner-reserved-days) are yours exactly as they would be a father's. Where an entry quotes a figure "for fathers", that's who the study counted, not who the entry is for. The experience is shared too: joy alongside feeling helpless when your partner is uncomfortable, worry about bonding, the pull to be "the strong one", and finding it hard to ask for help. Non-birthing partners can have [perinatal depression and anxiety](partner-perinatal-depression) too, before or after the birth.
 

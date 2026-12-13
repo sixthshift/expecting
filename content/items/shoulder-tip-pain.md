@@ -17,7 +17,7 @@ sources:
   - title: Pregnancy, Birth and Baby — Bleeding during pregnancy
     url: https://www.pregnancybirthbaby.org.au/pregnancy/health-conditions-and-complications/bleeding-during-pregnancy
 related: [ectopic-pregnancy, cramping-and-pain-in-early-pregnancy, spotting-and-bleeding-in-early-pregnancy, heavy-bleeding, dizziness-and-fainting]
-checked: 2026-10-29
+checked: 2026-12-13
 ---
 ## What's usual
 

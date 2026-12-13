@@ -17,7 +17,7 @@ sources:
   - title: Pregnancy, Birth and Baby — Morphology scan
     url: https://www.pregnancybirthbaby.org.au/pregnancy/antenatal-care-and-tests/morphology-scan
 related: [partner-going-to-appointments, questions-to-ask-at-appointments, first-antenatal-visit, morphology-scan, birth-preferences]
-checked: 2026-10-29
+checked: 2026-12-13
 ---
 You're welcome at every appointment, not only the scans. If you can't make them all, three are worth moving work for.
 

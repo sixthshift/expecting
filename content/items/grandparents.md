@@ -22,7 +22,7 @@ tasks:
     opens: 16
     due: 32
 related: [grandparents-and-boundaries, visitors, family-overseas, help-network, building-your-village]
-checked: 2026-10-31
+checked: 2026-12-13
 ---
 Grandparents can be the best help you have, or the most complicated. Most of the friction comes from expectations nobody said out loud, so say them early.
 
@@ -35,7 +35,7 @@ Grandparents can be the best help you have, or the most complicated. Most of the
 
 **Then each of you talks to your own family.** It lands better from their own child, and you're less likely to end up as the one who said no.
 
-**What helps most** from family is simple to list and awkward to say: ask the parents what support they want, check before visiting, respect a need for space, offer practical help like a meal, and hold back on parenting advice. The Gidget Foundation has a one-page sheet for support people that says exactly this, and it can be easier to send that than to say it yourself.
+**What helps most** from family is simple to list and awkward to say: ask the parents what support they want, check before visiting, respect a need for space, offer practical help like a meal, and hold back on parenting advice. The Gidget Foundation has a short fact sheet for support people that says exactly this, and it can be easier to send that than to say it yourself.
 
 **Distance.** If they live interstate or overseas, plan any visit around what you'll need, not just when the baby is due: babies rarely arrive on the day. [Having a baby with your family overseas](family-overseas) has more.
 

@@ -15,7 +15,7 @@ sources:
   - title: Pregnancy, Birth and Baby — Injuries during pregnancy
     url: https://www.pregnancybirthbaby.org.au/pregnancy/health-conditions-and-complications/injuries-during-pregnancy
 related: [dental-work, dental-x-rays, nosebleeds, morning-sickness]
-checked: 2026-10-29
+checked: 2026-12-13
 ---
 ## What's usual
 

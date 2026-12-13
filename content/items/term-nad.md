@@ -11,7 +11,7 @@ sources:
   - title: Queensland Health — Pregnancy Health Record (glossary)
     url: https://www.health.qld.gov.au/__data/assets/pdf_file/0021/1430058/pregnancy-health-record-iemr-sites.pdf
 related: [pregnancy-health-record, what-happens-at-each-visit, term-fhr, term-fifths, term-gravida-para, term-bp-and-urine, term-cephalic, term-breech, fundal-height]
-checked: 2026-11-05
+checked: 2026-12-13
 ---
 NAD stands for no abnormality detected: whatever was checked was normal.
 

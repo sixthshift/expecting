@@ -19,8 +19,10 @@ sources:
     url: https://www.fairwork.gov.au/leave/parental-leave/during-parental-leave/accruing-and-taking-other-leave-during-parental-leave
   - title: Services Australia — Claiming timeframes for Parental Leave Pay
     url: https://www.servicesaustralia.gov.au/claiming-timeframes-for-parental-leave-pay
+  - title: Services Australia — How much Parental Leave Pay you can get
+    url: https://www.servicesaustralia.gov.au/how-much-parental-leave-pay-you-can-get
 related: [unpaid-parental-leave, parental-leave-pay-sharing, keeping-in-touch-days, partner-parental-leave, employer-leave-notice, parental-leave-pay-when-to-start, parental-leave-pay, returning-to-work, working-close-to-the-due-date]
-checked: 2026-10-29
+checked: 2026-12-13
 ---
 Yes. Unpaid parental leave doesn't have to be one unbroken block. You can take part of your 12 months as **flexible parental leave**: a single day, or separate periods of a day or more, any time until the child turns 2.
 

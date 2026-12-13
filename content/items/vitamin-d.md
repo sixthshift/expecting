@@ -7,7 +7,7 @@ ask: Do I need vitamin D?
 aliases: [vitamin D, vitamin D3, cholecalciferol, Ostelin, 1000IU, vitamin D deficiency, sunlight, dark skin vitamin D, covered clothing]
 who: carrying
 stakes: medium
-summary: "Not routinely: the national pregnancy care guidelines (August 2026) recommend against vitamin D tests and supplements for everyone, so ask only if you have a reason to be low."
+summary: "Not routinely: the draft national pregnancy care guidelines recommend against vitamin D tests and supplements for everyone, so ask only if you have a reason to be low."
 verdict: ask
 sources:
   - title: Pregnancy, Birth and Baby — Vitamins and supplements during pregnancy
@@ -18,12 +18,14 @@ sources:
     url: https://www.thewomens.org.au/health-information/pregnancy-and-birth/a-healthy-pregnancy/food-nutrition-in-pregnancy
   - title: Australian Pregnancy Care Guidelines — Vitamin D
     url: https://app.magicapp.org/#/guideline/jm83RE/section/L0qN60
+  - title: Australian Pregnancy Care Guidelines — published PDF (section 4.3.7, Vitamin D)
+    url: https://files.magicapp.org/guideline/a2c4a374-3c0c-47aa-83a5-1560ec539f12/published_guideline_10837-9_1.pdf
 related: [calcium, pregnancy-multivitamins, sunscreen]
 appointment:
   - Do I have a reason to be tested for vitamin D?
-checked: 2026-11-01
+checked: 2026-12-13
 ---
-Not as a matter of routine. The national pregnancy care guidelines recommend against testing everyone for vitamin D or giving everyone a supplement. If you have a reason to be low, or a test has shown you are, ask your midwife or doctor for the dose.
+Not as a matter of routine. The draft national pregnancy care guidelines recommend against testing everyone for vitamin D or giving everyone a supplement. If you have a reason to be low, or a test has shown you are, ask your midwife or doctor for the dose.
 
 ## Why
 
@@ -36,7 +38,7 @@ You're more likely to be low if you:
 - wear clothes that leave little skin exposed
 - have obesity or gut absorption problems, or take some medicines
 
-Low levels are common in pregnancy in Australia. Even so, the evidence that testing or supplements improve outcomes is weak (low to very low certainty), which is why the guidelines, approved by the National Health and Medical Research Council in August 2026, came down against doing either routinely. Some services still test people who are likely to be low and suggest a supplement depending on the result.
+Low levels are common in pregnancy in Australia. Even so, the evidence that testing or supplements improve outcomes is weak (low to very low certainty), which is why the draft guidelines, not yet approved by the National Health and Medical Research Council, come down against doing either routinely. Some sources written before them still say every pregnant person should take 400 IU a day. Some services still test people who are likely to be low and suggest a supplement depending on the result.
 
 ## What to do
 

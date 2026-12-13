@@ -12,7 +12,7 @@ sources:
   - title: Pregnancy, Birth and Baby — Toddler and the new baby
     url: https://www.pregnancybirthbaby.org.au/children/behaviours-and-emotions/toddler-and-the-new-baby
 related: [preparing-an-older-child, siblings, partner-after-the-birth]
-checked: 2026-10-29
+checked: 2026-12-13
 ---
 Because it works. A toddler who suddenly forgets the potty, wants to be fed, or cries more than they did before the baby came is showing you that they're still small too, and still need your attention. It's common, and it usually lasts a short while.
 

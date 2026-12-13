@@ -21,7 +21,7 @@ sources:
   - title: PANDA — What can dads expect when calling PANDA
     url: https://www.panda.org.au/articles/what-can-dads-expect-when-calling-panda
 related: [partner-perinatal-depression, partner-going-to-appointments, card-partner-left-out, bonding-before-birth, partner-prep, partner-after-the-birth, birth-preferences, non-birth-parent]
-checked: 2026-10-29
+checked: 2026-12-13
 ---
 As the baby's other parent, from now, not from the birth. Feeling left out is common: the attention goes to the person who's pregnant, and you may feel they're more interested in the baby than in you. The way in isn't to help more. It's to take up what is already yours.
 

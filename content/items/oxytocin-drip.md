@@ -15,8 +15,10 @@ sources:
     url: https://www.pregnancybirthbaby.org.au/labour-and-birth/labour-complications/induced-labour
   - title: RANZCOG — Induction of Labour (patient information)
     url: https://ranzcog.edu.au/wp-content/uploads/Induction-Labour.pdf
+  - title: Pregnancy, Birth and Baby — Slow progress in labour
+    url: https://www.pregnancybirthbaby.org.au/labour-and-birth/labour-complications/slow-progress-in-labour
 related: [induction, term-syntocinon, breaking-the-waters, slow-progress, monitoring-in-labour, ctg-monitoring, epidural, pain-relief, positions-for-labour, term-oxytocin]
-checked: 2026-10-29
+checked: 2026-12-13
 ---
 Oxytocin is the hormone your body makes in labour to cause contractions. A synthetic version, [Syntocinon](term-syntocinon), is given through a drip in your arm to start contractions in an [induction](induction), or to strengthen them when labour has [slowed](slow-progress).
 
@@ -34,7 +36,7 @@ Once it's started, the baby's heart rate is monitored throughout labour with a [
 
 ## What it can feel like
 
-In an induced labour, contractions can become stronger quickly, where in a natural labour they usually build up slowly, and an induced labour can be more intense and painful. There's usually no restriction on the [pain relief](pain-relief) you can have, apart from the bath.
+In an induced labour, contractions can become stronger quickly, where in a natural labour they usually build up slowly, and an induced labour can be more intense and painful.
 
 ## When contractions come too often
 

@@ -12,7 +12,7 @@ sources:
   - title: Pregnancy, Birth and Baby — Hair care during pregnancy
     url: https://www.pregnancybirthbaby.org.au/pregnancy/nutrition-and-lifestyle/hair-care-during-pregnancy
 related: [hair-and-nails-in-pregnancy, card-body-hair]
-checked: 2026-10-29
+checked: 2026-12-13
 ---
 The thick hair is on loan. Pregnancy hormones keep each hair in its growing phase for longer, so you shed less and there's more of it on your head at once.
 

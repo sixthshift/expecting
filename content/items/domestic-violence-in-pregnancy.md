@@ -9,6 +9,8 @@ weeks: [1, 42]
 stakes: high
 summary: "Family violence can begin or get worse in pregnancy, and it isn't only hitting. If you're in immediate danger call 000; for support, 1800RESPECT is on 1800 737 732, 24/7."
 sources:
+  - title: Pregnancy, Birth and Baby — Antenatal care during your pregnancy
+    url: https://www.pregnancybirthbaby.org.au/pregnancy/antenatal-care-and-tests/antenatal-care-during-your-pregnancy
   - title: Pregnancy, Birth and Baby — Family violence during pregnancy
     url: https://www.pregnancybirthbaby.org.au/parenting-and-family/family-violence-and-abuse/family-violence-during-pregnancy
   - title: Gidget Foundation — Understanding family violence and abuse during pregnancy
@@ -23,7 +25,7 @@ sources:
     url: https://1800respect.org.au/help-and-support/supporting-someone
 related: [reproductive-coercion, card-asked-about-safety, arguments-and-stress, partner-learning-the-signs, perinatal-mental-health-help]
 private: true
-checked: 2026-10-29
+checked: 2026-12-13
 ---
 **If you are in immediate danger, call 000** for police and ambulance.
 

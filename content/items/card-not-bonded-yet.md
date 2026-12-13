@@ -17,7 +17,7 @@ sources:
     url: https://www.gidgetfoundation.org.au/fact-sheets/gender-disappointment
 related: [bonding-before-birth, mixed-feelings-about-being-pregnant]
 discreet: true
-checked: 2026-10-29
+checked: 2026-12-13
 ---
 There's no "already". A bond is a relationship, and like any relationship it takes time: for some it begins in pregnancy, for others once the baby is here to get to know. Pregnancy often doesn't feel the way you expected, or the way other people say theirs does, and mixed feelings about it don't mean you'll be a bad parent.
 

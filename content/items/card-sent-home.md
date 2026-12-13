@@ -14,7 +14,7 @@ sources:
   - title: Pregnancy, Birth and Baby — Giving birth, first stage of labour
     url: https://www.pregnancybirthbaby.org.au/labour-and-birth/labour/giving-birth-first-stage-of-labour
 related: [when-to-go-to-hospital, early-labour, labour-has-started]
-checked: 2026-10-29
+checked: 2026-12-13
 ---
 Because early labour is long, and it is the part you can usually spend at home. If you go in and the check finds you're still in early labour, you may be advised to go home for a while.
 

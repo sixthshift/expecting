@@ -25,7 +25,7 @@ tasks:
     title: Ask close family and carers to check their whooping cough vaccine
     due: 34
 related: [partner-whooping-cough-booster, whooping-cough-vaccine, grandparents, grandparents-and-boundaries, hospital-stay, meal-train, partner-after-the-birth]
-checked: 2026-10-31
+checked: 2026-12-13
 ---
 Everyone wants to meet the baby. The first days are also when you're sorest, most tired and learning to feed, so it helps to decide the rules before anyone asks.
 

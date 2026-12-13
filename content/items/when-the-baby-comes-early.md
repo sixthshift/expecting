@@ -16,7 +16,7 @@ sources:
   - title: Miracle Babies — NurtureLine
     url: https://www.miraclebabies.org.au/content/nurtureline/gjncnc
 related: [preterm-birth, signs-of-preterm-labour, baby-in-the-nicu, special-care-nursery, viability-and-prematurity, twins-and-multiples-support, partner-mental-health-support, something-has-happened]
-checked: 2026-10-29
+checked: 2026-12-13
 ---
 **If you have signs of labour and you are less than 37 weeks, contact your midwife, doctor or birth unit immediately, and go straight to hospital.** Don't finish reading first. Sometimes labour can be slowed or stopped, and each day the baby stays inside is likely to be better for them. The signs are in [Signs of labour before 37 weeks](signs-of-preterm-labour).
 

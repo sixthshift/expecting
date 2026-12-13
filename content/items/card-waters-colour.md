@@ -12,7 +12,7 @@ sources:
   - title: Pregnancy, Birth and Baby — Giving birth, waters breaking
     url: https://www.pregnancybirthbaby.org.au/labour-and-birth/labour/giving-birth-waters-breaking
 related: [waters-breaking, term-meconium, card-waters-not-first, waters-before-labour]
-checked: 2026-10-29
+checked: 2026-12-13
 ---
 When your waters break, the fluid is usually clear, but it can be yellow, straw-coloured or pink. Look at it.
 

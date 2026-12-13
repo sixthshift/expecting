@@ -19,7 +19,7 @@ sources:
   - title: Smartraveller — Road safety and driving overseas
     url: https://www.smartraveller.gov.au/planning-trip/getting-around-safely/road-safety
 related: [cycling, falls-and-knocks, travel-insurance, baby-moving-less, overseas-travel]
-checked: 2026-10-29
+checked: 2026-12-13
 ---
 Ask your midwife or doctor. We haven't found an Australian health source that speaks to riding a motorbike, scooter or e-bike in pregnancy, so this is the general advice on [falls and knocks](falls-and-knocks) applied to it.
 

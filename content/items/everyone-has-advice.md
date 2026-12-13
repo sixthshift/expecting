@@ -14,7 +14,7 @@ sources:
   - title: Gidget Foundation — Tips for managing anxiety and stress for new and expectant parents
     url: https://www.gidgetfoundation.org.au/fact-sheets/tips-for-managing-anxiety-and-stress-for-new-and-expectant-parents
 related: [grandparents-and-boundaries, questions-to-ask-at-appointments, antenatal-anxiety, visitors]
-checked: 2026-10-29
+checked: 2026-12-13
 ---
 You don't have to deal with it so much as get out of it. Most advice comes from people who want to feel useful, some of it is good, and you don't owe anyone an argument about the rest. It's the conflicting advice that wears people down and knocks their confidence, so it helps to have a way out ready.
 

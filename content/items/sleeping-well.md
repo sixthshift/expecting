@@ -17,7 +17,7 @@ tasks:
   - id: buy-pregnancy-pillow
     title: Buy a pregnancy pillow, if you'd like one
     due: 26
-checked: 2026-10-31
+checked: 2026-12-13
 ---
 Sleep gets harder as the bump grows: the toilet, heartburn, cramps and simply finding a comfortable position. This is about the bed. Why sleep changes is in [Sleep in pregnancy](sleep-in-pregnancy).
 

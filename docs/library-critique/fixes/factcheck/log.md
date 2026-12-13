@@ -894,3 +894,266 @@ The ten pages a person had to open, read in Jason's Chrome (magicapp.org's scree
 - farm-animals-and-lambing: ok: the Darling Downs page gives short nails, hand sanitisers not appropriate, safe after a hot wash, moving/handling/mowing manure, onset 2 to 3 weeks (4 days to 6 weeks).
 - portable-cot: ok: AS/NZS 2195, ASTM F406-22, EN 716-1; second-hand not covered unless imported. The 19 January 2026 date is on the ACCC supplier guide (added to sources). Same date in cot-and-safe-sleep-standards and bassinet is right.
 - Counts: 10 entries: 5 ok, 5 fixed (pre-eclampsia, calcium, pregnancy-supplements, vitamin-d-test, plus aspirin and days/14/5 outside the ten); all ten now checked: 2026-12-12. No urgency changed; no phone or dollar figure changed.
+
+## batch-35
+- aspirin: source unread: magicapp (https://app.magicapp.org/#/guideline/jm83RE/section/E85GAz) for the pre-eclampsia aspirin paragraph (150 mg a day, before 16 weeks, evening, stopped between 34 and 36 weeks); the rest checked (healthdirect, MotherSafe, PBB cold and flu) and ok. The calcium sentence follows the December 2026 draft; left. `checked:` not changed (still 2026-11-01).
+- asthma-inhalers: ok
+- baby-moving-less: ok
+- baby-thermometer: ok
+- braxton-hicks: ok
+- braxton-hicks-contractions: ok
+- breech-baby: ok
+- card-home-dopplers: ok
+- card-sleep-on-your-side: ok
+- card-waters-colour: ok
+- chickenpox-exposure: ok
+- cmv: source unread: magicapp (https://app.magicapp.org/#/guideline/jm83RE/section/j1O041) for the Dec 2025 guideline treatment line (valaciclovir), "about 6 in 1,000 babies", "awareness 10% to 50%", "evidence that these steps work is limited", "test most useful as early as possible in the first trimester", "referred to a doctor with expertise"; PBB's page (read) has the rest and says no treatment clearly lowers the risk. `checked:` not changed (still 2026-11-01).
+- cord-prolapse: ok (position is the recorded call; PBB says "knees to your chest, head facing down")
+- deli-meats: ok (75 °C per call 1; NSW Food Authority says 60 °C for reheating, not used)
+- domestic-violence-in-pregnancy: ok; added PBB's antenatal care page to sources (it is the page that says midwives ask about home and work and that it is a chance to discuss violence); numbers checked: 1800RESPECT 1800 737 732 and text 0458 737 732, PBB 1800 882 436, Lifeline 13 11 14, 13YARN 13 92 76, PANDA 1300 726 306 (on Gidget's page)
+- employer-paid-parental-leave: ok
+- fall-or-blow-to-the-belly: ok
+- feeling-hot-and-overheating: ok
+- flexible-work-request: ok
+- folic-acid: fixed: "5 mg until 12 weeks, or longer for some" → "5 mg until 12 weeks" (PBB says until 12 weeks; no page says longer) (https://www.pregnancybirthbaby.org.au/pregnancy/nutrition-and-lifestyle/folate-and-pregnancy)
+- headaches: ok; added healthdirect's warning-signs page to sources (supports "a bad headache that doesn't go away with simple pain medicines" as call straight away). For a call: the 000/emergency list includes "a fever" alone; healthdirect's headache page says fever AND vomiting for the emergency department line. Left as is (not lowered).
+- herbal-supplements: ok
+- high-blood-pressure-in-pregnancy: ok
+- high-chance-result: ok
+- Counts: 24 entries: 21 ok, 1 fixed, 2 source unread, 0 for a call. No urgency, dollar or phone-number change.
+
+## batch-36
+- hot-yoga: ok
+- iodine: fixed: cut "The thyroid uses iodine to make hormones that are vital for the normal development of the baby's brain and nervous system, before birth and in the first years of life" (only NHMRC's page could say it; nhmrc.gov.au serves a bot-check page and WebFetch timed out, so it is unread); kept FSANZ's "developing baby... at greatest risk" and "mild to moderate deficiency can cause learning difficulties and affect physical development and hearing". 150 µg, thyroid-condition advice, kelp/seaweed, bread since 2009, "not all multivitamins contain iodine" all confirmed on FSANZ and MotherSafe (https://www.foodstandards.gov.au/consumer/nutrition/pregnancy/iodine-and-pregnancy)
+- itchy-palms-and-soles: ok
+- medicines-in-pregnancy: ok
+- nicotine-replacement: source unread: magicapp (https://app.magicapp.org/#/guideline/jm83RE/section/nBMGr0) for "national guidelines (December 2025): offered patches as early as possible" and "works better with support than alone"; all else confirmed on PBB and MotherSafe. `checked:` not changed (still 2026-11-01).
+- nuchal-translucency-scan: fixed: cut "if you're told your chance of it is raised, ask what can be done about it now, because prevention starts early" (no cited page says it); the rest confirmed (https://www.pregnancybirthbaby.org.au/pregnancy/antenatal-care-and-tests/nuchal-translucency-scan)
+- overdue: ok (42 weeks per call 3; PBB says induction for overdue "41 to 42 weeks")
+- painful-swollen-leg: ok
+- painful-urination: ok
+- paracetamol: ok
+- parental-leave-pay-work-test: ok (the closing pointer to the Newborn Upfront Payment and Newborn Supplement is a signpost no cited page makes; left)
+- partner-after-a-loss: fixed: (1) "Your cultural beliefs may shape how you feel, and the feelings can be especially strong if getting pregnant was hard or this isn't the first loss" → "How you feel may depend on your relationship, your cultural background, your circumstances and what the pregnancy meant to you" (PBB's partners-and-miscarriage page; the hard-to-conceive/not-first-loss line is on no page read); (2) cut "Many partners feel they need to be strong... later, while planning another baby. If you hadn't told work, family or friends..." → PBB's "Partners often focus on supporting the one who was pregnant, and may feel their own feelings or needs are overlooked" (the "Experiencing a pregnancy loss" URL now serves a hub page); (3) "It can take time for either of you to want intimacy again... even after your partner has physically recovered" → "You may feel ready for physical closeness, or for trying again, at different times, and neither of you should feel pressured" (PBB); (4) compassionate leave line: added "(for a stillbirth, how you get it depends on whether you've started unpaid parental leave)" (Fair Work stillbirth page: "Access to compassionate leave depends on whether the employee has started unpaid parental leave"); 2 days for a partner's miscarriage and for a stillbirth confirmed (https://www.pregnancybirthbaby.org.au/pregnancy-and-infant-loss/pregnancy-loss-and-miscarriage/partners-and-miscarriage ; https://www.fairwork.gov.au/leave/parental-leave/during-parental-leave/stillbirth-premature-birth-or-death-of-a-child). Red Nose 1300 308 307, Lifeline 13 11 14, Beyond Blue 1300 22 4636 confirmed.
+- partner-smoking: source unread: magicapp (https://app.magicapp.org/#/guideline/jm83RE/section/nBMGr0) for "the national guidelines say partners who smoke or vape should be offered a referral to Quitline"; all else confirmed on PBB (passive smoking, smoking and pregnancy) and Red Nose. `checked:` not changed (still 2026-11-01).
+- pregnancy-after-birth-trauma: ok (Gidget 1300 851 758, PANDA 1300 726 306, Medicare Mental Health 1800 595 212 confirmed on PBB/Birth Trauma Australia)
+- pregnancy-after-loss: fixed: (1) "Planning or carrying a new pregnancy can bring up anxiety, grief and even conflict between you. Anxiety and fear..." → PBB's "anxiety is common... around appointments, scans and milestones, and as you near the stage when the last baby died" (conflict is on no page); (2) cut "if you set your own grief aside last time... it may surface now" (no page; partner entry's matching line also removed); (3) cut "the Australian sources describe no routine change: the visits and tests are the usual ones" (the pages read don't say it); (4) cut "and you may be able to contact your team between appointments" (not on PBB's page). Extra-care list, cervical length 16 to 24 weeks, specialist clinics, Gidget, Pink Elephants confirmed (https://www.pregnancybirthbaby.org.au/pregnancy-and-infant-loss/stillbirth-and-neonatal-death/pregnancy-after-a-stillbirth-or-neonatal-death)
+- pregnancy-discrimination-at-work: ok
+- prescription-medicines-ongoing: ok (healthdirect and KEMH confirm "don't stop until you've spoken with your doctor" and the dose point; the two "stop straight away" exceptions, isotretinoin and the weight-loss injections, rest on those entries' own sources, checked 2026-12-12)
+- radiation-at-work: ok
+- seizure-in-pregnancy: fixed: "give them nothing to eat or drink" → "if they fall asleep, don't wake them, and don't let them eat or drink until the seizure has completely stopped" (healthdirect says "Don't let them eat or drink until the seizure has completely stopped"); 000 line unchanged and supported (healthdirect lists "is pregnant" under Call 000) (https://www.healthdirect.gov.au/conditions/brain-diseases/seizures)
+- shoulder-tip-pain: ok
+- skydiving: ok
+- sleeping-on-your-back: ok (28 weeks for sleep, 16 weeks for flat while awake, per call 25)
+- smoking: source unread: magicapp (https://app.magicapp.org/#/guideline/jm83RE/section/nBMGr0) for "babies about 175 to 200 grams lighter", placental abruption and praevia, shisha and chewing tobacco, "asked at first visit and again later", "quitting completely is the aim", "should be offered nicotine replacement... works better with support", Aboriginal Quitline; PBB and Red Nose confirm the rest. `checked:` not changed (still 2026-11-01).
+- Counts: 24 entries: 16 ok, 5 fixed (iodine, nuchal-translucency-scan, partner-after-a-loss, pregnancy-after-loss, seizure-in-pregnancy), 3 source unread (nicotine-replacement, partner-smoking, smoking: magicapp only), 0 for a call. No urgency, dollar or phone-number change; compassionate-leave condition added in partner-after-a-loss.
+
+## batch-37
+- term-folate: ok (https://www.pregnancybirthbaby.org.au/glossary-of-pregnancy-and-labour; Better Health Channel)
+- term-placental-abruption: ok (fewer than 1 in 100; bleeding immediately, severe bleeding or pain 000, sudden belly pain as soon as possible, all per PBB)
+- twins-found-at-a-scan: fixed: cut "An ultrasound can show it" and "ask whether another scan is needed to settle it" (no cited page says either); "No Australian source for parents gives a set schedule, because it depends on whether the placenta is shared" → "The pages for parents give no set schedule" (the because-clause is on no page) (https://www.pregnancybirthbaby.org.au/pregnancy/multiple-pregnancy/twin-pregnancy). Costs, TTTS contact-immediately line, NICU confirmed on the private-health page.
+- urinary-tract-infection: ok (1 in 10, signs, fever above 38, contact immediately for fever or chills)
+- uti-remedies: ok (MotherSafe PDF read: Ural/Citravescent, cranberry, antibiotics)
+- vaping: ok (Quitline 13 7848, 1 July 2024 pharmacy-only, TGA, chemicals all confirmed)
+- vasa-praevia: ok (RANZCOG guideline read via pdf.js: 1 in 4,673 / 1 in 1,271, 99%, 28 to 32 weeks, 2 cm / 5 cm, 30 minutes, 36 / 34 weeks; pamphlet: go to hospital immediately)
+- waters-breaking-early: ok (000 for not head-first and for something felt in the vagina; call immediately otherwise. Position wording follows call/cord-prolapse; PBB's cord page says "knees to chest, head facing down", the entry keeps the recorded call)
+- when-the-baby-comes-early: ok (Miracle Babies 1300 622 243, Life's Little Treasures 1300 697 736, PIPA 1300 773 672, PANDA 1300 726 306 confirmed; "go straight to hospital" is ours per call 13)
+- anti-diarrhoea-medicines: fixed: "on your doctor's or pharmacist's advice" → "on your doctor's advice" in summary and body (healthdirect says doctor; MotherSafe says mild only); fever/chills line confirmed (https://www.healthdirect.gov.au/medicines/medicines-during-pregnancy)
+- anti-inflammatory-gels: ok (MotherSafe pain PDF: last 3 months, small absorption, heat/covering; KEMH)
+- birth-centre: ok (6 hours, 10 to 16 weeks, epidural transfer, Medicare; tag paragraph left)
+- birth-injury-to-the-baby: fixed: "about 1 in 200 babies born in Australian hospitals" cut (summary and body; the page has no figure) → "some babies are still injured during birth each year"; cut "fetal distress" as a cause list item (page lists assisted birth, position, shoulder dystocia), "caput succedaneum", "chignon", "a few days", cephalhaematoma "a few hours... 2 weeks to 3 months" → page's "usually go away on their own soon after birth"; "brachial plexus" and "most common" for Erb's palsy cut; "very rare" → "rare"; "very premature" → "born early"; "routine check usually picks up nerve problems while still in hospital" → team checks for paralysis after birth (https://www.pregnancybirthbaby.org.au/labour-and-birth/labour-complications/birth-injury-to-the-baby, rewritten page)
+- birth-preferences: ok (the 35-week task week is marked ours in the body)
+- bleeding-after-sex: ok (000 for very heavy bleeding, strong pain, very unwell. Note: "soaking a pad or more an hour" is heavy-bleeding's deliberate "go by the lower one" over PBB's "2 pads per hour"; left)
+- canned-fish: ok (2 to 3 serves, 150 g, canned tuna smaller fish under 1 year, opened-can fridge/within a day, 63 °C)
+- card-anxiety-in-dads: fixed (minor): "The studies counted fathers; it's just as real for a partner who isn't one." → "The figures are for fathers." (no page says partners who aren't fathers); 1 in 6 / 1 in 5 and Lifeline 13 11 14 confirmed (call 14)
+- card-intrusive-thoughts-common: fixed (minor): cut "Partners get them too." (Gidget says expectant and new parents); 80% confirmed (https://www.gidgetfoundation.org.au/fact-sheets/intrusive-thoughts-what-are-they-and-how-do-we-deal-with-them)
+- card-partner-grief-counts: fixed: title/summary/body "grief often arrives later, weeks or months on, or when talking about trying again" cut (no cited page says it; same claim removed from partner-after-a-loss in batch-36) → PBB's "partners often focus on supporting the person who was pregnant, and may feel their own feelings or needs are overlooked", different feelings and kinds of support; title now "The partner grieves too, even when it goes unnoticed" (https://www.pregnancybirthbaby.org.au/pregnancy-and-infant-loss/pregnancy-loss-and-miscarriage/partners-and-miscarriage; Miscarriage Australia for men)
+- card-partner-speaks: ok
+- card-support-person-helps: fixed: cut "Few things anyone does in that room do as much." and "You don't need to know anything medical." → "It helps to learn what to expect." (PBB; no page makes the first two) (https://www.pregnancybirthbaby.org.au/labour-and-birth/preparing-for-birth/being-a-birth-support-partner)
+- cervical-screening-test: ok (25 to 74, every 5 years, self-collect not after an abnormal result, colposcopy safe)
+- chiropractic-and-osteopathy: fixed: cut "the better-supported first stop" for physiotherapist (no page compares) → "A physiotherapist can help you manage..." (PBB complementary therapy, backache, pelvic pain pages)
+- cold-and-flu-tablets: fixed: "usually gets better in a few days" → "clears up on its own in 5 to 7 days" (MotherSafe cold PDF); accidental decongestant "not a cause for concern" now says "in the first trimester, at the recommended dose" (MotherSafe says first trimester). Nasal spray "no more than 3 days" is healthdirect's (MotherSafe says 5), kept.
+- Counts: 24 entries: 15 ok, 9 fixed (twins-found-at-a-scan, anti-diarrhoea-medicines, birth-injury-to-the-baby, card-anxiety-in-dads, card-intrusive-thoughts-common, card-partner-grief-counts, card-support-person-helps, chiropractic-and-osteopathy, cold-and-flu-tablets), 0 source unread, 0 for a call. No urgency, dollar or phone-number change.
+
+## batch-38
+
+- cough-medicines: ok (MotherSafe cold PDF, KEMH, TGA, WA Health, PBB all confirm; pholcodine 2023, 12 months)
+- echinacea: ok (MotherSafe herbal and cold PDFs)
+- extending-parental-leave: fixed: "up to 10 more keeping in touch days" was on no cited page → added "by agreement with your employer" and the Fair Work keeping-in-touch-days page as a source; everything else confirmed (https://www.fairwork.gov.au/leave/parental-leave/during-parental-leave/keeping-in-touch-days)
+- first-feed: fixed: formula paragraph "the hunger signs are the same" and "the first feed is a small bottle given while you hold the baby close" cut (no cited page) → "Skin to skin is encouraged for every baby in the first hour... helps keep them warm and steady their heartbeat and breathing. Tell your midwife your plan." (https://www.pregnancybirthbaby.org.au/labour-and-birth/after-birth/babys-first-24-hours)
+- fish-and-mercury: ok (NSW Food Authority; "broadbill" is a synonym not on the page, left)
+- flexible-unpaid-parental-leave: ok (130 days from 1 July 2026, 120 before, notice 10 weeks / 4 weeks, no KIT days on flexible leave all confirmed; added Services Australia "How much Parental Leave Pay" as a source for the 130 Parental Leave Pay days; writer's worked examples add no fact)
+- gardening: fixed: "hand these [weedkillers, insect sprays] to someone else" → "use as little as you can" (PBB: reduce your use as much as possible) (https://www.pregnancybirthbaby.org.au/pregnancy/nutrition-and-lifestyle/toxic-household-products-to-avoid-during-pregnancy)
+- genetic-counselling: fixed: "Your doctor or midwife refers you" → "Your doctor refers you" (PBB says doctor); "CVS usually closes at 13 weeks 6 days" had no cited page → added PBB's CVS page as a source (https://www.pregnancybirthbaby.org.au/pregnancy/antenatal-care-and-tests/chorionic-villus-sampling-cvs)
+- gp-shared-care: fixed: "The hospital's part is free as a public patient with a Medicare card" → "Fees ... are low ... though some things, such as ultrasounds and blood tests, can carry a charge" (Royal Women's: "Fees and expenses are low if you have a Medicare card"; "services free to public patients may incur a charge") (https://www.thewomens.org.au/health-information/pregnancy-and-birth/now-you-are-pregnant/pregnancy-care-birthing-options)
+- growth-scans: fixed: twins cut as a reason for a later scan (summary and bullet; the pages give twins only as a placenta praevia risk factor); "the last routine one... only if there's a reason" → "the routine one in the middle of pregnancy... might recommend extra ultrasounds later if there's a reason" (PBB ultrasound page says "extra ultrasounds"); 32 to 34 weeks low placenta confirmed (call 10); baby moving less line kept at "straight away" (PBB placental insufficiency says immediately) (https://www.pregnancybirthbaby.org.au/pregnancy/antenatal-care-and-tests/ultrasound-scan)
+- heartburn: ok (000 chest pain/breath line kept as written per the narrowed-to-healthdirect decision; "immediately" for antacid-resistant heartburn after 20 weeks is the stricter-than-page call; PBB heartburn page says see doctor, pre-eclampsia page says straight away)
+- heavy-lifting: fixed: "your doctor or midwife can write the certificate" → "your doctor can write the certificate" (SafeWork NSW, PBB working page say doctor); toddler/shopping/moving tips add no fact (https://www.safework.nsw.gov.au/safety-starts-here/physical-safety-at-work-the-basics/pregnancy)
+- high-dose-vitamins: fixed: "a multivitamin made for pregnancy covers most vitamin needs" → "a balanced diet gives you most of what you need, a multivitamin made for pregnancy adds extra folate, iodine and iron" (PBB vitamins page) (https://www.pregnancybirthbaby.org.au/pregnancy/nutrition-and-lifestyle/vitamins-and-supplements-during-pregnancy)
+- higher-risk-pregnancy: ok
+- iron: fixed: magicapp.org itself does not load, but the same guideline's published PDF (files.magicapp.org, v9.1) read fine and was added as a source. Draft recommendation is "all pregnant women without anaemia" (60-200 mg, approved by steering committee 10 Dec 2025, not yet NHMRC) → "everyone ... without anaemia" in summary and two body places; cut "for example people with haemochromatosis" and "Most pregnant people in Australia get about half the iron they need from food" (no source); weekly dosing 1 to 4 times, different formulation/lower dose/food/night confirmed (https://files.magicapp.org/guideline/a2c4a374-3c0c-47aa-83a5-1560ec539f12/published_guideline_10837-9_1.pdf)
+- leg-cramps: ok (3 in 10, "see your doctor immediately" for leg pain/red/warm/swollen; PBB, healthdirect)
+- medicare-own-card: fixed: "If you have different cards, you can copy or transfer onto one card or stay on separate cards" cut (no page) → "A baby can be on 2 Medicare cards. If yours needs to be on your partner's card too, you can ask to copy them over after they're enrolled."; added Services Australia "Enrolling your baby in Medicare" as a source (https://www.servicesaustralia.gov.au/enrolling-your-baby-medicare)
+- motorbikes-and-scooters: ok (PBB injuries: 000 for abdominal pain, firm uterus or bleeding after a knock; Smartraveller insurance lines)
+- multiple-birth-allowance: ok ($203.70 triplets, $271.32 quadruplets or more, page updated 1 July 2026; added Services Australia exemptions page as a source for "more than 20 days at the same time" with a multiple birth)
+- non-birth-parent: ok (Gidget dads/non-birthing and rainbow pages, BDM Victoria, Miscarriage Australia; two-week line and QLife on Gidget's rainbow page)
+- older-parent-40: ok
+- oxytocin-drip: fixed: "There's usually no restriction on the pain relief you can have, apart from the bath" cut (no cited page); added PBB's slow-progress page as a source for oxytocin to strengthen contractions (https://www.pregnancybirthbaby.org.au/labour-and-birth/labour-complications/slow-progress-in-labour)
+- partner-feeling-left-out: ok (PANDA 1300 726 306 Mon-Fri 9am-7.30pm, Sat-Sun 9am-4pm confirmed at panda.org.au/contact; MensLine 1300 78 99 78 24/7; week 25 hearing)
+- peanuts-and-allergens: ok (todo's sesame question: PBB's "avoid all sesame" is salmonella, which the entry's last bullet already says; no change)
+- Counts: 24 entries: 13 ok, 11 fixed (extending-parental-leave, first-feed, gardening, genetic-counselling, gp-shared-care, growth-scans, heavy-lifting, high-dose-vitamins, iron, medicare-own-card, oxytocin-drip), 0 source unread, 0 for a call. No urgency, dollar or phone-number change.
+
+## batch-39
+- pregnancy-multivitamins: ok
+- previous-caesarean-pointer: fixed: "The conversation is usually had at around 26 weeks" cut (PBB's VBAC page gives no week) (https://www.pregnancybirthbaby.org.au/labour-and-birth/caesarean/vaginal-birth-after-caesarean-vbac)
+- private-patient-in-a-public-hospital: fixed: "and your policy's excess or co-payment applies" cut (no cited page says it) (https://www.thewomens.org.au/health-information/pregnancy-and-birth/preparing-for-pregnancy/money-matters)
+- public-hospital-care: ok (GP-referral advice in "Getting started" is practical, not a figure; no cited page states it)
+- rock-climbing: ok
+- roller-coasters: ok (also repaired a missing line break before "Mind the day"); 000 line matches PBB injuries page
+- rubella-immunity: ok
+- screening-vs-diagnostic: ok
+- single-and-solo-parents: fixed: money paragraph "all the Parental Leave Pay days are yours, Family Tax Benefit Part B is paid at the full rate, Parenting Payment has a higher single rate" → "Services Australia can tell you what help is available to you as a single parent, such as Parenting Payment" (no cited page gives those payment claims; PBB single-parenting page names Services Australia and a parenting payment); summary "and some are larger" cut. Left "on call from 37 weeks" (planning advice, term starts at 37 weeks per call 3; no cited page gives it)
+- standing-all-day: ok (also repaired a missing line break)
+- supporting-someone-after-a-loss: ok (Gidget grief fact sheet read from its PDF)
+- term-pelvic-girdle-pain: ok
+- term-round-ligament: ok
+- term-term: ok (agrees with call 3)
+- term-vanishing-twin: ok
+- the-babys-brain: ok
+- the-pelvic-floor: ok
+- the-placenta: ok (000 and "immediately" lines match PBB; "any bleeding after 20 weeks, contact birth unit straight away" is stricter than PBB's "as soon as possible", kept, not lowered)
+- throat-lozenges-and-gargles: ok (the sentence that any lozenge sold as "anti-inflammatory" belongs with benzydamine is our inference from KEMH/MotherSafe on NSAIDs; kept)
+- thrush-treatments: ok (MotherSafe thrush PDF read by decoding its fonts; "best without the applicator" follows PBB, KEMH and MotherSafe say applicators may be used with care)
+- told-higher-risk: ok
+- urine-culture: ok (aliases MSU/midstream urine still unanswerable from sources, per todo)
+- vaginal-discharge: ok
+- vitamin-b12: ok
+- Counts: 24 entries: 19 ok, 5 fixed (previous-caesarean-pointer, private-patient-in-a-public-hospital, single-and-solo-parents; roller-coasters and standing-all-day only a line-break repair), 0 source unread, 0 for a call. No urgency, dollar or phone-number change.
+
+## batch-40
+- vitamin-d: fixed: "approved by the National Health and Medical Research Council in August 2026" → "draft guidelines, not yet approved by NHMRC" (summary and body too); added "some sources written before them still say every pregnant person should take 400 IU a day" (Women's page says so); added the guideline PDF to sources (https://files.magicapp.org/guideline/a2c4a374-3c0c-47aa-83a5-1560ec539f12/published_guideline_10837-9_1.pdf, s4.3.7: "Approved by LEAPP Steering Committee 27 August 2025. This is a draft recommendation that has not yet been approved by NHMRC"). Question for a call: the PDF dates the draft August 2025, not August 2026; fish-oil, pregnancy-supplements and vitamin-d-test still say "August 2026". Calls.md 26 (no routine test or supplement) kept.
+- your-rights-in-pregnancy-care: fixed: "TIS National ... provides interpreters for health appointments, usually free of charge" → tell the hospital or service you need an interpreter, they can usually arrange one, ask whether there is a cost; TIS National 131 450 can help you contact a service (the visa page says there may be a cost); cut "change your mind about where to give birth at any time" (no cited page says it); "your results and notes are yours to see" → you can view and manage your health information through My Health Record (https://www.pregnancybirthbaby.org.au/healthcare-and-services/healthcare-professionals-and-services/pregnancy-care-on-a-visa-in-australia)
+- a-question-a-week: no sources
+- abdominal-separation: fixed: "child health nurse" → "a maternal health nurse" (https://www.pregnancybirthbaby.org.au/pregnancy/health-conditions-and-complications/abdominal-separation)
+- acne: ok (adapalene is not in this entry)
+- air-pollution: ok
+- antenatal-visit-schedule: fixed: "about 10 appointments for a first baby, about 7 after uncomplicated pregnancies" → "about 8 to 10" and "about 7 to 9"; added "Having a baby in hospital" to sources for the 10 to 16 week booking visit (https://www.pregnancybirthbaby.org.au/pregnancy/antenatal-care-and-tests/antenatal-care-during-your-pregnancy). Not in my batch: content/days/12/2.md still says "about 10 ... about 7".
+- baby-budget: fixed: cut "free" from Moneysmart's budget planner (page does not say it); childcare "often the biggest" → "one of the biggest" (https://moneysmart.gov.au/family-and-relationships/having-a-baby); first `checked:`
+- baby-shower: no sources
+- beauty-salon-treatments: ok
+- birth-announcement: no sources
+- birth-playlist: ok (speaker and power bank are packing suggestions; the bag checklist page lists music, headphones, chargers)
+- bleeding-gums: ok
+- blocked-nose: ok (000 line matches the page)
+- card-apgar-is-quick: ok
+- card-brain-fog: fixed: "memory and concentration" → "how your brain works and your memory"; "one of the hormonal changes ... like nausea and cravings" → "one of the changes of pregnancy, listed with food cravings and constipation" (https://www.pregnancybirthbaby.org.au/pregnancy/body-changes-and-anatomy/changes-to-your-body-during-pregnancy)
+- card-breech-at-30-weeks: ok (000 line matches the page)
+- card-cord-waits: ok
+- card-everything-gets-darker: ok
+- card-fingerprints-at-20-weeks: ok
+- card-gender-disappointment-real: fixed: "a small grief" → "a loss to grieve"; "the shame is usually worse than the feeling" → "many people feel shame about it" (https://www.gidgetfoundation.org.au/fact-sheets/gender-disappointment, its PDF)
+- card-labour-can-take-days: fixed: "is not labour going wrong: it is this phase" → "can be this phase" (not on the page) (https://www.pregnancybirthbaby.org.au/labour-and-birth/labour/giving-birth-first-stage-of-labour)
+- card-loss-certificate-exists: fixed: "isn't registered, so there is no birth or death certificate" → the certificates are not legal birth or death certificates; "if you ask" → you can apply; cut "you may not be told about it" (https://www.pregnancybirthbaby.org.au/pregnancy-and-infant-loss/pregnancy-loss-and-miscarriage/what-happens-after-miscarriage, miscarriageaustralia.com.au)
+- card-nobody-knows-how-long: ok
+- Counts: 24 entries: 12 ok, 9 fixed, 0 source unread, 0 for a call (one date question logged under vitamin-d), 3 no sources (a-question-a-week, baby-shower, birth-announcement). No urgency, dollar or phone-number change.
+
+## batch-41
+- card-not-bonded-yet: ok
+- card-older-child-regresses: ok
+- card-only-five-percent-on-the-day: ok
+- card-partner-left-out: ok
+- card-pets-need-prep: fixed: "a dog takes weeks to learn" (no page says weeks) → "needs practice", in body and summary (pregnancybirthbaby.org.au getting-your-pets-ready-for-baby-to-arrive)
+- card-second-pregnancy-shows-earlier: ok
+- card-sent-home: ok
+- card-skin-to-skin-in-theatre: ok
+- card-sterile-water: ok
+- card-thick-hair: ok
+- card-two-weeks-before-you-existed: ok
+- card-upright-helps: ok
+- card-village-has-changed: ok
+- card-vivid-dreams: ok
+- card-you-are-doing-a-workout-sitting-down: ok
+- constipation: ok
+- date-nights: no sources
+- dental-x-rays: ok
+- deodorant-and-perfume: ok
+- essential-oils: ok
+- estimated-due-date: ok
+- everyone-has-advice: ok
+- food-cravings-and-aversions: fixed: common aversions list "alcohol, coffee and tea, meat, fatty food, spicy food, eggs and strong smells" → "coffee and tea, meat, spicy food, and foods with strong smells or flavours"; cut the metallic-taste sentence (not on any cited page) (https://www.pregnancybirthbaby.org.au/pregnancy/nutrition-and-lifestyle/appetite-changes-and-food-aversions-during-pregnancy)
+- gender-reveal: no sources
+
+## batch-42
+- grandparents: fixed: "one-page sheet" → "short fact sheet" (page count not verifiable; the fact sheet's advice lines all match) (https://www.gidgetfoundation.org.au/fact-sheets/how-can-support-people-help-expectant-and-new-parents)
+- haemorrhoids: ok
+- hair-straightening: ok
+- help-network: ok
+- hemp-seeds: ok
+- hospital-tour: ok
+- keepsakes: no sources
+- ligaments-and-joints-in-pregnancy: ok
+- linea-nigra: ok
+- maternity-photos: no sources
+- meal-train: no sources
+- membrane-sweep: ok
+- nail-salons: ok
+- nitrous-oxide-gas: ok
+- nosebleeds: ok
+- partner-at-appointments: ok
+- pets-and-the-baby: ok
+- positions-for-labour: ok
+- pregnancy-bingo: no sources
+- probiotics: ok (checked against the guideline PDF, "insufficient evidence"; PDF added to sources)
+- push-present: source unread: https://www.accc.gov.au/business/advertising-and-promotions/gift-cards-and-discount-vouchers (403; gift card 3-year expiry claim left, checked: not updated)
+- questions-to-ask-at-appointments: ok
+- reaching-above-your-head: ok
+- second-pregnancy-feels-different: ok
+
+## batch-43
+- skin-darkening: fixed: "hydroquinone or tretinoin can harm the baby" → "may be harmful to the baby" (page: "may be harmful") (https://www.pregnancybirthbaby.org.au/pregnancy/body-changes-and-anatomy/skin-changes-during-pregnancy-melasma)
+- sleeping-on-your-stomach: ok
+- sleeping-well: ok
+- sore-breasts: ok
+- telling-people: fixed: "Many people wait until the end of the first trimester, about 12 weeks... a convention, not a rule" (no cited page says it) → "There is no right time to tell people. Miscarriage is common (up to 1 in 4 pregnancies), so some people wait a while; others tell a few close people straight away." (https://www.pregnancybirthbaby.org.au/pregnancy/nutrition-and-lifestyle/when-to-tell-people-you-are-pregnant)
+- term-amniotic-sac: ok
+- term-antenatal: ok
+- term-areola: ok
+- term-augmentation: ok
+- term-cervix: ok
+- term-completed-weeks: ok
+- term-crowning: ok (the "ring of fire" nickname is in no cited page; left, it is a label not a fact)
+- term-dilated: ok (4 cm active labour matches call 4 and PBB first stage)
+- term-dilation: ok
+- term-dizygotic: ok
+- term-edd: ok (PBB says 5 in 100 on the day; Better Health says 4 per cent; entry keeps PBB's)
+- term-effacement: ok
+- term-fhr: ok
+- term-fundal-placenta: ok
+- term-golden-hour: ok
+- term-in-utero: ok
+- term-linea-nigra: ok
+- term-montgomery-glands: ok
+- term-mucus-plug: ok
+
+## batch-44
+- term-multipara: ok
+- term-nad: ok
+- term-neonate: ok
+- term-nullipara: ok
+- term-placenta: ok
+- term-posterior-placenta: ok
+- term-prolactin: ok
+- term-third-stage: ok
+- term-urge-to-push: ok
+- thank-you-notes: no sources (states no medical or money fact; left alone)
+- thrush: ok
+- visitors: ok
+- vivid-dreams: fixed: summary and "What's usual" said it's common to dream more, vivid or frightening, with stress and broken sleep playing a part (no cited page says so) → "you may have disturbing dreams in late pregnancy, which can be a sign you're feeling anxious"; "regular sleep hours helps the broken sleep behind them" → "helps your sleep in general" (https://www.pregnancybirthbaby.org.au/pregnancy/body-changes-and-anatomy/dealing-with-fatigue-during-your-pregnancy, https://www.pregnancybirthbaby.org.au/pregnancy/nutrition-and-lifestyle/sleep-during-pregnancy)
+- what-happens-at-each-visit: ok
+
+## batch-45
+- aspirin: ok (150 mg, before 16 weeks, evening dose, stop between 34 and 36 weeks all in the guideline PDF, NHMRC-approved 2025; PDF added to sources; calcium sentence left)
+- cmv: fixed: "national pregnancy care guidelines (December 2025)" → "(a December 2025 draft, not yet approved by NHMRC)" for the CMV recommendations; valaciclovir, about 6 in 1,000, awareness 10% to 50%, limited evidence for hygiene, test as early as possible in the first trimester, referral to a clinician with expertise all confirmed in the PDF (section 8.12); PDF added to sources
+- nicotine-replacement: fixed: "(December 2025)" → "(a December 2025 draft, not yet approved by NHMRC)" for "offer patches as early as possible" (PDF: conditional recommendation, steering committee 27 Aug 2025, draft); "works better with support" confirmed; PDF added to sources
+- partner-smoking: ok (partners who smoke or vape offered a Quitline referral: PDF, draft, entry gives no date; PDF added to sources)
+- smoking: ok (175 to 200 g, abruption and praevia, shisha and smokeless tobacco, screening at first antenatal visit, Aboriginal Quitline, NRT with behavioural support all in the PDF; PDF added to sources)

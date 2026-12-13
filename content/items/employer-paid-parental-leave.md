@@ -17,7 +17,7 @@ sources:
   - title: Fair Work Ombudsman — Accruing and taking other leave during parental leave
     url: https://www.fairwork.gov.au/leave/parental-leave/during-parental-leave/accruing-and-taking-other-leave-during-parental-leave
 related: [parental-leave-pay, unpaid-parental-leave, budgeting-for-leave, parental-leave-pay-employer-delivered, parental-leave-pay-when-to-start, partner-parental-leave, leave-after-loss, changing-jobs-and-redundancy]
-checked: 2026-10-29
+checked: 2026-12-13
 tasks:
   - id: ask-employer-about-paid-leave
     title: Ask your employer what paid parental leave they offer

@@ -24,7 +24,7 @@ related: [iron, calcium, iodine, folic-acid, fish-oil, soy-foods, pregnancy-mult
 appointment:
   - Do I need a B12 supplement, and how much?
   - Would seeing a dietitian help me?
-checked: 2026-10-29
+checked: 2026-12-13
 ---
 Vitamin B12, almost certainly. B12 comes mainly from animal foods, so if you're vegan or vegetarian you should take a B12 supplement while you're pregnant and while you breastfeed. Then check four more: iron, calcium, iodine and omega-3.
 

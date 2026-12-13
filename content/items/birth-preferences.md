@@ -22,7 +22,7 @@ related: [pain-relief, support-person, support-person-role, third-stage-placenta
 appointment:
   - Can you check our birth preferences are realistic where we're booked?
   - Can you add our birth preferences to the notes?
-checked: 2026-10-29
+checked: 2026-12-13
 tasks:
   - id: write-birth-preferences
     title: Write your birth preferences together, and ask for them to go in your notes

@@ -21,7 +21,7 @@ sources:
   - title: Pregnancy, Birth and Baby — Pelvic pain during pregnancy
     url: https://www.pregnancybirthbaby.org.au/pregnancy/body-changes-and-anatomy/pelvic-pain-during-pregnancy
 related: [term-relaxin, term-round-ligament, term-pelvic-girdle-pain, posture-and-back-care, pelvic-girdle-pain, round-ligament-pain, sciatica, back-pain, carpal-tunnel, card-feet-grow, exercise-in-pregnancy, pregnancy-hormones]
-checked: 2026-10-29
+checked: 2026-12-13
 ---
 Because the ligaments that hold your joints together have gone soft. Pregnancy hormones change their structure so they stretch more, and your joints are a little looser than you're used to.
 

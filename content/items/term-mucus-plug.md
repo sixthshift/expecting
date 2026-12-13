@@ -13,7 +13,7 @@ sources:
   - title: "Pregnancy, Birth and Baby — Glossary of pregnancy and labour"
     url: https://www.pregnancybirthbaby.org.au/glossary-of-pregnancy-and-labour
 related: [term-show, term-cervix, the-cervix-in-pregnancy, signs-of-labour]
-checked: 2026-10-29
+checked: 2026-12-13
 ---
 From the start of pregnancy the mucus on the surface of your cervix becomes sticky and thick and forms a plug. It stops bacteria and viruses getting into your uterus and potentially harming your baby.
 

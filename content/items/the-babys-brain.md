@@ -24,7 +24,7 @@ sources:
   - title: The Royal Women's Hospital — Food and nutrition in pregnancy
     url: https://www.thewomens.org.au/health-information/pregnancy-and-birth/a-healthy-pregnancy/food-nutrition-in-pregnancy
 related: [folic-acid, iodine, pregnancy-supplements, safe-fish, vitamin-b12, alcohol, the-babys-senses, how-your-baby-develops, term-neural-tube-defect]
-checked: 2026-10-29
+checked: 2026-12-13
 ---
 Your baby's brain starts forming in the first weeks of pregnancy and keeps growing and developing for many years after birth.
 

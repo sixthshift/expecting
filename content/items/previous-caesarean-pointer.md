@@ -16,7 +16,7 @@ appointment:
   - Is a planned VBAC an option for me, or would you advise another caesarean?
   - How likely is a successful VBAC for me?
   - What are the risks and benefits of each choice for me and my baby?
-checked: 2026-10-29
+checked: 2026-12-13
 ---
 Not necessarily. Many people who've had a caesarean plan a vaginal birth next time (a vaginal birth after caesarean, or [VBAC](term-vbac)); others plan another caesarean. For most, both are open, and the choice is yours, made with your partner and your healthcare team.
 
@@ -26,7 +26,7 @@ Not necessarily. Many people who've had a caesarean plan a vaginal birth next ti
 
 ## What to do now
 
-- **Raise it early.** The conversation is usually had at around 26 weeks, but you can ask at any visit, and it's worth asking before you choose a hospital.
+- **Raise it early.** You can ask at any visit, and it's worth asking before you choose a hospital.
 - **Find out what was done last time.** When and why you had the caesarean, and the type of cut made in your uterus, shape what is offered now. If you gave birth somewhere else, ask that hospital for your operation notes and bring them.
 - **Check the hospital offers it.** A planned VBAC is usually recommended in hospital, and some regional and remote hospitals don't offer it. If yours doesn't, you can ask to go to one that does.
 - **Say how many children you hope to have.** It matters to the advice.

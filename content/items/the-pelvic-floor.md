@@ -17,7 +17,7 @@ sources:
   - title: Pregnancy, Birth and Baby — Anatomy of pregnancy and birth, perineum and pelvic floor
     url: https://www.pregnancybirthbaby.org.au/pregnancy/body-changes-and-anatomy/anatomy-of-pregnancy-and-birth-perineum-pelvic-floor
 related: [leaking-urine, perineal-massage, perineal-tears, term-pelvic-floor, term-perineum, term-prolapse, frequent-urination, constipation, abdominal-muscles-and-separation, exercise-in-pregnancy, staying-active-in-pregnancy, six-week-check]
-checked: 2026-10-29
+checked: 2026-12-13
 ---
 Yes, you really do, and a caesarean doesn't let you off: pregnancy itself weakens the pelvic floor, however the baby is born. Exercising it every day is what helps prevent leaking and prolapse.
 

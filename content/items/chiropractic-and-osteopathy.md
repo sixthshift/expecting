@@ -19,7 +19,7 @@ sources:
   - title: Pregnancy, Birth and Baby — Pelvic girdle pain in pregnancy
     url: https://www.pregnancybirthbaby.org.au/pregnancy/body-changes-and-anatomy/pelvic-pain-during-pregnancy
 related: [back-pain, pelvic-girdle-pain, massage, acupuncture, exercise-in-pregnancy, other-complementary-therapies]
-checked: 2026-10-29
+checked: 2026-12-13
 ---
 Ask your doctor or midwife first. Chiropractic and osteopathy might help, but there isn't much evidence about how safe they are in pregnancy.
 
@@ -31,5 +31,5 @@ There is some evidence that chiropractic therapy during pregnancy might reduce l
 
 - **Check with your doctor or midwife** before booking a chiropractor or an osteopath.
 - **Choosing someone:** ask your doctor or midwife for a referral or recommendation, and check the Australian Health Practitioner Regulation Agency (AHPRA) website that they're registered. Ask what the treatment is for, how you'll know it's working and what it costs. Don't go ahead if you're not comfortable with the answers.
-- **A physiotherapist** is the better-supported first stop. They can help you manage [back pain](back-pain) with stretches and exercises that suit you, and for [pelvic girdle pain](pelvic-girdle-pain) your doctor may refer you to one, to teach you exercises and suggest changes to daily activities that avoid the pain.
+- **A physiotherapist** can help you manage [back pain](back-pain) with stretches and exercises that suit you, and for [pelvic girdle pain](pelvic-girdle-pain) your doctor may refer you to one, to teach you exercises and suggest changes to daily activities that avoid the pain.
 - **Injured a muscle or joint?** See your doctor, who may recommend a physiotherapist.

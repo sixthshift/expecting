@@ -20,7 +20,7 @@ sources:
   - title: Pregnancy, Birth and Baby — Chorionic villus sampling (CVS)
     url: https://www.pregnancybirthbaby.org.au/pregnancy/antenatal-care-and-tests/chorionic-villus-sampling-cvs
 related: [first-trimester-screening, combined-first-trimester-screening, nipt, cvs, amniocentesis, high-chance-result, genetic-counselling]
-checked: 2026-10-29
+checked: 2026-12-13
 ---
 A **screening test**, such as [combined first-trimester screening](combined-first-trimester-screening) or non-invasive prenatal testing ([NIPT](nipt)), estimates the chance your baby has a condition. [A high-chance result](high-chance-result) isn't a diagnosis, and a screen can miss some babies who have it.
 

@@ -16,7 +16,7 @@ sources:
   - title: Pregnancy, Birth and Baby — Anatomy of pregnancy and birth, uterus (how the uterus prepares)
     url: https://www.pregnancybirthbaby.org.au/pregnancy/body-changes-and-anatomy/anatomy-of-pregnancy-and-birth-uterus
 related: [braxton-hicks, false-labour, signs-of-preterm-labour, signs-of-labour, contractions, timing-contractions, term-braxton-hicks, the-uterus-in-pregnancy, term-contraction]
-checked: 2026-10-29
+checked: 2026-12-13
 ---
 If your belly goes tight and hard for a little while and then lets go, it's probably Braxton Hicks: sometimes called false labour or practice contractions. They're a normal part of pregnancy.
 

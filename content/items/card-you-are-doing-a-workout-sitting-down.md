@@ -12,7 +12,7 @@ sources:
   - title: The Royal Women's Hospital — Active pregnancy
     url: https://www.thewomens.org.au/health-information/pregnancy-and-birth/a-healthy-pregnancy/active-pregnancy
 related: [heart-and-blood-in-pregnancy, exercise-intensity-and-heart-rate, breathlessness, racing-heartbeat]
-checked: 2026-10-29
+checked: 2026-12-13
 ---
 You're exercising right now. To keep up with the blood the baby needs, your heart gets bigger and beats faster, and the amount of blood in your body goes up as the baby grows. The effect is that you're doing an aerobic workout just by being pregnant, on the couch included. More on what's changed is in [your heart and blood](heart-and-blood-in-pregnancy).
 

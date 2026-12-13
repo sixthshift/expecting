@@ -30,6 +30,10 @@ checked: 2026-12-12
 ---
 Most births in Australia happen in hospital, but a planned home birth can be a safe option too, if your pregnancy is low risk and you're cared for by registered midwives with a plan to get you to hospital if there's a problem.
 
+{% if equals($birthPlace, "home") %}
+**You've said you're planning to give birth at home.** So the list under What to do, below, is yours now: the backup hospital booking, the plan for a transfer, and how long it would take. Save your midwife's number in both phones: on the night, the midwife is the first call.
+{% /if %}
+
 ## Two ways to do it
 
 - **A public hospital home-birth program.** Not many public hospitals have one, and whether there's one near you depends entirely on where you live: ask your GP at the first visit, or ring your local maternity hospital and ask. A few attach it to [their midwifery group practice](midwifery-group-practice), and you go to the hospital for your check-ups. You need to meet the program's criteria, and you may need a referral from your doctor. Medicare may cover the care.

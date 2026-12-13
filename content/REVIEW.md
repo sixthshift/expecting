@@ -84,7 +84,7 @@ and statistics use legitimately.
 - `cord-prolapse` and `waters-breaking-early`: one position to wait in,
   bottom higher than head.
 - Vitamin D: no routine test or supplement; hepatitis C: offered to everyone
-  at the first visit (national guidelines, August 2026).
+  at the first visit (national guidelines, a draft of August 2025).
 - `stillborn-baby-payment`: the income test is $79,955 (Services Australia's
   "Who can get it", 1 July 2026). Its "Deciding between Parental Leave Pay
   and Stillborn Baby Payment" page still shows $77,177, so the entry says to
@@ -222,11 +222,10 @@ massage and TENS (hospital physiotherapy pages); `term-single-umbilical-artery`
 ## Open
 
 - **Calcium** (2026-12-12): the national guidelines' calcium section is a draft (3 December 2026, consultation to 22 January 2027) that no longer recommends supplements routinely. Five places now say so (`calcium`, `pre-eclampsia`, `pregnancy-supplements`, `aspirin`, `days/14/5`). Recheck once NHMRC approves it or the draft changes.
+- **A page a person must open:** `push-present` (the ACCC's gift card page refuses automated readers; the 3-year rule from 1 November 2019 rests on it, and the entry keeps its old `checked:` date).
+- **No sources, so never checked:** the ten celebration ideas (`a-question-a-week`, `baby-shower`, `birth-announcement`, `date-nights`, `gender-reveal`, `keepsakes`, `maternity-photos`, `meal-train`, `pregnancy-bingo`, `thank-you-notes`). None states a medical or money fact.
 - The questions the 2026-12 fact check left for a decision are in
   `docs/library-critique/fixes/todo.txt`.
 
-- Tailor It's time's entries by its two questions: `home-birth` and
-  `birth-centre` by `birthPlace`, `breech-birth` by `presentation`
-  ([its-time.md](../docs/product/its-time.md#not-yet)).
 - RANZCOG's "Exercise During Pregnancy" leaflet could join the exercise
   entries' sources.

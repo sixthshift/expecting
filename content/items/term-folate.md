@@ -13,7 +13,7 @@ sources:
   - title: Better Health Channel — Medical terms and definitions during pregnancy and birth
     url: https://www.betterhealth.vic.gov.au/health/servicesandsupport/medical-terms-and-definitions-during-pregnancy-and-birth
 related: [folic-acid, high-dose-folic-acid, pregnancy-supplements, term-neural-tube-defect]
-checked: 2026-10-29
+checked: 2026-12-13
 ---
 Nearly. **Folate** is a B group vitamin found in some foods, such as green leafy vegetables. **Folic acid** is the synthetic version of it, the form you take as a supplement.
 

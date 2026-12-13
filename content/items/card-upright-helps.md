@@ -12,7 +12,7 @@ sources:
   - title: Pregnancy, Birth and Baby — Positions for labour and birth
     url: https://www.pregnancybirthbaby.org.au/labour-and-birth/labour/positions-for-labour-and-birth
 related: [positions-for-labour, second-stage, epidural]
-checked: 2026-10-29
+checked: 2026-12-13
 ---
 It can. There's no one best position, and unless there's a medical reason you can choose what's comfortable and move as you like. But the picture from television, flat on your back on a bed, is a habit, not a rule. It used to be common to encourage it; research shows being upright has benefits for you and your baby.
 

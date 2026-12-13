@@ -18,7 +18,7 @@ sources:
 related: [choosing-your-model-of-care, first-antenatal-visit, booking-in, antenatal-visit-schedule, public-hospital-care, rural-and-remote]
 appointment:
   - Could my GP share my pregnancy care with the hospital?
-checked: 2026-10-29
+checked: 2026-12-13
 ---
 Often, yes. The catch is that your GP has to be one the hospital shares care with: hospitals work with affiliated local doctors and midwives, not with any GP. So ask yours at [the first visit](first-antenatal-visit): "Do you do shared care with the hospital I'd book into?" If they don't, ask the hospital which local GPs it works with.
 
@@ -34,7 +34,7 @@ It's a popular choice for a healthy, low-risk pregnancy. It can be more convenie
 
 ## What it costs
 
-The hospital's part is free as a public patient with a Medicare card. Medicare usually covers the GP's visits too, but only in full if the GP bulk bills. Many charge more than the rebate and you pay the difference, so ask what a pregnancy visit costs before you choose.
+Fees for the hospital's part are low as a public patient with a Medicare card, though some things, such as ultrasounds and blood tests, can carry a charge. Medicare usually covers the GP's visits too, but only in full if the GP bulk bills. Many charge more than the rebate and you pay the difference, so ask what a pregnancy visit costs before you choose.
 
 ## GP obstetricians
 

@@ -20,7 +20,7 @@ sources:
   - title: Pregnancy, Birth and Baby — Pregnancy and newborn care on a visa in Australia
     url: https://www.pregnancybirthbaby.org.au/healthcare-and-services/healthcare-professionals-and-services/pregnancy-care-on-a-visa-in-australia
 related: [questions-to-ask-at-appointments, changing-your-care, screening-vs-diagnostic, choosing-your-model-of-care, birth-preferences, pregnancy-health-record, my-health-record-for-baby, disability-and-pregnancy]
-checked: 2026-10-29
+checked: 2026-12-13
 ---
 Yes, and yes. The choice to have any test, scan or treatment in pregnancy is yours, and so is who looks after you. Your rights are set out in the Australian Charter of Healthcare Rights, and they apply everywhere: public and private hospitals, general practice and the community.
 
@@ -42,7 +42,7 @@ Your doctor or midwife brings the evidence about each option; you bring your val
 
 ## Changing your doctor, midwife or hospital
 
-You can. If a doctor's or midwife's approach doesn't fit what you want, you can choose a different one, and you can change your mind about where to give birth at any time. How to do it, and what it means for a booking or for fees already paid, is in [Changing your hospital, doctor or midwife](changing-your-care).
+You can. If a doctor's or midwife's approach doesn't fit what you want, you can choose a different one: it's important to work with people you feel comfortable with. How to do it, and what it means for a booking or for fees already paid, is in [Changing your hospital, doctor or midwife](changing-your-care).
 
 ## A second opinion, or a complaint
 
@@ -50,8 +50,8 @@ You have a right to a second opinion if you disagree with your doctor or midwife
 
 ## Interpreters
 
-TIS National, on 131 450, provides interpreters for health appointments, usually free of charge.
+Tell the hospital or service when you book that you need an interpreter: they can usually arrange a qualified one, and you can ask whether there is a cost. TIS National, on 131 450, can help you contact a service.
 
 ## Your records
 
-Your results and notes are yours to see and to carry: [The pregnancy record you carry](pregnancy-health-record) covers the record itself and My Health Record.
+You can view and manage your health information yourself through My Health Record: [The pregnancy record you carry](pregnancy-health-record) covers the record itself and My Health Record.

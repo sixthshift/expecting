@@ -20,7 +20,7 @@ tasks:
     title: Ask your hospital or birth centre whether you can tour the maternity unit
     who: together
     due: 32
-checked: 2026-10-29
+checked: 2026-12-13
 ---
 Ask: "Can we tour the maternity facilities before the birth?" is a fair question to put to any hospital or birth centre. A tour is useful for both of you, the support person as much as the one giving birth, because every place is different and has its own policies, and knowing what to expect makes the day easier.
 

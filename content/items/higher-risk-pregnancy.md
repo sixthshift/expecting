@@ -16,7 +16,7 @@ sources:
 related: [told-higher-risk, choosing-your-model-of-care, public-hospital-care, midwifery-group-practice, high-blood-pressure-in-pregnancy, pre-eclampsia, gestational-diabetes, twins-and-multiples, small-for-dates, your-rights-in-pregnancy-care, changing-your-care, travel-in-pregnancy, disability-and-pregnancy]
 appointment:
   - Is my pregnancy higher risk, and would that change my care?
-checked: 2026-10-29
+checked: 2026-12-13
 ---
 It means you or the baby has a greater chance of a problem in the pregnancy or at the birth, so you'll be watched more closely. The risks depend on your own situation and are different in every case. If you've only just been told, [Being told your pregnancy is higher risk](told-higher-risk) is the short version for today.
 

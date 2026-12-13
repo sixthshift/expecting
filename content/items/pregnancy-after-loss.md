@@ -26,7 +26,7 @@ discreet: true
 appointment:
   - Would more frequent appointments or extra scans suit me?
   - Can I contact you between appointments if I'm worried?
-checked: 2026-10-29
+checked: 2026-12-13
 ---
 Of course you are. Being pregnant after a miscarriage, a stillbirth or the death of a baby can bring joy and fear in the same breath, and the fear is not a sign that something is wrong with you or with this pregnancy. You don't have to justify it to anyone, and you don't have to wait for it to pass before asking for help with it: tell your GP or midwife about the loss at the very first visit, and say plainly that you're frightened.
 
@@ -34,13 +34,13 @@ The weeks before the point where the last pregnancy ended can be the hardest. It
 
 ## The feelings that come back
 
-Grief isn't a straight line. It can return around [due dates and anniversaries](grief-and-anniversaries), medical appointments and other people's pregnancy announcements. Planning or carrying a new pregnancy can bring up anxiety, grief and even conflict between you. Anxiety and fear about a future pregnancy or medical care may come too.
+Grief isn't a straight line. It can return around [due dates and anniversaries](grief-and-anniversaries), medical appointments and other people's pregnancy announcements. Anxiety is common through a pregnancy after a loss, especially around appointments, scans and milestones, and as you near the stage when the last baby died.
 
-For the partner: if you set your own grief aside last time to be the support, it may surface now, while you plan for or carry another baby. [The partner's grief](partner-after-a-loss) is for you.
+For the partner: [the partner's grief](partner-after-a-loss) is for you.
 
 ## What changes in the care
 
-**After a miscarriage,** the Australian sources describe no routine change: the visits and tests are the usual ones. That doesn't mean you can't ask. Ask your GP or midwife what they can offer you, such as an earlier first visit or scan, or someone to ring between appointments. After two or more miscarriages there are tests worth asking about: see [Recurrent miscarriage](recurrent-miscarriage).
+**After a miscarriage,** ask your GP or midwife what they can offer you, such as an earlier first visit or scan, or someone to ring between appointments. After two or more miscarriages there are tests worth asking about: see [Recurrent miscarriage](recurrent-miscarriage).
 
 **After a stillbirth or the death of a newborn,** you may be offered extra antenatal care, and there are specialist clinics around Australia for pregnancy after loss; ask your doctor whether there is one you can be referred to. If tests or [an autopsy](autopsy-after-a-loss) were done last time, the results are part of planning this pregnancy. Your doctor may suggest:
 
@@ -49,7 +49,7 @@ For the partner: if you set your own grief aside last time to be the support, it
 - genetic testing
 - cervical length screening between 16 and 24 weeks if you've had a spontaneous preterm birth
 
-Your doctor will also talk with you about the timing of the birth and a birth plan, and you may be able to contact your team between appointments. Share your worries and preferences with your doctor; they will use them, with your history and test results, to plan your care.
+Your doctor will also talk with you about the timing of the birth and a birth plan. Share your worries and preferences with your doctor; they will use them, with your history and test results, to plan your care.
 
 ## Support
 

@@ -13,9 +13,9 @@ sources:
   - title: Pregnancy, Birth and Baby — Fathers and depression
     url: https://www.pregnancybirthbaby.org.au/parenting-and-family/partners/fathers-and-depression
 related: [partner-perinatal-depression, card-one-in-ten-dads, partner-mental-health-support, panic-attacks]
-checked: 2026-10-29
+checked: 2026-12-13
 ---
-It's common, and it isn't weakness. Anxiety affects about 1 in 6 fathers during the pregnancy, and around 1 in 5 after the baby is born. The studies counted fathers; it's just as real for a partner who isn't one.
+It's common, and it isn't weakness. Anxiety affects about 1 in 6 fathers during the pregnancy, and around 1 in 5 after the baby is born. The figures are for fathers.
 
 It doesn't always look like worry. It can be thoughts and fears you can't stop turning over, feeling more irritable, restless or tense than usual, a racing heart or a tight chest, a fear that something bad will happen or that you won't be a good enough parent, and later, lying awake even when the baby is asleep.
 

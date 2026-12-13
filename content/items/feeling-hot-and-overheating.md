@@ -13,7 +13,7 @@ sources:
   - title: Pregnancy, Birth and Baby — Dealing with hot weather during pregnancy and breastfeeding
     url: https://www.pregnancybirthbaby.org.au/pregnancy/nutrition-and-lifestyle/dealing-with-hot-weather-during-pregnancy-and-breastfeeding
 related: [hot-weather, saunas, spas-and-hot-tubs, hot-baths, fever, dizziness-and-fainting, swollen-feet-and-ankles, water, maternity-clothes]
-checked: 2026-10-29
+checked: 2026-12-13
 ---
 ## What's usual
 

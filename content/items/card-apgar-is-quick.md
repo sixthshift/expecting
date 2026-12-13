@@ -12,7 +12,7 @@ sources:
   - title: Pregnancy, Birth and Baby — Apgar score
     url: https://www.pregnancybirthbaby.org.au/labour-and-birth/after-birth/apgar-score
 related: [term-apgar, newborn-checks]
-checked: 2026-10-29
+checked: 2026-12-13
 ---
 Almost nobody gets 10. Blue hands and feet are normal for a newborn in their first hours, and that costs a point for colour, so the usual top score for a perfectly well baby is 9.
 

@@ -13,7 +13,7 @@ sources:
   - title: Pregnancy, Birth and Baby — Common myths about pregnancy
     url: https://www.pregnancybirthbaby.org.au/pregnancy/nutrition-and-lifestyle/common-myths-about-pregnancy
 related: [the-umbilical-cord, ladders-and-climbing-on-things, bending-and-housework, heavy-lifting]
-checked: 2026-10-29
+checked: 2026-12-13
 ---
 No. Reaching up, stretching and hanging washing on the line are safe, and none of it is likely to affect the baby's cord in any way. This one is a myth, and it's listed as one.
 

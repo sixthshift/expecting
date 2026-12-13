@@ -17,7 +17,7 @@ sources:
   - title: Pregnancy, Birth and Baby — Changes to your skin during pregnancy
     url: https://www.pregnancybirthbaby.org.au/pregnancy/body-changes-and-anatomy/changes-to-your-skin-during-pregnancy
 related: [skincare-ingredients, nail-salons, essential-oils, sunscreen]
-checked: 2026-10-29
+checked: 2026-12-13
 ---
 No, keep using what you use. Cosmetics and everyday products that go on your skin are considered safe in pregnancy.
 

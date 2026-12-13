@@ -21,7 +21,7 @@ sources:
   - title: Pregnancy, Birth and Baby — Shared decision making
     url: https://www.pregnancybirthbaby.org.au/healthcare-and-services/healthcare-rights/what-is-shared-decision-making
 related: [your-rights-in-pregnancy-care, what-happens-at-each-visit, partner-at-appointments, paying-for-scans, birth-preferences, who-to-ring-between-appointments]
-checked: 2026-10-29
+checked: 2026-12-13
 ---
 Ask whatever you want to know: nothing is too small, and your doctor or midwife expects questions. The trick is having them with you. In the Planner each appointment has its own list of questions that either of you can add to as they occur to you, and entries in the Library offer ones you can add with a tap. Open the list in the room and write the answers in.
 

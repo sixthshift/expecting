@@ -18,7 +18,7 @@ sources:
 related: [low-lying-placenta, third-stage-placenta, retained-placenta, bleeding-after-20-weeks, vasa-praevia, the-umbilical-cord, amniotic-fluid, term-anterior-placenta, term-posterior-placenta, term-fundal-placenta, term-placenta-praevia, term-placental-abruption, twins-and-multiples, card-anterior-placenta, baby-movements, placental-abruption, card-you-grow-an-organ]
 appointment:
   - Where is my placenta?
-checked: 2026-10-29
+checked: 2026-12-13
 ---
 The placenta is a temporary organ that grows only in pregnancy. It starts forming when the fertilised egg implants in your uterus, attaches to the uterus lining, and reaches your baby through the umbilical cord.
 

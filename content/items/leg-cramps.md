@@ -19,7 +19,7 @@ sources:
 related: [painful-swollen-leg, restless-legs, insomnia, calcium, paracetamol]
 appointment:
   - What else could help with my leg cramps?
-checked: 2026-10-29
+checked: 2026-12-13
 ---
 ## What's usual
 

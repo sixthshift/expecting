@@ -7,15 +7,15 @@ ask: Is there a certificate for a miscarriage?
 aliases: [early pregnancy loss certificate, miscarriage certificate, recognition of loss, commemorative certificate]
 weeks: [4, 20]
 stakes: low
-summary: "A loss before 20 weeks isn't registered, but every state and territory's Births, Deaths and Marriages registry will issue a certificate recognising it if you ask."
+summary: "There is no birth or death certificate for a loss before 20 weeks, but every state and territory offers a certificate recognising it, through its Births, Deaths and Marriages registry."
 sources:
   - title: Pregnancy, Birth and Baby — Remembering your pregnancy after loss
     url: https://www.pregnancybirthbaby.org.au/pregnancy-and-infant-loss/pregnancy-loss-and-miscarriage/what-happens-after-miscarriage
   - title: Miscarriage Australia — Ways to remember your baby
     url: https://miscarriageaustralia.com.au/after-a-miscarriage/ive-just-miscarried-what-happens-now/ways-to-remember-your-baby/
 related: [remembering-the-baby, after-a-miscarriage, term-stillbirth]
-checked: 2026-10-29
+checked: 2026-12-13
 ---
-A loss before 20 weeks leaves no paperwork: it isn't registered, so there is no birth or death certificate. But every state and territory will give you a certificate recognising your baby and your loss, if you ask its Births, Deaths and Marriages registry for one. It isn't a legal document and you can't use it for anything official. It is a way of recognising your baby, to keep.
+These certificates are not legal birth or death certificates. But every state and territory has one that recognises your baby and your loss, and you can apply to its Births, Deaths and Marriages registry for it. It isn't a legal document and isn't used for anything official. It is a way of recognising your baby, to keep.
 
-You may not be told about it, and there is no timeframe for deciding whether you want one. [Ways to remember](remembering-the-baby) has what each state calls it and what each asks for.
+You don't have to apply, and there is no timeframe for deciding whether you want one. [Ways to remember](remembering-the-baby) has what each state calls it and what each asks for.

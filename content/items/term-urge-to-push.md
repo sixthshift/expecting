@@ -14,7 +14,7 @@ sources:
   - title: Pregnancy, Birth and Baby — Giving birth, second stage of labour
     url: https://www.pregnancybirthbaby.org.au/labour-and-birth/labour/giving-birth-second-stage-of-labour
 related: [second-stage, term-transition, epidural, card-poo-in-labour]
-checked: 2026-10-29
+checked: 2026-12-13
 ---
 Like pressure in your bottom and a strong urge to do a poo ([and sometimes it is one](card-poo-in-labour)). It usually arrives in the [second stage](second-stage), once your cervix is fully dilated, and it can be overwhelming.
 

@@ -19,10 +19,12 @@ sources:
     url: https://www.pregnancybirthbaby.org.au/pregnancy/health-conditions-and-complications/cold-and-flu-during-pregnancy
   - title: Australian Pregnancy Care Guidelines — Risk of preeclampsia
     url: https://app.magicapp.org/#/guideline/jm83RE/section/E85GAz
+  - title: "Australian Pregnancy Care Guidelines — published guideline (PDF, version 9.1, 17 December 2025)"
+    url: https://files.magicapp.org/guideline/a2c4a374-3c0c-47aa-83a5-1560ec539f12/published_guideline_10837-9_1.pdf
 related: [pre-eclampsia, calcium, ibuprofen-and-nsaids, paracetamol, blood-thinners]
 appointment:
   - Should I be on low-dose aspirin?
-checked: 2026-11-01
+checked: 2026-12-13
 ---
 Don't reach for aspirin for a headache or aches. But if your doctor has prescribed low-dose aspirin, that's different: take it as they've told you.
 

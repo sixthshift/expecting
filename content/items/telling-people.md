@@ -22,9 +22,9 @@ tasks:
     opens: 10
     due: 14
     keeps: { first: told-family }
-checked: 2026-10-31
+checked: 2026-12-13
 ---
-Many people wait until the end of the first trimester, about 12 weeks, because of the chance of a miscarriage before then. That's a convention, not a rule.
+There is no right time to tell people. Miscarriage is common (up to 1 in 4 pregnancies), so some people wait a while; others tell a few close people straight away.
 
 A way to decide: if something went wrong, would you want to get through it privately, or with people around you? Telling a few close people early means support if you need it. [When to tell people](when-to-tell-people) has the reasoning in full; this is the doing of it.
 

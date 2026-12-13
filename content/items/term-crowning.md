@@ -18,7 +18,7 @@ sources:
   - title: Australian Commission on Safety and Quality in Health Care — Perineal tears, what you need to know during pregnancy
     url: https://www.safetyandquality.gov.au/sites/default/files/2026-05/what_you_need_to_know_during_pregnancy.pdf
 related: [second-stage, perineal-tears, episiotomy]
-checked: 2026-10-29
+checked: 2026-12-13
 ---
 Crowning is the moment in the [second stage](second-stage) when the baby's head has reached the opening of the vagina and can be seen from the outside. The stretching and burning you feel as the head comes down is what people mean by "the ring of fire".
 

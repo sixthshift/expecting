@@ -17,7 +17,7 @@ related: [antidepressants, antenatal-depression, antenatal-anxiety, mental-healt
 appointment:
   - What can I do for my mood instead of St John's wort?
 discreet: true
-checked: 2026-10-29
+checked: 2026-12-13
 ---
 No. St John's wort isn't recommended for depression or anxiety while you're pregnant or breastfeeding. If your mood is why you're asking, your GP is the person to see, and there are treatments that are well studied in pregnancy.
 

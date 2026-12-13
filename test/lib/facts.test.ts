@@ -88,7 +88,12 @@ describe("decides", () => {
   });
 
   test("a question nothing is written against decides nothing", () => {
-    expect(ids("birthPlace")).toEqual([]);
+    expect(ids("paidLeave")).toEqual([]);
+  });
+
+  test("It's time's two questions tailor the entries they are about", () => {
+    expect(ids("birthPlace")).toEqual(expect.arrayContaining(["home-birth", "birth-centre"]));
+    expect(ids("presentation")).toContain("breech-birth");
   });
 
   test("never a private entry: settings is seen on both phones", () => {

@@ -15,7 +15,7 @@ sources:
   - title: MotherSafe (Royal Hospital for Women) — The common cold in pregnancy and breastfeeding
     url: https://www.seslhd.health.nsw.gov.au/sites/default/files/groups/Royal_Hospital_for_Women/docs/Cold%20in%20pregnancy%20and%20breastfeeding%20.pdf
 related: [cold-or-flu, herbal-supplements, cold-and-flu-tablets, high-dose-vitamins]
-checked: 2026-10-29
+checked: 2026-12-13
 ---
 Best skipped. Vitamin and herbal cold remedies from the health food shop aren't advised in pregnancy, echinacea included.
 

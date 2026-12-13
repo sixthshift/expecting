@@ -21,17 +21,17 @@ appointment:
   - Do our twins share a placenta?
   - How often will we have scans from now?
   - Which hospital should we plan to give birth at?
-checked: 2026-10-29
+checked: 2026-12-13
 ---
 Most people having twins have a healthy pregnancy and healthy babies. What changes is how closely you're watched, and some of the choices you may have already made. This is the first week or two after the scan; [Twins and multiples](twins-and-multiples) is the full guide to how twins happen, the kinds of twins and what carrying them is like.
 
 ## First: do they share a placenta?
 
-Ask at the scan, or at your next visit, whether the twins share a placenta. An ultrasound can show it, and it shapes everything after: twins with a shared placenta (written MCDA or MCMA on a report) need more careful monitoring than twins with one each (DCDA), because some complications only happen when a placenta is shared. If the report doesn't say, ask whether another scan is needed to settle it. [Twins and multiples](twins-and-multiples) explains the three kinds.
+Ask at the scan, or at your next visit, whether the twins share a placenta. It shapes everything after: twins with a shared placenta (written MCDA or MCMA on a report) need more careful monitoring than twins with one each (DCDA), because some complications only happen when a placenta is shared. If the report doesn't say, ask. [Twins and multiples](twins-and-multiples) explains the three kinds.
 
 ## What changes in your care
 
-- **More appointments and more scans**, so problems show up early. No Australian source for parents gives a set schedule, because it depends on whether the placenta is shared: ask your doctor or midwife how often you'll be seen and scanned from here, and book the next ones before you leave. See [growth scans](growth-scans).
+- **More appointments and more scans**, so problems show up early. The pages for parents give no set schedule: ask your doctor or midwife how often you'll be seen and scanned from here, and book the next ones before you leave. See [growth scans](growth-scans).
 - **Who looks after you.** Twins make this a [higher-risk pregnancy](higher-risk-pregnancy), which usually means closer watching. Ask whether it changes your [model of care](choosing-your-model-of-care), and if you've already booked somewhere, ring and tell them it's twins.
 - **Where you give birth.** You may be advised against a home birth or a birth centre, and towards a hospital with services for twins, because twins are more likely to come before 37 weeks and may need time in a neonatal intensive care unit (NICU) or special care nursery. See [choosing a hospital](choosing-a-hospital) and, closer to the time, [giving birth to twins](twins-birth).
 - **How you feel.** Expect more of the usual: tiredness, morning sickness, heartburn, backache. Some conditions are more likely too, and your checks look for them.

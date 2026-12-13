@@ -16,7 +16,7 @@ related: [bushfire-smoke, gas-heaters, smoking, partner-smoking, mould, exercise
 appointment:
   - With my asthma or diabetes, should I take extra care on poor air quality days?
   - Is it all right for me to wear a P2 mask?
-checked: 2026-11-01
+checked: 2026-12-13
 ---
 Lower your exposure where it's easy. Most places in Australia have very good air most of the time, and if you're well, being in more polluted air now and then is not likely to harm you or the baby. What matters most is how much you breathe in across the whole pregnancy. It matters more if you have asthma or another lung or heart condition, or diabetes.
 

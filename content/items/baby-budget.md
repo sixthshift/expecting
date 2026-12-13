@@ -14,6 +14,7 @@ sources:
     url: https://moneysmart.gov.au/family-and-relationships/having-a-baby
   - title: Moneysmart — Budget planner
     url: https://moneysmart.gov.au/budgeting/budget-planner
+checked: 2026-12-13
 related: [budgeting-for-leave, cost-of-having-a-baby, second-hand-baby-gear, baby-shower, car-seat, pram, cot-and-safe-sleep-standards, child-care-subsidy, nappies, freebies]
 tasks:
   - id: draft-baby-budget
@@ -40,4 +41,4 @@ No official source gives a figure for what a baby's things cost: it depends on w
 
 **Mark what you won't be buying.** Ask other parents what they actually used. Things you'll only use for a few months can be borrowed, and a lot can be bought [second-hand](second-hand-baby-gear) if it's safe and in good condition: check cots, prams and car seats before you use them. What's coming from a [baby shower](baby-shower) or as a hand-me-down gets a name beside it, so nobody buys it twice.
 
-What's left is the amount to find. Put it in the same plan as the rest of the year: the weeks of leave and what comes in during each are in [budgeting for the leave](budgeting-for-leave), the bills for the pregnancy and the birth in [what having a baby costs](cost-of-having-a-baby), and the cost that starts later and is often the biggest, childcare, in [the Child Care Subsidy](child-care-subsidy). Moneysmart's free [budget planner](https://moneysmart.gov.au/budgeting/budget-planner) holds all of it in one place.
+What's left is the amount to find. Put it in the same plan as the rest of the year: the weeks of leave and what comes in during each are in [budgeting for the leave](budgeting-for-leave), the bills for the pregnancy and the birth in [what having a baby costs](cost-of-having-a-baby), and the cost that starts later and is one of the biggest, childcare, in [the Child Care Subsidy](child-care-subsidy). Moneysmart's [budget planner](https://moneysmart.gov.au/budgeting/budget-planner) holds all of it in one place.

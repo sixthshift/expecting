@@ -14,7 +14,7 @@ sources:
   - title: Fair Work Ombudsman — Flexible work after parental leave
     url: https://www.fairwork.gov.au/leave/parental-leave/after-parental-leave/flexible-work-after-parental-leave
 related: [returning-to-work, extending-parental-leave, pregnancy-discrimination-at-work, casual-employees-parental-leave, time-off-for-antenatal-appointments, shift-work, flexible-unpaid-parental-leave]
-checked: 2026-10-29
+checked: 2026-12-13
 ---
 You have a legal right to ask, and your employer has to take the request seriously. Coming back from [parental leave](returning-to-work), you'd normally return to the same hours, location and duties as before; if you want something different, this is how, and both parents can use it.
 

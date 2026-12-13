@@ -13,7 +13,7 @@ sources:
   - title: Queensland Health — Pregnancy Health Record (glossary)
     url: https://www.health.qld.gov.au/__data/assets/pdf_file/0021/1430058/pregnancy-health-record-iemr-sites.pdf
 related: [term-gravida-para, term-primigravida, term-nullipara, card-second-pregnancy-shows-earlier]
-checked: 2026-10-29
+checked: 2026-12-13
 ---
 "Multip" is shorthand for multipara: someone who is pregnant and has given birth before. Counted exactly, that is at least one earlier pregnancy that ended in a live birth or a stillbirth. Multigravida is the word beside it, and it means only that you have been pregnant more than once, however the earlier pregnancies ended.
 

@@ -24,7 +24,7 @@ appointment:
   - Is there anything about my pregnancy that changes the risks of going past my due date?
   - How would you check on me and the baby if I go past my due date?
   - When would my hospital offer an induction if I'm overdue?
-checked: 2026-10-29
+checked: 2026-12-13
 ---
 A due date is an estimate. A birth anywhere from 37 to 42 weeks is full term, and formally, a pregnancy is only overdue once it reaches 42 weeks. Around 5 in every 100 babies get there. Going past your due date is more likely if it's your first birth, you're over 30, you've gone overdue before or it runs in your family.
 

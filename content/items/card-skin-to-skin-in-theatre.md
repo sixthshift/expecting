@@ -16,7 +16,7 @@ sources:
   - title: Australian Breastfeeding Association — Skin-to-skin contact and your baby's first feed
     url: https://www.breastfeeding.asn.au/resources/skin-to-skin-first-feed
 related: [skin-to-skin, caesarean-what-happens, partner-at-a-caesarean, breastfeeding-after-caesarean, general-anaesthetic-for-a-caesarean]
-checked: 2026-10-29
+checked: 2026-12-13
 ---
 Ask for it before the day, and give your partner the job of asking again in theatre. Unless you've had a general anaesthetic, skin to skin is encouraged straight after a caesarean: the baby can be put on your chest as soon as they've been checked, while you're still on the operating table, or in recovery if that isn't possible. It happens more reliably when the team has been told you want it.
 

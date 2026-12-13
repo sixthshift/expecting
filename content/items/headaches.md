@@ -14,10 +14,12 @@ sources:
     url: https://www.pregnancybirthbaby.org.au/pregnancy/health-conditions-and-complications/headaches-during-pregnancy
   - title: healthdirect — Headaches
     url: https://www.healthdirect.gov.au/symptoms/aches-and-pains/headaches
+  - title: healthdirect — Warning signs during pregnancy
+    url: https://www.healthdirect.gov.au/life-stages/pregnancy-and-post-natal-health/warning-signs-during-pregnancy
 related: [severe-headache, vision-changes, signs-of-pre-eclampsia, paracetamol, migraine-medicines, ibuprofen-and-nsaids]
 appointment:
   - Can we talk about how often I'm getting headaches?
-checked: 2026-10-29
+checked: 2026-12-13
 ---
 ## What's usual
 

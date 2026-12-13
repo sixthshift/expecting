@@ -19,7 +19,7 @@ sources:
   - title: Pregnancy, Birth and Baby — Working during pregnancy
     url: https://www.pregnancybirthbaby.org.au/pregnancy/nutrition-and-lifestyle/working-during-pregnancy
 related: [working-while-pregnant, standing-up-quickly, heavy-lifting, sudden-swelling, dizziness-and-fainting, safe-job-and-no-safe-job-leave, varicose-veins, back-pain, haemorrhoids, hairdressing-and-nail-salon-work]
-checked: 2026-10-29
+checked: 2026-12-13
 ---
 Fine, with breaks. You can keep doing a job that's on your feet; what to avoid is standing for long stretches without sitting down.
 
@@ -29,7 +29,8 @@ Standing for a long time, especially in the heat, lets fluid collect in your ank
 
 ## What to do
 
-- **Sit down and put your feet up** whenever you've been standing a while, and stretch when you've been sitting.- **Take regular breaks,** and rest with your feet raised when you get home.
+- **Sit down and put your feet up** whenever you've been standing a while, and stretch when you've been sitting.
+- **Take regular breaks,** and rest with your feet raised when you get home.
 - **Wear comfortable, loose shoes.**
 - **At the first sign of faintness,** sit or lie down.
 - **Ask your employer for the changes:** a stool, shorter stretches at the till or on the floor, more breaks, shorter shifts. Physically exhausting work is one of the risks they have to reassess once you're pregnant. If the job can't be made manageable and your doctor says you shouldn't be doing it, you have a right to [a safe job](safe-job-and-no-safe-job-leave).

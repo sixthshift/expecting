@@ -18,7 +18,7 @@ appointment:
   - Did my scan show where the cord joins the placenta?
   - Do I need a vaginal scan at 28 to 32 weeks to check for vasa praevia?
   - How close am I to a hospital that can do an emergency caesarean?
-checked: 2026-11-01
+checked: 2026-12-13
 ---
 A cord that joins the membranes instead of the placenta is a risk factor for vasa praevia, not the diagnosis: it's the reason for a later scan, and many early findings change as the placenta grows.
 

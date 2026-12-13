@@ -19,7 +19,7 @@ sources:
   - title: Pregnancy, Birth and Baby — Playing sport during pregnancy
     url: https://www.pregnancybirthbaby.org.au/pregnancy/nutrition-and-lifestyle/playing-sport-during-pregnancy
 related: [skincare-ingredients, tattoos, nail-salons, exercise-lying-on-your-back, hair-removal]
-checked: 2026-10-29
+checked: 2026-12-13
 ---
 No Australian guidance names facials, lash extensions, lash lifts, brow tints, brow lamination, microdermabrasion or LED facials, so there is no verdict to give on any of them by name.
 

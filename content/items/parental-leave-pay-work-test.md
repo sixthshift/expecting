@@ -17,7 +17,7 @@ sources:
   - title: Services Australia — Exceptions to the work test
     url: https://www.servicesaustralia.gov.au/exceptions-to-work-test-for-parental-leave-pay
 related: [parental-leave-pay, parental-leave-pay-self-employed, parental-leave-pay-income-test, parental-leave-pay-sharing, parental-leave-pay-claim, newborn-supplement-and-upfront-payment, casual-employees-parental-leave, changing-jobs-and-redundancy]
-checked: 2026-10-29
+checked: 2026-12-13
 tasks:
   - id: check-work-test
     title: Check you both meet the Parental Leave Pay work test

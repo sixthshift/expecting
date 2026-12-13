@@ -16,7 +16,7 @@ sources:
   - title: Pregnancy, Birth and Baby — Umbilical cord prolapse
     url: https://www.pregnancybirthbaby.org.au/labour-and-birth/labour-complications/umbilical-cord-prolapse
 related: [waters-breaking, fluid-leaking, preterm-birth, signs-of-preterm-labour, cord-prolapse, chorioamnionitis, breech, special-care-nursery, when-the-baby-comes-early]
-checked: 2026-10-29
+checked: 2026-12-13
 ---
 ## When to get help
 

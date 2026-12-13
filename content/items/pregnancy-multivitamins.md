@@ -17,7 +17,7 @@ sources:
   - title: KEMH — Nausea and vomiting in pregnancy (patient information)
     url: https://www.kemh.health.wa.gov.au/~/media/HSPs/NMHS/Hospitals/WNHS/Documents/Patients-resources/Nausea-and-vomiting-in-pregnancy.pdf
 related: [folic-acid, iodine, vitamin-d, iron, vitamin-a-supplements, high-dose-vitamins, vitamin-b12, fish-oil]
-checked: 2026-10-29
+checked: 2026-12-13
 ---
 Yes, if it suits you, but you don't have to. What every pregnancy needs is [folic acid](folic-acid) and [iodine](iodine). Elevit and the other pregnancy multivitamins are one way to get both; folic acid and iodine on their own are another.
 

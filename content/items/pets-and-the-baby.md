@@ -14,7 +14,7 @@ sources:
   - title: Pregnancy, Birth and Baby — Pets in the family
     url: https://www.pregnancybirthbaby.org.au/parenting-and-family/parenting-skills-and-daily-life/pets-in-the-family
 related: [pets, card-pets-need-prep, cat-litter, pets-and-health]
-checked: 2026-11-01
+checked: 2026-12-13
 ---
 Start in pregnancy, and change things gradually. Animals are creatures of routine, so any change to their feeding, walks or where they're allowed should be made well before the baby arrives, not the week you come home. You can't predict how a pet will react, but planning helps everyone adjust. Share the pet care between you now, so it doesn't all fall on one person later.
 

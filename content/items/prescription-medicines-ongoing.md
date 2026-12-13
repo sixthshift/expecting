@@ -18,7 +18,7 @@ sources:
 related: [medicines-in-pregnancy, antidepressants, asthma-inhalers, epilepsy-pointer, thyroid-pointer, blood-thinners, weight-loss-injections, isotretinoin, medicines-information-lines, pre-existing-diabetes]
 appointment:
   - Does the dose of my regular medicine need to change now?
-checked: 2026-10-29
+checked: 2026-12-13
 ---
 No: don't stop it until you've spoken with your doctor. Book the GP, or the specialist who prescribes it, this week, and say when you book that you're pregnant and on a regular medicine. That conversation comes before your [booking visit](booking-visit), not at it.
 

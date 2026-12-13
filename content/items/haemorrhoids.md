@@ -17,7 +17,7 @@ appointment:
   - Can you check whether this is haemorrhoids?
   - Which cream or laxative is safe for me?
   - Will pushing in labour make my haemorrhoids worse?
-checked: 2026-10-29
+checked: 2026-12-13
 ---
 ## What's usual
 

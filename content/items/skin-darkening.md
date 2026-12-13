@@ -15,7 +15,7 @@ sources:
   - title: Pregnancy, Birth and Baby — Changes to your body during pregnancy
     url: https://www.pregnancybirthbaby.org.au/pregnancy/body-changes-and-anatomy/changes-to-your-body-during-pregnancy
 related: [linea-nigra, moles-changing, sore-breasts, sunscreen, skincare-ingredients, card-everything-gets-darker, term-melasma]
-checked: 2026-10-29
+checked: 2026-12-13
 ---
 ## What's usual
 
@@ -23,7 +23,7 @@ Yes, that's what it's called. Pigmented areas of skin, such as moles, freckles, 
 
 Melasma (chloasma, the mask of pregnancy) is very common, usually developing in the second or third trimester. It shows as symmetrical brown patches, most often on the forehead, cheeks, nose and upper lip. Hormones and sunlight both play a part. It won't cause any health problems for you or your baby, but it can be hard to cope with emotionally. If you developed it in pregnancy there's a good chance it will fade after the birth. It could come back if your skin is exposed to the sun, or in a future pregnancy.
 
-Sun makes it darker, so the one thing worth doing is [sunscreen](sunscreen): SPF50 or 50+, water-resistant, put on twice a day and 20 minutes before you go out, all year, with a broad-brimmed hat. Don't treat it with fading creams while you're pregnant: those containing hydroquinone or tretinoin can harm the baby. Check with your doctor or pharmacist before starting anything.
+Sun makes it darker, so the one thing worth doing is [sunscreen](sunscreen): SPF50 or 50+, water-resistant, put on twice a day and 20 minutes before you go out, all year, with a broad-brimmed hat. Don't treat it with fading creams while you're pregnant: those containing hydroquinone or tretinoin may be harmful to the baby. Check with your doctor or pharmacist before starting anything.
 
 ## See your doctor or midwife
 

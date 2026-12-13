@@ -14,7 +14,7 @@ sources:
   - title: Miscarriage Australia — Supporting someone who's had a miscarriage
     url: https://miscarriageaustralia.com.au/finding-miscarriage-support/for-family-and-friends/supporting-someone-after-miscarriage/
 related: [telling-people-after-a-loss, grief-and-anniversaries, loss-support-services, grandparents-and-boundaries]
-checked: 2026-10-29
+checked: 2026-12-13
 ---
 This page is written for the people around you: send it to them. If you are the two who have lost a baby, what to tell people and what to ask of them is in [Telling people after a loss](telling-people-after-a-loss).
 

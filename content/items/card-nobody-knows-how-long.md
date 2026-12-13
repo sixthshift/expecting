@@ -14,7 +14,7 @@ sources:
   - title: Pregnancy, Birth and Baby — First stage of labour
     url: https://www.pregnancybirthbaby.org.au/labour-and-birth/labour/giving-birth-first-stage-of-labour
 related: [length-of-labour, when-to-go-to-hospital, card-labour-can-take-days]
-checked: 2026-10-29
+checked: 2026-12-13
 ---
 Because it varies too widely from one birth to the next, and most of the variation is at the start. The first, slow phase can last many hours or even days, and nobody, your midwife included, can tell you beforehand which it will be for you.
 

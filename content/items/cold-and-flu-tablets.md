@@ -19,7 +19,7 @@ sources:
   - title: MotherSafe (Royal Hospital for Women) — Pain in pregnancy
     url: https://www.seslhd.health.nsw.gov.au/sites/default/files/groups/Pain%20in%20Pregnancy.pdf
 related: [cold-or-flu, paracetamol, oral-decongestants, cough-medicines, nasal-sprays, throat-lozenges-and-gargles, flu-vaccine]
-checked: 2026-10-29
+checked: 2026-12-13
 ---
 Better not. Codral, Lemsip, Demazin and the other all-in-one cold and flu products bundle several medicines, and in pregnancy it's best to treat each symptom on its own.
 
@@ -27,7 +27,7 @@ Better not. Codral, Lemsip, Demazin and the other all-in-one cold and flu produc
 
 Many of these products contain pseudoephedrine or phenylephrine, [oral decongestants](oral-decongestants) that aren't recommended in pregnancy. Some also contain paracetamol, so taking one on top of [paracetamol](paracetamol) can put you over the daily limit.
 
-A cold isn't dangerous for you or the baby, and it usually gets better in a few days.
+A cold isn't dangerous for you or the baby, and it usually clears up on its own in 5 to 7 days.
 
 ## What to do
 
@@ -35,5 +35,5 @@ A cold isn't dangerous for you or the baby, and it usually gets better in a few 
 - **Blocked or runny nose:** saline spray, steam, or a decongestant [nasal spray](nasal-sprays) for no more than 3 days.
 - **Cough:** dextromethorphan for a dry cough; guaifenesin or bromhexine for a chesty one. See [cough medicines](cough-medicines).
 - **Sore throat:** warm drinks with lemon and honey, a salt-water gargle, or [throat lozenges](throat-lozenges-and-gargles).
-- **Already took one?** A decongestant taken by accident at the recommended dose isn't regarded as a cause for concern. Check you haven't doubled up on paracetamol.
+- **Already took one?** A decongestant taken by accident in the first trimester, at the recommended dose, isn't regarded as a cause for concern. Check you haven't doubled up on paracetamol.
 - **If you think it's the flu, see a doctor when the symptoms start.** Flu is more serious than a cold in pregnancy, especially in the second and third trimesters, and can cause pneumonia, premature labour and stillbirth. An antiviral works better the earlier you take it. See [cold or flu](cold-or-flu).

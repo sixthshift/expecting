@@ -12,7 +12,7 @@ sources:
   - title: Gidget Foundation — How can support people help expectant and new parents?
     url: https://www.gidgetfoundation.org.au/fact-sheets/how-can-support-people-help-expectant-and-new-parents
 related: [building-your-village, help-network, meal-train, grandparents-and-boundaries]
-checked: 2026-10-29
+checked: 2026-12-13
 ---
 "Let us know if you need anything" is the most common offer you'll get, and the least used. Most families no longer live beside the people who would once have turned up without being asked, so the village still exists, but it waits to be told what to do.
 

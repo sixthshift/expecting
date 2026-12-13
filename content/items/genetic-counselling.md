@@ -14,11 +14,13 @@ sources:
     url: https://www.pregnancybirthbaby.org.au/fertility-and-conception/pregnancy-planning/genetic-counselling
   - title: Pregnancy, Birth and Baby — Non-invasive prenatal testing (NIPT)
     url: https://www.pregnancybirthbaby.org.au/pregnancy/antenatal-care-and-tests/non-invasive-prenatal-testing-nipt
+  - title: Pregnancy, Birth and Baby — Chorionic villus sampling (CVS)
+    url: https://www.pregnancybirthbaby.org.au/pregnancy/antenatal-care-and-tests/chorionic-villus-sampling-cvs
 related: [high-chance-result, carrier-screening, cvs, amniocentesis, nipt, screening-vs-diagnostic, termination-for-medical-reasons]
 appointment:
   - Would seeing a genetic counsellor help us, and can you refer us?
   - How soon can we be seen?
-checked: 2026-10-29
+checked: 2026-12-13
 ---
 A genetic counsellor is the person who sits down with you both when a test result or a family history raises a question about the baby. They explain what the result means and doesn't mean, what further tests are available and what each can and can't tell you, and help you work out what you want to do. They're trained in both genetics and counselling, so they give emotional and practical support as well as information. They don't decide for you.
 
@@ -30,7 +32,7 @@ A genetic counsellor is the person who sits down with you both when a test resul
 
 ## Getting an appointment
 
-Your doctor or midwife refers you: ask them. Genetic counsellors work in many hospitals and health clinics, and the Human Genetics Society of Australasia's Find a Genetic Counsellor service lists registered counsellors near you.
+Your doctor refers you: ask them. Genetic counsellors work in many hospitals and health clinics, and the Human Genetics Society of Australasia's Find a Genetic Counsellor service lists registered counsellors near you.
 
 The diagnostic tests have windows (CVS usually closes at 13 weeks 6 days), so when you're referred, say how many weeks you are and ask how soon you can be seen. No Australian source we can point to gives a usual wait or cost, so ask both when the appointment is made.
 

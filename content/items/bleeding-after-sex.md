@@ -15,7 +15,7 @@ sources:
   - title: Pregnancy, Birth and Baby — Bleeding during pregnancy
     url: https://www.pregnancybirthbaby.org.au/pregnancy/health-conditions-and-complications/bleeding-during-pregnancy
 related: [sex, spotting-and-bleeding-in-early-pregnancy, bleeding-after-20-weeks, heavy-bleeding]
-checked: 2026-10-29
+checked: 2026-12-13
 ---
 It can be harmless, but it always gets a call. Bleeding at any stage of pregnancy is something to contact your doctor or midwife about, even a little, even once it has stopped.
 

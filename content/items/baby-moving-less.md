@@ -15,7 +15,7 @@ sources:
   - title: Safer Baby (Stillbirth CRE) — Your baby's movements matter
     url: https://www.saferbaby.org.au/preventative-steps/your-babys-movements-matter/
 related: [baby-movements, not-felt-baby-move-yet, card-home-dopplers, ctg-monitoring, babys-hiccups, who-to-ring-between-appointments, small-for-dates, cholestasis-of-pregnancy, stillbirth]
-checked: 2026-10-31
+checked: 2026-12-13
 ---
 ## What's usual
 

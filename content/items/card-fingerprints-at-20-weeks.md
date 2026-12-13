@@ -14,7 +14,7 @@ sources:
   - title: Pregnancy, Birth and Baby — Pregnancy at week 20
     url: https://www.pregnancybirthbaby.org.au/pregnancy/pregnancy-stages/pregnancy-at-week-20
 related: [how-your-baby-develops, morphology-scan, finding-out-the-sex]
-checked: 2026-10-29
+checked: 2026-12-13
 ---
 If your baby is a girl, then by 20 weeks there are already eggs in her ovaries. Halfway through your pregnancy, the cells that could one day become your grandchildren are there inside you.
 

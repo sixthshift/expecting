@@ -15,7 +15,7 @@ sources:
   - title: The Royal Women's Hospital — Placenta problems
     url: https://www.thewomens.org.au/health-information/pregnancy-and-birth/pregnancy-problems/pregnancy-problems-in-later-pregnancy/placenta-problems
 related: [placental-abruption, bleeding-after-20-weeks, abdominal-pain, the-placenta]
-checked: 2026-10-29
+checked: 2026-12-13
 ---
 Placental abruption is when part or all of the placenta separates from the wall of your uterus before your baby is born. It's uncommon (fewer than 1 in 100 pregnancies) but a medical emergency.
 

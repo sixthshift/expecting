@@ -13,7 +13,7 @@ sources:
   - title: Pregnancy, Birth and Baby — Linea nigra
     url: https://www.pregnancybirthbaby.org.au/pregnancy/body-changes-and-anatomy/skin-changes-during-pregnancy-linea-nigra
 related: [skin-darkening, stretch-marks, moles-changing, sunscreen, term-linea-nigra]
-checked: 2026-10-29
+checked: 2026-12-13
 ---
 ## What's usual
 

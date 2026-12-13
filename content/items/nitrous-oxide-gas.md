@@ -14,7 +14,7 @@ sources:
   - title: RANZCOG — Pain Relief in Labour and Childbirth (patient information)
     url: https://ranzcog.edu.au/wp-content/uploads/Pain-Relief-Labour-Childbirth.pdf
 related: [pain-relief, morphine-and-opioids, epidural, breathing-and-relaxation, positions-for-labour, card-gas-side-effects]
-checked: 2026-10-29
+checked: 2026-12-13
 ---
 Nitrous oxide gas mixed with oxygen, also called Entonox, laughing gas or just "gas", is breathed in through a mouthpiece or mask you hold yourself. It takes the edge off a contraction and eases anxiety; it doesn't take the pain away. Against the other medical options, an [opioid injection](morphine-and-opioids) or an [epidural](epidural), it does less, but it's out of your body within minutes, you can keep moving, and you can stop whenever you like.
 

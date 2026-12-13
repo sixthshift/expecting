@@ -21,7 +21,7 @@ sources:
   - title: Pregnancy, Birth and Baby — Cold and flu during pregnancy
     url: https://www.pregnancybirthbaby.org.au/pregnancy/health-conditions-and-complications/cold-and-flu-during-pregnancy
 related: [cold-or-flu, cold-and-flu-tablets, oral-decongestants, throat-lozenges-and-gargles, honey]
-checked: 2026-10-29
+checked: 2026-12-13
 ---
 Yes. For a dry, tickly cough, dextromethorphan is considered safe in pregnancy. For a chesty cough, bromhexine or guaifenesin are. Take the recommended dose, and check the box with the pharmacist first: one brand name often covers several different formulas.
 

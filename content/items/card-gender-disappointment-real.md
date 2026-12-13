@@ -13,8 +13,8 @@ sources:
     url: https://www.gidgetfoundation.org.au/fact-sheets/gender-disappointment
 related: [gender-disappointment, bonding-before-birth]
 discreet: true
-checked: 2026-10-29
+checked: 2026-12-13
 ---
-No. It does not mean you won't be a good parent, or that you won't or can't love your child. You can be glad about the pregnancy and disappointed at the same time; one doesn't cancel the other. What you're letting go of is a child you had imagined, and that is a small grief of its own.
+No. It does not mean you won't be a good parent, or that you won't or can't love your child. You can be glad about the pregnancy and disappointed at the same time; one doesn't cancel the other. What you're letting go of is a child you had imagined, and that is a loss to grieve.
 
-It has a name, gender disappointment, and it can happen to either of you. The shame is usually worse than the feeling, so find one safe person to say it to, and give it time. [Feeling let down by the baby's sex](gender-disappointment) has more.
+It has a name, gender disappointment, and it can happen to either of you. Many people feel shame about it, so find one safe person to talk to, and give it time. [Feeling let down by the baby's sex](gender-disappointment) has more.

@@ -13,7 +13,7 @@ sources:
   - title: Pregnancy, Birth and Baby — Braxton Hicks contractions
     url: https://www.pregnancybirthbaby.org.au/pregnancy/body-changes-and-anatomy/braxton-hicks-contractions
 related: [signs-of-preterm-labour, abdominal-pain, fluid-leaking, braxton-hicks-contractions, false-labour, term-braxton-hicks, labour-has-started]
-checked: 2026-10-29
+checked: 2026-12-13
 ---
 ## What's usual
 

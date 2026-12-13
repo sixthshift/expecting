@@ -16,7 +16,7 @@ related: [abdominal-muscles-and-separation, back-pain, pelvic-girdle-pain, the-p
 appointment:
   - Can you check whether my tummy muscles have separated?
   - Should I see a women's health physio?
-checked: 2026-10-29
+checked: 2026-12-13
 ---
 ## What's usual
 
@@ -26,6 +26,6 @@ It often gets better in the weeks and months after the birth, though up to 1 in 
 
 ## See your doctor or midwife
 
-If you think your muscles have separated, ask your doctor or midwife to check at your next visit; a physiotherapist can check it too. Your doctor may refer you to a women's health physiotherapist for an exercise program. After the birth, the child health nurse can check it as well.
+If you think your muscles have separated, ask your doctor or midwife to check at your next visit; a physiotherapist can check it too. Your doctor may refer you to a women's health physiotherapist for an exercise program. After the birth, a maternal health nurse can check it as well.
 
 How the muscles change through pregnancy, and getting them back afterwards, is in [The abdominal muscles and separation](abdominal-muscles-and-separation).

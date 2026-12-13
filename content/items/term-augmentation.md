@@ -16,7 +16,7 @@ sources:
   - title: Pregnancy, Birth and Baby — Glossary of pregnancy and labour
     url: https://www.pregnancybirthbaby.org.au/glossary-of-pregnancy-and-labour
 related: [slow-progress, oxytocin-drip, breaking-the-waters, term-syntocinon, induction]
-checked: 2026-10-29
+checked: 2026-12-13
 ---
 Augmentation is stimulating the uterus to make contractions more frequent, longer and more intense after labour has begun by itself. It's used when contractions aren't strong or regular enough for labour to progress. [Induction](induction) is different: it's when your doctor or midwife tries to start labour.
 

@@ -13,7 +13,7 @@ sources:
   - title: Australian Institute of Health and Welfare — Mothers and babies glossary
     url: https://www.aihw.gov.au/reports-data/population-groups/mothers-babies/glossary
 related: [term-gestational-age, term-lmp, dating-scan, term-term]
-checked: 2026-10-29
+checked: 2026-12-13
 ---
 40+3 means 40 weeks and 3 days. The number before the plus is whole weeks of pregnancy and the number after it is the days since. It is how your [gestational age](term-gestational-age) is written on notes and scan reports.
 

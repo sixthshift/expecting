@@ -17,7 +17,7 @@ sources:
   - title: Pregnancy, Birth and Baby — Radiation exposure during pregnancy
     url: https://www.pregnancybirthbaby.org.au/pregnancy/nutrition-and-lifestyle/radiation-exposure-during-pregnancy
 related: [medical-x-rays-and-ct, dental-x-rays, flying, working-while-pregnant, safe-job-and-no-safe-job-leave, telling-your-employer, chemicals-at-work]
-checked: 2026-10-29
+checked: 2026-12-13
 ---
 Yes, you can. If the proper guidelines are followed, the risk to the baby is negligible, and you don't have to stop working with radiation. What changes is that your employer has to know, and has to keep the baby's dose under a set limit.
 

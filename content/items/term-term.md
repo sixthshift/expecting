@@ -17,7 +17,7 @@ sources:
   - title: Better Health Channel — Pregnancy week by week
     url: https://www.betterhealth.vic.gov.au/health/healthyliving/pregnancy-week-by-week
 related: [term-premature, term-post-term, term-overdue, term-completed-weeks, term-edd, dating-scan]
-checked: 2026-10-29
+checked: 2026-12-13
 ---
 Term is from 37 weeks up to 42: written with days, 37+0 to 41+6 (how that is read is in [what 40+3 means](term-completed-weeks)). A baby born in that range is born at term, or full term.
 

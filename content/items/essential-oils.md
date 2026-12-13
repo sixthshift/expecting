@@ -17,7 +17,7 @@ sources:
   - title: Pregnancy, Birth and Baby — Pregnancy massage
     url: https://www.pregnancybirthbaby.org.au/pregnancy/nutrition-and-lifestyle/pregnancy-massage
 related: [massage, herbal-supplements, deodorant-and-perfume, medicines-information-lines]
-checked: 2026-10-29
+checked: 2026-12-13
 ---
 No Australian source gives a list. None says which oils are fine and which aren't, none names lavender, peppermint, clary sage or tea tree, and none says whether an oil in a diffuser is any different from one rubbed on your skin or swallowed.
 

@@ -16,7 +16,7 @@ sources:
   - title: Pregnancy, Birth and Baby — Melasma (chloasma)
     url: https://www.pregnancybirthbaby.org.au/pregnancy/body-changes-and-anatomy/skin-changes-during-pregnancy-melasma
 related: [skin-darkening, linea-nigra, term-melasma, skin-in-pregnancy, sunscreen]
-checked: 2026-10-29
+checked: 2026-12-13
 ---
 Wherever your skin already has colour, pregnancy turns it up. Moles and freckles darken. So do the areolas around your nipples, sometimes as early as week 7, and the places nobody warns you about: your armpits, your inner thighs, your vulva.
 

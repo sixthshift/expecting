@@ -20,7 +20,7 @@ related: [live-vaccines-to-avoid, working-with-children, fever, pregnancy-rash, 
 appointment:
   - Am I immune to chickenpox?
   - Should my partner have the chickenpox vaccine?
-checked: 2026-11-01
+checked: 2026-12-13
 ---
 ## What's usual
 

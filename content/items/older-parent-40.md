@@ -15,7 +15,7 @@ related: [older-parent-35, induction, higher-risk-pregnancy, nipt, first-trimest
 appointment:
   - Does my age change the care you'd recommend for me?
   - Would you suggest planning the birth around 40 weeks for me?
-checked: 2026-10-29
+checked: 2026-12-13
 ---
 Less than the lists suggest. Most people who become pregnant after 40 have healthy pregnancies and healthy babies. Some conditions become more common with age, your care team watches for them more closely, and there is one conversation that belongs to your age in particular: when the baby is born. The screening conversation, which starts earlier, is in [Pregnant at 35 and over](older-parent-35).
 

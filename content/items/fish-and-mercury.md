@@ -13,7 +13,7 @@ sources:
   - title: NSW Food Authority — Mercury and fish
     url: https://www.foodauthority.nsw.gov.au/consumer/food-risk-you/pregnancy/mercury-and-fish
 related: [high-mercury-fish, safe-fish, canned-fish, sashimi-and-raw-fish, fish-oil]
-checked: 2026-10-31
+checked: 2026-12-13
 ---
 Fish is worth eating in pregnancy: protein, iodine, vitamin B12 and the omega-3 fats that a baby's nervous system is built with. Have two to three 150 g serves a week of [any fish or seafood](safe-fish) that isn't on the list below. Salmon, sardines, mackerel, herring, [canned salmon and canned tuna in oil](canned-fish) are both low in mercury and high in omega-3.
 

@@ -14,7 +14,7 @@ sources:
   - title: Pregnancy, Birth and Baby — Glossary of pregnancy and labour
     url: https://www.pregnancybirthbaby.org.au/glossary-of-pregnancy-and-labour
 related: [dating-scan, confirming-the-pregnancy, past-your-due-date-appointment, overdue, term-edd, term-lmp, term-gestational-age, card-two-weeks-pregnant-before-conception]
-checked: 2026-10-29
+checked: 2026-12-13
 ---
 Your estimated due date (EDD) is around 40 weeks after the first day of your last menstrual period. It's only an estimate: about 5 in 100 babies are born on the day, and a baby is full term from 37 weeks.
 

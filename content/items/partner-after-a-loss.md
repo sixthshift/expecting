@@ -27,9 +27,9 @@ sources:
   - title: Fair Work Ombudsman — Accruing and taking other leave during parental leave
     url: https://www.fairwork.gov.au/leave/parental-leave/during-parental-leave/accruing-and-taking-other-leave-during-parental-leave
 related: [partner-during-a-loss, leave-after-loss, card-partner-grief-counts, grief-and-anniversaries, partner-mental-health-support, loss-support-services, something-has-happened]
-checked: 2026-10-29
+checked: 2026-12-13
 ---
-It didn't happen to your body, but it happened to you. A loss can bring partners great sadness, helplessness and anxiety, and that is normal. Your cultural beliefs may shape how you feel, and the feelings can be especially strong if getting pregnant was hard or this isn't the first loss.
+It didn't happen to your body, but it happened to you. A loss can bring partners great sadness, helplessness and anxiety, and that is normal. How you feel may depend on your relationship, your cultural background, your circumstances and what the pregnancy meant to you.
 
 ## Grieving differently
 
@@ -37,15 +37,15 @@ You may grieve in a different way, or with a different intensity, from your part
 
 ## Being the strong one
 
-Many partners feel they need to be strong for the one who carried the pregnancy, or that they shouldn't be as upset. That can leave you isolated. Sometimes partners set their own feelings aside at first, believing their job is to support, and feel sad or anxious later, while planning another baby. If you hadn't told work, family or friends about the pregnancy yet, they may not be there to lean on.
+Partners often focus on supporting the one who was pregnant, and may feel their own feelings or needs are overlooked. You can care for your partner while also looking for support for yourself.
 
-Acknowledge your feelings and give yourself time to grieve while you support your partner. You may be coping in different ways, and that's all right. It can take time for either of you to want intimacy again, or to feel ready for another pregnancy, even after your partner has physically recovered. Talk openly, and be patient with each other.
+Acknowledge your feelings and give yourself time to grieve while you support your partner. You may be coping in different ways, and that's all right. You may feel ready for physical closeness, or for trying again, at different times, and neither of you should feel pressured. Talk openly, and be patient with each other.
 
 ## Looking after yourself
 
 Some partners find comfort in rituals that matter in their culture, in talking to a friend or family member, in a support group, or with a mental health professional. Counselling can help, on your own or as a couple.
 
-Time off is yours too: 2 days' compassionate leave if your spouse or de facto partner has a miscarriage, or if your baby is stillborn, and your parental leave still stands after a stillbirth. [Leave from work after a loss](leave-after-loss) has all of it.
+Time off is yours too: 2 days' compassionate leave if your spouse or de facto partner has a miscarriage, or if your baby is stillborn (for a stillbirth, how you get it depends on whether you've started unpaid parental leave), and your parental leave still stands after a stillbirth. [Leave from work after a loss](leave-after-loss) has all of it.
 
 ## Support for partners
 

@@ -15,7 +15,7 @@ sources:
   - title: MotherSafe (Royal Hospital for Women) — Skin care, hair care and cosmetic treatments in pregnancy and breastfeeding
     url: https://www.seslhd.health.nsw.gov.au/sites/default/files/groups/Royal_Hospital_for_Women/Mothersafe/documents/skinhaircareandcosmetictreatmentsapril2021.pdf
 related: [hairdressing-and-nail-salon-work, hair-dye, beauty-salon-treatments, deodorant-and-perfume]
-checked: 2026-10-29
+checked: 2026-12-13
 ---
 Yes. Manicures, pedicures, gel and acrylics are generally considered safe in pregnancy.
 

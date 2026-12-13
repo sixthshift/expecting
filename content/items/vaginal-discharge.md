@@ -19,7 +19,7 @@ sources:
   - title: The Royal Women's Hospital — Coping with common discomforts of pregnancy (fact sheet, April 2018)
     url: https://www.thewomens.org.au/images/uploads/fact-sheets/Common-discomforts-pregnancy-2018.pdf
 related: [thrush, fluid-leaking, spotting-and-bleeding-in-early-pregnancy, bleeding-after-20-weeks, trichomoniasis, term-show, chorioamnionitis]
-checked: 2026-10-29
+checked: 2026-12-13
 ---
 ## What's usual
 

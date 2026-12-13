@@ -17,7 +17,7 @@ sources:
   - title: NSW Food Authority — Foods to eat or avoid when pregnant
     url: https://www.foodauthority.nsw.gov.au/consumer/food-risk-you/pregnancy/foods-to-eat-or-avoid-when-pregnant
 related: [bacon-and-cooked-ham, listeria-foods, pate, cold-cooked-chicken, pre-packaged-sandwiches, christmas-barbecues-and-parties]
-checked: 2026-10-29
+checked: 2026-12-13
 ---
 ## Why
 

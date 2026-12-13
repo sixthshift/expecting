@@ -23,7 +23,7 @@ tasks:
     opens: 32
     due: 36
 related: [building-your-village, meal-train, freezer-meals, grandparents, visitors, family-overseas]
-checked: 2026-10-31
+checked: 2026-12-13
 ---
 This is the list and the asking. Many families no longer live near the people who would once have helped, so it's worth building that help on purpose; why that matters, and what to do if you have nobody nearby, is in [building your village](building-your-village). People often say "let us know if you need anything"; a list turns that into something you can actually say yes to.
 

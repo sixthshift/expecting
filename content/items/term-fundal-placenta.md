@@ -13,7 +13,7 @@ sources:
   - title: "Pregnancy, Birth and Baby — Anatomy of pregnancy and birth, uterus"
     url: https://www.pregnancybirthbaby.org.au/pregnancy/body-changes-and-anatomy/anatomy-of-pregnancy-and-birth-uterus
 related: [term-anterior-placenta, term-posterior-placenta, term-low-lying-placenta, term-fundus, the-placenta]
-checked: 2026-11-05
+checked: 2026-12-13
 ---
 A fundal placenta is attached at the top of your uterus, which is called the [fundus](term-fundus). It is a normal position: the top is one of the places a placenta is expected to attach, along with the front, the back and the sides. Where it sits is checked by ultrasound.
 

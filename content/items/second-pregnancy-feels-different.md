@@ -14,7 +14,7 @@ sources:
   - title: Pregnancy, Birth and Baby — Toddler and the new baby
     url: https://www.pregnancybirthbaby.org.au/children/behaviours-and-emotions/toddler-and-the-new-baby
 related: [preparing-an-older-child, siblings, the-pelvic-floor, vbac, braxton-hicks, building-your-village, card-older-child-regresses]
-checked: 2026-10-29
+checked: 2026-12-13
 ---
 Because every pregnancy is its own, and this time you're doing it with a child to look after. Different symptoms and different feelings the second time are normal.
 

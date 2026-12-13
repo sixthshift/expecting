@@ -21,7 +21,7 @@ sources:
 related: [itchy-skin, pregnancy-rash, baby-movements, baby-moving-less, cholestasis-of-pregnancy, term-bile-acids]
 appointment:
   - Can you test my liver and bile acids for my itch?
-checked: 2026-10-29
+checked: 2026-12-13
 ---
 ## What's usual
 

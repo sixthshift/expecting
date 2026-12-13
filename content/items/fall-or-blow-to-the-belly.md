@@ -17,7 +17,7 @@ sources:
   - title: Pregnancy, Birth and Baby — Bleeding during pregnancy
     url: https://www.pregnancybirthbaby.org.au/pregnancy/health-conditions-and-complications/bleeding-during-pregnancy
 related: [baby-movements, baby-moving-less, bleeding-after-20-weeks, abdominal-pain, fluid-leaking, seatbelt-position, anti-d, term-placental-abruption]
-checked: 2026-10-29
+checked: 2026-12-13
 ---
 ## What's usual
 

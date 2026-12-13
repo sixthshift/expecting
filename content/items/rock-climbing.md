@@ -20,7 +20,7 @@ related: [falls-and-knocks, exercise-in-pregnancy, weights, altitude, skating-an
 appointment:
   - Is top-rope climbing all right for me, and until when?
   - Is there a harness you'd want me to use as the bump grows?
-checked: 2026-10-31
+checked: 2026-12-13
 ---
 Ask first. No Australian source mentions climbing, bouldering or abseiling, so there's no verdict to pass on, only the general rules and how they fit each kind.
 

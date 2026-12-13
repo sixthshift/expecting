@@ -13,7 +13,7 @@ sources:
   - title: Food Standards Australia New Zealand — Hemp seeds as food
     url: https://www.foodstandards.gov.au/consumer/our-safe-food-supply/hemp-seeds-food
 related: [cannabis, fish-oil, peanuts-and-allergens]
-checked: 2026-10-29
+checked: 2026-12-13
 ---
 Ask your doctor or midwife. No Australian source gives pregnancy advice on hemp seeds, for or against.
 

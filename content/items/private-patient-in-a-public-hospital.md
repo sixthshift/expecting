@@ -18,7 +18,7 @@ sources:
   - title: Pregnancy, Birth and Baby — Private health insurance and pregnancy
     url: https://www.pregnancybirthbaby.org.au/healthcare-and-services/medicare-insurance-and-digital-services/private-health-insurance-and-pregnancy
 related: [private-health-insurance-and-pregnancy, public-hospital-care, private-obstetrician, obstetrician-out-of-pocket-costs, what-medicare-covers, private-health-waiting-periods]
-checked: 2026-10-29
+checked: 2026-12-13
 ---
 Yes, you can, and whether you do is up to you. If you have a Medicare card you're entitled to be a public patient in a public hospital and pay nothing for your treatment or your stay, whether or not you have insurance. Saying no to using your cover costs you nothing.
 
@@ -30,7 +30,7 @@ Yes, you can, and whether you do is up to you. If you have a Medicare card you'r
 ## What you don't
 
 - **A single room.** It isn't guaranteed.
-- **A free stay.** As a private patient you become responsible for the hospital, medical and diagnostic costs: the stay, the doctors' fees, blood tests and ultrasounds. Your fund may not cover all of it, and your policy's excess or co-payment applies.
+- **A free stay.** As a private patient you become responsible for the hospital, medical and diagnostic costs: the stay, the doctors' fees, blood tests and ultrasounds. Your fund may not cover all of it.
 - **Cover for your pregnancy visits.** Insurance doesn't pay for those wherever you give birth; Medicare pays part.
 
 ## Before you say yes

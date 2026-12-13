@@ -15,7 +15,7 @@ sources:
   - title: Pregnancy, Birth and Baby — Pre-eclampsia
     url: https://www.pregnancybirthbaby.org.au/pregnancy/health-conditions-and-complications/pre-eclampsia
 related: [signs-of-pre-eclampsia, pre-eclampsia, severe-headache, vision-changes, epilepsy-pointer]
-checked: 2026-10-31
+checked: 2026-12-13
 ---
 ## What's usual
 
@@ -31,6 +31,6 @@ While you wait:
 - move anything sharp or hard out of the way, and put something soft under their head and shoulders
 - if it's safe to, roll them onto their side (the recovery position)
 - don't hold them down or try to stop the jerking, and don't put anything in their mouth
-- afterwards, keep them on their side, talk to them calmly, and watch their breathing; give them nothing to eat or drink
+- afterwards, keep them on their side, talk to them calmly, and watch their breathing; if they fall asleep, don't wake them, and don't let them eat or drink until the seizure has completely stopped
 
 When help arrives, tell them how long it lasted, what you saw, and anything from the days before: a headache, trouble with vision, swelling.

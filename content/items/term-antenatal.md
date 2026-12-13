@@ -15,7 +15,7 @@ sources:
   - title: "Australian Institute of Health and Welfare — Mothers and babies glossary"
     url: https://www.aihw.gov.au/reports-data/population-groups/mothers-babies/glossary
 related: [term-gestational-age, antenatal-classes, perinatal-mental-health-help]
-checked: 2026-10-29
+checked: 2026-12-13
 ---
 Antenatal and prenatal both mean before the birth (so does antepartum): antenatal appointments, the antenatal clinic, [antenatal classes](antenatal-classes).
 

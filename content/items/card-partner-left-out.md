@@ -15,7 +15,7 @@ sources:
   - title: Pregnancy, Birth and Baby — Supporting your partner during their pregnancy
     url: https://www.pregnancybirthbaby.org.au/parenting-and-family/partners/supporting-your-partner-during-pregnancy
 related: [partner-feeling-left-out, bonding-before-birth, partner-going-to-appointments, partner-perinatal-depression]
-checked: 2026-10-29
+checked: 2026-12-13
 ---
 Yes, it's normal. The pregnancy is happening in someone else's body, all the attention goes to them, and you can end up feeling that your partner is more interested in the baby than in you. Plenty of partners feel like a bystander and say nothing, because it sounds petty next to what the other person is going through.
 

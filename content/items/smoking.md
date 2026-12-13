@@ -14,6 +14,8 @@ sources:
     url: https://www.pregnancybirthbaby.org.au/pregnancy/nutrition-and-lifestyle/smoking-and-pregnancy
   - title: Australian Pregnancy Care Guidelines — Smoking, tobacco use and vaping
     url: https://app.magicapp.org/#/guideline/jm83RE/section/nBMGr0
+  - title: "Australian Pregnancy Care Guidelines — published guideline (PDF, version 9.1, 17 December 2025)"
+    url: https://files.magicapp.org/guideline/a2c4a374-3c0c-47aa-83a5-1560ec539f12/published_guideline_10837-9_1.pdf
   - title: Red Nose — Smoke free environment
     url: https://rednose.org.au/safe-sleep-and-safer-pregnancy/newborn-to-1-year/smoke-free-environment/
 related: [nicotine-replacement, vaping, partner-smoking, cannabis, stillbirth, air-pollution]
@@ -22,7 +24,7 @@ appointment:
   - Would nicotine replacement suit me, and which kind?
   - Can you refer me to Quitline?
 discreet: true
-checked: 2026-11-01
+checked: 2026-12-13
 ---
 Quit if you can. There is no safe amount of smoking in pregnancy. Quitting at any stage of pregnancy is better than carrying on, and quitting completely is the aim, not just cutting down.
 

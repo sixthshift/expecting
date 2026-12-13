@@ -12,7 +12,7 @@ sources:
   - title: Pregnancy, Birth and Baby — Fetal monitoring
     url: https://www.pregnancybirthbaby.org.au/labour-and-birth/labour-complications/fetal-monitoring
 related: [the-babys-heartbeat, fetal-heartbeat-check, baby-movements, baby-moving-less]
-checked: 2026-10-29
+checked: 2026-12-13
 ---
 Wanting to hear the heartbeat for reassurance is understandable. But home fetal heart rate monitors, sometimes called dopplers, are not approved for sale in Australia and are not recommended for use at home.
 

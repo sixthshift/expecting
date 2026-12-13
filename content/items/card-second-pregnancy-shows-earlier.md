@@ -12,7 +12,7 @@ sources:
   - title: Pregnancy, Birth and Baby — Navigating a second pregnancy
     url: https://www.pregnancybirthbaby.org.au/pregnancy/nutrition-and-lifestyle/navigating-a-second-pregnancy
 related: [baby-movements, term-quickening, term-multipara, siblings]
-checked: 2026-10-29
+checked: 2026-12-13
 ---
 {% if equals($firstBaby, "no") %}Your bump might appear earlier this time, because your stomach muscles were already stretched by the last pregnancy.
 You might feel the baby move earlier too, most likely because you know the feeling now and recognise it for what it is.{% else /%}One for next time, and for comparing notes with friends on their second: in a later pregnancy the bump can appear earlier, because the stomach muscles have already been stretched once. Movement is often felt earlier too, most likely because the feeling is recognised for what it is.{% /if %}

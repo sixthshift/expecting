@@ -19,7 +19,7 @@ related: [pre-eclampsia, what-happens-at-each-visit, higher-risk-pregnancy, term
 appointment:
   - What do my blood pressure readings mean?
   - Should I take something to lower my chance of pre-eclampsia?
-checked: 2026-10-29
+checked: 2026-12-13
 ---
 Your blood pressure is checked at every antenatal visit. In pregnancy it counts as high if the top number is 140 or more, or the bottom number is 90 or more ("140 over 90"). High blood pressure is a common problem in pregnancy and usually gets better after the birth. One high reading isn't a diagnosis: it's a reason to check again and look further, because in some cases it's a sign of [pre-eclampsia](pre-eclampsia), a more serious condition. Your doctor will make a plan to check it again and look further.
 

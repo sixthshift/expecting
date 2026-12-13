@@ -17,7 +17,7 @@ sources:
   - title: Pregnancy, Birth and Baby — Foods to avoid when pregnant
     url: https://www.pregnancybirthbaby.org.au/pregnancy/nutrition-and-lifestyle/foods-to-avoid-when-pregnant
 related: [safe-fish, high-mercury-fish, canned-food, pre-packaged-sandwiches, sashimi-and-raw-fish]
-checked: 2026-10-29
+checked: 2026-12-13
 ---
 Yes. Tinned tuna and tinned salmon are both fine in pregnancy, 2 to 3 serves a week, and the same goes for fresh tuna and salmon.
 

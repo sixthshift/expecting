@@ -7,32 +7,32 @@ ask: Can the baby be hurt during the birth?
 aliases: [birth trauma baby, bruising from forceps, cephalhaematoma, broken collarbone at birth, Erb's palsy]
 weeks: [37, 42]
 stakes: medium
-summary: "About 1 in 200 babies born in Australian hospitals has a birth injury; most are minor, like scalp swelling or bruising, and get better on their own."
+summary: "Most birth injuries to a baby are minor, like scalp swelling or bruising, and get better on their own."
 sources:
   - title: Pregnancy, Birth and Baby — Birth injury to the baby
     url: https://www.pregnancybirthbaby.org.au/labour-and-birth/labour-complications/birth-injury-to-the-baby
 related: [assisted-birth, shoulder-dystocia, newborn-checks, birth-trauma, large-for-dates, breech-birth, newborn-warning-signs, six-week-check]
 appointment:
   - Is there anything about the baby's size or position you'd want to watch for at the birth?
-checked: 2026-10-29
+checked: 2026-12-13
 ---
-Having a baby in Australia is very safe, but about 1 in every 200 babies born in Australian hospitals has a birth injury (sometimes called neonatal birth trauma). Most are temporary and get better on their own. A birth injury is never due to anything you did or didn't do.
+Giving birth in Australia is generally safe, but some babies are still injured during birth each year (a birth injury is sometimes called neonatal birth trauma). Most are temporary and get better on their own. A birth injury is never due to anything you did or didn't do.
 
 ## What makes them more likely
 
-The baby not getting enough oxygen in labour (fetal distress), a [vacuum or forceps birth](assisted-birth), the baby in an unusual position, or a shoulder getting stuck ([shoulder dystocia](shoulder-dystocia)), especially with a large baby. Sometimes an injury comes from a life-saving procedure.
+A [vacuum or forceps birth](assisted-birth), the baby in an unusual position, or a shoulder getting stuck ([shoulder dystocia](shoulder-dystocia)), especially with a large baby. Sometimes an injury comes from a life-saving procedure.
 
 ## The kinds
 
-- **Scalp swelling and bruising** are the most common: soft swelling from the trip through the birth canal (caput succedaneum) or from a vacuum cup (a chignon). It usually goes in a few days.
-- **A cephalhaematoma** is bleeding between the skull bone and its covering, a raised lump that may appear a few hours after birth. Depending on its size it takes 2 weeks to 3 months to go.
+- **Scalp swelling and bruising** are the most common: soft swelling of the scalp from the trip through the birth canal or from a vacuum cup. It usually goes away on its own soon after birth.
+- **A cephalhaematoma** is bleeding between the skull and the scalp, which may look like a soft area on the baby's head. It usually goes away on its own soon after birth.
 - **Broken bones**, most often the collarbone, sometimes the upper arm, more likely after shoulder dystocia.
-- **Nerve damage.** Forceps occasionally press on the facial nerve. The nerves running from the neck down the arm (the brachial plexus) can be stretched, weakening the arm; Erb's palsy is the most common. Nerve damage in a newborn is usually temporary.
-- **Brain injury** is very rare, and can happen if the baby doesn't get enough oxygen in labour. **Brain bleeds** are rare, and more common in a very premature baby.
+- **Nerve damage.** Forceps can press on the nerves in the baby's face, causing temporary facial paralysis. Nerves in the neck and arm can be stretched, which can paralyse the arm (Erb's palsy). Nerve damage in a newborn is often temporary.
+- **Brain injury** is rare, and can happen if the baby doesn't get enough oxygen in labour or birth. **Brain bleeds** are rare, and more common if the baby is born early.
 
 ## What's checked and done
 
-A [routine check](newborn-checks) usually picks up nerve problems while you're still in hospital, and the team watches the baby's movement improve over time, sometimes with physiotherapy. Soft-tissue injuries normally need no treatment beyond watching. A broken bone may need an x-ray, and the arm or leg held still with supports or splints.
+Your healthcare team [checks the baby](newborn-checks) after birth for any paralysis, then watches for movement and function to improve over time; some babies benefit from physiotherapy. Many birth injuries are minor and heal on their own, with the team watching the baby's recovery. A broken bone may need an x-ray, and the arm or leg held still with supports or splints.
 
 Before you go home, ask what to look for with your baby's injury and who to ring about it. The general signs that a newborn needs to be seen are in [When to call about the baby](newborn-warning-signs).
 

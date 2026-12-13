@@ -13,7 +13,7 @@ sources:
   - title: Pregnancy, Birth and Baby — Acne during pregnancy
     url: https://www.pregnancybirthbaby.org.au/pregnancy/body-changes-and-anatomy/skin-changes-during-pregnancy-acne
 related: [isotretinoin, skincare-ingredients, skin-darkening, pregnancy-rash]
-checked: 2026-10-29
+checked: 2026-12-13
 ---
 ## What's usual
 

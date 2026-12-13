@@ -13,7 +13,7 @@ sources:
   - title: Pregnancy, Birth and Baby — About the placenta
     url: https://www.pregnancybirthbaby.org.au/pregnancy/body-changes-and-anatomy/about-the-placenta
 related: [the-placenta, term-third-stage, third-stage-placenta, term-anterior-placenta, term-low-lying-placenta]
-checked: 2026-10-29
+checked: 2026-12-13
 ---
 The placenta is a temporary organ that grows during pregnancy. It attaches to the wall of your uterus and, through the umbilical cord, delivers oxygen and nutrients to your baby. Once your baby is born it is no longer needed, and it is birthed too, vaginally or at a caesarean: that is the [third stage of labour](term-third-stage). The placenta and the membranes that come with it are the "afterbirth".
 
