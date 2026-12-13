@@ -222,8 +222,7 @@ massage and TENS (hospital physiotherapy pages); `term-single-umbilical-artery`
 ## Open
 
 - **Calcium** (2026-12-12): the national guidelines' calcium section is a draft (3 December 2026, consultation to 22 January 2027) that no longer recommends supplements routinely. Five places now say so (`calcium`, `pre-eclampsia`, `pregnancy-supplements`, `aspirin`, `days/14/5`). Recheck once NHMRC approves it or the draft changes.
-- **A page a person must open:** `push-present` (the ACCC's gift card page refuses automated readers; the 3-year rule from 1 November 2019 rests on it, and the entry keeps its old `checked:` date).
-- **No sources, so never checked:** the ten celebration ideas (`a-question-a-week`, `baby-shower`, `birth-announcement`, `date-nights`, `gender-reveal`, `keepsakes`, `maternity-photos`, `meal-train`, `pregnancy-bingo`, `thank-you-notes`). None states a medical or money fact.
+- **No sources, so never checked:** the eleven celebration ideas (`a-question-a-week`, `baby-shower`, `birth-announcement`, `date-nights`, `gender-reveal`, `keepsakes`, `maternity-photos`, `meal-train`, `pregnancy-bingo`, `push-present`, `thank-you-notes`). None states a medical or money fact.
 - The questions the 2026-12 fact check left for a decision are in
   `docs/library-critique/fixes/todo.txt`.
 
