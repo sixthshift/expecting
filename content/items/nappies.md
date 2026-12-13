@@ -18,6 +18,49 @@ sources:
     url: https://www.pregnancybirthbaby.org.au/dressing-a-newborn
 related: [what-you-need-for-the-baby, hospital-bag, card-first-poo-black, baby-clothes, baby-budget]
 checked: 2026-12-12
+lines:
+  - id: get-nappies
+    title: Nappies, disposable or cloth
+    hint: "55 to 70 for the first week, in the smallest size. They come in sizes, so don't stock up."
+    list: baby
+    section: changing
+    rank: 1
+  - id: get-wipes
+    title: Wipes
+    hint: "Or cotton wool or a washcloth with plain water: cheaper, and gentler on the skin."
+    list: baby
+    section: changing
+    rank: 2
+  - id: get-barrier-cream
+    title: Barrier cream, for nappy rash
+    hint: "Skip the powder."
+    list: baby
+    section: changing
+    rank: 3
+  - id: get-change-spot
+    title: Change mat or change table
+    hint: "A mat does the job. If it's a table, one with raised edges."
+    list: baby
+    section: changing
+    rank: 4
+  - id: get-nappy-bin
+    title: Bin or bucket for the dirty ones
+    hint: "Decide how you'll store and get rid of them before the first one."
+    list: baby
+    section: changing
+    rank: 5
+  - id: get-nappy-disposal-bags
+    title: Nappy disposal bags
+    hint: "Keep them out of the baby's reach: they can suffocate a baby."
+    list: baby
+    section: changing
+    maybe: true
+  - id: skip-baby-powder
+    title: Baby powder
+    hint: "Skip it: a barrier cream is what nappy rash needs."
+    list: baby
+    section: changing
+    skip: true
 ---
 Neither is the right answer, and you don't have to pick one for good: some parents swap between them as the baby grows. What you need before the birth is enough for the first week or so. Allow 8 to 10 nappies a day for a newborn.
 

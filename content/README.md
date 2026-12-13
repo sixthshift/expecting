@@ -35,6 +35,9 @@ related: [deli-meats, listeria-foods]
 lines:                           # optional: what to get, a line each on a list (src/lib/planner/lists/builtIn.ts), restating the body
   - id: get-bottles              # stable, unique across items, tasks and lines: marks point at it
     title: Bottles
+    hint: "6 to 8, one for each feed in a day."   # optional (≤ 110): how many and which size, from the body
+    maybe: true                  # optional: your call, or can wait; after the needed
+    skip: true                   # optional, instead of maybe: sold for babies, not needed or not safe; its hint says why
     list: baby                   # one of LISTS
     section: feeding             # one of its list's sections
     when: { feeding: [formula, both] }   # optional, narrows the entry's
@@ -101,7 +104,13 @@ the week may be ours, and `## When to decide` says so and why.
 
 A line restates its entry and adds nothing new: the entry was checked
 against its sources, the line wasn't. One per thing to get, on the list
-for the job (`LISTS`) and in the section it's used in. Ids are stable
+for the job (`LISTS`) and in the section it's used in. Its `hint` answers
+what you can't know standing in a shop (how many, which size, whether it
+can wait), in the body's own numbers: where the source gives none, say "a
+few", never a count of ours. A list names what parents commonly buy, not
+only what they need: a `maybe` is their call, and a `skip` is there so
+they know of it and why to leave it ("Not safe: …" only where a source
+says so). Ids are stable
 slugs, unique across items, tasks and lines, and never renamed: the marks
 point at them. A line names its entry's task only when that task is the
 getting of it. No lines on a `private` entry: a line is shared.

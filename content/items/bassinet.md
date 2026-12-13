@@ -34,6 +34,18 @@ lines:
     list: baby
     section: sleep
     maybe: true
+  - id: get-bassinet-sheets
+    title: Bassinet sheets
+    hint: "Only with a bassinet: enough to have a spare in the wash."
+    list: baby
+    section: sleep
+    maybe: true
+  - id: get-bedside-sleeper
+    title: Bedside sleeper
+    hint: "Hold it to the same tests as a bassinet: flat, firm, nothing soft inside."
+    list: baby
+    section: sleep
+    maybe: true
 ---
 Yes, set up as below, and only for the first few months: a baby moves to the cot at the first signs of rolling. A bassinet is optional. Many parents choose one because it fits beside the bed, where the baby sleeps for at least the first 6 months, and up to 12, and it can make night feeds easier. Sharing a room can halve the chance of sudden unexpected death in infancy (SUDI). A [cot](cot-and-safe-sleep-standards) in your room from the first night does the same job.
 

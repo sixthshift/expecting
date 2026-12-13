@@ -14,11 +14,12 @@ sources:
     url: https://www.pregnancybirthbaby.org.au/babies/daily-care/what-you-will-need-for-baby
   - title: Pregnancy, Birth and Baby — Pregnancy at week 31
     url: https://www.pregnancybirthbaby.org.au/pregnancy/pregnancy-stages/pregnancy-at-week-31
-related: [car-seat, cot-and-safe-sleep-standards, safe-sleep, bassinet, nappies, baby-clothes, pram, second-hand-baby-gear, baby-budget, hospital-bag, freezer-meals, help-network]
+related: [baby-shop-the-rest, car-seat, cot-and-safe-sleep-standards, safe-sleep, bassinet, nappies, baby-clothes, pram, second-hand-baby-gear, baby-budget, hospital-bag, freezer-meals, help-network]
 checked: 2026-12-12
 lines:
   - id: get-cot-sheets
-    title: Cot sheets, with a spare for the wash
+    title: Cot sheets
+    hint: "At least 2: one on the cot and a spare while it's in the wash."
     list: baby
     section: sleep
     rank: 3
@@ -27,65 +28,36 @@ lines:
     list: baby
     section: sleep
     maybe: true
-  - id: get-formula
-    title: Formula
-    list: baby
-    section: feeding
-    rank: 3
-    when: { feeding: [formula, both] }
   - id: get-breast-pump
     title: Breast pump, for expressing
+    hint: "Can wait until the baby is here: which one suits depends on why you're expressing."
     list: baby
     section: feeding
     maybe: true
     when: { feeding: [breast, both] }
-  - id: get-dummies
-    title: Dummies
-    list: baby
-    section: feeding
-    maybe: true
-  - id: get-nappies
-    title: Nappies, disposable or cloth
-    list: baby
-    section: changing
-    rank: 1
-  - id: get-change-spot
-    title: Somewhere to change nappies, like a change table
-    list: baby
-    section: changing
-    rank: 2
   - id: get-nappy-bag
     title: Nappy bag
+    hint: "Can wait until you find you need one."
     list: baby
     section: out-and-about
     maybe: true
   - id: get-baby-bath
-    title: Baby bath, or use the kitchen sink
+    title: Baby bath
+    hint: "Useful, but the kitchen sink does as well in the early weeks."
     list: baby
     section: bathing
     rank: 1
   - id: get-towels
-    title: Towels and washcloths
+    title: Towel and washcloths
+    hint: "A towel of their own and a few washcloths."
     list: baby
     section: bathing
     rank: 2
   - id: get-baby-toiletries
-    title: Toiletries for the baby
+    title: Gentle baby wash
     list: baby
     section: bathing
     rank: 3
-  - id: get-all-in-ones
-    title: All-in-ones
-    list: baby
-    section: clothes
-  - id: get-wraps
-    title: Wraps, for swaddling
-    list: baby
-    section: clothes
-  - id: get-singlets-beanies-socks
-    title: Singlets, beanies and socks for the season
-    list: baby
-    section: clothes
   - id: get-maternity-pads
     title: Maternity pads
     list: baby
@@ -133,7 +105,7 @@ Buy these if and when you find you need them. Shops will still be open.
 
 - A [breast pump](breast-pumps). Hands are enough for the first days, and which pump suits you depends on why you're expressing.
 - A [baby monitor](baby-monitor). The baby is in your room to begin with.
-- Dummies, milk storage bags, a nappy bag, toys.
+- Dummies, milk storage bags, a nappy bag, toys. [The rest of the baby shop](baby-shop-the-rest) goes through these and what to leave on the shelf.
 - A change table, a feeding chair and the rest of [the nursery](nursery). A mat and the chair you already have will do for now.
 - A [portable cot](portable-cot), until you're going somewhere.
 

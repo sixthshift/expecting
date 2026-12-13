@@ -17,10 +17,17 @@ related: [safe-sleep, cot-and-safe-sleep-standards, bassinet, nursery, baby-clot
 checked: 2026-12-12
 lines:
   - id: get-sleeping-bag
-    title: Safe sleeping bag, the right size, no hood
+    title: Baby sleeping bag, no hood
+    hint: "One in the smallest size. Buy the next size once you see how fast they grow."
     list: baby
     section: sleep
-    rank: 4
+    rank: 5
+  - id: skip-weighted-sleepwear
+    title: Weighted sleeping bags and swaddles
+    hint: "Avoid them, and any that hold the baby's arms down."
+    list: baby
+    section: sleep
+    skip: true
 ---
 A baby doesn't have to have one, but it is the simplest way to do without loose bedding: it keeps them warm with no blanket or doona that could cover the face. It also helps keep a baby on their back, and delays rolling onto the tummy during the peak age of risk for sudden unexpected death in infancy (SUDI). It is one part of [safe sleep](safe-sleep).
 

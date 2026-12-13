@@ -16,6 +16,43 @@ sources:
     url: https://www.pregnancybirthbaby.org.au/babies/daily-care/what-you-will-need-for-baby
 related: [what-you-need-for-the-baby, baby-sleeping-bag, safe-sleep, hospital-bag, nappies, second-hand-baby-gear]
 checked: 2026-12-12
+lines:
+  - id: get-all-in-ones
+    title: Jumpsuits (all-in-ones)
+    hint: "A few in 0000 (newborn) and a few in 000 (0 to 3 months)."
+    list: baby
+    section: clothes
+    rank: 1
+  - id: get-singlets-beanies-socks
+    title: Singlets or bodysuits, beanies and socks
+    hint: "A few of each for the season, in 0000 and 000."
+    list: baby
+    section: clothes
+    rank: 2
+  - id: get-wraps
+    title: Wraps, muslin or cotton
+    hint: "A couple, for swaddling in the first weeks."
+    list: baby
+    section: clothes
+    rank: 3
+  - id: get-cardigan
+    title: Cardigan or jacket, for the cold
+    hint: "Layers you can take off: as a guide, one more than you're comfortable in."
+    list: baby
+    section: clothes
+    maybe: true
+  - id: get-sun-hat
+    title: Sun hat
+    hint: "For outside in summer. Sunscreen isn't recommended under 6 months."
+    list: baby
+    section: clothes
+    maybe: true
+  - id: get-scratch-mittens
+    title: Mittens and bootees
+    hint: "Check them for loops or loose threads that could wind around a finger or toe."
+    list: baby
+    section: clothes
+    maybe: true
 ---
 A few things in each size is enough, because babies grow fast. How many depends on how often you can wash, where you live and the season the baby is born in.
 

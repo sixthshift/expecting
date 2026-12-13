@@ -20,6 +20,14 @@ related: [breastfeeding-first-week, breastfeeding-help, tongue-tie, breast-pumps
 appointment:
   - Can someone check how the baby is attaching, because feeding hurts?
 checked: 2026-12-12
+lines:
+  - id: skip-nipple-shields
+    title: Nipple shields
+    hint: "Not to have ready: talk to a lactation consultant before using one."
+    list: baby
+    section: feeding
+    skip: true
+    when: { feeding: [breast, both] }
 ---
 Some soreness is part of the first days. Pain that lasts is not something to put up with: it nearly always has a cause that someone can help you fix.
 

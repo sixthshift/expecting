@@ -103,6 +103,19 @@ test("in a section, the ranked first by rank, then the unranked, then the maybes
   expect(sleep!.lines.map((l) => l.id)).toEqual(["cot", "sheets", "bag", "bassinet", "monitor"]);
 });
 
+test("a maybe and a line to skip aren't counted until one of you marks them, and the skips come last", () => {
+  const lines = [line("bumpers", "baby", "sleep", { skip: true }), line("monitor", "baby", "sleep", { maybe: true }), line("cot", "baby", "sleep")];
+  const [sleep] = sectionsOf("baby", lines, {}).sections;
+  expect(sleep!.lines.map((l) => l.id)).toEqual(["cot", "monitor", "bumpers"]);
+  expect(sleep!.kind).toEqual({ monitor: "maybe", bumpers: "skip" });
+  expect(listsOf(lines, [], {})[0]).toMatchObject({ left: 1, total: 1, next: ["cot"] });
+  const marked = { bumpers: mark("bumpers", "got"), monitor: mark("monitor", "arranged") };
+  // Taken up, they join the ones it asks for; ticked during this visit, they keep their place.
+  expect(sectionsOf("baby", lines, marked).sections[0]!.kind).toEqual({});
+  expect(sectionsOf("baby", lines, marked, new Set(["bumpers"])).sections[0]!.kind).toEqual({ bumpers: "skip" });
+  expect(listsOf(lines, [], marked)[0]).toMatchObject({ left: 2, arranged: 1, got: 1, total: 3 });
+});
+
 test("a list's sections in its order, your loose lines under Also, and the not-needed apart", () => {
   const lines = [
     line("pram", "baby", "out-and-about"),
@@ -122,7 +135,7 @@ test("a list's sections in its order, your loose lines under Also, and the not-n
 
 test("a list of your own has one part, with no heading", () => {
   const { sections } = sectionsOf("own-1", [line("a", "own-1", null), line("b", "own-1", null)], {});
-  expect(sections).toEqual([{ key: null, title: null, lines: [line("a", "own-1", null), line("b", "own-1", null)], got: 0 }]);
+  expect(sections).toEqual([{ key: null, title: null, lines: [line("a", "own-1", null), line("b", "own-1", null)], got: 0, kind: {} }]);
 });
 
 test("what's left, in the list's words", () => {

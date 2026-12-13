@@ -21,6 +21,13 @@ tasks:
     title: Ask your midwife or doctor whether to express colostrum
     due: 36
     who: carrying
+lines:
+  - id: get-colostrum-syringes
+    title: Syringes, for colostrum
+    hint: "Only if your midwife says to express before the birth: ask them for syringes then."
+    list: baby
+    section: feeding
+    maybe: true
 ---
 For most people it's optional; for some it's well worth doing; for a few it isn't safe. So ask your midwife or doctor first, and don't start before 36 weeks, because stimulating the breasts may trigger labour.
 

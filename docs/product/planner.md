@@ -187,8 +187,9 @@ still to get and tick it off together in a shop.
 - **The Planner's, not a pillar of its own.** Getting things is doing
   things, and the Planner already holds what to do and when.
 - **One list per job,** not one big list and not a list per topic: you use
-  a list in one place at one moment. Topics (sleep, feeding, out and about,
-  for you) are sections inside it.
+  a list in one place at one moment. Topics (sleep, out and about, feeding,
+  changing, bathing and care, baby clothes, play and settling, around the
+  home, for her) are sections inside it.
   - **To have ready:** everything to have at home before the baby comes,
     for the baby and for her. Named for its job, not a time: "Before the
     birth" is also the run-up's last stage, and every list is before the
@@ -200,7 +201,7 @@ still to get and tick it off together in a shop.
 - **The lines come from the Library,** each restating its entry and
   linking back for the why (standards, second hand, how many). Tailored
   like everything else: a line shows only while its entry does, and the
-  formula only unless you've said breastfeeding, the pump only unless you've said formula, and a cot for each baby with twins or more. Bottles are for everyone: expressed milk goes in one too. The feeding
+  formula only unless you've said breastfeeding, the pump only unless you've said formula, and a cot for each baby with twins or more. Bottles are for everyone, saying they can wait if you're only breastfeeding: expressed milk goes in one too, and a list with no bottles on it reads as a list with a hole in it. The feeding
   question is only about what to get, and never steers the choice.
 - **Shop words, the essentials first.** A line is what you'd ask for in a
   shop ("Car seat, rear-facing, fitted", "Pram"), never a standard's
@@ -208,6 +209,35 @@ still to get and tick it off together in a shop.
   first, in the order a line's `rank` gives; the nice-to-haves (a
   bassinet, a monitor, a sling) come after, marked "Maybe" until one of
   you marks them, rather than "if you'd like one" on each.
+- **How many, and which size.** The big things (a pram, a cot) need only
+  their name. The small ones are where a shop stops you: how many cot
+  sheets, which size of nappy or jumpsuit for a baby nobody has met. So a
+  line can carry a hint under its title, in its entry's own numbers ("55
+  to 70 for the first week, in the smallest size", "A few in 0000
+  (newborn) and a few in 000"), and says so when something can wait until
+  the baby is here. Where the source gives no count it says "a few", not
+  a number of ours. The hint goes once the line is got.
+- **The whole shop, not only what you need.** A list of only the
+  essentials leaves you guessing about everything else on the shelf: is a
+  bottle warmer a thing we forgot, or a thing nobody needs? So the list
+  names what parents commonly buy, within reason, in three kinds: needed,
+  "Maybe" (your call, or can wait), and "You can skip this", each saying
+  why in its hint, the unsafe ones (cot bumpers, sleep positioners, amber
+  necklaces) plainly. In a section the needed come first, as rows; under them
+  the maybes and the ones to skip are two folds, each naming what's in it
+  while shut ("Maybe (10): Dummies · Feeding pillow · Bibs…"), so you
+  learn they exist without scrolling past forty rows in a shop. A
+  section has no count of its own (it read as wrong beside rows it didn't
+  count); the list's heading says what's left. One you mark joins
+  those rows at the next visit. One to skip isn't shown
+  under Just what's left, and can still be ticked if you buy it anyway.
+  Only the needed are counted ("9 to get"), plus any maybe or skip one of
+  you has marked: a list of 120 lines that said "85 to get" would be the
+  shop's list, not yours. Coverage is checked against what baby shops
+  sell (Baby Bunting's, Baby Kingdom's and Chemist Warehouse's categories,
+  December 2026), leaving out what's only for toddlers. Where no source
+  speaks to a thing, its hint only says what it's for. Most of the why is
+  one entry, The rest of the baby shop.
 - **Your own lines** go on any list, for what Expecting couldn't know. A
   built-in line can't be deleted, but it can be not needed: folded at the
   foot, and brought back.

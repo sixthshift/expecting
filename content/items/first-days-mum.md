@@ -30,6 +30,30 @@ lines:
     list: baby
     section: for-you
     rank: 2
+  - id: get-ice-pack
+    title: Ice pack
+    hint: "For a tender vulva in the first days."
+    list: baby
+    section: for-you
+    maybe: true
+  - id: get-warm-pack
+    title: Warm pack
+    hint: "On your tummy, for afterpains."
+    list: baby
+    section: for-you
+    maybe: true
+  - id: get-pain-relief
+    title: Paracetamol
+    hint: "For afterpains, 30 minutes before a feed. Ask your midwife what else suits you."
+    list: baby
+    section: for-you
+    maybe: true
+  - id: skip-laxatives
+    title: Laxatives
+    hint: "Only if your midwife suggests them: fruit, vegetables, wholegrains and water first."
+    list: baby
+    section: for-you
+    skip: true
 ---
 After the birth you may feel elated, exhausted, emotionally drained, or all of them at once. That's normal: you've just been through a big, life-changing event.
 

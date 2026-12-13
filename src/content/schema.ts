@@ -187,6 +187,10 @@ export const indexSchema = z
             rank: z.number().int().min(1).max(99).optional(),
             /** Nice to have, not needed: shown as a maybe, after the rest. */
             maybe: z.literal(true).optional(),
+            /** Sold for babies but not needed, or not safe: listed so you know of it, saying why in its hint; counted only once one of you marks it. */
+            skip: z.literal(true).optional(),
+            /** How many and which size, in a line under the title, from the entry's body: what you can't know in a shop. */
+            hint: z.string().min(1).max(110).optional(),
           })
           .strict()
       )
@@ -206,6 +210,8 @@ export const indexSchema = z
           message: `"${line.section}" is not a section of ${line.list}: ${Object.keys(list.sections).join(", ")}`,
         });
       }
+      if (line.skip && line.maybe) ctx.addIssue({ code: "custom", path: ["lines", i, "skip"], message: "a line is a maybe or one to skip, not both" });
+      if (line.skip && line.hint === undefined) ctx.addIssue({ code: "custom", path: ["lines", i, "hint"], message: "a line to skip says why in its hint" });
       if (line.task !== undefined && !fm.tasks.some((t) => t.id === line.task)) {
         ctx.addIssue({ code: "custom", path: ["lines", i, "task"], message: `"${line.task}" is not one of this item's tasks` });
       }
@@ -342,6 +348,10 @@ export type Line = {
   rank?: number;
   /** Nice to have, not needed: after the rest of its section, marked as a maybe. */
   maybe?: boolean;
+  /** Sold for babies but not needed, or not safe: last in its section, saying why, and not counted until marked. */
+  skip?: boolean;
+  /** How many and which size, in a line under its title; none on your own. */
+  hint?: string;
   /** The item it comes from; null for your own. */
   itemId: string | null;
   origin: "built-in" | "own";

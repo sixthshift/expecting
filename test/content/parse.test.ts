@@ -199,9 +199,23 @@ describe("lines", () => {
       /"pack-hospital-bag" is not one of this item's tasks/,
     ],
     ["a when on no answer", line("    list: baby\n    section: sleep\n    when: { feeding: bottle }"), "", /"bottle" is not an answer to feeding/],
+    ["a line to skip that doesn't say why", line("    list: baby\n    section: sleep\n    skip: true"), "", /a line to skip says why/],
+    [
+      "a line both a maybe and one to skip",
+      line('    list: baby\n    section: sleep\n    skip: true\n    maybe: true\n    hint: "No."'),
+      "",
+      /a maybe or one to skip, not both/,
+    ],
     ["a line on a private entry", line("    list: baby\n    section: sleep"), "\nprivate: true", /a private entry has no lines/],
   ])("rejects %s", (_name, lines, extra, message) => {
     expect(() => parseItem(RSV, withLines(lines, extra))).toThrow(message);
+  });
+
+  test("a line keeps its hint, and has none unless written", () => {
+    const hinted = parseItem(RSV, withLines('  - id: get-x\n    title: X\n    hint: "At least 2."\n    list: baby\n    section: sleep'));
+    expect(hinted.lines[0]!.hint).toBe("At least 2.");
+    const bare = parseItem(RSV, withLines("  - id: get-x\n    title: X\n    list: baby\n    section: sleep"));
+    expect("hint" in bare.lines[0]!).toBe(false);
   });
 
   test("a line's id is unique across items, tasks and lines", () => {

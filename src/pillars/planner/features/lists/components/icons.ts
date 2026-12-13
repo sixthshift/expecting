@@ -4,6 +4,7 @@ import {
   Car,
   CookingPot,
   Heart,
+  House,
   Layers,
   ListTodo,
   type LucideIcon,
@@ -14,6 +15,7 @@ import {
   ShoppingBasket,
   Snowflake,
   Sparkles,
+  ToyBrick,
 } from "lucide-react";
 
 /** Each built-in list's icon; your own lists share one. */
@@ -27,6 +29,8 @@ const SECTION_ICONS: Record<string, LucideIcon> = {
   changing: Layers,
   bathing: Bath,
   clothes: Shirt,
+  play: ToyBrick,
+  home: House,
   "for-you": Heart,
   pantry: ShoppingBasket,
   kit: Package,

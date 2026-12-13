@@ -22,6 +22,42 @@ related: [breast-formula-or-both, feeding-plan, first-feed, partner-and-feeding,
 appointment:
   - What should we bring to the hospital if we plan to formula feed?
 checked: 2026-12-12
+lines:
+  - id: get-formula
+    title: Formula
+    hint: "Stage 1, cow's-milk based, marked suitable from birth. Price says nothing about quality."
+    list: baby
+    section: feeding
+    rank: 3
+    when: { feeding: [formula, both] }
+  - id: get-bottle-brush
+    title: Bottle brush
+    hint: "Kept only for the bottles."
+    list: baby
+    section: feeding
+    rank: 4
+    when: { feeding: [formula, both] }
+  - id: get-steam-steriliser
+    title: Steam steriliser, electric or microwave
+    hint: "Quicker than boiling, which a saucepan does for nothing."
+    list: baby
+    section: feeding
+    maybe: true
+    when: { feeding: [formula, both] }
+  - id: get-sterilising-tablets
+    title: Sterilising tablets or liquid
+    hint: "The third way to sterilise, after boiling and steam."
+    list: baby
+    section: feeding
+    maybe: true
+    when: { feeding: [formula, both] }
+  - id: get-formula-machine
+    title: Formula-making machine
+    hint: "Your call: a saucepan, cooled boiled water and levelled scoops make a bottle without one."
+    list: baby
+    section: feeding
+    maybe: true
+    when: { feeding: [formula, both] }
 ---
 Formula is a safe way to feed a baby from the first day, and babies fed on it grow and thrive. It takes a bit of kit and a routine you can do half asleep, and both of you can learn it before the birth.
 

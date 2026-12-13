@@ -15,7 +15,7 @@ test("To have ready: a line ticked got, another arranged with a few words, kept 
   await nappies.click();
   await expect(nappies).toBeChecked();
 
-  await page.getByRole("button", { name: "Change: Pram" }).click();
+  await page.getByRole("button", { name: "Change: Pram", exact: true }).click();
   const sheet = page.getByRole("dialog");
   await sheet.getByRole("radio", { name: "Arranged" }).click();
   await sheet.getByRole("textbox", { name: "A few words" }).fill("Mum's lending hers");

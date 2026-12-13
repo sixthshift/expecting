@@ -279,7 +279,7 @@ export function plannerTools({ ctx, act, read, keep }: Tools) {
     {
       title: "Lists of what to get",
       description:
-        "The lists of what to get (to have ready, freezer meals, the hospital bag, and your own): without a list id, each list and how far along it is; with one, its lines by section (each section's key, for add_line), each to get, arranged, got or not needed.",
+        "The lists of what to get (to have ready, freezer meals, the hospital bag, and your own): without a list id, each list and how far along it is; with one, its lines by section (each section's key, for add_line), each to get, arranged, got or not needed, with its hint (how many, which size) and whether it is only a maybe, or one to skip (sold for babies, not needed or not safe: the hint says why).",
       inputSchema: { list: z.string().max(100).optional() },
     },
     ({ list }) => {
@@ -297,6 +297,9 @@ export function plannerTools({ ctx, act, read, keep }: Tools) {
           lines: s.lines.map((l) => ({
             id: l.id,
             title: l.title,
+            hint: l.hint ?? null,
+            maybe: l.maybe === true,
+            skip: l.skip === true,
             state: marks[l.id]?.state ?? "to-get",
             how: marks[l.id]?.how ?? null,
             note: marks[l.id]?.note ?? null,

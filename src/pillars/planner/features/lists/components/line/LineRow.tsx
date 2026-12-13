@@ -16,9 +16,9 @@ export type LineTask = { label: string; soon: boolean; done: boolean };
 
 /**
  * One line with its tick: got, or back to still to get (keeping its words).
- * Under it, where it's up to as a badge and who set it, its words, its
- * task's when (warning-coloured once it's close), and "Maybe" on a
- * nice-to-have nobody has marked yet. A got line fades. The button opens
+ * Under it, its hint (how many, which size) until it's got, then where it's up to as a badge and who set it, its words, its
+ * task's when (warning-coloured once it's close). One to skip is quieter
+ * until marked (its section says which are maybes and which to skip). A got line fades. The button opens
  * the rest.
  */
 export function LineRow({
@@ -48,8 +48,9 @@ export function LineRow({
   const state =
     mark?.state === "got" ? (mark.how ? HOWS[mark.how] : null) : mark?.state === "arranged" || mark?.state === "not-needed" ? words[mark.state] : null;
   const showTask = task && !got;
-  const maybe = line.maybe === true && !mark;
-  const anything = state || mark?.note || showTask || maybe;
+  const hint = got || mark?.state === "not-needed" ? null : (line.hint ?? null);
+  const skip = line.skip === true && !mark?.state;
+  const anything = state || mark?.note || showTask;
 
   return (
     <div className="flex items-start gap-1 border-t border-border-subtle py-1 first:border-t-0">
@@ -57,19 +58,19 @@ export function LineRow({
         <Checkbox
           checked={got}
           onCheckedChange={tick}
-          label={<span className={cn("text-fg-strong", got && "text-fg-subtle line-through")}>{line.title}</span>}
+          label={<span className={cn(skip ? "text-fg-normal" : "text-fg-strong", got && "text-fg-subtle line-through")}>{line.title}</span>}
           labelClassName="flex-1 min-h-11 items-center"
           className="shrink-0"
         />
+        {hint ? <p className={cn("-mt-2 pl-9 text-sm text-fg-subtle", anything ? "pb-2" : "pb-2.5")}>{hint}</p> : null}
         {anything ? (
-          <div className={cn("-mt-1 flex flex-wrap items-center gap-x-2 gap-y-1 pb-2 pl-9 text-xs text-fg-subtle", got && "opacity-70")}>
+          <div className={cn(hint ? "" : "-mt-1", "flex flex-wrap items-center gap-x-2 gap-y-1 pb-2 pl-9 text-xs text-fg-subtle", got && "opacity-70")}>
             {state ? (
               <Badge size="sm" variant="soft" intent={mark?.state === "arranged" ? "brand" : "neutral"}>
                 {state}
               </Badge>
             ) : null}
             {state && by ? <span>{by}</span> : null}
-            {maybe ? <span>Maybe</span> : null}
             {mark?.note ? <span className="text-fg-normal">“{mark.note}”</span> : null}
             {showTask ? (
               task.done ? (

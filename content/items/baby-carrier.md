@@ -16,6 +16,7 @@ checked: 2026-12-12
 lines:
   - id: get-baby-carrier
     title: Sling or baby carrier
+    hint: "Can wait. Not a pouch the baby lies curled in, and go by the maker's age and weight limits."
     list: baby
     section: out-and-about
     maybe: true

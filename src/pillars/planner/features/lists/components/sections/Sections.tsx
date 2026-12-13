@@ -13,7 +13,10 @@ export function Sections() {
   const { data: marks } = useListsQuery({ select: (l) => l.marks });
   const { sections, notNeeded } = sectionsOf(listId, lines, marks, tickedHere);
   const shown = sections
-    .map((s) => ({ ...s, lines: leftOnly ? s.lines.filter((l) => isLeft(marks[l.id]) || tickedHere.has(l.id)) : s.lines }))
+    .map((s) => ({
+      ...s,
+      lines: leftOnly ? s.lines.filter((l) => (!(l.skip && !marks[l.id]?.state) && isLeft(marks[l.id])) || tickedHere.has(l.id)) : s.lines,
+    }))
     .filter((s) => s.lines.length > 0);
   return (
     <div className="flex flex-col gap-4">
@@ -21,11 +24,7 @@ export function Sections() {
       {shown.length > 0 ? (
         <div className="gap-4 desktop:columns-2 desktop:2xl:columns-3">
           {shown.map((section) => (
-            <SectionCard
-              key={section.key ?? "yours"}
-              section={section}
-              total={sections.find((s) => s.key === section.key)?.lines.length ?? section.lines.length}
-            />
+            <SectionCard key={section.key ?? "yours"} section={section} />
           ))}
         </div>
       ) : null}

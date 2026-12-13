@@ -129,6 +129,8 @@ function toItem(fm: IndexFrontmatter, variables: string[]): Item {
       taskId: l.task ?? null,
       ...(l.rank === undefined ? {} : { rank: l.rank }),
       ...(l.maybe ? { maybe: true } : {}),
+      ...(l.skip ? { skip: true } : {}),
+      ...(l.hint === undefined ? {} : { hint: l.hint }),
       itemId: fm.id,
       origin: "built-in" as const,
     })),

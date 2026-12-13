@@ -33,6 +33,11 @@ export function tailorLines(items: readonly Item[], facts: Facts, own: readonly 
   return [...items.flatMap((i) => i.lines).filter((l) => applies(l.when, facts)), ...own.map(ownLine)];
 }
 
+/** Whether a line is counted: a maybe and one to skip aren't, until one of you marks it, so "9 to get" is what's needed and what you've chosen. */
+export function counts(line: Line, mark: Mark | undefined): boolean {
+  return !(line.skip || line.maybe) || Boolean(mark?.state);
+}
+
 /** Still to get: no state, or arranged and not yet here. */
 export function isLeft(mark: Mark | undefined): boolean {
   return !mark?.state || mark.state === "arranged";

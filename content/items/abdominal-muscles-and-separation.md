@@ -21,6 +21,13 @@ appointment:
   - Can you check whether my tummy muscles have separated?
   - Should I see a women's health physio?
 checked: 2026-12-12
+lines:
+  - id: get-support-brace
+    title: Support brace or firm support underwear
+    hint: "Can help your back if your tummy muscles have separated."
+    list: baby
+    section: for-you
+    maybe: true
 ---
 Yes, in a way. The two long muscles that run down the middle of your tummy, the "six-pack" pair, can move apart. It's common, it doesn't hurt, it's a natural adaptation to a growing baby, and it often closes again in the weeks and months after the birth.
 

@@ -21,6 +21,12 @@ lines:
     list: baby
     section: out-and-about
     rank: 2
+  - id: skip-pram-hooks
+    title: Pram hooks and organisers
+    hint: "Heavy bags on the handles can tip the pram. Use the tray underneath."
+    list: baby
+    section: out-and-about
+    skip: true
 ---
 Four things in the shop: a 5-point harness, a tether strap on the handle, red parking brakes the child can't reach, and, for a newborn, a seat or bassinet that lies flat. The rest is how it pushes, how it folds and whether it fits your car boot, so take the car. There's no deadline as there is for [the car seat](car-seat), but most people want one ready for the first weeks, and it's one of the things you can borrow or [buy second-hand](second-hand-baby-gear).
 

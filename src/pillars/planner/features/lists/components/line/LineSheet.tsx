@@ -46,6 +46,7 @@ export function LineSheet({ line, mark, onClose }: { line: Line; mark: Mark | un
     <DetailSheet title={line.title} label={line.title} onClose={onClose}>
       <form onSubmit={submit} className="flex flex-col gap-4">
         {own ? <TextInput value={title} onChange={(e) => setTitle(e.target.value)} aria-label="What it is" maxLength={200} /> : null}
+        {line.hint ? <p className="text-sm text-fg-normal">{line.hint}</p> : null}
         <ToggleGroup
           type="single"
           appearance="separate"

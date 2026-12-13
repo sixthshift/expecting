@@ -3,7 +3,7 @@
 
 import type { Line } from "../../../content/schema";
 import { isApart, LISTS, wordsFor } from "./builtIn";
-import { isLeft, type Mark, type OwnList } from "./lines";
+import { counts, isLeft, type Mark, type OwnList } from "./lines";
 import { sectionsOf } from "./sections";
 
 /** A list, as the lists page shows it. */
@@ -32,7 +32,7 @@ const PREVIEW = 2;
 export function listsOf(lines: readonly Line[], own: readonly OwnList[], marks: Readonly<Record<string, Mark>>): ListSummary[] {
   const count = (id: string) => {
     const { sections } = sectionsOf(id, lines, marks);
-    const on = sections.flatMap((s) => s.lines);
+    const on = sections.flatMap((s) => s.lines).filter((l) => counts(l, marks[l.id]));
     const left = on.filter((l) => isLeft(marks[l.id]));
     return {
       left: left.length,

@@ -32,6 +32,31 @@ tasks:
     due: 35
     keeps: { first: cot-up }
 checked: 2026-12-12
+lines:
+  - id: get-nursery-storage
+    title: Drawers for the baby's clothes
+    hint: "Or part of a wardrobe, so the clothes are in one place."
+    list: baby
+    section: sleep
+    maybe: true
+  - id: get-cot-mobile
+    title: Cot mobile
+    hint: "Only where the baby can't reach it."
+    list: baby
+    section: sleep
+    maybe: true
+  - id: get-feeding-chair
+    title: Feeding chair or glider
+    hint: "A comfortable chair you already have will do for now, with something for your feet."
+    list: baby
+    section: feeding
+    maybe: true
+  - id: get-nappy-caddy
+    title: Nappy caddy
+    hint: "Keeps nappies, wipes and clean clothes within arm's reach of where you change."
+    list: baby
+    section: changing
+    maybe: true
 ---
 The surprise: the baby won't sleep in the nursery for a while. The safest place for them is their own cot or bassinet in your room, for at least the first 6 months, and up to 12. So the one deadline is the cot, in your bedroom, and the nursery can begin as the room where you change, feed and keep the clothes.
 

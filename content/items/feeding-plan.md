@@ -15,6 +15,8 @@ sources:
     url: https://www.pregnancybirthbaby.org.au/babies/feeding-and-nutrition/breastfeeding-your-baby
   - title: Pregnancy, Birth and Baby — Mixed feeding
     url: https://www.pregnancybirthbaby.org.au/babies/feeding-and-nutrition/mixed-feeding
+  - title: Pregnancy, Birth and Baby — Bottle feeding your baby
+    url: https://www.pregnancybirthbaby.org.au/babies/feeding-and-nutrition/bottle-feeding-your-baby
   - title: Pregnancy, Birth and Baby — Cleaning and sterilising baby bottles
     url: https://www.pregnancybirthbaby.org.au/babies/feeding-and-nutrition/cleaning-and-sterilising-baby-bottles
 related: [breast-formula-or-both, breastfeeding-first-week, breastfeeding-help, formula-feeding, breast-pumps, antenatal-expressing, partner-and-feeding, first-feed, numbers-to-save]
@@ -25,13 +27,14 @@ tasks:
     due: 36
 lines:
   - id: get-bottles
-    title: Bottles
+    title: Bottles and slow-flow teats
+    hint: "6 to 8, one for each feed in a day. Only breastfeeding? These can wait."
     list: baby
     section: feeding
     rank: 1
-    when: { feeding: [formula, both] }
   - id: get-sterilising-gear
     title: Sterilising gear for the bottles
+    hint: "A big saucepan with a lid is enough; a steam steriliser is quicker."
     list: baby
     section: feeding
     rank: 2
@@ -55,7 +58,7 @@ If you plan to formula feed, plan B is smaller: know [how to make a bottle safel
 
 ## What to get, and what to leave
 
-- **Bottles, and a way to sterilise them,** if you'll use formula or bottles of expressed milk. Bottles are washed and sterilised until the baby is 12 months old. If you plan to breastfeed only, you can leave these off the list.
+- **Bottles, and a way to sterilise them,** if you'll use formula or bottles of expressed milk. A newborn has 6 to 8 feeds in 24 hours, so that many bottles saves washing up in the night; get slow-flow teats for a newborn. A big saucepan with a lid is enough to sterilise them, and a steam steriliser is quicker. Bottles are washed and sterilised until the baby is 12 months old. If you plan to breastfeed only, you can leave these off the list.
 - **A breast pump** is a purchase that can wait until the baby is here: [Breast pumps](breast-pumps).
 - **Colostrum.** Whether to express and store some before the birth is a question for your midwife, and has its own entry: [Expressing colostrum before the birth](antenatal-expressing).
 
