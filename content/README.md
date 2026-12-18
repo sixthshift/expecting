@@ -166,6 +166,21 @@ card, a read each day after, out so far, today's showing, one card at a time. A 
 Library from where you are now: a short piece about this stage, built from
 entries that were already checked, ending in links to them.
 
+**New every day.** Two parents read the day by day in order, every day, and
+remember. Read the pregnancy as they do (the note, +1 to +6, the next note)
+and every piece tells them something they haven't been told: not the same
+fact in other words, not the same warning, not the same "why now", and not
+what Home's "Nobody tells you" card has said. `test/content/repeats.test.ts`
+reads it in that order and fails on a run of 8 words already read (but runs
+naming who to call) and on an entry two reads open; it catches the copied
+sentence, not the retold fact, so check that by reading what came before.
+The week notes keep the same rule: each section says what's new this week,
+a discomfort is named again only when something about it changes, and each
+booking or job is named once in the notes, in its week (To do carries the
+reminders). A note stays true to its own `source:`: cut freely, add only
+from that page. The one repeat on purpose: a line on the baby's movements in
+the notes for 28, 32, 36 and 40 to 42.
+
 ```yaml
 ---
 title: What the scan is looking at   # a few words, sentence case; what it's about, not a teaser
@@ -181,6 +196,9 @@ read: [morphology-scan]              # 1–3 entry ids: the links under it
   gives a red flag for, carry the flag in the entry's own urgency and words
   (call 000 / contact your hospital now / see your doctor), every level of it
   that applies, or leave that subject out. Never softer, never stronger.
+  A flag is told whole once, in the read whose subject it is (bleeding and
+  pain early at 4, preterm labour at 24, when to call in labour at 37);
+  other reads leave that subject out rather than tell it again.
 - **About this week.** Why now: what's happening to the baby or the body
   around now, the scan or test due, what's about to start. Something that's
   true for any week goes in the week where it first matters or is most
@@ -189,9 +207,9 @@ read: [morphology-scan]              # 1–3 entry ids: the links under it
   read at 39).
 - **Not the week's note again,** and not a task: To do already says what to
   book. A read can say what something is like; it doesn't tell you to do it.
-- **Each entry once, ideally.** An entry opens one read across the
-  pregnancy, in its most timely week; two only for different angles weeks
-  apart.
+- **Each entry once.** An entry opens one read across the pregnancy, in
+  its most timely week (the test checks). A card a read opens is never a
+  week's "Nobody tells you" (`headsUps` skips it), so a read may open one.
 - **Never** a private entry, a hard topic (loss, mental health, special
   circumstances) or an extra's entry: reads come unasked. The test checks.
 - **Read by both of you.** "You" is the pregnant parent, as in the entries;

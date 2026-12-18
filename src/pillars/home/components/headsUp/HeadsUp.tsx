@@ -1,15 +1,19 @@
 import { Lightbulb } from "lucide-react";
 import { useMemo } from "react";
+import { dayReads } from "../../../../content";
 import { headsUps } from "../../../../lib/library/home";
 import { ItemLink } from "../../../library/components/itemLink/ItemLink";
 import { useItems } from "../../../library/hooks/useItems";
 import { useHomePage } from "../../contexts/HomePageContext";
 
-/** The week's heads-up: one of the things nobody tells you (`headsUps` in src/lib/library/home.ts), read without opening. */
+/** What the day reads open: a card one of them opens isn't a heads-up too. */
+const opened = new Set(dayReads.flatMap((r) => r.read));
+
+/** The week's heads-up: one of the things nobody tells you (`headsUps` in src/lib/library/home.ts), read without opening, and never one the day by day opens. */
 export function HeadsUp() {
   const { week } = useHomePage();
   const items = useItems();
-  const cards = useMemo(() => headsUps(items), [items]);
+  const cards = useMemo(() => headsUps(items, opened), [items]);
   const card = week === null ? undefined : cards.get(week);
   if (!card) return null;
   return (

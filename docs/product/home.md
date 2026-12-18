@@ -81,12 +81,15 @@ Week 30"), so a peek at another week says which.
   Library knows far more about each stage than the note has room for, and
   most of it has windows too wide (weeks 1 to 42) to ever be brought up on
   a week. A week gone shows all seven; a week to come, its note. Never a
-  private entry, a hard topic or an extra's. How one is written is
+  private entry, a hard topic or an extra's. Read in order, every piece
+  is new: it's read every day, and what you've read before loses you fast,
+  so no fact, warning or subject is told twice across the 42 weeks (a test
+  holds the copied sentence out). How one is written is
   `content/README.md`, Writing a day's read.
 - **One heads-up a week:** a "nobody tells you" card, under the note.
   Walking the weeks in order, each takes the card covering it that started
   nearest and hasn't been taken, so both phones see the same card all week
-  and none repeats.
+  and none repeats. Never a card a day read opens: you'd read it twice.
 - **Worth knowing:** what starts this week and belongs to it, meaning it
   asks something of you or its window is twelve weeks or less (longer
   windows are any time, so they stay in the Library). High stakes first,

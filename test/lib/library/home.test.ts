@@ -46,12 +46,20 @@ describe("heads-ups", () => {
     ({ ...item(id, from, "body"), to, type: "card", surprise: true, ...over }) as DatedItem;
 
   test("a card a week, the one that started nearest, none twice", () => {
-    const ups = headsUps([card("any-time", 1, 42), card("from-twenty", 20, 30), card("also-twenty", 20, 21, { stakes: "high" })]);
+    const ups = headsUps([card("any-time", 1, 42), card("from-twenty", 20, 30), card("also-twenty", 20, 21, { stakes: "high" })], new Set());
     expect([1, 19, 20, 21, 22, 23].map((w) => ups.get(w)?.id)).toEqual(["any-time", undefined, "also-twenty", "from-twenty", undefined, undefined]);
   });
 
   test("never a hard topic or a private card, nor anything but a card", () => {
-    const ups = headsUps([card("loss", 5, 5, { topic: "loss" }), card("safety", 5, 5, { private: true }), { ...card("guide", 5, 5), type: "guide" }]);
+    const ups = headsUps(
+      [card("loss", 5, 5, { topic: "loss" }), card("safety", 5, 5, { private: true }), { ...card("guide", 5, 5), type: "guide" }],
+      new Set()
+    );
     expect(ups.size).toBe(0);
+  });
+
+  test("never a card a day read opens", () => {
+    const ups = headsUps([card("read-already", 5, 5), card("not-yet", 5, 6)], new Set(["read-already"]));
+    expect([5, 6].map((w) => ups.get(w)?.id)).toEqual(["not-yet", undefined]);
   });
 });

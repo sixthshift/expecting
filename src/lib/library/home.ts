@@ -35,10 +35,11 @@ export function worthKnowing(items: readonly Item[], week: Week): DatedItem[] {
  * One of the things nobody tells you for each week, the same on both phones: walking
  * the weeks in order, each takes, of the cards covering it not yet taken, the one that
  * started nearest (then higher stakes, then by id). So none repeats, and a card tends
- * to come up in the week it starts. A week with none left has none.
+ * to come up in the week it starts. A week with none left has none. Never a card in
+ * `opened`, the entries the day reads open: the day by day has already told you.
  */
-export function headsUps(items: readonly Item[]): Map<Week, DatedItem> {
-  const cards = items.filter((i): i is DatedItem => i.type === "card" && isDated(i) && unasked(i));
+export function headsUps(items: readonly Item[], opened: ReadonlySet<string>): Map<Week, DatedItem> {
+  const cards = items.filter((i): i is DatedItem => i.type === "card" && isDated(i) && unasked(i) && !opened.has(i.id));
   const taken = new Set<string>();
   const byWeek = new Map<Week, DatedItem>();
   for (const week of allWeeks()) {
