@@ -157,10 +157,10 @@ The routes nest as their folders do. A pillar's `routes/` holds its own
 route, a path only (`path: "journal"`, no component, so nothing wraps its
 pages: each draws its own `PillarLayout`), its pages as its children (its
 index at `/`), and an `index.ts` that puts the subtree together, its
-features' subtrees included (`plannerRoutes` adds the lists' and the
-chart's, from `planner/features/{lists,weeks}/routes/`). The app's features
+features' routes included (`plannerRoutes` adds the shopping and the
+chart, from `planner/features/{lists,weeks}/routes/`). The app's features
 keep theirs the same way (onboarding's steps under its layout; the logins
-and `/connect` off the root). A loader goes on a path-only route only when
+and `/connect` off the root; It's time's bag, `its-time/bag`, beside it). A loader goes on a path-only route only when
 every child reads it (the collections'); a search schema is in the route
 that owns it. `src/routes/` is what's left: the root, the app's layout
 (`app.tsx`), the address nothing else answers (`notFound.ts`), and
@@ -223,7 +223,7 @@ Biome holds the layers (`noRestrictedImports` in `biome.json`): only `db/`,
   What only one part needs, that part works out itself. Its parts read it
   rather than take props. A value that changes often goes in a second
   context from the same provider, so parts that don't read it aren't drawn
-  again. The Planner, its lists, Settings, onboarding, Home, It's time,
+  again. The Planner, its shopping and the bag, Settings, onboarding, Home, It's time,
   a Library entry and the Journal have one.
 
 ## The app's layout
@@ -247,7 +247,7 @@ Biome holds the layers (`noRestrictedImports` in `biome.json`): only `db/`,
   each place an address. Home and the Drawer have none: each is one
   page. On a phone the same places are tabs in the bar at the top
   (`PillarLayout`'s `tabs`, `BarTabs` in `src/app/mobile/components/`):
-  `JournalTabs` (story, collections, book) and `PlannerTabs` (overview, To do, lists,
+  `JournalTabs` (story, collections, book) and `PlannerTabs` (overview, To do, shopping,
   appointments, questions), under the pillar's name; a page that's one of
   them has no way back on a phone. The side panel is the thing's, on the right (below). Why a bar
   rather than a sidebar: five places sit in a row, and the width a sidebar
@@ -403,11 +403,12 @@ The map of the code is `src/pillars/planner/README.md`.
   context).
 - **The weeks** ("Across the weeks", `/planner/weeks`, `?stage=37`): `WeeksPage`, the
   bars from `weeksChart` (`src/lib/planner/weeks.ts`).
-- **Lists** (`/planner/lists`, `/planner/lists/<id>`): `src/pillars/planner/` (`ListsPage`, `ListPage` and `ListPageProvider`, `features/lists/`),
-  rules `src/lib/planner/lists/` (`LISTS` in `builtIn.ts`; the lines that apply, `lines.ts`; what's left, `summaries.ts`; by section, `sections.ts`). A
+- **The shopping and the bag** (`/planner/shopping`; `/its-time/bag`, It's time's): `src/pillars/planner/features/lists/` (`ShoppingPage` and `BagPage`, both a `ListPageProvider` over the same parts),
+  rules `src/lib/planner/lists/` (`LISTS` in `builtIn.ts`: `shopping` and `bag`; the lines that apply, `lines.ts`; what's left, `summaries.ts`; by section, `sections.ts`). A
   built-in line comes from an item's `lines`, tailored like the item. The
-  store is `own_list`, `own_line` and `list_mark` (a line's id, no foreign
-  key, like `task_tick`; no row is still to get).
+  store is `own_section` (the shopping's sections of your own), `own_line`
+  (its `section` a built-in key or an own section's id) and `list_mark` (a
+  line's id, no foreign key, like `task_tick`; no row is still to get).
 - **Appointments:** `src/pillars/planner/features/appointments/`, the `appointment` table
   (title, `day`, perhaps `time`, `place`, `notes`), rules
   `src/lib/planner/appointments.ts` (the next is the earliest still ahead, today's
@@ -509,7 +510,7 @@ off, and each has a tile on the Drawer (`ToolTile`, `ToolOff`).
   its fields (`partnerPhone`, `hospitalWayIn`, `hospitalSaid`, the minder,
   the backup driver). Every save names its start and a contraction's end
   carries its beginning, so saves arriving out of order make the same night.
-  The bag is `bag` in `LISTS` (`isApart`, kept out of the Planner's lists).
+  The bag is `bag` in `LISTS`, at `/its-time/bag` (`BagPage`, drawn as the shopping is).
   The night's Journal line is `nightLine`. Home's look-through card is
   once a phone, in browser storage.
 - **Something has happened** ([product](product/quiet.md)): one row
@@ -536,7 +537,7 @@ off, and each has a tile on the Drawer (`ToolTile`, `ToolOff`).
   rest is one component both pages draw (the Library's `LibraryPageBody`, around
   `LibraryHome` or `QuietLibraryHome`). The address is the same in both
   worlds. A page put away while quiet (the Drawer and its tools, the Planner's
-  weeks and lists) has no `quiet/`: its quiet world is `putAway({ subject,
+  weeks and shopping, the bag) has no `quiet/`: its quiet world is `putAway({ subject,
   back, title, lead, … })`, `PutAwayPage`, its top as it is and
   `PutAwayNotice` in place of the page; `PillarLayout` never reads quiet. It's
   time's quiet world is `QuietItsTimePage`, Emergency info's address. Outside
@@ -889,7 +890,7 @@ Installing and the service worker need HTTPS, except on `localhost`.
   `2xl:` loses to it. A page's width is `PillarLayout`'s `width`: the reading
   and form pages keep the 6xl column, and a page whose content is grids or a
   chart takes `full` (to 1760px) and puts more side by side, never longer
-  lines (Home, the Planner and its weeks and lists, the whole
+  lines (Home, the Planner and its weeks and shopping, the whole
   pregnancy, the Library's home with its results kept narrower, the
   collections, the Drawer).
 - **Structure with `useLayout()`, adjustments with the variants.** Where the

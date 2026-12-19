@@ -30,32 +30,35 @@ tasks:
 lines:
   - id: get-freezer-rice-pasta
     title: Rice and pasta
-    list: freezer-meals
-    section: pantry
+    list: shopping
+    section: freezer
   - id: get-freezer-tins
     title: Tins
-    list: freezer-meals
-    section: pantry
+    list: shopping
+    section: freezer
   - id: get-freezer-milk
     title: Long-life milk
-    list: freezer-meals
-    section: pantry
+    list: shopping
+    section: freezer
   - id: get-freezer-snacks
     title: Snacks
-    list: freezer-meals
-    section: pantry
+    list: shopping
+    section: freezer
   - id: get-freezer-containers
-    title: Containers in single serves and family sizes
-    list: freezer-meals
-    section: kit
+    title: Containers
+    hint: "Single serves and family sizes."
+    list: shopping
+    section: freezer
   - id: get-freezer-labels
-    title: Labels, for what it is and the date
-    list: freezer-meals
-    section: kit
+    title: Labels
+    list: shopping
+    section: freezer
   - id: get-chest-freezer
-    title: Chest freezer, if yours is small
-    list: freezer-meals
-    section: kit
+    title: Chest freezer
+    hint: "If yours is small."
+    list: shopping
+    section: freezer
+    maybe: true
 ---
 The first weeks with a newborn leave little time or energy for cooking. A stock of meals that only need reheating means you eat properly without thinking about it, and it's a job the partner can own.
 

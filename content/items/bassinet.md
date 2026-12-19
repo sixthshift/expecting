@@ -25,26 +25,28 @@ related: [safe-sleep, cot-and-safe-sleep-standards, portable-cot, baby-sleeping-
 checked: 2026-12-12
 lines:
   - id: get-bassinet
-    title: Bassinet, for your room in the early months
-    list: baby
-    section: sleep
+    title: Bassinet
+    hint: "For your room, in the first months."
+    list: shopping
+    section: furniture
     maybe: true
   - id: get-bassinet-mattress
-    title: Bassinet mattress, firm and fitting tightly
-    list: baby
+    title: Bassinet mattress
+    hint: "Firm, and a snug fit."
+    list: shopping
     section: sleep
     maybe: true
   - id: get-bassinet-sheets
     title: Bassinet sheets
-    hint: "Only with a bassinet: enough to have a spare in the wash."
-    list: baby
+    hint: "Two, so one can be in the wash."
+    list: shopping
     section: sleep
     maybe: true
   - id: get-bedside-sleeper
     title: Bedside sleeper
-    hint: "Hold it to the same tests as a bassinet: flat, firm, nothing soft inside."
-    list: baby
-    section: sleep
+    hint: "Flat and firm, like a bassinet."
+    list: shopping
+    section: furniture
     maybe: true
 ---
 Yes, set up as below, and only for the first few months: a baby moves to the cot at the first signs of rolling. A bassinet is optional. Many parents choose one because it fits beside the bed, where the baby sleeps for at least the first 6 months, and up to 12, and it can make night feeds easier. Sharing a room can halve the chance of sudden unexpected death in infancy (SUDI). A [cot](cot-and-safe-sleep-standards) in your room from the first night does the same job.

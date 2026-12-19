@@ -18,10 +18,10 @@ export type How = keyof typeof HOWS;
 /** A line's mark, as stored: its state (none, still to get, with only words), how it was got, a few words, and who set it last. */
 export type Mark = { lineId: string; state: LineState | null; how: How | null; note: string | null; by: string | null; updatedAt: string };
 
-/** A list of your own, as stored. */
-export type OwnList = { id: string; title: string; by: string | null; createdAt: string };
+/** A section of your own on the shopping, as stored. */
+export type OwnSection = { id: string; title: string; by: string | null; createdAt: string };
 
-/** A line of your own, as stored: on a built-in list or one of your own. */
+/** A line of your own, as stored: on the shopping or the bag, in one of its sections, one of your own, or none. */
 export type OwnLineRow = { id: string; listId: string; title: string; section: string | null; by: string | null; createdAt: string };
 
 function ownLine(row: OwnLineRow): Line {

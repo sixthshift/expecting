@@ -23,9 +23,9 @@ tasks:
     who: carrying
 lines:
   - id: get-colostrum-syringes
-    title: Syringes, for colostrum
-    hint: "Only if your midwife says to express before the birth: ask them for syringes then."
-    list: baby
+    title: Colostrum syringes
+    hint: "Only if your midwife says to express before the birth. Ask them for some."
+    list: shopping
     section: feeding
     maybe: true
 ---

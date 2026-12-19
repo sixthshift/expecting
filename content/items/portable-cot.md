@@ -23,9 +23,10 @@ related: [cot-and-safe-sleep-standards, safe-sleep, bassinet, second-hand-baby-g
 checked: 2026-12-12
 lines:
   - id: get-portable-cot
-    title: Portable cot, for travel and visits
-    list: baby
-    section: sleep
+    title: Portable cot
+    hint: "For travel and visits."
+    list: shopping
+    section: furniture
     maybe: true
 ---
 Yes, for nights away and days at the grandparents'. A portable cot is designed to be used temporarily, and it may not be as safe as a permanent cot: because it folds, it is easier for a child to climb out of or be trapped in. So it's the travel bed, and the [cot](cot-and-safe-sleep-standards) or [bassinet](bassinet) is the everyday one. You don't need one before the birth unless you already know you'll be staying somewhere.

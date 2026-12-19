@@ -1,6 +1,7 @@
 import { describe, expect, test } from "vitest";
 import { builtInItems } from "../../../src/content";
 import { FeelingsRepo } from "../../../src/db/models/feelings/repo";
+import { ListsRepo } from "../../../src/db/models/lists/repo";
 import { PeopleRepo } from "../../../src/db/models/people/repo";
 import { QuestionsRepo } from "../../../src/db/models/questions/repo";
 import { type Act, Refused, refusalOf } from "../../../src/server/ops/act";
@@ -100,9 +101,13 @@ describe("the to do", () => {
   });
 });
 
-test("a line goes on a list that's there, in one of its sections", () => {
+test("a line goes on a list that's there, in one of its sections; on the shopping, one of your own too", () => {
   const act = acting();
   expect(() => addLine(act, { id: crypto.randomUUID(), listId: "no-such-list", title: "Cot", section: null })).toThrow(Refused);
+  expect(() => addLine(act, { id: crypto.randomUUID(), listId: "shopping", title: "Cot", section: "nowhere" })).toThrow(Refused);
+  const nursery = new ListsRepo(db()).addSection({ id: crypto.randomUUID(), title: "The nursery" });
+  expect(addLine(act, { id: crypto.randomUUID(), listId: "shopping", title: "Paint", section: nursery.id })).toMatchObject({ section: nursery.id });
+  expect(() => addLine(act, { id: crypto.randomUUID(), listId: "bag", title: "Paint", section: nursery.id })).toThrow(Refused);
 });
 
 test("a feeling is taken back only by its own person", () => {

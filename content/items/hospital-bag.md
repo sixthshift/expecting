@@ -29,7 +29,8 @@ lines:
     list: bag
     section: papers
   - id: bag-health-fund
-    title: "Health fund details, if you have them"
+    title: "Health fund card"
+    hint: "If you have one."
     list: bag
     section: papers
   - id: bag-antenatal-card
@@ -37,7 +38,8 @@ lines:
     list: bag
     section: papers
   - id: bag-birth-plan
-    title: "Birth plan, if you have one"
+    title: "Birth plan"
+    hint: "If you have one."
     list: bag
     section: papers
   - id: bag-hospital-paperwork
@@ -77,7 +79,8 @@ lines:
     list: bag
     section: for-her
   - id: bag-nappies
-    title: "Nappies (newborns go through 8 to 10 a day)"
+    title: "Nappies"
+    hint: "Allow 8 to 10 a day."
     list: bag
     section: for-baby
   - id: bag-wipes
@@ -89,7 +92,7 @@ lines:
     list: bag
     section: for-baby
   - id: bag-baby-clothes
-    title: "Baby clothes and a onesie"
+    title: "Baby clothes"
     list: bag
     section: for-baby
   - id: bag-baby-hat
@@ -109,7 +112,7 @@ lines:
     list: bag
     section: for-partner
   - id: bag-pillows
-    title: "Pillows, if you'd like your own"
+    title: "Your own pillow"
     list: bag
     section: last
   - id: bag-chargers

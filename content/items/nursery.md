@@ -34,27 +34,25 @@ tasks:
 checked: 2026-12-12
 lines:
   - id: get-nursery-storage
-    title: Drawers for the baby's clothes
-    hint: "Or part of a wardrobe, so the clothes are in one place."
-    list: baby
-    section: sleep
+    title: Drawers for clothes
+    hint: "Or space in a wardrobe."
+    list: shopping
+    section: furniture
     maybe: true
   - id: get-cot-mobile
     title: Cot mobile
-    hint: "Only where the baby can't reach it."
-    list: baby
+    list: shopping
     section: sleep
     maybe: true
   - id: get-feeding-chair
-    title: Feeding chair or glider
-    hint: "A comfortable chair you already have will do for now, with something for your feet."
-    list: baby
-    section: feeding
+    title: Feeding chair
+    hint: "A comfy chair you already have will do."
+    list: shopping
+    section: furniture
     maybe: true
   - id: get-nappy-caddy
     title: Nappy caddy
-    hint: "Keeps nappies, wipes and clean clothes within arm's reach of where you change."
-    list: baby
+    list: shopping
     section: changing
     maybe: true
 ---

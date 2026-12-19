@@ -1,7 +1,7 @@
 import { OverviewAppointments } from "./OverviewAppointments";
+import { OverviewShopping } from "./OverviewShopping";
 import { OverviewToDo } from "./OverviewToDo";
 import { RunUp } from "./RunUp";
-import { ToGet } from "./ToGet";
 
 /**
  * The Planner's overview (`/planner`): how the admin stands, a part each,
@@ -15,7 +15,7 @@ export function Overview() {
     <div className="flex flex-col gap-4 desktop:grid desktop:grid-cols-2 desktop:items-start desktop:gap-6">
       <OverviewToDo />
       <OverviewAppointments />
-      <ToGet />
+      <OverviewShopping />
       <RunUp />
     </div>
   );

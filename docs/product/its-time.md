@@ -103,8 +103,8 @@ transfer. A birth centre is like a hospital here.
 
 ## The bag
 
-The hospital bag is It's time's own list, not one of the Planner's: by
-section (papers, for her, for the baby, for the support partner) and its
+The hospital bag is It's time's own list (`/its-time/bag`), not the
+Planner's: by section (papers, for her, for the baby, for the support partner) and its
 last things, ticked on the night. To pack, set aside, packed.
 
 ## What's asked

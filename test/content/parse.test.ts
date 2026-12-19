@@ -174,12 +174,15 @@ describe("lines", () => {
   const line = (fields: string) => `  - id: get-it\n    title: The thing\n${fields}`;
 
   test("a line on a list, in a section, with its when and its task", () => {
-    const parsed = parseItem(RSV, withLines(line("    list: baby\n    section: sleep\n    when: { feeding: [formula, both] }\n    task: book-rsv-vaccine")));
+    const parsed = parseItem(
+      RSV,
+      withLines(line("    list: shopping\n    section: sleep\n    when: { feeding: [formula, both] }\n    task: book-rsv-vaccine"))
+    );
     expect(parsed.lines).toEqual([
       {
         id: "get-it",
         title: "The thing",
-        listId: "baby",
+        listId: "shopping",
         section: "sleep",
         when: { feeding: ["formula", "both"] },
         taskId: "book-rsv-vaccine",
@@ -191,35 +194,35 @@ describe("lines", () => {
 
   test.each([
     ["a list that isn't one", line("    list: suitcase\n    section: sleep"), "", /"suitcase" is not a list/],
-    ["a section not its list's", line("    list: baby\n    section: meals"), "", /"meals" is not a section of baby/],
+    ["a section not its list's", line("    list: shopping\n    section: meals"), "", /"meals" is not a section of shopping/],
     [
       "a task not its item's",
-      line("    list: baby\n    section: sleep\n    task: pack-hospital-bag"),
+      line("    list: shopping\n    section: sleep\n    task: pack-hospital-bag"),
       "",
       /"pack-hospital-bag" is not one of this item's tasks/,
     ],
-    ["a when on no answer", line("    list: baby\n    section: sleep\n    when: { feeding: bottle }"), "", /"bottle" is not an answer to feeding/],
-    ["a line to skip that doesn't say why", line("    list: baby\n    section: sleep\n    skip: true"), "", /a line to skip says why/],
+    ["a when on no answer", line("    list: shopping\n    section: sleep\n    when: { feeding: bottle }"), "", /"bottle" is not an answer to feeding/],
+    ["a line to skip that doesn't say why", line("    list: shopping\n    section: sleep\n    skip: true"), "", /a line to skip says why/],
     [
       "a line both a maybe and one to skip",
-      line('    list: baby\n    section: sleep\n    skip: true\n    maybe: true\n    hint: "No."'),
+      line('    list: shopping\n    section: sleep\n    skip: true\n    maybe: true\n    hint: "No."'),
       "",
       /a maybe or one to skip, not both/,
     ],
-    ["a line on a private entry", line("    list: baby\n    section: sleep"), "\nprivate: true", /a private entry has no lines/],
+    ["a line on a private entry", line("    list: shopping\n    section: sleep"), "\nprivate: true", /a private entry has no lines/],
   ])("rejects %s", (_name, lines, extra, message) => {
     expect(() => parseItem(RSV, withLines(lines, extra))).toThrow(message);
   });
 
   test("a line keeps its hint, and has none unless written", () => {
-    const hinted = parseItem(RSV, withLines('  - id: get-x\n    title: X\n    hint: "At least 2."\n    list: baby\n    section: sleep'));
+    const hinted = parseItem(RSV, withLines('  - id: get-x\n    title: X\n    hint: "At least 2."\n    list: shopping\n    section: sleep'));
     expect(hinted.lines[0]!.hint).toBe("At least 2.");
-    const bare = parseItem(RSV, withLines("  - id: get-x\n    title: X\n    list: baby\n    section: sleep"));
+    const bare = parseItem(RSV, withLines("  - id: get-x\n    title: X\n    list: shopping\n    section: sleep"));
     expect("hint" in bare.lines[0]!).toBe(false);
   });
 
   test("a line's id is unique across items, tasks and lines", () => {
-    const a = item("id: a\ntitle: A\ntype: moment\ntopic: gear\nlines:\n  - id: b\n    title: T\n    list: baby\n    section: sleep");
+    const a = item("id: a\ntitle: A\ntype: moment\ntopic: gear\nlines:\n  - id: b\n    title: T\n    list: shopping\n    section: sleep");
     const b = item("id: b\ntitle: B\nweeks: 6\ntype: moment\ntopic: body");
     expect(() => parseAll({ "items/a.md": a, "items/b.md": b })).toThrow(/id "b" is also used by a/);
   });

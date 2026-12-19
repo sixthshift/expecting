@@ -9,13 +9,15 @@ import { type FormEvent, type ReactNode, useState } from "react";
  * words, from `start` if given, and the way to add them, a "+" named `add`
  * (or, with `addText`, a button saying it). Nothing until there are words;
  * `onAdd` with them, then the box is cleared for the next. `children`: more
- * to choose under the words (a task's day), sent with them.
+ * to choose under the words (a task's day), sent with them. `autoFocus` puts
+ * the cursor in the box, for one opened by a tap.
  */
 export function AddOne({
   label,
   placeholder,
   add,
   addText = false,
+  autoFocus = false,
   start = "",
   className,
   children,
@@ -25,6 +27,7 @@ export function AddOne({
   placeholder: string;
   add: string;
   addText?: boolean;
+  autoFocus?: boolean;
   start?: string;
   className?: string;
   children?: ReactNode;
@@ -43,7 +46,15 @@ export function AddOne({
   return (
     <form onSubmit={submit} className={cn("flex flex-col gap-2", className)}>
       <div className="flex gap-2">
-        <TextInput value={title} onChange={(e) => setTitle(e.target.value)} placeholder={placeholder} aria-label={label} maxLength={200} className="flex-1" />
+        <TextInput
+          value={title}
+          onChange={(e) => setTitle(e.target.value)}
+          placeholder={placeholder}
+          aria-label={label}
+          maxLength={200}
+          className="flex-1"
+          autoFocus={autoFocus}
+        />
         {addText ? (
           <Button type="submit" variant="outline" disabled={empty}>
             {add}

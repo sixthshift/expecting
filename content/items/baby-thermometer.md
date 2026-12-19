@@ -15,9 +15,10 @@ related: [newborn-warning-signs, baby-first-aid-course, what-you-need-for-the-ba
 checked: 2026-12-13
 lines:
   - id: get-thermometer
-    title: Digital thermometer, for under the arm
-    list: baby
-    section: bathing
+    title: Digital thermometer
+    hint: "One that works under the arm."
+    list: shopping
+    section: care
 ---
 A digital probe thermometer, used under the arm. It is the kind recommended for a baby under 3 months, which is the age when a number matters most: a hand on the forehead can tell you a baby is hot, but 38°C is the line that sends a young baby to emergency, and only a thermometer gives it. Have one in the house before the birth, and ask your pharmacist, child health nurse or doctor to show you how to use it.
 

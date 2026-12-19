@@ -1,8 +1,8 @@
 # The Planner
 
 What to do, what to get, and what to ask: the admin, run for you. The
-overview (`/planner`), To do (`/planner/todo`), the lists of what to get
-(`/planner/lists`), the appointments (`/planner/appointments`), and the
+overview (`/planner`), To do (`/planner/todo`), the shopping, everything
+to get (`/planner/shopping`), the appointments (`/planner/appointments`), and the
 questions, each for one of them (`/planner/questions`): five places, a phone's tabs under the Planner's
 name and a desktop's rail, each its own address. This is where Expecting is directive: about bookings,
 claims and purchases, never about her body.
@@ -178,39 +178,51 @@ bunching up.
   chart the width of the screen, each title over its bar, starting where
   the bar does (or ending where it does, late in the pregnancy).
 
-## The lists: what to get
+## The shopping: what to get
 
 The Library knows what you need (the car seat, the pram, a cot, nappies),
-but as prose spread across entries. The lists are where you see what's
-still to get and tick it off together in a shop.
+but as prose spread across entries. The shopping is where you see what's
+still to get and tick it off together, over the months and in a shop.
 
 - **The Planner's, not a pillar of its own.** Getting things is doing
   things, and the Planner already holds what to do and when.
-- **One list per job,** not one big list and not a list per topic: you use
-  a list in one place at one moment. Topics (sleep, out and about, feeding,
-  changing, bathing and care, baby clothes, play and settling, around the
-  home, for her) are sections inside it.
-  - **To have ready:** everything to have at home before the baby comes,
-    for the baby and for her. Named for its job, not a time: "Before the
-    birth" is also the run-up's last stage, and every list is before the
-    birth.
-  - **Freezer meals:** cooking ahead and its shopping, while that extra is
-    on. Your own lines are the meals.
-  - **Your own:** "Bunnings run", "Ask Mum to bring". Name one, add lines,
-    delete it when it's done.
+- **One list, not a list of lists.** It's a long-term checklist of
+  everything to have at home before the baby comes, for the baby and for
+  her, from the furniture to the jumpsuits. It was once a page of lists
+  (To have ready, Freezer meals, your own), which put a step and a choice
+  of list in front of the one list people actually use, and asked you to
+  organise categories nobody wanted to make. Its sections are how people
+  shop for a baby: Furniture (the big things ordered weeks ahead and built),
+  Sleep, The car, The pram (and the sling, the other way out the door),
+  Feeding time, Changing time, Bath time, Health and care (the medicine
+  cabinet, apart from the bath), Baby clothes, Play and settling, Around the
+  home (the safety things), For her.
+  - **Freezer meals** is a section, while that extra is on: the pantry and
+    the kit to freeze them in. Your own lines in it are the meals.
+  - **Sections of your own** ("The nursery", "The car") come after the
+    built-in ones, for what a list of your own was for: name one, fill it,
+    rename it, delete it with what's in it when it's done.
+- **Named for what it is:** "Shopping", at `/planner/shopping`. Not
+  everything on it is bought (borrowed, hired, given), but it's the word
+  people use.
 - **The lines come from the Library,** each restating its entry and
   linking back for the why (standards, second hand, how many). Tailored
   like everything else: a line shows only while its entry does, and the
   formula only unless you've said breastfeeding, the pump only unless you've said formula, and a cot for each baby with twins or more. Bottles are for everyone, saying they can wait if you're only breastfeeding: expressed milk goes in one too, and a list with no bottles on it reads as a list with a hole in it. The feeding
   question is only about what to get, and never steers the choice.
-- **Shop words, the essentials first.** A line is what you'd ask for in a
-  shop ("Car seat, rear-facing, fitted", "Pram"), never a standard's
-  number: the entry it links to has that. In a section the essentials come
+- **Shop words, the essentials first.** A line is what you'd write on a
+  note for the shop ("Car seat", "Pram", "Nappy rash cream"), never a spec
+  or a standard's number: the entry it links to has that. Lines and hints
+  are written as a friend who's done it would say them, plainly; an earlier
+  set read as machine-written (spec-sheet titles, "Your call: …" openings,
+  quoting who said it), and `content/README.md` keeps the rule. In a section the essentials come
   first, in the order a line's `rank` gives; the nice-to-haves (a
-  bassinet, a monitor, a sling) come after, marked "Maybe" until one of
-  you marks them, rather than "if you'd like one" on each.
-- **How many, and which size.** The big things (a pram, a cot) need only
-  their name. The small ones are where a shop stops you: how many cot
+  bassinet, a monitor, a sling) come after, uncounted until one of you
+  marks them.
+- **How many, and which size, and nothing else.** A hint answers only a
+  shopping question: how many, which kind, whether you need it, whether it
+  can wait. How to use the thing is the entry's. The big things (a pram, a
+  cot) need only their name. The small ones are where a shop stops you: how many cot
   sheets, which size of nappy or jumpsuit for a baby nobody has met. So a
   line can carry a hint under its title, in its entry's own numbers ("55
   to 70 for the first week, in the smallest size", "A few in 0000
@@ -221,15 +233,15 @@ still to get and tick it off together in a shop.
   essentials leaves you guessing about everything else on the shelf: is a
   bottle warmer a thing we forgot, or a thing nobody needs? So the list
   names what parents commonly buy, within reason, in three kinds: needed,
-  "Maybe" (your call, or can wait), and "You can skip this", each saying
+  a maybe (your call, or can wait), and one you can skip, each saying
   why in its hint, the unsafe ones (cot bumpers, sleep positioners, amber
-  necklaces) plainly. In a section the needed come first, as rows; under them
-  the maybes and the ones to skip are two folds, each naming what's in it
-  while shut ("Maybe (10): Dummies · Feeding pillow · Bibs…"), so you
-  learn they exist without scrolling past forty rows in a shop. A
+  necklaces) plainly. In a section they're all rows in one run, the needed
+  first, then the maybes, then the ones to skip, drawn alike: the hint says
+  why, and the call is yours. They were once folded away under "Maybe" and
+  "You can skip these", which made the decision for you. A
   section has no count of its own (it read as wrong beside rows it didn't
   count); the list's heading says what's left. One you mark joins
-  those rows at the next visit. One to skip isn't shown
+  the needed at the next visit. One to skip isn't shown
   under Just what's left, and can still be ticked if you buy it anyway.
   Only the needed are counted ("9 to get"), plus any maybe or skip one of
   you has marked: a list of 120 lines that said "85 to get" would be the
@@ -238,12 +250,13 @@ still to get and tick it off together in a shop.
   December 2026), leaving out what's only for toddlers. Where no source
   speaks to a thing, its hint only says what it's for. Most of the why is
   one entry, The rest of the baby shop.
-- **Your own lines** go on any list, for what Expecting couldn't know. A
-  built-in line can't be deleted, but it can be not needed: folded at the
-  foot, and brought back.
+- **Your own lines** go in any section, for what Expecting couldn't know:
+  "Add" at each section's foot, and a line of your own can be moved to
+  another section. A built-in line can't be deleted, but it can be not
+  needed: folded at the foot, and brought back.
 - **More states than got and not got:** to get, arranged (ordered,
-  promised, someone's lending it), got, and not needed, in each list's own
-  words (the freezer's "In the freezer"). Once got, how (bought, borrowed,
+  promised, someone's lending it), got, and not needed (the bag says
+  them its own way: set aside, packed). Once got, how (bought, borrowed,
   second hand, given, hired: a Kidsafe capsule, a TENS machine), and any
   line can hold a few words ("newborn size, 2 packs"). A tap moves a line
   to got and back; the rest is in a sheet. What's left counts to get and
@@ -259,7 +272,7 @@ still to get and tick it off together in a shop.
 - **No prices, brands, shops or links to buy.** It isn't a budget and it
   isn't a registry.
 - **The hospital bag isn't here.** It's [It's time](its-time.md)'s, with
-  its last things.
+  its last things, at `/its-time/bag`, drawn the same way.
 
 ## Appointments
 

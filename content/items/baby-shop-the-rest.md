@@ -94,371 +94,358 @@ related: [what-you-need-for-the-baby, safe-sleep, baby-monitor, pram, baby-sleep
 checked: 2026-12-13
 lines:
   - id: get-mattress-protector
-    title: Mattress protector, waterproof
-    hint: "Strong, and a tight fit on the mattress."
-    list: baby
+    title: Waterproof mattress protector
+    hint: "One that fits the mattress tightly."
+    list: shopping
     section: sleep
     rank: 4
   - id: get-baby-blankets
     title: Light cotton blankets
-    hint: "Only if you won't use a sleeping bag. Lightweight, never soft or fluffy, with a spare for the wash."
-    list: baby
+    hint: "Only if you're not using a sleeping bag. A couple, so one can be in the wash."
+    list: shopping
     section: sleep
     maybe: true
   - id: get-night-light
-    title: Lamp or night light
-    hint: "For night feeds."
-    list: baby
+    title: Night light or lamp
+    list: shopping
     section: sleep
     maybe: true
   - id: get-white-noise
     title: White-noise machine
-    hint: "Your call: Red Nose knows of no risks in white noise."
-    list: baby
+    hint: "Up to you. There's no known risk."
+    list: shopping
     section: sleep
     maybe: true
   - id: skip-cot-bumpers
-    title: Cot bumpers, pillows, doonas and soft toys
-    hint: "Not safe: nothing soft goes in the cot in the first 12 months."
-    list: baby
+    title: "Cot bumpers, pillows, doonas and soft toys"
+    hint: "Not safe. Nothing soft in the cot for the first year."
+    list: shopping
     section: sleep
     skip: true
   - id: skip-sleep-positioners
-    title: Sleep positioners and anti-roll wedges
-    hint: "Not safe: Red Nose doesn't recommend them, and there's no Australian standard for them."
-    list: baby
+    title: Sleep positioners and wedges
+    hint: "Not safe, and there's no Australian standard for them."
+    list: shopping
     section: sleep
     skip: true
   - id: skip-baby-hammock
     title: Baby hammock
-    hint: "Not for sleeping in unsupervised, and there's no Australian standard for them."
-    list: baby
+    hint: "No Australian standard, and not safe to leave a baby sleeping in."
+    list: shopping
     section: sleep
     skip: true
   - id: skip-breathing-monitor
-    title: Breathing or movement monitor
-    hint: "Not a safety device. Only if a health professional recommends one."
-    list: baby
+    title: Breathing monitor
+    hint: "You don't need one unless a doctor or nurse suggests it. It isn't a safety device."
+    list: shopping
     section: sleep
     skip: true
   - id: skip-room-thermometer
     title: Room thermometer
-    hint: "Red Nose doesn't think one is necessary: feel the baby's tummy instead."
-    list: baby
+    hint: "You don't need one."
+    list: shopping
     section: sleep
     skip: true
   - id: skip-pram-covers
-    title: Pram shade cloth or cover
-    hint: "Covering a pram traps heat, even with muslin. Look for a pram with a mesh canopy."
-    list: baby
-    section: out-and-about
+    title: Pram cover or shade cloth
+    hint: "Covering a pram traps heat, even with a muslin. Get a pram with a mesh canopy."
+    list: shopping
+    section: pram
     skip: true
   - id: get-dummies
     title: Dummies
-    hint: "Your choice. If you're breastfeeding, wait until it's going well, usually 3 to 4 weeks."
-    list: baby
+    hint: "If you're breastfeeding, wait until it's going well, usually 3 to 4 weeks."
+    list: shopping
     section: feeding
     maybe: true
   - id: get-feeding-pillow
     title: Feeding pillow
-    hint: "Or any large pillow: it helps position the baby for feeds."
-    list: baby
+    hint: "Any big pillow you have will do."
+    list: shopping
     section: feeding
     maybe: true
   - id: get-bibs
     title: Bibs
-    hint: "Off before the baby goes to bed."
-    list: baby
+    list: shopping
     section: feeding
     maybe: true
   - id: get-milk-storage
-    title: Milk storage bags or containers
-    hint: "Can wait: not everyone needs to express. Clean containers or sealable bags do."
-    list: baby
+    title: Milk storage bags
+    hint: "Can wait until you know you're expressing. Clean containers work too."
+    list: shopping
     section: feeding
     maybe: true
     when: { feeding: [breast, both] }
   - id: skip-bottle-warmer
     title: Bottle warmer
-    hint: "A container of hot water does the same in a few minutes. Never the microwave."
-    list: baby
+    hint: "You don't need one. A jug of hot water warms a bottle in a few minutes."
+    list: shopping
     section: feeding
     skip: true
   - id: skip-high-chair
     title: High chair
-    hint: "Nothing a newborn uses. When it's time: stable, with a 5-point harness."
-    list: baby
+    hint: "Not until the baby starts solids."
+    list: shopping
     section: feeding
     skip: true
   - id: get-nail-file
-    title: Nail file or emery board
-    hint: "May be all a newborn's nails need. Later, baby nail scissors; never adult clippers."
-    list: baby
-    section: bathing
+    title: Nail file
+    hint: "Often all a newborn's nails need. Not adult clippers."
+    list: shopping
+    section: care
     maybe: true
   - id: get-saline-drops
     title: Saline nose drops
-    hint: "In case the baby's nose is blocked."
-    list: baby
-    section: bathing
+    list: shopping
+    section: care
     maybe: true
   - id: get-cotton-wool
     title: Cotton wool
-    hint: "With a bowl of warm water, for a wash between baths."
-    list: baby
+    list: shopping
     section: bathing
     maybe: true
   - id: get-moisturiser
     title: Baby moisturiser
-    hint: "Once a day, gently. It may lower the chance of eczema."
-    list: baby
+    hint: "It may lower the chance of eczema."
+    list: shopping
     section: bathing
     maybe: true
   - id: get-first-aid-kit
     title: First aid kit
-    hint: "One at home and one in the car."
-    list: baby
-    section: bathing
+    hint: "One for home and one for the car."
+    list: shopping
+    section: care
     maybe: true
   - id: get-bath-support
     title: Bath support
-    hint: "Not a safety device: never leave the baby in the bath, even for a minute."
-    list: baby
+    list: shopping
     section: bathing
     maybe: true
   - id: skip-bath-thermometer
     title: Bath thermometer
-    hint: "Optional. Aim for 37 to 38°C, and about 36°C for a newborn."
-    list: baby
+    hint: "You don't need one."
+    list: shopping
     section: bathing
     skip: true
   - id: skip-soap-bubble-bath
     title: Soap and bubble bath
-    hint: "They're more likely to dry and irritate a baby's skin. A mild cleanser instead."
-    list: baby
+    hint: "They dry out a baby's skin. A gentle baby wash instead."
+    list: shopping
     section: bathing
     skip: true
   - id: skip-baby-sunscreen
     title: Baby sunscreen
-    hint: "Not recommended under 6 months: shade, light clothing and a hat instead."
-    list: baby
-    section: bathing
+    hint: "Not for under 6 months. Shade, a hat and light clothes instead."
+    list: shopping
+    section: care
     skip: true
   - id: skip-amber-necklace
     title: Amber teething necklace
-    hint: "Not safe, and there's no clear evidence they help."
-    list: baby
-    section: bathing
+    hint: "Not safe, and no good evidence they help."
+    list: shopping
+    section: care
     skip: true
   - id: get-bouncer
-    title: Bouncer, rocker or swing
-    hint: "For short, supervised play while awake. Never for sleep."
-    list: baby
+    title: "Bouncer, rocker or swing"
+    list: shopping
     section: play
     maybe: true
   - id: get-play-mat
-    title: Rug or play mat, for tummy time
-    hint: "Tummy time starts soon after birth, a minute or two at a time. A rug on the floor does."
-    list: baby
+    title: Play mat
+    hint: "A rug on the floor does the job."
+    list: shopping
     section: play
     maybe: true
   - id: skip-toys
     title: Toys
-    hint: "You're their best toy for now: no need to spend much."
-    list: baby
+    hint: "They don't need many yet."
+    list: shopping
     section: play
     skip: true
   - id: skip-exercise-jumper
     title: Baby exercise jumper
-    hint: "Not recommended by child safety experts: babies can be seriously hurt in them."
-    list: baby
+    hint: "Not safe. Babies can be badly hurt in them."
+    list: shopping
     section: play
     skip: true
   - id: get-nipple-cream
     title: Nipple cream
-    hint: "From a pharmacy, for tender nipples."
-    list: baby
+    list: shopping
     section: for-you
     maybe: true
     when: { feeding: [breast, both] }
   - id: skip-flat-head-pillow
-    title: Baby pillow, for a flat head
-    hint: "Not safe: Red Nose says pillows aren't safe for a baby for any reason."
-    list: baby
+    title: Flat-head pillow
+    hint: "Not safe. Babies shouldn't have a pillow."
+    list: shopping
     section: sleep
     skip: true
   - id: get-blockout-blinds
     title: Block-out blinds
-    hint: "Tie up the cords, or shorten them to at least 1.6 m above the floor."
-    list: baby
+    hint: "With cords you can tie up out of reach."
+    list: shopping
     section: sleep
     maybe: true
   - id: get-car-sunshade
-    title: Sunshades for the car windows
-    hint: "To keep the sun off the baby in the back seat."
-    list: baby
-    section: out-and-about
+    title: Car window sunshades
+    list: shopping
+    section: car
     maybe: true
   - id: get-baby-sunglasses
     title: Baby sunglasses
-    hint: "Labelled AS/NZS 1067:2016. Toy ones won't protect their eyes."
-    list: baby
-    section: out-and-about
+    hint: "Only ones labelled AS/NZS 1067. Toy ones don't protect their eyes."
+    list: shopping
+    section: pram
     maybe: true
   - id: get-portable-change-mat
     title: Travel change mat
-    hint: "For changes when you're out."
-    list: baby
-    section: out-and-about
+    list: shopping
+    section: pram
     maybe: true
   - id: skip-backpack-carrier
-    title: Framed backpack carrier
-    hint: "Later: only once the baby can hold their head and neck up on their own."
-    list: baby
-    section: out-and-about
+    title: Backpack carrier
+    hint: "Not until they can hold their head up on their own."
+    list: shopping
+    section: pram
     skip: true
   - id: skip-uv-steriliser
     title: UV steriliser
-    hint: "There are no national guidelines for using one safely. Boil or steam instead."
-    list: baby
+    hint: "There are no guidelines for using one safely. Boil or steam instead."
+    list: shopping
     section: feeding
     skip: true
   - id: get-burp-cloths
     title: Burp cloths
-    hint: "For milk that comes back up. Any soft cloth does."
-    list: baby
+    hint: "Any soft cloth works."
+    list: shopping
     section: feeding
     maybe: true
   - id: skip-solids-gear
-    title: Bowls, spoons and sippy cups
-    hint: "For when solids start. Nothing a newborn uses."
-    list: baby
+    title: "Bowls, spoons and sippy cups"
+    hint: "Not until the baby starts solids."
+    list: shopping
     section: feeding
     skip: true
   - id: skip-wipe-warmer
     title: Wipe warmer
-    hint: "Nice to have at most. Plain water on cotton wool or a washcloth does the job."
-    list: baby
+    hint: "You don't need one."
+    list: shopping
     section: changing
     skip: true
   - id: get-change-mat-covers
-    title: Change mat covers
-    hint: "A spare for the wash, if your mat takes a cover."
-    list: baby
+    title: Change mat cover
+    hint: "A spare, if your mat takes one."
+    list: shopping
     section: changing
     maybe: true
   - id: skip-swim-nappies
     title: Swim nappies
-    hint: "Later: swimming lessons aren't recommended before 6 months."
-    list: baby
+    hint: "Not needed before 6 months."
+    list: shopping
     section: changing
     skip: true
   - id: get-baby-oil
     title: Baby oil
-    hint: "A little on the scalp at night for cradle cap. Never olive oil."
-    list: baby
+    hint: "Only for cradle cap. Not olive oil."
+    list: shopping
     section: bathing
     maybe: true
   - id: get-soft-brush
     title: Soft baby brush
-    hint: "Cradle cap clears up on its own; a soft baby toothbrush or a cloth lifts the loose flakes."
-    list: baby
+    hint: "Only for cradle cap, which clears up on its own."
+    list: shopping
     section: bathing
     maybe: true
   - id: get-baby-paracetamol
     title: Baby paracetamol
-    hint: "Not for a baby under 1 month. Ibuprofen is for babies over 3 months."
-    list: baby
-    section: bathing
+    hint: "For babies over 1 month."
+    list: shopping
+    section: care
     maybe: true
   - id: get-nasal-aspirator
     title: Nasal aspirator
-    hint: "Your call: saline drops are what's advised to clear a blocked nose."
-    list: baby
-    section: bathing
+    hint: "You probably won't need one. Saline drops are what's advised."
+    list: shopping
+    section: care
     maybe: true
   - id: get-bath-stand
     title: Bath stand
-    hint: "Lifts the baby bath off the floor. Your call."
-    list: baby
+    list: shopping
     section: bathing
     maybe: true
   - id: skip-bath-toys
     title: Bath toys
-    hint: "Later: babies start to sit in the bath at about 6 to 9 months."
-    list: baby
+    hint: "Not until they can sit up in the bath, at 6 to 9 months."
+    list: shopping
     section: bathing
     skip: true
   - id: skip-teething-gel
     title: Teething gel
-    hint: "Avoid: teething gels can be harmful. Teeth start to come at about 6 months."
-    list: baby
-    section: bathing
+    hint: "Not safe. Teething gels can be harmful."
+    list: shopping
+    section: care
     skip: true
   - id: skip-teething-ring
     title: Teething ring
-    hint: "Later: teeth start to come at about 6 months. Cooled, never frozen."
-    list: baby
-    section: bathing
+    hint: "Not until teeth come, at about 6 months."
+    list: shopping
+    section: care
     skip: true
   - id: skip-cold-medicines
     title: Cough and cold medicines
-    hint: "Not suitable for children under 6, nasal sprays included."
-    list: baby
-    section: bathing
+    hint: "Not for children under 6, nasal sprays included."
+    list: shopping
+    section: care
     skip: true
   - id: skip-baby-scales
     title: Baby scales
-    hint: "The baby is weighed at their health checks, on a baby scale."
-    list: baby
-    section: bathing
+    hint: "You don't need them. The baby's weighed at their checks."
+    list: shopping
+    section: care
     skip: true
   - id: skip-baby-shoes
     title: Baby shoes
-    hint: "Socks or bootees are what a newborn wears on their feet."
-    list: baby
+    hint: "Not needed. Socks or bootees are enough."
+    list: shopping
     section: clothes
     skip: true
   - id: get-baby-books
     title: Books
-    hint: "A baby benefits from being read to, even before they understand the words."
-    list: baby
+    list: shopping
     section: play
     maybe: true
   - id: skip-baby-walker
     title: Baby walker
-    hint: "Not recommended in Australia, by child health experts or health departments."
-    list: baby
+    hint: "Not recommended in Australia."
+    list: shopping
     section: play
     skip: true
   - id: skip-playpen
     title: Playpen
-    hint: "Later: for when the baby is moving around."
-    list: baby
-    section: play
+    hint: "Not until they're on the move."
+    list: shopping
+    section: furniture
     skip: true
   - id: get-hot-water-limiter
-    title: Hot water tempering device
-    hint: "Limits the hot water to 50°C at most."
-    list: baby
+    title: Hot water limiter
+    hint: "Keeps the hot water at 50°C or below."
+    list: shopping
     section: home
     maybe: true
   - id: get-blind-cord-ties
-    title: Blind cord cleats or shorteners
-    hint: "Keep cords at least 1.6 m above the floor."
-    list: baby
+    title: Blind cord ties
+    list: shopping
     section: home
     maybe: true
   - id: get-heater-guard
-    title: Guard for the heater or fireplace
-    hint: "A guard or barrier around any heater or fireplace."
-    list: baby
+    title: Heater or fireplace guard
+    list: shopping
     section: home
     maybe: true
   - id: skip-baby-proofing
-    title: Stair gates, cupboard locks and power point covers
-    hint: "Later: for when the baby is on the move."
-    list: baby
+    title: "Stair gates, cupboard locks and power point covers"
+    hint: "Not until they're on the move."
+    list: shopping
     section: home
     skip: true
 ---

@@ -6,7 +6,7 @@ import { useChecklistQuery } from "../../../../../api/rpc/checklist";
 import { useAnswersQuery } from "../../../../../api/rpc/facts";
 import { usePeopleQuery } from "../../../../../api/rpc/people";
 import { useNow } from "../../../../../api/rpc/settings";
-import { type AddsLine, type ExtraAdds, extraAdds, extraAddsLine, extraLineList, extraTaskWhen } from "../../../../../lib/extras";
+import { type AddsLine, type ExtraAdds, extraAdds, extraAddsLine, extraLineWhere, extraTaskWhen } from "../../../../../lib/extras";
 import { factsOf } from "../../../../../lib/facts";
 import { whose } from "../../../../../lib/people";
 import type { Week } from "../../../../../lib/timeline";
@@ -110,10 +110,10 @@ function WhatItAdds({
             </Part>
           ) : null}
           {adds.lines.length > 0 ? (
-            <Part title="On your lists">
+            <Part title="On the shopping">
               {adds.lines.map((l) => (
                 <li key={l.id}>
-                  {l.title} <span className="text-fg-subtle">· {extraLineList(l)}</span>
+                  {l.title} <span className="text-fg-subtle">· {extraLineWhere(l)}</span>
                 </li>
               ))}
             </Part>

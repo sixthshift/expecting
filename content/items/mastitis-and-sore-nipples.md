@@ -23,8 +23,8 @@ checked: 2026-12-12
 lines:
   - id: skip-nipple-shields
     title: Nipple shields
-    hint: "Not to have ready: talk to a lactation consultant before using one."
-    list: baby
+    hint: "Don't buy ahead. Only if a lactation consultant suggests one."
+    list: shopping
     section: feeding
     skip: true
     when: { feeding: [breast, both] }

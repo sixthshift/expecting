@@ -1,13 +1,14 @@
 import { Button } from "@sixthshift/design-system/button";
+import { Select } from "@sixthshift/design-system/select";
 import { TextInput } from "@sixthshift/design-system/text-input";
 import { ToggleGroup } from "@sixthshift/design-system/toggle-group";
 import { ChevronRight } from "lucide-react";
 import { type FormEvent, useState } from "react";
-import { listsSaves } from "../../../../../../api/rpc/lists";
+import { listsSaves, useListsQuery } from "../../../../../../api/rpc/lists";
 import { DetailSheet } from "../../../../../../app/components/DetailSheet";
 import { useSave } from "../../../../../../app/hooks/useSave";
 import type { Line } from "../../../../../../content/schema";
-import { wordsFor } from "../../../../../../lib/planner/lists/builtIn";
+import { listOf, wordsFor } from "../../../../../../lib/planner/lists/builtIn";
 import { HOWS, type How, LINE_STATES, type LineState, type Mark } from "../../../../../../lib/planner/lists/lines";
 import { ItemLink } from "../../../../../library/components/itemLink/ItemLink";
 
@@ -15,8 +16,8 @@ const NONE = "none";
 
 /**
  * A line opened: its state in its list's words, how it was got once it is,
- * and a few words. One of your own can be renamed or deleted; a built-in one
- * links to its entry for the why.
+ * and a few words. One of your own can be renamed, moved to another section
+ * or deleted; a built-in one links to its entry for the why.
  */
 export function LineSheet({ line, mark, onClose }: { line: Line; mark: Mark | undefined; onClose: () => void }) {
   const words = wordsFor(line.listId);
@@ -24,6 +25,14 @@ export function LineSheet({ line, mark, onClose }: { line: Line; mark: Mark | un
   const [how, setHow] = useState<How | null>(mark?.how ?? null);
   const [note, setNote] = useState(mark?.note ?? "");
   const [title, setTitle] = useState(line.title);
+  const [section, setSection] = useState(line.section ?? NONE);
+  const { data: ownSections } = useListsQuery({ select: (l) => l.ownSections });
+  const list = listOf(line.listId);
+  const sections = [
+    ...Object.entries(list?.sections ?? {}).map(([value, label]) => ({ value, label })),
+    ...(list?.ownSections ? ownSections.map((s) => ({ value: s.id, label: s.title })) : []),
+    { value: NONE, label: list?.yours ?? "Also" },
+  ];
   const markLine = useSave(listsSaves.markLine);
   const changeLine = useSave(listsSaves.changeLine);
   const deleteLine = useSave(listsSaves.deleteLine);
@@ -31,7 +40,9 @@ export function LineSheet({ line, mark, onClose }: { line: Line; mark: Mark | un
 
   function submit(event: FormEvent) {
     event.preventDefault();
-    if (own && title.trim().length > 0 && title.trim() !== line.title) changeLine({ id: line.id, title, section: line.section });
+    const nextSection = section === NONE ? null : section;
+    const nextTitle = title.trim().length > 0 ? title : line.title;
+    if (own && (nextTitle.trim() !== line.title || nextSection !== line.section)) changeLine({ id: line.id, title: nextTitle, section: nextSection });
     const next = { state, how: state === "got" ? how : null, note: note.trim() || null };
     if (next.state !== (mark?.state ?? null) || next.how !== (mark?.how ?? null) || next.note !== (mark?.note ?? null)) markLine({ lineId: line.id, ...next });
     onClose();
@@ -46,6 +57,7 @@ export function LineSheet({ line, mark, onClose }: { line: Line; mark: Mark | un
     <DetailSheet title={line.title} label={line.title} onClose={onClose}>
       <form onSubmit={submit} className="flex flex-col gap-4">
         {own ? <TextInput value={title} onChange={(e) => setTitle(e.target.value)} aria-label="What it is" maxLength={200} /> : null}
+        {own ? <Select aria-label="Which section" options={sections} value={section} onValueChange={setSection} className="w-full" /> : null}
         {line.hint ? <p className="text-sm text-fg-normal">{line.hint}</p> : null}
         <ToggleGroup
           type="single"

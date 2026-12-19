@@ -1,5 +1,5 @@
 // The Planner's tools: the to do, the appointments and the questions for
-// them, and the lists of what to get. Read, and kept: a task ticked or added,
+// them, and the shopping (with the bag, It's time's). Read, and kept: a task ticked or added,
 // an appointment kept or changed, a question kept, moved or marked asked, a line
 // added or marked. Each kept as the person the connection speaks for.
 
@@ -277,23 +277,24 @@ export function plannerTools({ ctx, act, read, keep }: Tools) {
   read(
     "lists",
     {
-      title: "Lists of what to get",
+      title: "The shopping and the bag",
       description:
-        "The lists of what to get (to have ready, freezer meals, the hospital bag, and your own): without a list id, each list and how far along it is; with one, its lines by section (each section's key, for add_line), each to get, arranged, got or not needed, with its hint (how many, which size) and whether it is only a maybe, or one to skip (sold for babies, not needed or not safe: the hint says why).",
+        "The two lists: `shopping`, everything to get before the baby comes (the Planner's one list, with the freezer meals as a section and any sections of your own), and `bag`, the hospital bag. Without a list id, each and how far along it is; with one, its lines by section (each section's key, for add_line; a section of your own has its id, and `own: true`), each to get, arranged, got or not needed, with its hint (how many, which size) and whether it is only a maybe, or one to skip (sold for babies, not needed or not safe: the hint says why).",
       inputSchema: { list: z.string().max(100).optional() },
     },
     ({ list }) => {
       const c = ctx();
       const k = known(c);
-      const { ownLists, ownLines, marks } = new ListsRepo(c.db).all();
+      const { ownSections, ownLines, marks } = new ListsRepo(c.db).all();
       const lines = tailorLines(k.items, k.facts, ownLines);
-      if (!list) return answer(listsOf(lines, ownLists, marks));
-      if (!listOf(list) && !ownLists.some((l) => l.id === list)) return refuse(`No list ${list}: ask without one for them all.`);
-      const { sections, notNeeded } = sectionsOf(list, lines, marks);
+      if (!list) return answer(listsOf(lines, marks));
+      if (!listOf(list)) return refuse(`No list ${list}: it's shopping or bag.`);
+      const { sections, notNeeded } = sectionsOf(list, lines, marks, { own: ownSections });
       return answer({
         sections: sections.map((s) => ({
           key: s.key,
           title: s.title,
+          own: s.own,
           lines: s.lines.map((l) => ({
             id: l.id,
             title: l.title,
@@ -313,15 +314,15 @@ export function plannerTools({ ctx, act, read, keep }: Tools) {
   keep(
     "add_line",
     {
-      title: "Add to a list",
+      title: "Add to the shopping or the bag",
       description:
-        "Add a line of your own to a list, by the list's id from lists, in one of its sections (its key) if it has them: what to get, pack or make. Check the list first: it may already be there.",
+        "Add a line of your own to a list (shopping or bag), in one of its sections by its key from lists (on the shopping, a section of your own too): what to get or pack. Check the list first: it may already be there.",
       inputSchema: { list: z.string().min(1).max(100), title: z.string().trim().min(1).max(200), section: z.string().max(100).optional() },
     },
     ({ list, title, section }) => {
       const a = act();
-      if (!lists.hasList(a, list)) return refuse(`No list ${list}: the lists tool lists them.`);
-      if (!lists.fitsSection(list, section ?? null)) return refuse(`No section ${section} on ${list}: the lists tool gives each list's.`);
+      if (!lists.hasList(list)) return refuse(`No list ${list}: it's shopping or bag.`);
+      if (!lists.fitsSection(a, list, section ?? null)) return refuse(`No section ${section} on ${list}: the lists tool gives each list's.`);
       const line = lists.addLine(a, { id: crypto.randomUUID(), listId: list, title, section: section ?? null });
       return answer({ kept: "line", id: line.id });
     }

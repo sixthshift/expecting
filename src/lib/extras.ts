@@ -6,7 +6,7 @@ import { applies, type Facts } from "../app/features/settings/model/facts";
 import { builtInItems } from "../content";
 import type { Item, Line, Task } from "../content/schema";
 import { inWeeks, weekInSentence } from "./labels";
-import { listOf } from "./planner/lists/builtIn";
+import { listOf, SHOPPING } from "./planner/lists/builtIn";
 import type { Week } from "./timeline";
 
 /** One extra someone turned on or off. No choice is undecided. */
@@ -36,7 +36,7 @@ export function extraToOffer(choices: readonly Choice[], now: Week, facts: Facts
 /**
  * What turning `extraId` on adds, for your answers: its entries (each a read in
  * the Library and on the Timeline), their to-dos, and the lines they put on
- * the lists. Worked out from the items, so it says what the switch does.
+ * the shopping. Worked out from the items, so it says what the switch does.
  */
 export type ExtraAdds = { reads: Item[]; tasks: Task[]; lines: Line[] };
 
@@ -102,7 +102,9 @@ export function extraTaskWhen(task: Task, now: Week | null, done: boolean): { te
   return { text: `by ${weekInSentence(task.due)}${at(task.due)}`, late: false };
 }
 
-/** The list a line goes on: "To have ready". */
-export function extraLineList(line: Line): string {
-  return listOf(line.listId)?.title ?? line.listId;
+/** Where a line goes: its section on the shopping ("Freezer meals"), or the list for one on another ("The bag"). */
+export function extraLineWhere(line: Line): string {
+  const list = listOf(line.listId);
+  const section = line.section === null ? undefined : (list?.sections as Record<string, string> | undefined)?.[line.section];
+  return line.listId === SHOPPING && section ? section : (list?.title ?? line.listId);
 }

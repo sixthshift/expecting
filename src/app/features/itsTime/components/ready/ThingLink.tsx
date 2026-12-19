@@ -13,7 +13,7 @@ export function ThingLink({ thing }: { thing: ReadyThing }) {
   );
   if (thing.to === "bag")
     return (
-      <Link to="/planner/lists/$listId" params={{ listId: "bag" }} className={cls}>
+      <Link to="/its-time/bag" className={cls}>
         {inner}
       </Link>
     );

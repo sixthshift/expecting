@@ -17,8 +17,8 @@ export type LineTask = { label: string; soon: boolean; done: boolean };
 /**
  * One line with its tick: got, or back to still to get (keeping its words).
  * Under it, its hint (how many, which size) until it's got, then where it's up to as a badge and who set it, its words, its
- * task's when (warning-coloured once it's close). One to skip is quieter
- * until marked (its section says which are maybes and which to skip). A got line fades. The button opens
+ * task's when (warning-coloured once it's close). Every line is drawn the
+ * same, needed or not: its hint says why, and the call is yours. A got line fades. The button opens
  * the rest.
  */
 export function LineRow({
@@ -49,7 +49,6 @@ export function LineRow({
     mark?.state === "got" ? (mark.how ? HOWS[mark.how] : null) : mark?.state === "arranged" || mark?.state === "not-needed" ? words[mark.state] : null;
   const showTask = task && !got;
   const hint = got || mark?.state === "not-needed" ? null : (line.hint ?? null);
-  const skip = line.skip === true && !mark?.state;
   const anything = state || mark?.note || showTask;
 
   return (
@@ -58,7 +57,7 @@ export function LineRow({
         <Checkbox
           checked={got}
           onCheckedChange={tick}
-          label={<span className={cn(skip ? "text-fg-normal" : "text-fg-strong", got && "text-fg-subtle line-through")}>{line.title}</span>}
+          label={<span className={cn("text-fg-strong", got && "text-fg-subtle line-through")}>{line.title}</span>}
           labelClassName="flex-1 min-h-11 items-center"
           className="shrink-0"
         />

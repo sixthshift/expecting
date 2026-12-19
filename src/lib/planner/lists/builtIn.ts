@@ -1,6 +1,7 @@
-// The lists Expecting knows (docs/product/planner.md): what to get, a list
-// for each purpose, each with its sections and its own words for a line's
-// states. Their lines come from the Library (an item's `lines`).
+// The lists Expecting knows: the shopping, the Planner's one list of what to
+// get (docs/product/planner.md), and the bag, It's time's. Each has its
+// sections and its own words for a line's states. Their lines come from the
+// Library (an item's `lines`).
 
 import type { LineState } from "./lines";
 
@@ -18,35 +19,33 @@ type ListDef = {
   /** The heading over your own lines, put in no section. */
   yours: string;
   words: Words;
-  /** Kept somewhere else, not among the Planner's lists: the bag is It's time's. */
-  apart?: true;
+  /** Takes sections of your own (the shopping's), after its own. */
+  ownSections?: true;
 };
 
 /** The lists Expecting knows, in the order they're shown. */
 export const LISTS = {
-  baby: {
-    title: "To have ready",
-    about: "Everything to have at home before the baby comes, for the baby and for her.",
+  shopping: {
+    title: "Shopping",
+    about: "Everything to have at home before the baby comes, for the baby and for her, got together over the months.",
     sections: {
+      furniture: "Furniture",
       sleep: "Sleep",
-      "out-and-about": "Out and about",
-      feeding: "Feeding",
-      changing: "Changing",
-      bathing: "Bathing and care",
+      car: "The car",
+      pram: "The pram",
+      feeding: "Feeding time",
+      changing: "Changing time",
+      bathing: "Bath time",
+      care: "Health and care",
       clothes: "Baby clothes",
       play: "Play and settling",
       home: "Around the home",
       "for-you": "For her",
+      freezer: "Freezer meals",
     },
     yours: "Also",
     words: GET,
-  },
-  "freezer-meals": {
-    title: "Freezer meals",
-    about: "Cooking ahead, so the first weeks home are fed.",
-    sections: { pantry: "The pantry", kit: "To freeze them in" },
-    yours: "Meals to make",
-    words: { none: "Still to do", arranged: "Someone's bringing it", got: "Done", "not-needed": "Not needed" },
+    ownSections: true,
   },
   // It's time's (docs/product/its-time.md): packed ahead, and its last things, the
   // lines that can only go in on the night, ticked off there.
@@ -62,7 +61,6 @@ export const LISTS = {
     },
     yours: "Also",
     words: { none: "To pack", arranged: "Set aside", got: "Packed", "not-needed": "Not needed" },
-    apart: true,
   },
 } as const satisfies Record<string, ListDef>;
 
@@ -76,15 +74,16 @@ export function listOf(id: string): ListDef | undefined {
 /** The bag's section packed on the night, ticked off on It's time. */
 export const LAST_THING = "last";
 
-/** Whether a built-in list is kept apart from the Planner's lists. */
-export function isApart(listId: string): boolean {
-  const def: ListDef | undefined = listOf(listId);
-  return def?.apart === true;
-}
+/** The Planner's one list, of what to get. */
+export const SHOPPING = "shopping";
 
-/** Where a list's page goes back to: the bag is It's time's, every other list the lists'. */
-export function listBack(listId: string): { to: "/its-time" | "/planner/lists"; label: string } {
-  return isApart(listId) ? { to: "/its-time", label: "It's time" } : { to: "/planner/lists", label: "Lists" };
+/** The bag, It's time's. */
+export const BAG = "bag";
+
+/** Whether a list takes sections of your own. */
+export function takesOwnSections(listId: string): boolean {
+  const def: ListDef | undefined = listOf(listId);
+  return def?.ownSections === true;
 }
 
 /** What a list calls its states: a built-in list its own words, yours the usual. */

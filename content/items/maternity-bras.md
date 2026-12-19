@@ -23,7 +23,7 @@ checked: 2026-12-12
 lines:
   - id: get-maternity-bras
     title: Maternity or nursing bras
-    list: baby
+    list: shopping
     section: for-you
     rank: 3
 ---

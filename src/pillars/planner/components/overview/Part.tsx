@@ -4,7 +4,7 @@ import { ChevronRight } from "lucide-react";
 import type { ReactNode } from "react";
 
 /** Where a part of the overview leads: the Planner's place it stands for. */
-type Place = "/planner/todo" | "/planner/appointments" | "/planner/lists" | "/planner/weeks";
+type Place = "/planner/todo" | "/planner/appointments" | "/planner/shopping" | "/planner/weeks";
 
 /**
  * One part of the Planner's overview, a card of its own: its name, the way

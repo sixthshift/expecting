@@ -15,10 +15,10 @@ related: [pram, what-you-need-for-the-baby, safe-sleep, second-hand-baby-gear]
 checked: 2026-12-12
 lines:
   - id: get-baby-carrier
-    title: Sling or baby carrier
-    hint: "Can wait. Not a pouch the baby lies curled in, and go by the maker's age and weight limits."
-    list: baby
-    section: out-and-about
+    title: Sling or carrier
+    hint: "Can wait. Avoid the pouch kind, where the baby lies curled up."
+    list: shopping
+    section: pram
     maybe: true
 ---
 Yes, worn right and of the right kind. The danger is a baby curled chin to chest, or with their face covered or pressed into fabric or your body, where they can't breathe freely. So two things matter: the shape of the carrier, and how the baby sits in it every time.

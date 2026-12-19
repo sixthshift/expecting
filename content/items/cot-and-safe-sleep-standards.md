@@ -26,18 +26,19 @@ checked: 2026-12-12
 lines:
   - id: get-cot
     title: Cot
-    list: baby
-    section: sleep
+    list: shopping
+    section: furniture
     rank: 1
   - id: get-cot-for-each-baby
     title: A cot for each baby
-    list: baby
-    section: sleep
+    list: shopping
+    section: furniture
     rank: 1
     when: { babies: [twins, more] }
   - id: get-cot-mattress
-    title: Cot mattress, firm and flat, that fits
-    list: baby
+    title: Cot mattress
+    hint: "Firm, flat, and a snug fit in the cot."
+    list: shopping
     section: sleep
     rank: 2
 ---

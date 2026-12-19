@@ -1,10 +1,10 @@
-// The lists of what to get: lines of your own, and marking any line
-// (src/api/rpc/lists.ts, src/api/mcp/tools/planner.ts).
+// The lists (the shopping and the bag): lines of your own, and marking any
+// line (src/api/rpc/lists.ts, src/api/mcp/tools/planner.ts).
 
 import { z } from "zod";
 import { isBuiltInLineId } from "../../content";
 import { ListsRepo } from "../../db/models/lists/repo";
-import { listOf } from "../../lib/planner/lists/builtIn";
+import { listOf, takesOwnSections } from "../../lib/planner/lists/builtIn";
 import { HOWS, type How, LINE_STATES, type OwnLineRow } from "../../lib/planner/lists/lines";
 import { type Act, Refused } from "./act";
 
@@ -13,26 +13,27 @@ export const lineTitle = z
   .transform((t) => t.trim())
   .refine((t) => t.length > 0 && t.length <= 200, "a title of 1–200 characters");
 
-/** A list that's there: a built-in one, or one of yours. */
-export function hasList(act: Act, listId: string): boolean {
-  return listOf(listId) !== undefined || new ListsRepo(act.db).hasList(listId);
+/** A list that's there: the shopping or the bag. */
+export function hasList(listId: string): boolean {
+  return listOf(listId) !== undefined;
 }
 
-/** A section of a built-in list, or none; a list of your own has none. */
-export function fitsSection(listId: string, section: string | null): boolean {
-  return section === null || section in (listOf(listId)?.sections ?? {});
+/** None, one of the list's sections, or on the shopping one of your own. */
+export function fitsSection(act: Act, listId: string, section: string | null): boolean {
+  if (section === null || section in (listOf(listId)?.sections ?? {})) return true;
+  return takesOwnSections(listId) && new ListsRepo(act.db).hasSection(section);
 }
 
 export const lineInput = z.object({ id: z.uuid(), listId: z.string().min(1).max(100), title: lineTitle, section: z.string().max(100).nullable() }).strict();
 
 export function addLine(act: Act, input: z.input<typeof lineInput>): OwnLineRow {
   const data = lineInput.parse(input);
-  if (!hasList(act, data.listId)) throw new Refused(`No list ${data.listId}.`);
-  if (!fitsSection(data.listId, data.section)) throw new Refused(`No section ${data.section} on ${data.listId}.`);
+  if (!hasList(data.listId)) throw new Refused(`No list ${data.listId}.`);
+  if (!fitsSection(act, data.listId, data.section)) throw new Refused(`No section ${data.section} on ${data.listId}.`);
   return new ListsRepo(act.db).addLine(data, act.personId, act.at);
 }
 
-/** Change a line of your own: its words, and its section on a built-in list. One taken away meanwhile is left gone. */
+/** Change a line of your own: its words, and its section. One taken away meanwhile is left gone. */
 export function changeLine(act: Act, input: { id: string; title: string; section: string | null }): void {
   const data = z
     .object({ id: z.uuid(), title: lineTitle, section: z.string().max(100).nullable() })
@@ -41,7 +42,7 @@ export function changeLine(act: Act, input: { id: string; title: string; section
   const repo = new ListsRepo(act.db);
   const line = repo.all().ownLines.find((l) => l.id === data.id);
   if (!line) return;
-  if (!fitsSection(line.listId, data.section)) throw new Refused(`No section ${data.section} on ${line.listId}.`);
+  if (!fitsSection(act, line.listId, data.section)) throw new Refused(`No section ${data.section} on ${line.listId}.`);
   repo.changeLine(data.id, data);
 }
 

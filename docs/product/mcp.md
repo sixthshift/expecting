@@ -67,11 +67,11 @@ stays in the app.
   track onto it, the Library (search, in a
   word or a sentence, and an entry whole, its words fitted to your
   answers), the Journal (by week, days, kinds or words), what's new since
-  a day, the appointments, the questions for them, the lists, Emergency
+  a day, the appointments, the questions for them, the shopping and the bag, Emergency
   info, It's time's plan, your people, and a paper's pages.
 - **Keep:** a note or a letter, a movement, sickness, a craving or
   something gone off, how you're feeling, a first, an appointment, a
-  question for an appointment, a task of your own, a line on a list. It
+  question for an appointment, a task of your own, a line on the shopping or the bag. It
   can also tick a task off, track an entry onto the to do or off it, say
   one task is not for us, change an appointment (only what's changed),
   move a question to another appointment, mark one asked, and mark a line

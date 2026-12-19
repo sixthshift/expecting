@@ -5,11 +5,15 @@ import type { Mark } from "../../../../../src/lib/planner/lists/lines";
 
 // A line on a list, with the outbox stood in for: ticked got and back
 // (keeping its words), and opened to say it's arranged, how it was got and a
-// few words. One of your own can be renamed and deleted; a built-in one can't.
+// few words. One of your own can be renamed, shows its section, and can be
+// deleted; a built-in one can't.
 const saved: { key: string; input: unknown }[] = [];
 
 vi.mock("../../../../../src/api/rpc/lists", () => ({
   listsSaves: { markLine: { key: "markLine" }, changeLine: { key: "changeLine" }, deleteLine: { key: "deleteLine" } },
+  useListsQuery: ({ select }: { select: (l: unknown) => unknown }) => ({
+    data: select({ ownSections: [{ id: "22222222-2222-4222-8222-222222222222", title: "The nursery", by: null, createdAt: "2026-11-01T00:00:00.000Z" }] }),
+  }),
 }));
 vi.mock("../../../../../src/app/hooks/useSave", () => ({ useSave: (save: { key: string }) => (input: unknown) => saved.push({ key: save.key, input }) }));
 vi.mock("../../../../../src/pillars/library/components/itemLink/ItemLink", () => ({
@@ -21,8 +25,8 @@ const { LineRow } = await import("../../../../../src/pillars/planner/features/li
 const builtIn: Line = {
   id: "get-car-seat",
   title: "Car seat",
-  listId: "baby",
-  section: "out-and-about",
+  listId: "shopping",
+  section: "car",
   when: {},
   taskId: "buy-and-fit-car-seat",
   itemId: "car-seat",
@@ -96,6 +100,7 @@ describe("LineRow", () => {
   it("one of your own is renamed, or deleted", () => {
     render(<LineRow line={own} mark={undefined} by={null} task={null} />);
     fireEvent.click(screen.getByRole("button", { name: "Change: Bouncer" }));
+    expect(screen.getByRole("combobox", { name: "Which section" }).textContent).toContain("Also");
     fireEvent.change(screen.getByRole("textbox", { name: "What it is" }), { target: { value: "Rocker" } });
     fireEvent.click(screen.getByRole("button", { name: "Save" }));
     expect(saved).toEqual([{ key: "changeLine", input: { id: own.id, title: "Rocker", section: null } }]);

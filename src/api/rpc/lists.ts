@@ -17,17 +17,17 @@ const id = z.object({ id: z.uuid() }).strict();
 
 const getLists = createServerFn({ method: "GET" }).handler(() => new ListsRepo(getDb()).all());
 
-const addList = createServerFn({ method: "POST" })
+const addSection = createServerFn({ method: "POST" })
   .validator(z.object({ id: z.uuid(), title }).strict())
-  .handler(({ data }) => new ListsRepo(getDb()).addList(data, personId(), madeAt()));
+  .handler(({ data }) => new ListsRepo(getDb()).addSection(data, personId(), madeAt()));
 
-const renameList = createServerFn({ method: "POST" })
+const renameSection = createServerFn({ method: "POST" })
   .validator(z.object({ id: z.uuid(), title }).strict())
-  .handler(({ data }) => new ListsRepo(getDb()).renameList(data.id, data.title));
+  .handler(({ data }) => new ListsRepo(getDb()).renameSection(data.id, data.title));
 
-const deleteList = createServerFn({ method: "POST" })
+const deleteSection = createServerFn({ method: "POST" })
   .validator(id)
-  .handler(({ data }) => new ListsRepo(getDb()).deleteList(data.id));
+  .handler(({ data }) => new ListsRepo(getDb()).deleteSection(data.id));
 
 const addLine = createServerFn({ method: "POST" })
   .validator(ops.lineInput)
@@ -67,29 +67,29 @@ function marked(
 
 /** The lists' saves, through the outbox (src/app/model/outbox.ts): each shows at once, and is sent when it can be. */
 export const listsSaves = {
-  addList: save({
-    key: "addList",
+  addSection: save({
+    key: "addSection",
     query: listsQuery.queryKey,
-    send: (data: { id: string; title: string }, made) => addList({ data, headers: stamped(made) }),
+    send: (data: { id: string; title: string }, made) => addSection({ data, headers: stamped(made) }),
     apply: (lists: Lists, { id, title }, made) =>
-      lists.ownLists.some((l) => l.id === id)
+      lists.ownSections.some((s) => s.id === id)
         ? lists
-        : { ...lists, ownLists: [...lists.ownLists, { id, title: title.trim(), by: made.by, createdAt: made.at }] },
+        : { ...lists, ownSections: [...lists.ownSections, { id, title: title.trim(), by: made.by, createdAt: made.at }] },
   }),
-  renameList: save({
-    key: "renameList",
+  renameSection: save({
+    key: "renameSection",
     query: listsQuery.queryKey,
-    send: (data: { id: string; title: string }, made) => renameList({ data, headers: stamped(made) }),
-    apply: (lists: Lists, { id, title }) => ({ ...lists, ownLists: lists.ownLists.map((l) => (l.id === id ? { ...l, title: title.trim() } : l)) }),
+    send: (data: { id: string; title: string }, made) => renameSection({ data, headers: stamped(made) }),
+    apply: (lists: Lists, { id, title }) => ({ ...lists, ownSections: lists.ownSections.map((s) => (s.id === id ? { ...s, title: title.trim() } : s)) }),
   }),
-  deleteList: save({
-    key: "deleteList",
+  deleteSection: save({
+    key: "deleteSection",
     query: listsQuery.queryKey,
-    send: (data: { id: string }, made) => deleteList({ data, headers: stamped(made) }),
+    send: (data: { id: string }, made) => deleteSection({ data, headers: stamped(made) }),
     apply: (lists: Lists, { id }) => {
-      const gone = new Set(lists.ownLines.filter((l) => l.listId === id).map((l) => l.id));
+      const gone = new Set(lists.ownLines.filter((l) => l.section === id).map((l) => l.id));
       return {
-        ownLists: lists.ownLists.filter((l) => l.id !== id),
+        ownSections: lists.ownSections.filter((s) => s.id !== id),
         ownLines: lists.ownLines.filter((l) => !gone.has(l.id)),
         marks: Object.fromEntries(Object.entries(lists.marks).filter(([lineId]) => !gone.has(lineId))),
       };

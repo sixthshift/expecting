@@ -25,36 +25,35 @@ checked: 2026-12-12
 lines:
   - id: get-formula
     title: Formula
-    hint: "Stage 1, cow's-milk based, marked suitable from birth. Price says nothing about quality."
-    list: baby
+    hint: "Stage 1, cow's-milk based, from birth. The dearer ones aren't better."
+    list: shopping
     section: feeding
     rank: 3
     when: { feeding: [formula, both] }
   - id: get-bottle-brush
     title: Bottle brush
-    hint: "Kept only for the bottles."
-    list: baby
+    list: shopping
     section: feeding
     rank: 4
     when: { feeding: [formula, both] }
   - id: get-steam-steriliser
-    title: Steam steriliser, electric or microwave
-    hint: "Quicker than boiling, which a saucepan does for nothing."
-    list: baby
+    title: Steam steriliser
+    hint: "Quicker than boiling, but a pot works fine."
+    list: shopping
     section: feeding
     maybe: true
     when: { feeding: [formula, both] }
   - id: get-sterilising-tablets
-    title: Sterilising tablets or liquid
-    hint: "The third way to sterilise, after boiling and steam."
-    list: baby
+    title: Sterilising tablets
+    hint: "Instead of boiling or steaming."
+    list: shopping
     section: feeding
     maybe: true
     when: { feeding: [formula, both] }
   - id: get-formula-machine
-    title: Formula-making machine
-    hint: "Your call: a saucepan, cooled boiled water and levelled scoops make a bottle without one."
-    list: baby
+    title: Formula machine
+    hint: "Up to you. Boiled water and a scoop do the same job."
+    list: shopping
     section: feeding
     maybe: true
     when: { feeding: [formula, both] }

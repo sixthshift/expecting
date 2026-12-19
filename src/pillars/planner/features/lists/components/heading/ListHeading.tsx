@@ -1,16 +1,13 @@
 import { Body } from "@sixthshift/design-system/body";
 import { ProgressBar } from "@sixthshift/design-system/progress-bar";
 import { Switch } from "@sixthshift/design-system/switch";
-import { listOf } from "../../../../../../lib/planner/lists/builtIn";
-import type { ListSummary } from "../../../../../../lib/planner/lists/summaries";
 import { upToSaying } from "../../../../../../lib/planner/lists/summaries";
 import { useListPage } from "../../contexts/ListPageContext";
 import { listIcon } from "../icons";
-import { OwnName } from "./OwnName";
 
 /** Where the list is up to: its icon and name, what it's for, the bar, and for the shop, just what's left. */
-export function ListHeading({ summary }: { summary: ListSummary }) {
-  const { own, leftOnly, setLeftOnly } = useListPage();
+export function ListHeading() {
+  const { summary, leftOnly, setLeftOnly } = useListPage();
   const Icon = listIcon(summary.id);
   return (
     <header className="flex max-w-3xl flex-col gap-3">
@@ -19,14 +16,8 @@ export function ListHeading({ summary }: { summary: ListSummary }) {
           <Icon size={22} />
         </span>
         <div className="flex min-w-0 flex-1 flex-col gap-1">
-          {own ? (
-            <OwnName id={own.id} title={own.title} />
-          ) : (
-            <>
-              <h1 className="text-2xl font-display font-semibold text-fg-strong desktop:text-3xl">{summary.title}</h1>
-              <p className="max-w-prose text-fg-subtle">{listOf(summary.id)?.about}</p>
-            </>
-          )}
+          <h1 className="text-2xl font-display font-semibold text-fg-strong desktop:text-3xl">{summary.title}</h1>
+          <p className="max-w-prose text-fg-subtle">{summary.about}</p>
         </div>
       </div>
       {summary.total > 0 ? (

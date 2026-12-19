@@ -62,11 +62,7 @@ export function BeforeYouGo() {
         {home ? null : box(RING, "Ring to say you're on your way")}
         {home ? null : (
           <li className="flex flex-col gap-1 py-2">
-            <Link
-              to="/planner/lists/$listId"
-              params={{ listId: "bag" }}
-              className="flex min-h-11 w-fit items-center gap-1 font-medium text-fg-strong underline-offset-2 hover:underline"
-            >
+            <Link to="/its-time/bag" className="flex min-h-11 w-fit items-center gap-1 font-medium text-fg-strong underline-offset-2 hover:underline">
               The bag
               <ChevronRight aria-hidden size={16} />
             </Link>

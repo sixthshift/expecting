@@ -17,15 +17,15 @@ related: [safe-sleep, cot-and-safe-sleep-standards, bassinet, nursery, baby-clot
 checked: 2026-12-12
 lines:
   - id: get-sleeping-bag
-    title: Baby sleeping bag, no hood
-    hint: "One in the smallest size. Buy the next size once you see how fast they grow."
-    list: baby
+    title: "Sleeping bag, no hood"
+    hint: "One in the smallest size. Get the next size when they need it."
+    list: shopping
     section: sleep
     rank: 5
   - id: skip-weighted-sleepwear
     title: Weighted sleeping bags and swaddles
-    hint: "Avoid them, and any that hold the baby's arms down."
-    list: baby
+    hint: "Avoid these, and any that hold the baby's arms down."
+    list: shopping
     section: sleep
     skip: true
 ---

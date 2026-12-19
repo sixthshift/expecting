@@ -20,8 +20,8 @@ export function Rail({ label, children }: { label: string; children: ReactNode }
 /**
  * One place on a rail: where it goes (`to`, and `search` where a place is a
  * filter, the Library's doors), whether it's where you are (`current`, worked
- * out by the rail, which knows what counts), and, under another, `nested`
- * (a list under Lists). `count` is a quiet number at its end.
+ * out by the rail, which knows what counts). `count` is a quiet number at
+ * its end.
  */
 export function RailLink({
   to,
@@ -29,7 +29,6 @@ export function RailLink({
   search,
   current,
   icon: Icon,
-  nested,
   count,
   children,
 }: {
@@ -38,7 +37,6 @@ export function RailLink({
   search?: LinkProps["search"];
   current: boolean;
   icon?: LucideIcon;
-  nested?: boolean;
   count?: number;
   children: ReactNode;
 }) {
@@ -51,7 +49,6 @@ export function RailLink({
         aria-current={current ? "page" : undefined}
         className={cn(
           "flex min-h-10 items-center gap-2.5 rounded-md px-3 text-sm",
-          nested && "min-h-9 pl-9",
           current ? "bg-bg-brand-subtle font-medium text-fg-on-brand-subtle" : "text-fg-subtle hover:bg-bg-subtle-hovered hover:text-fg-normal"
         )}
       >

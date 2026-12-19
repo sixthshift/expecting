@@ -5,24 +5,24 @@ import { useTestDb } from "./helpers";
 
 const db = useTestDb();
 
-const LIST = "11111111-1111-4111-8111-111111111111";
+const SECTION = "11111111-1111-4111-8111-111111111111";
 const LINE = "22222222-2222-4222-8222-222222222222";
 const AT = new Date("2026-11-01T00:00:00Z");
 
-test("a list of your own, a line on it, renamed and changed, by its phone's ids, once however often it's sent", () => {
+test("a section of your own, a line in it, renamed and changed, by its phone's ids, once however often it's sent", () => {
   const repo = new ListsRepo(db());
-  repo.addList({ id: LIST, title: "Bunnings run" }, null, AT);
-  repo.addList({ id: LIST, title: "Again" }, null, AT);
-  repo.addLine({ id: LINE, listId: LIST, title: "Hooks" }, null, AT);
-  repo.addLine({ id: LINE, listId: LIST, title: "Again" }, null, AT);
-  repo.renameList(LIST, "Hardware");
-  repo.changeLine(LINE, { title: "Wall hooks", section: null });
+  repo.addSection({ id: SECTION, title: "The nursery" }, null, AT);
+  repo.addSection({ id: SECTION, title: "Again" }, null, AT);
+  repo.addLine({ id: LINE, listId: "shopping", title: "Hooks", section: SECTION }, null, AT);
+  repo.addLine({ id: LINE, listId: "shopping", title: "Again" }, null, AT);
+  repo.renameSection(SECTION, "The baby's room");
+  repo.changeLine(LINE, { title: "Wall hooks", section: SECTION });
   expect(repo.all()).toEqual({
-    ownLists: [{ id: LIST, title: "Hardware", by: null, createdAt: AT.toISOString() }],
-    ownLines: [{ id: LINE, listId: LIST, title: "Wall hooks", section: null, by: null, createdAt: AT.toISOString() }],
+    ownSections: [{ id: SECTION, title: "The baby's room", by: null, createdAt: AT.toISOString() }],
+    ownLines: [{ id: LINE, listId: "shopping", title: "Wall hooks", section: SECTION, by: null, createdAt: AT.toISOString() }],
     marks: {},
   });
-  expect(repo.hasList(LIST)).toBe(true);
+  expect(repo.hasSection(SECTION)).toBe(true);
   expect(repo.hasLine(LINE)).toBe(true);
 });
 
@@ -41,31 +41,31 @@ test("a mark says who set it last; how is kept only once got, words are trimmed,
   expect(repo.all().marks).toEqual({});
 });
 
-test("deleting a line deletes its mark; deleting a list, its lines and their marks", () => {
+test("deleting a line deletes its mark; deleting a section, its lines and their marks", () => {
   const repo = new ListsRepo(db());
   const other = "33333333-3333-4333-8333-333333333333";
-  repo.addList({ id: LIST, title: "Bunnings run" });
-  repo.addLine({ id: LINE, listId: LIST, title: "Hooks" });
-  repo.addLine({ id: other, listId: "baby", title: "Bouncer", section: "sleep" });
+  repo.addSection({ id: SECTION, title: "The nursery" });
+  repo.addLine({ id: LINE, listId: "shopping", title: "Hooks", section: SECTION });
+  repo.addLine({ id: other, listId: "shopping", title: "Bouncer", section: "sleep" });
   repo.mark(LINE, { state: "got" });
   repo.mark(other, { state: "got" });
   repo.mark("get-car-seat", { state: "got" });
-  repo.deleteList(LIST);
-  expect(repo.all().ownLists).toEqual([]);
+  repo.deleteSection(SECTION);
+  expect(repo.all().ownSections).toEqual([]);
   expect(repo.all().ownLines.map((l) => l.id)).toEqual([other]);
   expect(Object.keys(repo.all().marks).sort()).toEqual([other, "get-car-seat"].sort());
   repo.deleteLine(other);
   expect(Object.keys(repo.all().marks)).toEqual(["get-car-seat"]);
 });
 
-test("a person forgotten leaves their lists, lines and marks, by nobody", () => {
+test("a person forgotten leaves their sections, lines and marks, by nobody", () => {
   const people = new PeopleRepo(db());
   const sam = people.add("Sam", "carrying", "$argon2id$test");
   const repo = new ListsRepo(db());
-  repo.addList({ id: LIST, title: "Bunnings run" }, sam.id);
+  repo.addSection({ id: SECTION, title: "The nursery" }, sam.id);
   repo.mark("get-car-seat", { state: "got" }, sam.id);
   db().run("DELETE FROM person WHERE id = ?", [sam.id]);
-  expect(repo.all().ownLists[0]!.by).toBeNull();
+  expect(repo.all().ownSections[0]!.by).toBeNull();
   expect(repo.all().marks["get-car-seat"]!.by).toBeNull();
 });
 

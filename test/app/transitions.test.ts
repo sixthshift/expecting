@@ -4,8 +4,8 @@ import { transitionBetween } from "../../src/app/model/transitions";
 describe("transitionBetween", () => {
   it("slides in to a page under this one, and back out", () => {
     expect(transitionBetween("/library", "/library/glucose-tolerance-test", true)).toEqual(["in"]);
-    expect(transitionBetween("/planner", "/planner/lists", true)).toEqual(["in"]);
-    expect(transitionBetween("/planner/lists", "/planner/lists/before-birth", true)).toEqual(["in"]);
+    expect(transitionBetween("/planner", "/planner/shopping", true)).toEqual(["in"]);
+    expect(transitionBetween("/its-time", "/its-time/bag", true)).toEqual(["in"]);
     expect(transitionBetween("/library/glucose-tolerance-test", "/library", true)).toEqual(["out"]);
   });
 

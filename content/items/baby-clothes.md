@@ -18,39 +18,39 @@ related: [what-you-need-for-the-baby, baby-sleeping-bag, safe-sleep, hospital-ba
 checked: 2026-12-12
 lines:
   - id: get-all-in-ones
-    title: Jumpsuits (all-in-ones)
-    hint: "A few in 0000 (newborn) and a few in 000 (0 to 3 months)."
-    list: baby
+    title: Jumpsuits
+    hint: "A few in 0000 (newborn) and a few in 000."
+    list: shopping
     section: clothes
     rank: 1
   - id: get-singlets-beanies-socks
-    title: Singlets or bodysuits, beanies and socks
-    hint: "A few of each for the season, in 0000 and 000."
-    list: baby
+    title: "Singlets, beanies and socks"
+    hint: "A few of each in 0000 and 000, for the season."
+    list: shopping
     section: clothes
     rank: 2
   - id: get-wraps
-    title: Wraps, muslin or cotton
-    hint: "A couple, for swaddling in the first weeks."
-    list: baby
+    title: Wraps
+    hint: "A couple, muslin or cotton."
+    list: shopping
     section: clothes
     rank: 3
   - id: get-cardigan
-    title: Cardigan or jacket, for the cold
-    hint: "Layers you can take off: as a guide, one more than you're comfortable in."
-    list: baby
+    title: Cardigan or jacket
+    hint: "If it's cold."
+    list: shopping
     section: clothes
     maybe: true
   - id: get-sun-hat
     title: Sun hat
-    hint: "For outside in summer. Sunscreen isn't recommended under 6 months."
-    list: baby
+    hint: "If it's summer."
+    list: shopping
     section: clothes
     maybe: true
   - id: get-scratch-mittens
     title: Mittens and bootees
-    hint: "Check them for loops or loose threads that could wind around a finger or toe."
-    list: baby
+    hint: "Ones with no loose threads or loops inside."
+    list: shopping
     section: clothes
     maybe: true
 ---

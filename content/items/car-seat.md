@@ -27,10 +27,11 @@ tasks:
     due: 36
 lines:
   - id: get-car-seat
-    title: Car seat, rear-facing, fitted
+    title: Car seat
+    hint: "Rear-facing."
     rank: 1
-    list: baby
-    section: out-and-about
+    list: shopping
+    section: car
     task: buy-and-fit-car-seat
 ---
 This is the one purchase the law requires. A baby under 6 months must be secured in an approved rear-facing car seat every time they're in a car, and the first trip is the one home from hospital, which [can be within hours of the birth](going-home). So the seat is chosen, bought or hired, and fitted in the car by 36 weeks. On To do it's the partner's job; do the choosing together.

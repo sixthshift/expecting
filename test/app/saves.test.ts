@@ -127,8 +127,8 @@ const gtt = {
 const papers = [gtt];
 const LIST = "66666666-6666-4666-8666-666666666666";
 const lists = {
-  ownLists: [{ id: LIST, title: "Bunnings run", by: made.by, createdAt: made.at }],
-  ownLines: [{ id: ID, listId: LIST, title: "Hooks", section: null, by: made.by, createdAt: made.at }],
+  ownSections: [{ id: LIST, title: "The nursery", by: made.by, createdAt: made.at }],
+  ownLines: [{ id: ID, listId: "shopping", title: "Hooks", section: LIST, by: made.by, createdAt: made.at }],
   marks: { [ID]: { lineId: ID, state: "got", how: null, note: null, by: made.by, updatedAt: made.at } },
 };
 
@@ -361,20 +361,20 @@ const CASES: Record<string, [unknown, unknown[]]> = {
   ],
   editPaper: [papers, [{ id: PAPER, kind: "result", title: " GTT ", itemId: null, day: "2026-10-27", note: " Copy to the GP ", handy: true }]],
   deletePaper: [papers, [{ id: PAPER }, { id: ID }]],
-  addList: [
+  addSection: [
     lists,
     [
-      { id: "22222222-2222-4222-8222-222222222222", title: " Ask Mum " },
+      { id: "22222222-2222-4222-8222-222222222222", title: " The car " },
       { id: LIST, title: "Again" },
     ],
   ],
-  renameList: [lists, [{ id: LIST, title: " Hardware " }]],
-  deleteList: [lists, [{ id: LIST }]],
+  renameSection: [lists, [{ id: LIST, title: " The baby's room " }]],
+  deleteSection: [lists, [{ id: LIST }]],
   addLine: [
     lists,
     [
-      { id: "22222222-2222-4222-8222-222222222222", listId: "baby", title: " Bouncer ", section: null },
-      { id: ID, listId: LIST, title: "Again", section: null },
+      { id: "22222222-2222-4222-8222-222222222222", listId: "shopping", title: " Bouncer ", section: null },
+      { id: ID, listId: "shopping", title: "Again", section: LIST },
     ],
   ],
   changeLine: [lists, [{ id: ID, title: " Wall hooks ", section: null }]],

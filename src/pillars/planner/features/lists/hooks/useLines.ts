@@ -15,9 +15,14 @@ export function useLines(): Line[] {
   return useMemo(() => tailorLines(items, facts, lists.ownLines), [items, facts, lists.ownLines]);
 }
 
-/** Every list summed up (`listsOf`): built in and your own, each with where it's up to, as its lines and marks change. */
+/** Every list summed up (`listsOf`): the shopping and the bag, each with where it's up to, as its lines and marks change. */
 export function useListSummaries(): ListSummary[] {
   const lines = useLines();
-  const { data: lists } = useListsQuery();
-  return useMemo(() => listsOf(lines, lists.ownLists, lists.marks), [lines, lists]);
+  const { data: marks } = useListsQuery({ select: (l) => l.marks });
+  return useMemo(() => listsOf(lines, marks), [lines, marks]);
+}
+
+/** One list summed up; undefined while nothing is on it for you. */
+export function useListSummary(listId: string): ListSummary | undefined {
+  return useListSummaries().find((l) => l.id === listId);
 }

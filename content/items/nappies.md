@@ -20,45 +20,42 @@ related: [what-you-need-for-the-baby, hospital-bag, card-first-poo-black, baby-c
 checked: 2026-12-12
 lines:
   - id: get-nappies
-    title: Nappies, disposable or cloth
-    hint: "55 to 70 for the first week, in the smallest size. They come in sizes, so don't stock up."
-    list: baby
+    title: Nappies
+    hint: "55 to 70 for the first week, in the smallest size. Don't stock up, they go up in sizes."
+    list: shopping
     section: changing
     rank: 1
   - id: get-wipes
     title: Wipes
-    hint: "Or cotton wool or a washcloth with plain water: cheaper, and gentler on the skin."
-    list: baby
+    hint: "Or a washcloth and water, which is cheaper and gentler."
+    list: shopping
     section: changing
     rank: 2
   - id: get-barrier-cream
-    title: Barrier cream, for nappy rash
-    hint: "Skip the powder."
-    list: baby
+    title: Nappy rash cream
+    list: shopping
     section: changing
     rank: 3
   - id: get-change-spot
-    title: Change mat or change table
-    hint: "A mat does the job. If it's a table, one with raised edges."
-    list: baby
+    title: Change mat or table
+    hint: "A mat is enough. A table should have raised edges."
+    list: shopping
     section: changing
     rank: 4
   - id: get-nappy-bin
-    title: Bin or bucket for the dirty ones
-    hint: "Decide how you'll store and get rid of them before the first one."
-    list: baby
+    title: Nappy bin
+    list: shopping
     section: changing
     rank: 5
   - id: get-nappy-disposal-bags
-    title: Nappy disposal bags
-    hint: "Keep them out of the baby's reach: they can suffocate a baby."
-    list: baby
+    title: Nappy bags
+    list: shopping
     section: changing
     maybe: true
   - id: skip-baby-powder
     title: Baby powder
-    hint: "Skip it: a barrier cream is what nappy rash needs."
-    list: baby
+    hint: "Not needed. Nappy rash cream is what helps."
+    list: shopping
     section: changing
     skip: true
 ---

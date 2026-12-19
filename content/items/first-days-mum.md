@@ -26,32 +26,32 @@ related: [term-lochia, term-afterpains, card-bleed-six-weeks, postpartum-haemorr
 checked: 2026-12-12
 lines:
   - id: get-postpartum-underwear
-    title: Period undies, or firm supportive ones
-    list: baby
+    title: "Period undies or firm, comfy undies"
+    list: shopping
     section: for-you
     rank: 2
   - id: get-ice-pack
     title: Ice pack
-    hint: "For a tender vulva in the first days."
-    list: baby
+    hint: "For soreness down below in the first days."
+    list: shopping
     section: for-you
     maybe: true
   - id: get-warm-pack
     title: Warm pack
-    hint: "On your tummy, for afterpains."
-    list: baby
+    hint: "For afterpains."
+    list: shopping
     section: for-you
     maybe: true
   - id: get-pain-relief
     title: Paracetamol
-    hint: "For afterpains, 30 minutes before a feed. Ask your midwife what else suits you."
-    list: baby
+    hint: "For afterpains."
+    list: shopping
     section: for-you
     maybe: true
   - id: skip-laxatives
     title: Laxatives
-    hint: "Only if your midwife suggests them: fruit, vegetables, wholegrains and water first."
-    list: baby
+    hint: "Only if your midwife suggests them."
+    list: shopping
     section: for-you
     skip: true
 ---

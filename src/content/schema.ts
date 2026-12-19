@@ -336,9 +336,9 @@ export type Task = {
 export type Line = {
   id: string;
   title: string;
-  /** A built-in list's id (LISTS), or one of your own lists' UUID. */
+  /** A built-in list's id (LISTS): the shopping or the bag. */
   listId: string;
-  /** One of its list's sections; null for an own line put in none. */
+  /** One of its list's sections, or on the shopping one of your own (its UUID); null for an own line put in none. */
   section: string | null;
   /** Who it is for, narrowing its item's; empty for everyone. */
   when: When;

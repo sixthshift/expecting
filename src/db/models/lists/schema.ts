@@ -2,21 +2,21 @@ import { sql } from "drizzle-orm";
 import { check, index, sqliteTable, text } from "drizzle-orm/sqlite-core";
 import { person } from "../people/schema";
 
-/** A list of your own, beside the built-in ones (LISTS in src/lib/planner/lists/builtIn.ts). */
-export const ownList = sqliteTable(
-  "own_list",
+/** A section of your own on the shopping, after its built-in ones (LISTS in src/lib/planner/lists/builtIn.ts). */
+export const ownSection = sqliteTable(
+  "own_section",
   {
     id: text("id").primaryKey(),
     title: text("title").notNull(),
     by: text("by").references(() => person.id, { onDelete: "set null" }),
     createdAt: text("created_at").notNull(),
   },
-  (t) => [check("own_list_title", sql`length(trim(${t.title})) > 0`)]
+  (t) => [check("own_section_title", sql`length(trim(${t.title})) > 0`)]
 );
 
 /**
- * A line of your own, on a built-in list (by its id) or one of your own (by
- * its UUID): no foreign key, as the built-in lists are not rows.
+ * A line of your own, on a built-in list (by its id: the shopping or the
+ * bag): no foreign key, as the built-in lists are not rows.
  */
 export const ownLine = sqliteTable(
   "own_line",
@@ -24,7 +24,7 @@ export const ownLine = sqliteTable(
     id: text("id").primaryKey(),
     listId: text("list_id").notNull(),
     title: text("title").notNull(),
-    /** One of its built-in list's sections; null for none. */
+    /** One of its list's sections, or on the shopping one of your own (its UUID); null for none. */
     section: text("section"),
     by: text("by").references(() => person.id, { onDelete: "set null" }),
     createdAt: text("created_at").notNull(),

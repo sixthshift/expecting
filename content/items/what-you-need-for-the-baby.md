@@ -19,63 +19,63 @@ checked: 2026-12-12
 lines:
   - id: get-cot-sheets
     title: Cot sheets
-    hint: "At least 2: one on the cot and a spare while it's in the wash."
-    list: baby
+    hint: "At least 2, so one can be in the wash."
+    list: shopping
     section: sleep
     rank: 3
   - id: get-baby-monitor
     title: Baby monitor
-    list: baby
+    list: shopping
     section: sleep
     maybe: true
   - id: get-breast-pump
-    title: Breast pump, for expressing
-    hint: "Can wait until the baby is here: which one suits depends on why you're expressing."
-    list: baby
+    title: Breast pump
+    hint: "Can wait until the baby's here."
+    list: shopping
     section: feeding
     maybe: true
     when: { feeding: [breast, both] }
   - id: get-nappy-bag
     title: Nappy bag
-    hint: "Can wait until you find you need one."
-    list: baby
-    section: out-and-about
+    hint: "Can wait until you need one."
+    list: shopping
+    section: pram
     maybe: true
   - id: get-baby-bath
     title: Baby bath
-    hint: "Useful, but the kitchen sink does as well in the early weeks."
-    list: baby
+    hint: "The kitchen sink works just as well for the first few weeks."
+    list: shopping
     section: bathing
     rank: 1
   - id: get-towels
     title: Towel and washcloths
-    hint: "A towel of their own and a few washcloths."
-    list: baby
+    hint: "One towel and a few washcloths."
+    list: shopping
     section: bathing
     rank: 2
   - id: get-baby-toiletries
     title: Gentle baby wash
-    list: baby
+    list: shopping
     section: bathing
     rank: 3
   - id: get-maternity-pads
     title: Maternity pads
-    list: baby
+    list: shopping
     section: for-you
     rank: 1
   - id: get-breast-pads
     title: Breast pads
-    list: baby
+    list: shopping
     section: for-you
     rank: 4
   - id: get-comfortable-clothes
-    title: Comfortable clothes for after
-    list: baby
+    title: Comfy clothes for after
+    list: shopping
     section: for-you
     rank: 5
   - id: get-water-bottle
     title: A big water bottle
-    list: baby
+    list: shopping
     section: for-you
     rank: 6
 ---

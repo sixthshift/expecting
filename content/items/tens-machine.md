@@ -23,7 +23,8 @@ related: [pain-relief, early-labour, hospital-bag, water-and-showers, massage-he
 checked: 2026-12-12
 lines:
   - id: get-tens-machine
-    title: TENS machine, hired or bought
+    title: "TENS machine"
+    hint: "You can hire one."
     list: bag
     section: for-her
 ---

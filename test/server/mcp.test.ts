@@ -271,6 +271,9 @@ describe("keeping", () => {
     const line = bag.sections.flatMap((s: { lines: unknown[] }) => s.lines).find((l: { id: string }) => l.id === id);
     expect(line).toMatchObject({ title: "Lip balm", state: "got", note: "The good one" });
     expect((await call("mark_line", { line: "no-such-line", state: "got" })).isError).toBe(true);
+    expect((await call("lists", { list: "baby" })).isError).toBe(true);
+    const all = JSON.parse((await call("lists", {})).text);
+    expect(all.map((l: { id: string }) => l.id)).toEqual(["shopping", "bag"]);
   });
 
   test("the Journal is found by words and days, and what's new since a day is in one place", async () => {

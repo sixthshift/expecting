@@ -17,10 +17,11 @@ and tick, To do now and Coming up on Home) and
 | **stage** | A stretch of what's ahead, ending at a week people mark ("By halfway"): what's ahead reads as a few goals. Its address is the week it ends (`?stage=20`). | `STAGES`, `stagesAhead` |
 | **ahead** | Still to come, by the week it next asks of you (opens, else best by, else deadline). On screen the run-up. | `Ahead`, `components/overview/RunUp.tsx` |
 | **weeks** | To do as a chart, a bar for each task, at `/planner/weeks`. On screen "Across the weeks". | `src/lib/planner/weeks.ts` (`weeksChart`), `features/weeks/` |
-| **list** | What to get, a list for each purpose: built in (`LISTS`: to have ready, freezer meals, the bag) or your own. The bag is It's time's (`isApart`). | `src/lib/planner/lists/builtIn.ts` |
-| **line** | One thing on a list: built in (an item's `lines`, tailored like the item) or your own. | `Line`; `src/lib/planner/lists/lines.ts`; `useLines` |
+| **list** | One of the two built-in lists (`LISTS`): the **shopping**, the Planner's one list of what to get (`/planner/shopping`), and the bag, It's time's (`/its-time/bag`). | `src/lib/planner/lists/builtIn.ts` |
+| **section** | A part of a list: built in (sleep, feeding, the freezer meals…) or, on the shopping, one of your own (`own_section`). | `sectionsOf`, `src/lib/planner/lists/sections.ts` |
+| **line** | One thing on a list: built in (an item's `lines`, tailored like the item) or your own, in a section or none ("Also"). | `Line`; `src/lib/planner/lists/lines.ts`; `useLines` |
 | **mark** | A line's state, set by either of you: arranged, got or not needed, how it was got, a few words. No mark is still to get. | `Mark`, `list_mark` |
-| **got** | A line marked got. Each list says it its own way (`words`: "Packed", "Done"). | `wordsFor` |
+| **got** | A line marked got. Each list says it its own way (`words`: the bag's "Packed"). | `wordsFor` |
 | **question** | Something to ask at the next appointment. Asked, it folds away. | `src/pillars/planner/features/questions/`; `components/questions/` |
 | **appointment** | One-off, with a day and perhaps a time and place. The next is the earliest still ahead, today's included. | `src/lib/planner/appointments.ts` |
 
@@ -49,10 +50,10 @@ useToDoViews (useTasks, useTasksForYou, toTrack, ?view=, ?whose=)          hooks
   → ToDoRow (a row, or a card on a board), CouldAdd                         components/toDo/views/
 usePlan → weeksChart (a bar for each task, grouped as To do is) → WeeksChart   features/weeks/
 
-useLines (items' lines that apply, and your own)  + lists (own lists, marks)
-  → useListSummaries     each list summed up (listsOf)   ListsPage, ToGet, PlannerRail
+useLines (items' lines that apply, and your own)  + lists (own sections, marks)
+  → useListSummary       a list summed up (listsOf)   ShoppingPage, BagPage, OverviewShopping, PlannerRail
   → ListPageProvider     one list: its summary, just what's left, its lines' tasks
-  → Sections → sectionsOf → SectionCard → ListLine → LineRow                  features/lists/
+  → Sections → sectionsOf → SectionCard → ListLine → LineRow, AddLine         features/lists/
 ```
 
 ## Where things are
@@ -62,7 +63,7 @@ pages/          PlannerPage (/planner: the overview, in PlannerPageProvider; Pla
                 PlannerDesktop), ToDoPage (/planner/todo: ToDoSummary, ToDoControls, the open view, ToDoFoot), AppointmentsPage,
                 QuestionsPage
 routes/         planner (/planner, a path only), plannerIndex, todo, appointments, questions; index.ts,
-                plannerRoutes, adds the lists' (features/lists/routes/) and the chart's
+                plannerRoutes, adds the shopping (features/lists/routes/) and the chart's
                 (features/weeks/routes/)
 contexts/       PlannerPageContext: the plan, its stages, what's ticked this visit
 hooks/          usePlan (the plan, To do's and the weeks'); useToDoView (?view=, ?whose=) and useToDoViews; useAppointmentsAhead (those ahead, the next and
@@ -70,11 +71,11 @@ hooks/          usePlan (the plan, To do's and the weeks'); useToDoView (?view=,
 model/labels.ts the Planner's words: a bar on the chart read out
 components/
   Fold          a titled run of rows, open or folded (Missed earlier, Done, Been, Asked)
-  AddOne        something of your own in one line: a task, a line on a list, a list
-  PlannerTabs   the five places as tabs in the bar on a phone: Overview, To do, Lists, Appointments, Questions
+  AddOne        something of your own in one line: a task, a line on a list, a section
+  PlannerTabs   the five places as tabs in the bar on a phone: Overview, To do, Shopping, Appointments, Questions
   overview/     Overview, how the admin stands, a Part each: OverviewToDo (left, done, behind, Next up,
                 a few more), OverviewAppointments (the next, its questions waiting, the two after),
-                ToGet (the lists), RunUp (the stages as bars, to the chart)
+                OverviewShopping (what's left to get), RunUp (the stages as bars, to the chart)
   toDo/         NextUp and when it's now (WhenNow);
                 views/, what To do's page draws on both: a row, what you could add, when, the controls,
                 the summary and the foot
@@ -83,8 +84,8 @@ components/
 quiet/          the Planner while something has happened (below)
 mobile/         PlannerMobile: the overview, the first of the tabs; toDo/, To do's
                 views as lists
-desktop/        PlannerRail: Overview, To do, Appointments, Questions, Across the weeks, the lists, down
-                the left of each page on a desktop (not the quiet one: its chart and lists are
+desktop/        PlannerRail: Overview, To do, Appointments, Questions, Across the weeks, Shopping, down
+                the left of each page on a desktop (not the quiet one: its chart and shopping are
                 put away); PlannerDesktop, the overview there, two across; toDo/, To do's
                 views as boards
 features/
@@ -93,8 +94,8 @@ features/
                 To do (EntryToDo, on its Library page), TrackButton (Add / Take off), Not for us
   questions/    a question to ask: adding, open, asked, about an entry, waiting
   appointments/ an appointment's card and form, the next one; useAdding, the form opened in place
-  lists/        ListsPage, ListPage and ListPageContext; useLines, useListSummaries; the way in, a list's card,
-                its heading, sections, a line and its sheet, adding
+  lists/        ShoppingPage and BagPage (It's time's route draws it), ListPageContext; useLines,
+                useListSummary; the heading, sections, a section of your own, a line and its sheet, adding
   weeks/        WeeksPage and the weeks chart: its scale, a stage's group, the bars, the key
 ```
 
@@ -106,14 +107,14 @@ chooses, `worlds(PlannerPage, QuietPlannerPage)` (and `appointments.ts` and
 `questions.ts` likewise: the quiet Planner keeps both on its one page)
 (`src/app/features/quiet/worlds.tsx`); each page takes its provider inside
 itself (`PlannerPageProvider`, `QuietPlannerPageProvider`). Nothing in the
-normal world checks quiet. The weeks and the lists are put away: their
+normal world checks quiet. The weeks and the shopping are put away: their
 routes' quiet world is `putAway({ … })`, their top as it is and
 `PutAwayNotice` in place of the page. What it
 is and why is [`docs/product/quiet.md`](../../../docs/product/quiet.md).
 
 ```
 quiet/
-  pages/QuietPlannerPage   the quiet lead, To do put aside, the appointments, the questions; no lists
+  pages/QuietPlannerPage   the quiet lead, To do put aside, the appointments, the questions; no shopping
   contexts/                QuietPlannerPageContext: what has happened, and what was set in motion
   components/
     PutAside               To do put aside: claims you've started, what's already booked or done
@@ -132,11 +133,14 @@ by both worlds, so they read neither context: `useAppointmentsAhead`.
    line, and `?stage=<end>` opens it (`stageEnding`, `features/weeks/routes/weeks.ts`).
    Check the groups in `test/lib/planner/`.
 
-## Adding a built-in list
+## Adding a section to the shopping
 
-1. Add it to `LISTS` (`src/lib/planner/lists/builtIn.ts`): its title, what it's
-   for, its sections, the heading over your own lines, and its words for
-   each state (`apart` if it's kept somewhere else, as the bag is).
-2. Give it and its sections icons (`features/lists/components/icons.ts`).
-3. Put lines on it from the Library: an item's `lines`, each with its list
+There is one list of what to get, on purpose (`docs/product/planner.md`):
+something new to get is a section of it, not a list.
+
+1. Add it to the shopping's `sections` in `LISTS`
+   (`src/lib/planner/lists/builtIn.ts`), where it belongs in the order.
+2. Give it an icon (`features/lists/components/icons.ts`).
+3. Put lines in it from the Library: an item's `lines`, each with its list
    and section (`content/README.md`); the schema checks both against `LISTS`.
+   An extra's item's lines show only while it's on, as the freezer meals do.

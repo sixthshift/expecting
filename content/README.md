@@ -38,7 +38,7 @@ lines:                           # optional: what to get, a line each on a list 
     hint: "6 to 8, one for each feed in a day."   # optional (≤ 110): how many and which size, from the body
     maybe: true                  # optional: your call, or can wait; after the needed
     skip: true                   # optional, instead of maybe: sold for babies, not needed or not safe; its hint says why
-    list: baby                   # one of LISTS
+    list: shopping               # one of LISTS: shopping, or bag (It's time's)
     section: feeding             # one of its list's sections
     when: { feeding: [formula, both] }   # optional, narrows the entry's
     task: buy-bottles            # optional, one of this entry's tasks; never on a private entry
@@ -103,11 +103,23 @@ the week may be ours, and `## When to decide` says so and why.
 ## Lines: what to get
 
 A line restates its entry and adds nothing new: the entry was checked
-against its sources, the line wasn't. One per thing to get, on the list
-for the job (`LISTS`) and in the section it's used in. Its `hint` answers
-what you can't know standing in a shop (how many, which size, whether it
-can wait), in the body's own numbers: where the source gives none, say "a
-few", never a count of ours. A list names what parents commonly buy, not
+against its sources, the line wasn't. One per thing to get, on the shopping
+(or the bag, for what's packed) and in the section it's used in.
+
+Write it the way you'd tell a friend who asked what to buy. The `title` is
+what you'd write on a note for the shop ("Car seat", "Cot mattress",
+"Nappy rash cream"), not a spec with its qualifiers after commas. The
+`hint` answers only a shopping question: how many, which kind or size,
+whether you need it at all, or whether it can wait. How to use the thing
+(when to take a bib off, how warm the bath is) stays in the entry, which
+the line links to. Most lines need no hint. Where there is one, it's one or
+two plain sentences, in the body's own numbers ("55 to 70 for the first
+week"): where the source gives none, say "a few", never a count of ours.
+No label-and-colon openings ("Your call: …", "Later: …"), no quoting who
+said it ("Red Nose says…"), no hooks or superlatives ("the one thing…"), no
+"X, but Y" as a habit, and no adjectives telling you how to feel ("cute",
+"cosy"). One to skip says why in a few words: "Not safe.", "You don't need
+one.", "Not until the baby starts solids." A list names what parents commonly buy, not
 only what they need: a `maybe` is their call, and a `skip` is there so
 they know of it and why to leave it ("Not safe: …" only where a source
 says so). Ids are stable

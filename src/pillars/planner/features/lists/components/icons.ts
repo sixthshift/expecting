@@ -1,16 +1,17 @@
 import {
+  Armchair,
   Baby,
   Bath,
+  BriefcaseMedical,
   Car,
-  CookingPot,
   Heart,
   House,
   Layers,
   ListTodo,
   type LucideIcon,
+  Luggage,
   Milk,
   Moon,
-  Package,
   Shirt,
   ShoppingBasket,
   Snowflake,
@@ -18,13 +19,16 @@ import {
   ToyBrick,
 } from "lucide-react";
 
-/** Each built-in list's icon; your own lists share one. */
-const LIST_ICONS: Record<string, LucideIcon> = { baby: Baby, "freezer-meals": Snowflake };
+/** Each list's icon. */
+const LIST_ICONS: Record<string, LucideIcon> = { shopping: ShoppingBasket, bag: Luggage };
 
-/** Each section's icon, by its key; your own lines' heading by its list. */
+/** Each section's icon, by its key; your own sections share one. */
 const SECTION_ICONS: Record<string, LucideIcon> = {
   sleep: Moon,
-  "out-and-about": Car,
+  furniture: Armchair,
+  car: Car,
+  pram: Baby,
+  care: BriefcaseMedical,
   feeding: Milk,
   changing: Layers,
   bathing: Bath,
@@ -32,18 +36,14 @@ const SECTION_ICONS: Record<string, LucideIcon> = {
   play: ToyBrick,
   home: House,
   "for-you": Heart,
-  pantry: ShoppingBasket,
-  kit: Package,
+  freezer: Snowflake,
 };
-
-const YOURS_ICONS: Record<string, LucideIcon> = { baby: Sparkles, "freezer-meals": CookingPot };
 
 export function listIcon(listId: string): LucideIcon {
   return LIST_ICONS[listId] ?? ListTodo;
 }
 
-/** A section's icon; null for a list of your own's one part, which has no heading. */
-export function sectionIcon(listId: string, key: string | null): LucideIcon | null {
-  if (key !== null) return SECTION_ICONS[key] ?? null;
-  return YOURS_ICONS[listId] ?? null;
+/** A section's icon: a built-in one's own, the rest (yours, and your lines in none) one for all. */
+export function sectionIcon(key: string | null): LucideIcon {
+  return (key !== null ? SECTION_ICONS[key] : undefined) ?? Sparkles;
 }

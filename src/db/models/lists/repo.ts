@@ -1,16 +1,16 @@
 import { asc, eq, inArray } from "drizzle-orm";
-import type { How, LineState, Mark, OwnLineRow, OwnList } from "../../../lib/planner/lists/lines";
+import type { How, LineState, Mark, OwnLineRow, OwnSection } from "../../../lib/planner/lists/lines";
 import { Repo } from "../../connection/client";
-import { listMark, ownLine, ownList } from "./schema";
+import { listMark, ownLine, ownSection } from "./schema";
 
-/** The lists' rows: your own lists and lines, and every line's mark, by line id. */
-export type Lists = { ownLists: OwnList[]; ownLines: OwnLineRow[]; marks: Record<string, Mark> };
+/** The lists' rows: your own sections and lines, and every line's mark, by line id. */
+export type Lists = { ownSections: OwnSection[]; ownLines: OwnLineRow[]; marks: Record<string, Mark> };
 
 export class ListsRepo extends Repo {
-  /** Your own lists and lines, oldest first, and the marks. */
+  /** Your own sections and lines, oldest first, and the marks. */
   all(): Lists {
     return {
-      ownLists: this.db.select().from(ownList).orderBy(asc(ownList.createdAt)).all(),
+      ownSections: this.db.select().from(ownSection).orderBy(asc(ownSection.createdAt)).all(),
       ownLines: this.db.select().from(ownLine).orderBy(asc(ownLine.createdAt)).all(),
       marks: Object.fromEntries(
         this.db
@@ -22,29 +22,29 @@ export class ListsRepo extends Repo {
     };
   }
 
-  hasList(id: string): boolean {
-    return this.db.select({ id: ownList.id }).from(ownList).where(eq(ownList.id, id)).get() !== undefined;
+  hasSection(id: string): boolean {
+    return this.db.select({ id: ownSection.id }).from(ownSection).where(eq(ownSection.id, id)).get() !== undefined;
   }
 
   hasLine(id: string): boolean {
     return this.db.select({ id: ownLine.id }).from(ownLine).where(eq(ownLine.id, id)).get() !== undefined;
   }
 
-  /** Add a list, by the id the phone gave it; one already here (the same save, sent twice) is left as it is. */
-  addList({ id, title }: { id: string; title: string }, by: string | null = null, now: Date = new Date()): OwnList {
-    const row: OwnList = { id, title, by, createdAt: now.toISOString() };
-    this.db.insert(ownList).values(row).onConflictDoNothing().run();
+  /** Add a section, by the id the phone gave it; one already here (the same save, sent twice) is left as it is. */
+  addSection({ id, title }: { id: string; title: string }, by: string | null = null, now: Date = new Date()): OwnSection {
+    const row: OwnSection = { id, title, by, createdAt: now.toISOString() };
+    this.db.insert(ownSection).values(row).onConflictDoNothing().run();
     return row;
   }
 
-  renameList(id: string, title: string): void {
-    this.db.update(ownList).set({ title }).where(eq(ownList.id, id)).run();
+  renameSection(id: string, title: string): void {
+    this.db.update(ownSection).set({ title }).where(eq(ownSection.id, id)).run();
   }
 
-  /** Delete a list of your own, its lines and their marks. */
-  deleteList(id: string): void {
+  /** Delete a section of your own, its lines and their marks. */
+  deleteSection(id: string): void {
     this.db.transaction((tx) => {
-      const lines = tx.select({ id: ownLine.id }).from(ownLine).where(eq(ownLine.listId, id)).all();
+      const lines = tx.select({ id: ownLine.id }).from(ownLine).where(eq(ownLine.section, id)).all();
       if (lines.length > 0)
         tx.delete(listMark)
           .where(
@@ -54,8 +54,8 @@ export class ListsRepo extends Repo {
             )
           )
           .run();
-      tx.delete(ownLine).where(eq(ownLine.listId, id)).run();
-      tx.delete(ownList).where(eq(ownList.id, id)).run();
+      tx.delete(ownLine).where(eq(ownLine.section, id)).run();
+      tx.delete(ownSection).where(eq(ownSection.id, id)).run();
     });
   }
 

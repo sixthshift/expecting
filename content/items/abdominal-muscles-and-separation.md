@@ -23,9 +23,9 @@ appointment:
 checked: 2026-12-12
 lines:
   - id: get-support-brace
-    title: Support brace or firm support underwear
-    hint: "Can help your back if your tummy muscles have separated."
-    list: baby
+    title: Support brace or firm undies
+    hint: "Only if your tummy muscles have separated."
+    list: shopping
     section: for-you
     maybe: true
 ---

@@ -27,15 +27,15 @@ tasks:
     due: 36
 lines:
   - id: get-bottles
-    title: Bottles and slow-flow teats
-    hint: "6 to 8, one for each feed in a day. Only breastfeeding? These can wait."
-    list: baby
+    title: Bottles and teats
+    hint: "6 to 8, with slow-flow teats. Only breastfeeding? These can wait."
+    list: shopping
     section: feeding
     rank: 1
   - id: get-sterilising-gear
-    title: Sterilising gear for the bottles
-    hint: "A big saucepan with a lid is enough; a steam steriliser is quicker."
-    list: baby
+    title: Something to sterilise bottles
+    hint: "A big pot with a lid is enough."
+    list: shopping
     section: feeding
     rank: 2
     when: { feeding: [formula, both] }
