@@ -1,6 +1,6 @@
 # Requests to the design system
 
-Expecting uses `@sixthshift/design-system` (0.15.0, no patches). What it
+Expecting uses `@sixthshift/design-system` (0.17.0, no patches). What it
 asks of the design system goes here as a spec, one file per component, to be
 carried over and built in that repo. A request is only what any app would
 want; Expecting's own look stays in Expecting (`src/styles/theme/`).
