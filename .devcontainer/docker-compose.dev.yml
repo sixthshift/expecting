@@ -30,6 +30,14 @@ services:
       # mounted — git auth uses SSH agent forwarding (VS Code forwards
       # SSH_AUTH_SOCK automatically when ssh-agent runs on the host).
       - ~/.gitconfig:/root/.gitconfig:ro
+      # Raising, the sibling app (checked out as `settling`), read-only: lets an
+      # agent in here read its code without being able to change it. Assumes
+      # both checkouts sit side by side (~/LocalWorkspace).
+      - ../../settling:/settling:ro
+    # Raising's data/ holds its real database: hidden under an empty tmpfs, so
+    # the read-only mount above carries the code and none of the data.
+    tmpfs:
+      - /settling/data:ro,size=1m
     env_file:
       # Relative to the compose project dir, which for a single-file setup is
       # this file's own directory. (Projects using the merge pattern put the
