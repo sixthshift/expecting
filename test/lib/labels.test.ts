@@ -27,8 +27,8 @@ test("a day: in the margin, with its month, short, and when", () => {
   expect(marginDay("2026-10-27", today)).toBe("Tue 27");
   expect(weekdayDate("2026-10-27")).toBe("Tue, 27 Oct");
   expect(weekdayDate(today, today)).toBe("Today");
-  expect(shortDate("2026-09-08", today)).toBe("8 Sept");
-  expect(shortDate("2025-09-08", today)).toBe("8 Sept 2025");
+  expect(shortDate("2026-08-08", today)).toBe("8 Aug");
+  expect(shortDate("2025-08-08", today)).toBe("8 Aug 2025");
   expect(when(today, "14:15", today)).toBe("Today, 2:15 pm");
   expect(when("2026-10-27", null, today)).toBe("Tue, 27 Oct");
 });
@@ -46,8 +46,8 @@ test("a week and a place: its days, its heading, and in a sentence", () => {
 });
 
 test("a date, its year always or never said", () => {
-  expect(dayMonth("2025-09-08")).toBe("8 Sept");
-  expect(fullDate("2026-09-08")).toBe("8 Sept 2026");
+  expect(dayMonth("2025-08-08")).toBe("8 Aug");
+  expect(fullDate("2026-08-08")).toBe("8 Aug 2026");
   expect(dayOfMoment("2026-10-03T01:00:00.000Z")).toBe(dayMonth("2026-10-03"));
 });
 
