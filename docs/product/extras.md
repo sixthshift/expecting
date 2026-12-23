@@ -51,7 +51,7 @@ bag is packed".
   asks whether Expecting should use it: some know and keep it out of the
   app.
 - **The baby's doctor** stays reading. Emergency info is hers, and the
-  baby's numbers wait for the weeks after the birth.
+  baby's numbers are Raising's, after the birth.
 - **Lining up help and Meal train are one extra,** the meal train its
   second view.
 

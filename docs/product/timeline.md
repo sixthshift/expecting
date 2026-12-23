@@ -71,10 +71,9 @@ and come back as they were.
 
 ## Not yet
 
-- **The phases before and after the pregnancy:** getting ready (private
-  cover's 12-month wait, folate), the birth, and the weeks after it,
-  counted from the birth date. The first version is the pregnancy alone.
-  With three phases the timeline may earn a tab again.
+- **The phases around the pregnancy:** getting ready (private cover's
+  12-month wait, folate) and the birth. The weeks after it are Raising's
+  (intent, The birth is the border).
 - **The named chapters** people think in (the early weeks, the middle, the
   home stretch, any day now), in place of the trimesters.
 - **A way from a week to the Journal at it.** The week's line already opens

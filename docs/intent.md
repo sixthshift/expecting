@@ -10,10 +10,30 @@ disagree, the code is right and this file is stale.
 A pregnancy companion for one couple, expecting in Australia. Self-hosted.
 Not a product.
 
-It covers the pregnancy, weeks 1 to 42. Getting ready before a pregnancy
-and the fourth trimester after the birth come later, and perhaps newborn
-and parenting after that ([Later](#later)). Nothing is built for them, but
-nothing should prevent them.
+It covers the pregnancy, weeks 1 to 42, up to the birth and the hospital
+stay. Getting ready before a pregnancy comes later ([Later](#later)).
+From the birth on is [Raising](#the-birth-is-the-border)'s, a separate app.
+
+### The birth is the border
+
+Raising is Expecting's sibling: a baby tracker and companion from the
+birth on, with its own database and its own Library. At the birth the
+couple move across to it, and Expecting can be switched off. So each topic
+has one owner, decided 19 December 2026:
+
+- **Expecting** holds everything up to the birth and the hospital stay,
+  including the choices made in pregnancy about what comes after: the
+  feeding plan, the car seat, where the baby sleeps, whether to circumcise,
+  the leave and the claims made before the birth.
+- **Raising** holds living with the baby: feeds, sleep, settling, crying,
+  nappies, care, jaundice at home, her recovery from the first weeks on,
+  and the admin after the birth. Its Library's map is its own
+  `docs/library.md`.
+- **Expecting's "After the birth" shelf doesn't grow** past the first days
+  and the hospital stay. A topic after it goes on Raising's map instead.
+- **Reading ahead** comes from Raising, never copied here: Expecting links
+  to Raising's entries written for before the birth, and Raising back
+  (the links are being designed).
 
 **It runs the admin.** Having a baby in Australia comes with a long tail of
 bookings, claims, forms and purchases, each with its own window and lead
@@ -108,7 +128,6 @@ into weeks loses them.
 | **Learning** | Labour, breastfeeding, recovery, the newborn | A library: longer reading, at leisure, often together |
 | **Something happened** | A kick, a craving, a bad day, a scan photo | Kept: [the Journal](product/journal.md) |
 | **It's time** | Contractions, the bag, who to call | A page: big buttons and nothing else ([It's time](product/its-time.md)) |
-| **3 am with a newborn** | Feeds, nappies, "is this crying normal?" | A mode: one hand, dark, tired (later) |
 | **Feelings** | Anxiety, a hard fortnight, after a scare | A voice: gentle, with support one tap away |
 
 ### The pillars
@@ -147,7 +166,7 @@ it:
 | The first weeks | Discreet: before you've told anyone (not built) |
 | Pregnancy | The pillars |
 | From 36 weeks | It's time, beside Emergency info |
-| After the birth | Newborn: one-handed, at night (later) |
+| After the birth | Raising, a separate app |
 
 These are different layouts for different moments, over the same data.
 
@@ -285,7 +304,6 @@ item belongs to:
 | **Preconception** | one band, no weeks | Things best done before a pregnancy or very early in one: private cover's 12-month wait, folate |
 | **Pregnancy** | weeks 1–42 | Completed weeks of gestation |
 | **Birth** | one band, an event | Labour, the birth and the hospital stay |
-| **Postpartum** | weeks 1–12 | The birth date |
 
 Gestation is counted from the last period, so weeks 1–3 come before anyone
 knows, and most people find out around week 4 or 5.
@@ -293,9 +311,9 @@ knows, and most people find out around week 4 or 5.
 The chapters are the names people actually think in, derived from the
 week, never written into content, so they can be renamed freely: getting
 ready, the early weeks (1–13), the middle (14–27), the home stretch
-(28–36), any day now (37–42), the birth, the first days (counted in days),
-the fourth trimester. That needs a birth slot between week 42 and
-postpartum week 1, and phases and chapters as content, not code.
+(28–36), any day now (37–42), the birth. That needs a birth slot after
+week 42, and phases and chapters as content, not code. After the birth is
+Raising's ([The birth is the border](#the-birth-is-the-border)).
 
 ### The rest of the store
 
@@ -328,8 +346,6 @@ and the app has no birth to score against).
 - **The admin inventory.** What the complete list is, for an Australian
   household with two working parents, and who keeps it current as
   entitlements change each financial year.
-- **The newborn mode.** How much of feed, sleep and nappy tracking belongs
-  here, and where it would end before "parenting" begins.
 - **Hosting and access.** Where it runs (and so which backup covers it),
   how it gets HTTPS (which the PWA needs), whether it's reachable outside
   home (a VPN such as Tailscale, or public behind a reverse proxy), and

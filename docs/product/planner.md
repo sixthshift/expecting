@@ -385,7 +385,6 @@ Everything comes back as it was.
   name one of you, and these are for either, so for now a self-employed
   couple says "Not for us".
 - **A gift registry** for the baby shower, with Your people.
-- **Lists after the birth,** with the weeks after the birth.
 - **Asking about a highlighted sentence,** or "The Library has this" as you
   type a question.
 - **Two of everything for twins:** a few words cover it for now.

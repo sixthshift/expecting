@@ -9,8 +9,9 @@ Built: the five pillars, the capture "+", Emergency info, It's time, the
 quiet path, two accounts, built-in content tailored by your answers and
 extras, onboarding, uploads, the PWA (offline reads and writes) and Claude
 over MCP. Not built: our own entries and hiding built-in ones, contacts as a
-store, other symptoms, and the phases before and after the pregnancy
-([One app, the pregnancy](#one-app-the-pregnancy)).
+store, other symptoms, and getting ready before the pregnancy
+([One app, the pregnancy](#one-app-the-pregnancy)). After the birth is
+Raising's, a separate app (intent, The birth is the border).
 
 ## Shape
 
@@ -96,12 +97,12 @@ HTTPS: `tailscale serve` is the easiest way to get it.
 
 ## One app, the pregnancy
 
-The first version is the pregnancy alone, weeks 1–42, from the due date.
-Don't add phases, a phase type, a phase in the URL or a birth date until
-getting ready or the weeks after the birth are being built: they would make
-every part harder for a version that has none. When they come, a slot
-becomes a phase and a week, and the content says which phase an item is
-in.
+Expecting is the pregnancy alone, weeks 1–42, from the due date. Don't add
+phases, a phase type, a phase in the URL or a birth date until getting
+ready is being built: they would make every part harder for a version that
+has none. When it comes, a slot becomes a phase and a week, and the content
+says which phase an item is in. The weeks after the birth won't come here:
+they are Raising's (intent, The birth is the border).
 
 - **The URL is the page.** Home is `/`; each pillar has its path
   (`/library`, `/planner`, `/journal`, `/drawer`), with `/timeline`,

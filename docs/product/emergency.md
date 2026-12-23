@@ -36,7 +36,7 @@ call button) and Outside the pillars.
   and a count would hide it.
 - **The answers fill in what they can,** so nothing is typed twice.
 - **Hers.** It's about the carrying parent. The baby's doctor and numbers
-  wait for the weeks after the birth.
+  are Raising's, after the birth.
 - **Shared and editable by both,** and readable offline.
 
 ## What else is on it
