@@ -6,6 +6,9 @@ import { expect, test } from "./fixtures";
 // Offline, what isn't kept fails, and the browser says so in the console.
 test.use({ allowedErrors: [/ERR_INTERNET_DISCONNECTED|Failed to fetch/] });
 
+// CI has no graphics chip, so the processor draws every frame and each step waits its turn: all of it works, but not in the usual 30 seconds.
+test.setTimeout(120_000);
+
 test("the baby is drawn, a swipe is a week, and it's there offline", async ({ page, context, open }) => {
   await open("/");
   const canvas = page.locator("main canvas");
