@@ -81,7 +81,7 @@ const surface = (kind: number, marks: THREE.Texture | null, next: THREE.Texture 
       void main() {
         // Lines change over quickly, so an eye shuts like a blink; colour takes the whole way.
         vec4 a = texture(marks, at), b = texture(next, at), m = mix(a, b, t);
-        m.r = mix(a.r, b.r, smoothstep(0.42, 0.58, t));
+        m.r = mix(a.r, b.r, smoothstep(0.47, 0.53, t));
         shape = vec4(normalize(facing), deep);
         drawn = vec4(kind, m.r, kind < 1.5 ? (m.g - 0.502) * 2.0 : 0.0, kind < 1.5 ? m.b : 0.0);
       }`,

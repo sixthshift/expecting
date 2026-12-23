@@ -552,7 +552,7 @@ function poseAt(w) {
     u: {
       H: [0.1 + 0.5 * curl, t.cheek, t.nose, t.fingers],
       B: [t.eyeSide, w < 9 ? 0 : has("open", w) ? 2 : 1, t.earY, t.ear],
-      D: [t.brow, has("soft", w) ? 0 : t.hair, t.lash, +has("yawn", w)],
+      D: [t.brow, t.hair, t.lash, +has("yawn", w)],
       E: [t.lanugo, t.vernix, t.wrinkle, t.clear],
       G: [t.spine, +has("soft", w), t.fnail, t.tnail],
       K: [t.toes, t.yolk, t.twist, t.red],
@@ -619,20 +619,23 @@ function cordPoints(p) {
     w = (x, y, d) => toWorld(p, [x, y, d]),
     r = b[3];
   // From the tummy, behind the legs, round the bottom of the womb and up to the placenta on the wall.
+  const belly = [b[0] - r * 0.85, b[1] + 0.04, -0.02],
+    start =
+      p.w < 8
+        ? // While there's a tail, in front of it: from behind, it looks as if it comes out of the tail.
+          [belly, w(-0.32, -0.5, 0.5), w(-0.5, -0.84, 0.2)]
+        : p.w < 11
+          ? [belly, [b[0] - r * 1.05, b[1] - 0.1, (-0.3 * r) / 0.52], w(-0.52, -0.92, -0.6)]
+          : [
+              [b[0], b[1], 0],
+              [b[0] + 0.02, b[1] - 0.08, -r * 1.2],
+            ];
   const k = [
+    ...start,
     ...(p.w < 11
-      ? [
-          [b[0] - r * 0.85, b[1] + 0.04, -0.02],
-          [b[0] - r * 1.05, b[1] - 0.1, (-0.3 * r) / 0.52],
-        ]
-      : [
-          [b[0], b[1], 0],
-          [b[0] + 0.02, b[1] - 0.08, -r * 1.2],
-        ]),
-    ...(p.w < 11
-      ? [w(-0.52, -0.92, -0.6), w(-0.3, -1.34, -0.6), w(0.34, -1.42, -0.5), w(0.98, -1.1, -0.5), w(1.2, -0.66, -0.5), w(1.5, -0.44, -0.5)]
+      ? [w(-0.3, -1.34, -0.6), w(0.34, -1.42, -0.5), w(0.98, -1.1, -0.5), w(1.2, -0.66, -0.5), w(1.5, -0.44, -0.5)]
       : p.w >= 32
-        ? [w(1.12, 0.5, -0.9), w(1.3, -0.05, -0.9), w(1.38, -0.36, -0.8), w(1.5, -0.44, -0.7)]
+        ? [w(1.12, 0.5, -0.9), w(1.2, 0.05, -0.9), w(1.32, -0.24, -0.8), w(1.5, -0.44, -0.7)]
         : [
             w(-0.98, -0.52, -0.75),
             w(-1.02, -0.94, -0.75),

@@ -23,17 +23,22 @@
         skinMask*=smoothstep(.13,.2,length(vec2(w.z,w.y+.48)));
         blush=H.y*(1.-smoothstep(.04,.27,length(vec2(w.z-.58,(w.y+.36)*1.25))));
       }
+      if(B.w>.05){ // the fold inside the ear
+        vec3 e=w-vec3(.12,B.z,.93-.35*max(0.,-B.z-.16)); e.xy=rot(-.2)*e.xy; e=e/B.w-vec3(-.02,.01,0);
+        if(e.z>-.06){ vec2 f=e.xy/vec2(.09,.125); line=max(line,.7*smoothstep(.3,.6,B.w)*INK(abs(length(f)-1.)*.10*B.w,lw*.9)*smoothstep(-.9,.1,f.x+f.y*.5)); } }
       if(q.y>.35&&D.y>0.){ vec2 Kk=vec2(q.z-.12,q.x+.34); float an=atan(Kk.y,Kk.x),rr=length(Kk),N=floor(mix(9.,17.,D.y));
         float sw=abs(fract((an+rr*2.2)/6.2832*N)-.5)/N*6.2832*rr, R=mix(.26,.50,D.y); // fuller, not only darker
-        line=max(line,mix(.22,.75,D.y)*INK(sw,lw*.9)*smoothstep(.06,.10,rr)*(1.-smoothstep(R*.6,R,rr))); }
+        float spot=G.y>0.?smoothstep(1.2,1.6,abs((q.x+.62)*1.25)/.17+abs(q.z)/.13):1.; // none over the soft spot
+        line=max(line,spot*mix(.22,.75,D.y)*INK(sw,lw*.9)*smoothstep(.06,.10,rr)*(1.-smoothstep(R*.6,R,rr))); }
       if(G.y>0.&&q.y>.3){ vec2 f=vec2((q.x+.62)*1.25,q.z); float dm=abs(f.x)/.17+abs(f.y)/.13; // the soft spot, and the seams running from it
         if(dm<1.&&q.x<.2) blush=max(blush,.6*G.y); line=max(line,G.y*.7*INK(abs(dm-1.)*.10,lw*1.1));
-        if(f.x>.17) line=max(line,G.y*.4*INK(abs(q.z+.012*sin(q.x*30.)),lw)); }
+        if(f.x>.17) line=max(line,G.y*.4*(1.-smoothstep(.2,.3,f.x))*INK(abs(q.z+.012*sin(q.x*30.)),lw)); }
     }
     if(G.x>0.){ // the bones of the back, showing as beads
-      for(int i=0;i<13;i++){ float u=float(i)/12.; vec3 c=u<.33?mix(NECK.xyz,CHEST.xyz,u*3.):u<.66?mix(CHEST.xyz,BELLY.xyz,u*3.-1.):mix(BELLY.xyz,BUM.xyz,u*3.-2.); float R=u<.33?mix(NECK.w,CHEST.w,u*3.):u<.66?mix(CHEST.w,BELLY.w,u*3.-1.):mix(BELLY.w,BUM.w,u*3.-2.);
+      for(int i=0;i<9;i++){ float u=float(i)/4.; vec4 at=u<1.?mix(CHEST,BELLY,u):mix(BELLY,BUM,u-1.); vec3 c=at.xyz; float R=at.w;
         vec3 o=c+vec3(.80,.0,.60)*R*(1.-.0*u); if(abs(dot(p-o,vec3(.6,0,-.8)))<.05) line=max(line,.55*G.x*INK(abs(length(vec2(dot(p-o,vec3(.6,0,-.8)),p.y-o.y))-.032),px*2.6)); } }
     vec2 nl=nails(p); line=max(line,.75*max(G.z*INK(abs(nl.x-1.)*.17*J[7].w,px*2.2),G.w*INK(abs(nl.y-1.)*J[14].w*.22,px*2.2)));
     if(E.z>0.){ float nz=noise(p*4.5), v=(p.y*.8+p.x*.45)*13.+nz*1.3; float cr_=abs(fract(v)-.5)/13.; line=max(line,E.z*.34*INK(cr_,px*2.1)*smoothstep(.45,.62,noise(p*5.+7.))*skinMask); }
-    if(E.w>0.){ float v=abs(noise(p*3.4+3.)-.5)+.25*abs(noise(p*8.)-.5); line=max(line,E.w*.17*(1.-smoothstep(.008,.022,v))*skinMask); }
+    if(E.w>0.&&hd>.02&&abs(trunk(p))<.02){ vec3 b=p*2.6+3.; b+=.35*vec3(noise(p*6.),noise(p*6.+5.),noise(p*6.+9.)); // winding, and faint where they go deeper; only on the body, as on a face or a hand they read as scratches
+      float v=abs(noise(b)-.5); line=max(line,E.w*.17*(1.-smoothstep(.008,.03,v))*smoothstep(.40,.62,noise(p*2.1+17.))*skinMask); }
     if(E.y>0.){ float v=smoothstep(.46,.74,noise(p*4.2+11.)*.65+noise(p*11.)*.35)*smoothstep(-.25,.45,n.x*.35+n.z*.5+n.y*.3)*(hd<.02?smoothstep(-.35,.25,q.x):1.); if(blush<.05) blush=-v*E.y*skinMask; }

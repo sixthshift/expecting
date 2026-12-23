@@ -12,7 +12,7 @@ import { chromium } from "../../node_modules/playwright/index.mjs";
 import { cordPoints, HALF, joints, poseAt } from "./pose.js";
 
 const here = import.meta.dir;
-const CELL = 0.016;
+const CELL = 0.012;
 const TRIANGLES = 22000;
 const TEXTURE = 2048;
 const LAST = 42;
@@ -260,6 +260,24 @@ function carry(p: number[], from: Part, to: Part, tilt: number): V3 {
   return [0, 1, 2].map((i) => c[i] + v[i] * h + o[i] * grow) as V3;
 }
 
+/** A point on the head, moved as the eyes and ears move between two weeks, so the skin they're drawn on goes with them. */
+function face(v: number[], from: ReturnType<typeof poseAt>, to: ReturnType<typeof poseAt>): number[] {
+  const [x, y, z, r] = from.headAt,
+    c = Math.cos(from.tilt),
+    s = Math.sin(from.tilt),
+    a = (v[0] - x) / r,
+    b = (v[1] - y) / r,
+    q = [c * a + s * b, c * b - s * a, (v[2] - z) / r],
+    out = Math.hypot(q[0], q[2]),
+    side = Math.atan2(Math.abs(q[2]), -q[0]),
+    near = (angle: number, height: number, wide: number) => Math.exp(-((side - angle) ** 2 + (q[1] - height) ** 2) / wide ** 2),
+    // Nothing on the middle line moves: it's the same point for both sides.
+    turned = side + (to.eyeSide - from.eyeSide) * near(from.eyeSide, -0.13, 0.45) * Math.min(1, side / 0.25),
+    forward = -Math.cos(turned) * out,
+    up = q[1] + (to.earY - from.earY) * near(1.7, from.earY, 0.35);
+  return [x + (c * forward - s * up) * r, y + (s * forward + c * up) * r, z + Math.sign(q[2]) * Math.sin(turned) * out * r];
+}
+
 async function make(week: number) {
   const { pose, J, cord, look } = lookOf(week),
     after = week < LAST ? lookOf(week + 1) : null,
@@ -317,24 +335,73 @@ async function make(week: number) {
       weight[i * 4 + c] = w / sum;
     });
   }
+  // The atlas cuts the mesh along its seams. `one` is each point as it was before that, and `beside` what it's joined to.
+  const whole = new Map<string, number>(),
+    one = Array.from({ length: count }, (_, i) => {
+      const key = `${spreadOut[i * 3]} ${spreadOut[i * 3 + 1]} ${spreadOut[i * 3 + 2]}`;
+      if (!whole.has(key)) whole.set(key, i);
+      return whole.get(key)!;
+    }),
+    beside = Array.from({ length: count }, () => new Set<number>());
+  for (let i = 0; i < m.index.length; i += 3) {
+    const t = [0, 1, 2].map((k) => one[m.index[i + k]]);
+    for (const a of t) for (const b of t) if (a !== b) beside[a].add(b);
+  }
+  const corners = Array.from({ length: m.index.length / 3 }, (_, i) => [0, 1, 2].map((k) => one[m.index[i * 3 + k]])),
+    settled = async (of: ReturnType<typeof lookOf>["look"], at: Float32Array, which: Float32Array) =>
+      (await page.evaluate(([l, a, d]: any) => (globalThis as any).settle(l, a, d), [of, b64(at), b64(which)])).map(floats) as Float32Array[],
+    cornerIds = Float32Array.from(corners, ([a]) => ids[a]);
+  /** How far the middle of each triangle is off the skin its corners are on. */
+  const gaps = async (of: ReturnType<typeof lookOf>["look"], p: Float32Array) => {
+    const middles = new Float32Array(corners.flatMap((t) => [0, 1, 2].map((k) => (p[t[0] * 3 + k] + p[t[1] * 3 + k] + p[t[2] * 3 + k]) / 3))),
+      [on] = await settled(of, middles, cornerIds);
+    return corners.map((_, i) => Math.hypot(...[0, 1, 2].map((k) => on[i * 3 + k] - middles[i * 3 + k])));
+  };
+  const usual = await gaps(openLook, spreadOut as Float32Array);
   /** The spread-out mesh folded into a week's pose: each point carried by its bones, then set on that week's skin. */
   const fold = async (of: ReturnType<typeof lookOf>) => {
     const to = bonesOf(of.J),
       moved = new Float32Array(count * 3);
     for (let i = 0; i < count; i++) {
-      const v = [spreadOut[i * 3], spreadOut[i * 3 + 1], spreadOut[i * 3 + 2]];
+      const point = [spreadOut[i * 3], spreadOut[i * 3 + 1], spreadOut[i * 3 + 2]];
       for (let c = 0; c < 4; c++) {
         const w = weight[i * 4 + c],
           k = joint[i * 4 + c];
         if (!w) continue;
-        const parts = openBones[k].parts,
+        const v = openBones[k].name === "head" ? face(point, pose, of.pose) : point,
+          parts = openBones[k].parts,
           away = parts.map((part) => reach(v, part.ends[0], part.ends[1])),
           near = away.indexOf(Math.min(...away)),
           at = carry(v, parts[near], to[k].parts[near], openBones[k].name === "head" ? of.pose.tilt - pose.tilt : 0);
         for (let x = 0; x < 3; x++) moved[i * 3 + x] += at[x] * w;
       }
     }
-    return (await page.evaluate(([l, a, d]: any) => (globalThis as any).settle(l, a, d), [of.look, b64(moved), b64(ids)])).map(floats) as Float32Array[];
+    let [p, n] = await settled(of.look, moved, ids);
+    // Where a limb folded a long way, a triangle can end up cutting through the body instead of lying on it, and shows as a stray
+    // mark. Ease only those along the skin, and keep the best it gets to: easing more than it needs would wear down knees and fingertips.
+    const cutting = async (at: Float32Array) => {
+      const off = await gaps(of.look, at);
+      return corners.filter((_, i) => off[i] > usual[i] * 1.5 + 0.004);
+    };
+    let bad = await cutting(p),
+      best = { p, n, left: bad.length };
+    const first = bad.length;
+    for (let go = 0; go < 8 && bad.length; go++) {
+      const near = new Set(bad.flat().flatMap((i) => [i, ...beside[i]])),
+        next = p.slice();
+      for (let pass = 0; pass < 2; pass++) {
+        const was = next.slice();
+        for (const i of near)
+          for (let k = 0; k < 3; k++) next[i * 3 + k] = (was[i * 3 + k] + [...beside[i]].reduce((s, j) => s + was[j * 3 + k], 0) / beside[i].size) / 2;
+      }
+      for (let i = 0; i < count; i++) if (one[i] !== i) next.set(next.slice(one[i] * 3, one[i] * 3 + 3), i * 3);
+      [p, n] = await settled(of.look, next, ids);
+      bad = await cutting(p);
+      if (bad.length < best.left) best = { p, n, left: bad.length };
+    }
+    ({ p, n } = best);
+    console.log(`  week ${week}'s mesh as week ${of.pose.w}: ${first} triangles cut through the skin, ${best.left} left`);
+    return [p, n];
   };
   const now = { pose, J, cord, look },
     [vertices, normals] = await fold(now);
@@ -547,7 +614,13 @@ async function make(week: number) {
     return [P, N, U, X];
   };
   // Shrinks to nothing as the placenta takes over.
-  const stalk = (of: ReturnType<typeof lookOf>) => tube([of.J[19].slice(0, 3), of.cord[1].slice(0, 3)], of.pose.yolk > 0.02 ? 0.018 : 0, 8);
+  const stalk = (of: ReturnType<typeof lookOf>) => {
+    // A little slack, so it's a thread and not a stick.
+    const a = of.J[19],
+      b = of.cord[1],
+      path = Array.from({ length: 13 }, (_, i) => [0, 1, 2].map((k) => a[k] + ((b[k] - a[k]) * i) / 12 + (k === 1 ? 0.09 * Math.sin((i / 6) * Math.PI) : 0)));
+    return tube(path, of.pose.yolk > 0.02 ? 0.018 : 0, 8);
+  };
   if (pose.yolk > 0.02) {
     add("yolk-sac", ball(now), after && ball(after));
     add("yolk-stalk", stalk(now), after && stalk(after));
