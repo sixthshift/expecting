@@ -331,6 +331,13 @@ section is [`src/pillars/home/README.md`](../src/pillars/home/README.md).
   heads-up and Worth knowing are `headsUps` and `worthKnowing`
   (`src/lib/library/home.ts`).
 - The strip is `PregnancyStrip` (`src/pillars/home/features/timeline/components/strip/`).
+- The baby is `Baby` (`src/pillars/home/features/baby/`), drawn with three.js
+  from a model a week (`models/week-NN.glb`), each of which knows its way to the
+  next, so it grows rather than swaps. three.js and the models are fetched only
+  once there's a baby to draw. `WeekTop` and `WeekHeader` keep the same `Baby`
+  from one week to another, now or a peek: a new one would start afresh. The
+  models are made by `scripts/baby/`, which has its own `package.json`; the
+  app needs none of it.
 - The week's note and the day reads are one carousel, `DayByDay`; the note
   reads as whoever holds the phone, with a toggle for the other's part
   (`WeekNote`, `src/pillars/home/components/weekNote/`).
@@ -736,6 +743,7 @@ Installing and the service worker need HTTPS, except on `localhost`.
   Dev has none, and unregisters any a build left behind.
 - **Offline reads.** Every page is the same shell, so the worker keeps one;
   it fetches the app's files as it installs and every item's page just after.
+  The baby's models (25 MB in all) it leaves: each is kept once it's been drawn.
   Each server function's last answer is kept (`expecting-data`). Pages and
   data go to the network first and fall back to what's kept after four
   seconds (hospital Wi-Fi); the build's files come from the cache first.

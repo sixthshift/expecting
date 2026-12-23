@@ -5,6 +5,7 @@ import { tanstackStart } from "@tanstack/react-start/plugin/vite";
 import { rootRoute } from "@tanstack/virtual-file-routes";
 import viteReact from "@vitejs/plugin-react";
 import { nitro } from "nitro/vite";
+import type { Plugin } from "vite";
 import { defineConfig } from "vitest/config";
 import { contentPlugin } from "./src/content/vite.ts";
 import { workerPlugin } from "./src/pwa/vite.ts";
@@ -32,6 +33,21 @@ function commit(): string {
   }
 }
 
+/**
+ * The baby's models (.glb) in dev. Nitro's dev server answers a fetch with the app's shell unless it knows the
+ * file's extension as an asset's, and its list hasn't this one: say it's an asset, and Vite serves it. A build needs none of it.
+ */
+const modelsInDev: Plugin = {
+  name: "expecting:models-in-dev",
+  apply: "serve",
+  configureServer(server) {
+    server.middlewares.use((req, _res, next) => {
+      if (/\.glb(?:\?|$)/.test(req.url ?? "")) req.headers["sec-fetch-dest"] = "image";
+      next();
+    });
+  },
+};
+
 export default defineConfig({
   define: { __EXPECTING_VERSION__: JSON.stringify(version), __EXPECTING_COMMIT__: JSON.stringify(commit()) },
   // 9966 is expecting's port everywhere — dev, `bun run start` and the image.
@@ -39,6 +55,7 @@ export default defineConfig({
   // not publish.
   server: { port: 9966, strictPort: true },
   plugins: [
+    modelsInDev,
     tanstackStart({
       spa: { enabled: true },
       // Server functions answer under /api/rpc/, beside the /api/* server

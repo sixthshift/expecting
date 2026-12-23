@@ -9,13 +9,14 @@ import { WholePregnancyLink } from "../../components/header/WholePregnancyLink";
 import { SizeIcon } from "../../components/sizeIcon/SizeIcon";
 import { Welcome } from "../../components/welcome/Welcome";
 import { useHomePage } from "../../contexts/HomePageContext";
+import { Baby } from "../../features/baby/components/Baby";
 import { PregnancyStrip } from "../../features/timeline/components/strip/PregnancyStrip";
 
 /**
  * The top of Home on a desktop: where you are, as a page heading ("Week
  * 28"), the baby's size when that week's own note gives it, and how far along
  * you are. Peeking at another week, the heading is that week, as seen from
- * this one ("Next week"), with its dates. Under it the whole pregnancy in a
+ * this one ("Next week"), with its dates. Under it the baby, then the whole pregnancy in a
  * line (a week goes to that week) and the way to the timeline; then a step
  * back or ahead. Until there's a due date, "Home" and the welcome.
  */
@@ -46,6 +47,9 @@ export function WeekHeader() {
       <p className="col-span-full row-start-2 self-center truncate text-fg-normal" title={size ? sizeLabel(size) : undefined}>
         {size ? sizeLine(size) : " "}
       </p>
+      <div className="col-span-full py-2">
+        <Baby />
+      </div>
       <div className="col-span-full flex flex-col gap-2 pt-1">
         <PregnancyStrip now={position.week} at={week} />
         <div className="flex flex-wrap items-center justify-between gap-x-4">

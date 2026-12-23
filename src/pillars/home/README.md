@@ -64,6 +64,10 @@ components/
   welcome/        Welcome: no due date yet
 quiet/            while something has happened: pages/QuietHomePage, components/Guide
 features/
+  baby/           the baby, drawn, in both tops: Baby (and the swipe), Womb, FirstWeeks (1 to 5, flat);
+                  hooks/useBaby draws it while it's on screen; model/viewer (three.js, loaded only then),
+                  model/travel (its way from week to week); models/, a file a week from 6, made by
+                  scripts/baby/ (its README says how to make or replace one)
   timeline/       the whole pregnancy at /timeline: TimelinePage, the weeks, the strip (which dots the weeks
                   with something still to do itself); quiet/pages/QuietTimelinePage
   weekly/         the week's question, and the earlier weeks'

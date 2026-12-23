@@ -31,33 +31,43 @@ import { WeekTop } from "./WeekTop";
 export function HomeMobile() {
   const { peeking } = useHomePage();
   const one = useTheOneThing();
-  if (peeking || !one) return <AWeek />;
+  const away = peeking || !one;
+  // The top is the same element whichever week it is, so the baby in it grows from one to the next.
   return (
     <PillarLayout>
-      <div className="flex flex-col gap-5">
+      <div className={`flex flex-col ${away ? "gap-8" : "gap-5"}`}>
         <WeekTop />
-        <Part>
-          <Calls />
-        </Part>
-        <Part>
-          <LookThrough />
-        </Part>
-        <Part>
-          <HardFortnight />
-        </Part>
-        <TheOneThing thing={one.thing} after={one.after} />
-        <Part>
-          <OtherNews />
-        </Part>
-        <Part>
-          <AskNow />
-        </Part>
-        <Part>
-          <OfferExtra />
-        </Part>
-        <AtAGlance shown={one.thing.kind} />
+        {away ? <AWeek /> : <Now one={one} />}
       </div>
     </PillarLayout>
+  );
+}
+
+/** This week's dashboard, under its top. */
+function Now({ one }: { one: NonNullable<ReturnType<typeof useTheOneThing>> }) {
+  return (
+    <>
+      <Part>
+        <Calls />
+      </Part>
+      <Part>
+        <LookThrough />
+      </Part>
+      <Part>
+        <HardFortnight />
+      </Part>
+      <TheOneThing thing={one.thing} after={one.after} />
+      <Part>
+        <OtherNews />
+      </Part>
+      <Part>
+        <AskNow />
+      </Part>
+      <Part>
+        <OfferExtra />
+      </Part>
+      <AtAGlance shown={one.thing.kind} />
+    </>
   );
 }
 
@@ -70,29 +80,26 @@ export function HomeMobile() {
 function AWeek() {
   const { peeking, week } = useHomePage();
   return (
-    <PillarLayout>
-      <div className="flex flex-col gap-8">
-        <WeekTop />
-        {peeking ? <BestDoneThatWeek /> : null}
-        <Part>
-          <DayByDay key={week} />
-        </Part>
-        <Part>
-          <HeadsUp />
-        </Part>
-        <Part>
-          <AppointmentsThatWeek />
-        </Part>
-        <Part>
-          <AskedThatWeek />
-        </Part>
-        <Part>
-          <KeptThatWeek />
-        </Part>
-        <Part>
-          <WorthKnowing key={week} />
-        </Part>
-      </div>
-    </PillarLayout>
+    <>
+      {peeking ? <BestDoneThatWeek /> : null}
+      <Part>
+        <DayByDay key={week} />
+      </Part>
+      <Part>
+        <HeadsUp />
+      </Part>
+      <Part>
+        <AppointmentsThatWeek />
+      </Part>
+      <Part>
+        <AskedThatWeek />
+      </Part>
+      <Part>
+        <KeptThatWeek />
+      </Part>
+      <Part>
+        <WorthKnowing key={week} />
+      </Part>
+    </>
   );
 }

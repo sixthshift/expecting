@@ -9,13 +9,14 @@ import { WholePregnancyLink } from "../../components/header/WholePregnancyLink";
 import { SizeIcon } from "../../components/sizeIcon/SizeIcon";
 import { Welcome } from "../../components/welcome/Welcome";
 import { useHomePage } from "../../contexts/HomePageContext";
+import { Baby } from "../../features/baby/components/Baby";
 import { PregnancyStrip } from "../../features/timeline/components/strip/PregnancyStrip";
 
 /**
  * The top of Home on a phone: the week in the bar that stays at the top
  * (`MobileBar`), "Week 30 · 30+3", read as "This week Week 30" (a peek shows
  * which: "Next week · Week 31"); under it, in a line, the baby's size and
- * how long to go (a peek, its dates), the whole pregnancy as a strip, and
+ * how long to go (a peek, its dates), the baby, the whole pregnancy as a strip, and
  * the steps to the week before and after beside the way to the timeline.
  * Until there's a due date, "Home" and the welcome.
  */
@@ -51,6 +52,7 @@ export function WeekTop() {
         </Body>
         <div className="size-8 shrink-0">{size?.like ? <SizeIcon like={size.like} className="size-full" /> : null}</div>
       </div>
+      <Baby />
       <PregnancyStrip now={position.week} at={week} />
       <div className="flex flex-wrap items-center justify-between gap-x-4">
         <WeekStepper />

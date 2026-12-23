@@ -16,14 +16,17 @@ const WORKER_FILE = "sw.js";
 /** An item's page chunk, as src/content/vite.ts makes it. */
 const ITEM_PAGE = /\/content\/items\/[^/]+\.md\?page$/;
 
+/** The baby's models, a file a week and large, and what unpacks them: each is kept when it's first used (worker.js, `file`), never all fetched up front. */
+const MODEL = /\.glb$|\/draco_/;
+
 export type Built = { fileName: string; facadeModuleId?: string | null };
 
-/** What the worker fetches, by URL path: the app up front, the items' pages after. Source maps and Vite's own dotfiles are left out. */
+/** What the worker fetches, by URL path: the app up front, the items' pages after. Source maps, Vite's own dotfiles and the baby's models are left out. */
 export function precache(built: Built[], publicFiles: string[]): { core: string[]; pages: string[] } {
   const core: string[] = [];
   const pages: string[] = [];
   for (const file of built) {
-    if (file.fileName.endsWith(".map") || file.fileName.startsWith(".")) continue;
+    if (file.fileName.endsWith(".map") || file.fileName.startsWith(".") || MODEL.test(file.fileName)) continue;
     (file.facadeModuleId && ITEM_PAGE.test(file.facadeModuleId) ? pages : core).push(`/${file.fileName}`);
   }
   for (const file of publicFiles) if (file !== WORKER_FILE && !file.startsWith(".")) core.push(`/${file}`);

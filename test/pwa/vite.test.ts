@@ -8,9 +8,11 @@ describe("precache", () => {
     { fileName: "assets/zika-def.js", facadeModuleId: "/app/content/items/zika.md?page" },
     { fileName: "assets/index-abc.js.map" },
     { fileName: ".vite/manifest.json" },
+    { fileName: "assets/week-30-ghi.glb" },
+    { fileName: "assets/draco_decoder-jkl.wasm" },
   ];
 
-  test("the app up front, the items' pages after, no maps or Vite's own files", () => {
+  test("the app up front, the items' pages after, no maps, Vite's own files or the baby's models", () => {
     expect(precache(built, ["favicon.svg", "manifest.webmanifest", "sw.js"])).toEqual({
       core: ["/assets/index-abc.css", "/assets/index-abc.js", "/favicon.svg", "/manifest.webmanifest"],
       pages: ["/assets/zika-def.js"],

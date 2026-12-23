@@ -46,6 +46,18 @@ Week 30"), so a peek at another week says which.
   for every `like`): opposite the week on a desktop, and on a phone, where
   that corner is the call, Emergency info and Settings, under them at the
   size line's end. Its place is kept on a week without one.
+- **The baby, drawn,** under the size: an ink drawing of about how a baby
+  is that week, warm but simple, drifting and breathing, in a womb of the
+  theme's colour. A week to the next it grows into it, and a jump plays every
+  week between, on or back, so the change is what you see. A swipe across it
+  is the week after or before. What's drawn follows what we say: the tail in
+  week 6 and gone by 10, eyes shut from 9 and open in 25, the vernix, the
+  wrinkles, head down from 32 (`scripts/baby/pose.js` has each with the note or
+  entry it's from). It's never a picture of *your* baby, and doesn't pretend to
+  be: its small movements aren't movements to go by. The first five weeks,
+  before there's a body, are drawn flat. It holds still for reduced motion,
+  goes straight to a week, and where it can't be drawn it isn't there. It
+  isn't in the quiet world.
 - **To do now is short and ordered by urgency, not by week:** a deadline
   within two weeks or just missed, then what slipped in the last four
   weeks, then what's best done in the next two. Older slips are left to the
@@ -147,5 +159,6 @@ offer, and no peeking at another week.
 
 ## Not yet
 
+- **More than one baby.** Twins see one, drawn.
 - **The appointment waiting room** ([planner.md](planner.md#not-yet)).
 - **The discreet first weeks,** before you've told anyone.
