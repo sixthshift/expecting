@@ -1,13 +1,19 @@
-// Sets Expecting up as Sam, 26 weeks along, with Jason joined by invite and a
-// few days kept in the Journal, then photographs the pages the README shows:
-// four on a phone, one on a desktop.
+// The README's and the handbook's pictures. Sets Expecting up through the UI as
+// Sam, 30 weeks and 2 days along, with Alex joined by invite; fills it with
+// scripts/seed-dev.ts, so there's a pregnancy to look at; then photographs the
+// pages, most on a phone. The handbook's prose follows the same two people in
+// the same week, so a change here may need a change there.
+import { execFileSync } from "node:child_process";
 import { type Browser, type BrowserContextOptions, expect, type Page, test } from "@playwright/test";
-import { unfold } from "../fixtures";
+import { DATA_DIR } from "./config";
 
 const OUT = "docs/screenshots";
 const PASSWORD = "screenshots-only";
 const PHONE = { viewport: { width: 390, height: 844 }, deviceScaleFactor: 2, isMobile: true, hasTouch: true };
 const DESKTOP = { viewport: { width: 1440, height: 900 }, deviceScaleFactor: 1 };
+
+/** Days to go at 30+2. */
+const TO_GO = 280 - (30 * 7 + 2);
 
 /** dd, mm, yyyy of today plus `days`, as the date field takes it. */
 function daysFromToday(days: number): string {
@@ -29,38 +35,46 @@ async function logIn(page: Page, name: string) {
   await page.waitForURL((url) => url.pathname !== "/login");
 }
 
-/** Open `path`, let it settle, and keep the screen as `name`, scrolled to the region `at` if given. */
-async function shoot(page: Page, path: string, name: string, at?: string) {
-  await page.goto(path, { waitUntil: "networkidle" });
-  await expect(page.locator("h1").first()).toBeVisible();
-  if (at) await page.getByRole("region", { name: at }).evaluate((el) => el.scrollIntoView({ block: "start" }));
-  // Let entrances and images finish.
+/** Let entrances and images finish, then keep the screen as `name`. */
+async function keep(page: Page, name: string) {
   await page.waitForTimeout(800);
   await page.screenshot({ path: `${OUT}/${name}.png` });
 }
 
-async function add(page: Page, choice: string) {
-  await page.getByRole("button", { name: "Add", exact: true }).click();
-  await page.getByRole("dialog").getByRole("button", { name: choice }).click();
+/** Open `path`, let it settle, and keep the screen as `name`, scrolled to the heading `at` if given. */
+async function shoot(page: Page, path: string, name: string, at?: string | RegExp) {
+  await page.goto(path, { waitUntil: "networkidle" });
+  await expect(page.locator("h1").first()).toBeVisible();
+  if (at)
+    await page
+      .getByRole("heading", { name: at })
+      .first()
+      .evaluate((el) => window.scrollTo({ top: el.getBoundingClientRect().top + window.scrollY - 72 }));
+  await keep(page, name);
+}
+
+/** Every save sent before this phone goes. */
+async function sent(page: Page) {
+  await expect.poll(() => page.evaluate(() => JSON.parse(localStorage.getItem("expecting-outbox") ?? "[]").length)).toBe(0);
 }
 
 test.describe.configure({ mode: "serial" });
 
-test("set up: Sam at 26 weeks, Jason by invite, a few days kept", async ({ browser }) => {
+test("set up: Sam at 30 weeks, Alex by invite, a pregnancy kept", async ({ browser }) => {
   const { context, page } = await newPhone(browser);
   await page.goto("/", { waitUntil: "networkidle" });
+  await keep(page, "set-up");
   await page.getByRole("button", { name: "I'm the one who's pregnant (or will be)" }).click();
   await page.getByLabel("Your name").fill("Sam");
   await page.getByLabel("Password", { exact: true }).fill(PASSWORD);
   await page.getByLabel("The same again").fill(PASSWORD);
   await page.getByRole("button", { name: "Set up Expecting" }).click();
 
-  // 14 weeks to go is 26+0.
   await expect(page.getByRole("heading", { name: "When's the baby due?" })).toBeVisible();
   await page.getByRole("spinbutton", { name: /day/i }).click();
-  await page.keyboard.type(daysFromToday(14 * 7));
+  await page.keyboard.type(daysFromToday(TO_GO));
   await page.getByRole("button", { name: "Next" }).click();
-  await page.getByRole("button", { name: "Don't know / surprise" }).click();
+  await page.getByRole("button", { name: "Boy", exact: true }).click();
   const allSet = page.getByRole("heading", { name: "You're all set" });
   const skip = page.getByRole("button", { name: "Skip for now" });
   // Skip each question until the last step: the last skip can land as the
@@ -73,64 +87,94 @@ test("set up: Sam at 26 weeks, Jason by invite, a few days kept", async ({ brows
     await expect(page.getByRole("heading", { level: 1, name: question ?? "" })).toBeHidden();
   }
   await page.getByRole("button", { name: "Open Expecting" }).click();
-  await expect(page.getByRole("heading", { level: 1, name: /Week 26/ })).toBeVisible();
+  await expect(page.getByRole("heading", { level: 1, name: /Week 30/ })).toBeVisible();
 
-  // Jason joins by Sam's invite.
+  // Alex joins by Sam's invite.
   await page.goto("/settings/account", { waitUntil: "networkidle" });
   const account = page.getByRole("region", { name: "Account" });
   await account.getByRole("button", { name: "Invite the partner" }).click();
   const link = await account.locator("code").textContent();
-  const jason = await newPhone(browser);
-  await jason.page.goto(link!, { waitUntil: "networkidle" });
-  await jason.page.getByLabel("Your name").fill("Jason");
-  await jason.page.getByLabel("Password", { exact: true }).fill(PASSWORD);
-  await jason.page.getByLabel("The same again").fill(PASSWORD);
-  await jason.page.getByRole("button", { name: "Join" }).click();
-  await expect(jason.page.getByRole("heading", { level: 1, name: /Week 26/ })).toBeVisible();
-  await jason.context.close();
-
-  // A few things kept, so the Journal has a story.
-  await page.goto("/journal", { waitUntil: "networkidle" });
-  await add(page, "A note");
-  await page.getByRole("dialog").getByRole("textbox", { name: "New note" }).fill("Told the team at work today. Everyone had a story about their own.");
-  await page.getByRole("dialog").getByRole("button", { name: "Keep it" }).click();
-  await expect(page.getByRole("dialog")).toBeHidden();
-  await add(page, "The baby moved");
-  await page.getByRole("textbox", { name: "About the movement" }).fill("Hiccups after dinner, again");
-  await page.getByRole("button", { name: "Keep it" }).click();
-  await expect(page.getByRole("dialog")).toBeHidden();
-
-  await page.goto("/", { waitUntil: "networkidle" });
-  // On a phone, the check-in and the tasks are folded under the one thing.
-  await unfold(page, "To keep");
-  const checkIn = page.getByRole("region", { name: "How are you today, Sam?" });
-  await checkIn.getByText("Good", { exact: true }).click();
-  await checkIn.getByRole("button", { name: "Done" }).click();
-  await expect(page.getByRole("heading", { name: "Good today" })).toBeVisible();
-  // A couple keeping up: what was due before they started is done.
-  await unfold(page, "To do");
-  for (const task of ["Get this year's flu vaccine", "Shortlist childcare centres and join their waiting lists"]) {
-    await page.getByRole("checkbox", { name: task }).first().click();
-    await expect(page.getByRole("checkbox", { name: task })).toHaveCount(0);
-  }
-  // Let every save reach the server before this phone goes.
-  await expect.poll(() => page.evaluate(() => JSON.parse(localStorage.getItem("expecting-outbox") ?? "[]").length)).toBe(0);
+  const alex = await newPhone(browser);
+  await alex.page.goto(link!, { waitUntil: "networkidle" });
+  await alex.page.getByLabel("Your name").fill("Alex");
+  await alex.page.getByLabel("Password", { exact: true }).fill(PASSWORD);
+  await alex.page.getByLabel("The same again").fill(PASSWORD);
+  await alex.page.getByRole("button", { name: "Join" }).click();
+  await expect(alex.page.getByRole("heading", { level: 1, name: /Week 30/ })).toBeVisible();
+  await alex.context.close();
+  await sent(page);
   await context.close();
+
+  // The questions skipped above are answered by the seed, which leaves a database with any answer in it alone.
+  const env = { ...process.env, DATA_DIR };
+  execFileSync("bun", ["-e", `new (require("bun:sqlite").Database)(process.env.DATA_DIR + "/expecting.db").run("DELETE FROM answer")`], { env });
+  execFileSync("bun", ["scripts/seed-dev.ts"], { env });
 });
 
-test("the phone: Home, the Planner, a Library entry, the Journal", async ({ browser }) => {
+test("a phone: the pillars", async ({ browser }) => {
   const { context, page } = await newPhone(browser);
   await logIn(page, "Sam");
   await shoot(page, "/", "this-week");
   await shoot(page, "/planner", "planner");
+  await shoot(page, "/planner/todo", "to-do");
+  await shoot(page, "/planner/shopping", "shopping", "Sleep");
+  await shoot(page, "/planner/questions", "questions");
+  await shoot(page, "/library", "library-home");
   await shoot(page, "/library/soft-cheese", "library");
-  await shoot(page, "/journal", "journal", "This week");
+  await shoot(page, "/library/itchy-palms-and-soles", "symptom");
+  await shoot(page, "/journal", "journal");
+  await shoot(page, "/journal/collections", "collections");
+  await shoot(page, "/drawer/jobs", "who-does-what");
+  await shoot(page, "/timeline", "timeline");
+  await shoot(page, "/emergency", "emergency");
+  await shoot(page, "/settings/extras", "extras");
+  await page.goto("/", { waitUntil: "networkidle" });
+  await page.getByRole("button", { name: "Add", exact: true }).click();
+  await expect(page.getByRole("dialog")).toBeVisible();
+  await keep(page, "capture");
   await context.close();
 });
 
-test("the desktop: Home", async ({ browser }) => {
+test("a desktop: Home, To do, the weeks, the Journal", async ({ browser }) => {
   const { context, page } = await newPhone(browser, DESKTOP);
   await logIn(page, "Sam");
   await shoot(page, "/", "desktop");
+  await shoot(page, "/planner/todo", "to-do-desktop");
+  await shoot(page, "/planner/weeks", "weeks-desktop");
+  await context.close();
+});
+
+test("the night, in Alex's hands", async ({ browser }) => {
+  const { context, page } = await newPhone(browser);
+  await logIn(page, "Alex");
+  await shoot(page, "/its-time", "its-time-before");
+  await page.getByRole("button", { name: "Contractions started" }).click();
+  await page.getByRole("button", { name: /^One's started/ }).click();
+  await page.getByRole("button", { name: /^It's ended/ }).click();
+  await page.evaluate(() => window.scrollTo(0, 0));
+  await keep(page, "its-time-night");
+  await page.getByRole("button", { name: "False alarm, we're home" }).click();
+  await page.getByRole("button", { name: "False alarm, we're home" }).click();
+  await sent(page);
+  await context.close();
+});
+
+// Last: it quiets Expecting for both of them.
+test("something has happened", async ({ browser }) => {
+  const { context, page } = await newPhone(browser);
+  await logIn(page, "Sam");
+  await page.goto("/settings?ask=quiet", { waitUntil: "networkidle" });
+  await page.getByRole("button", { name: "Something has happened" }).click();
+  await page.getByRole("radio", { name: /We've had hard news/ }).check();
+  await page.getByRole("button", { name: "Make Expecting quiet" }).click();
+  await expect(page.getByText(/Expecting has been quiet since/)).toBeVisible();
+  await sent(page);
+  await page.goto("/", { waitUntil: "networkidle" });
+  const next = page.getByRole("heading", { name: "When you're ready" });
+  await expect(next).toBeVisible();
+  await page.waitForTimeout(800);
+  // Only who to talk to: what follows is for someone who has gone looking, not for a picture.
+  const { y } = (await next.boundingBox())!;
+  await page.screenshot({ path: `${OUT}/quiet.png`, clip: { x: 0, y: 0, width: PHONE.viewport.width, height: y - 16 } });
   await context.close();
 });

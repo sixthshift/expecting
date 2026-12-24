@@ -1,5 +1,5 @@
-// The README's screenshots (`bun run screenshots`): the production build over
-// an empty database of its own, filled through the UI as Sam and Jason would,
+// The README's and the handbook's screenshots (`bun run screenshots`): the production build over
+// an empty database of its own, set up as Sam and Alex would and seeded,
 // then photographed. Not part of the gate: run it when the look changes, and
 // commit the pictures in docs/screenshots/.
 import { tmpdir } from "node:os";
@@ -8,7 +8,7 @@ import { defineConfig } from "@playwright/test";
 
 // Not 9966 (the dev server) nor 9967–9998 (e2e), so it runs beside either.
 const PORT = 9965;
-const DATA_DIR = join(tmpdir(), "expecting-screenshots");
+export const DATA_DIR = join(tmpdir(), "expecting-screenshots");
 
 export default defineConfig({
   testDir: ".",
