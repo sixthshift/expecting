@@ -9,6 +9,9 @@ import { defineConfig } from "vitepress";
 
 const REPO = "https://github.com/sixthshift/expecting";
 
+/** Where the site is served from: a folder on GitHub Pages (.github/workflows/docs.yml sets it), the root here. */
+const BASE = process.env.DOCS_BASE ?? "/";
+
 /** In docs/, but working material rather than the handbook. */
 const WORKING = ["library-critique/", "design-system/", "plan-extras.md"];
 
@@ -50,13 +53,14 @@ export default defineConfig({
   title: "Expecting",
   description: "The handbook for Expecting, a self-hosted pregnancy companion for two parents in Australia.",
   lang: "en-AU",
+  base: BASE,
   cleanUrls: true,
   // Every other dead link fails the build.
   ignoreDeadLinks: "localhostLinks",
   srcExclude: WORKING.map((w) => (w.endsWith("/") ? `${w}**` : w)),
   rewrites: { "README.md": "index.md", "product/README.md": "product/index.md" },
   head: [
-    ["link", { rel: "icon", href: "/icon.svg" }],
+    ["link", { rel: "icon", href: `${BASE}icon.svg` }],
     ["script", {}, THEME_SCRIPT],
   ],
   // 9964 is the docs' port; the app's is 9966, and e2e has 9965 and 9967 up.

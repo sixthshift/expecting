@@ -31,7 +31,7 @@ bun run docs         # http://localhost:9964, updating as you write
 bun run docs:build   # fails on a link to a page that isn't there
 ```
 
-In VS Code, run the `docs` task. The site is these Markdown files, drawn by VitePress. A new page needs a line in the sidebar, in `docs/.vitepress/config.ts`. A link to a file outside `docs/` goes to GitHub, so it won't work until that file is pushed.
+In VS Code, run the `docs` task. A push to `main` that changes the docs publishes them to https://sixthshift.github.io/expecting/ (`.github/workflows/docs.yml`), which needs Pages turned on once in the repository's settings, with GitHub Actions as its source. The site is these Markdown files, drawn by VitePress. A new page needs a line in the sidebar, in `docs/.vitepress/config.ts`. A link to a file outside `docs/` goes to GitHub, so it won't work until that file is pushed.
 
 The site wears the app's theme. `docs/.vitepress/theme/style.css` imports the token files in `src/styles/theme/` and maps VitePress's variables onto them, so a palette change reaches both. It always wears Baby Purple, the default.
 
