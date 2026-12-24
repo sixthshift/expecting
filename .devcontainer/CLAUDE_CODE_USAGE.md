@@ -52,6 +52,7 @@ Forwarded ports:
 | Container port | Host port | What |
 |---|---|---|
 | 9966 | 9966 | Expecting dev server (`bun run dev`). With the machine-wide Traefik (`LocalWorkspace/devproxy`) running, also http://expecting.localhost on port 80, via the `traefik.*` labels in `docker-compose.dev.yml` |
+| 9964 | forwarded by VS Code only | The handbook (`bun run docs`). Not published by compose, as nothing outside the editor needs it |
 | 4983 | 4985 | Drizzle Studio (`bunx drizzle-kit studio`). Nothing listens until you start it |
 
 ## Volumes and persistence

@@ -27,9 +27,10 @@
     }
   },
 
-  "forwardPorts": [9966, 4983],
+  "forwardPorts": [9966, 9964, 4983],
   "portsAttributes": {
     "9966": { "label": "Expecting dev server, via http://expecting.localhost or localhost:9966", "onAutoForward": "notify" },
+    "9964": { "label": "Handbook (bun run docs)", "onAutoForward": "silent" },
     "4983": { "label": "Drizzle Studio", "onAutoForward": "silent" }
   },
 

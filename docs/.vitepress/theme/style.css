@@ -1,0 +1,155 @@
+/*
+ * Expecting's theme, for the handbook. Two halves: the app's own token files,
+ * imported as they are, then a map from VitePress's variables to those tokens.
+ * Change a colour in src/styles/theme/ and it changes here too.
+ *
+ * The files are imported one by one because src/styles/theme/index.css also
+ * brings Tailwind and every component's styles, which this site has no use for.
+ *
+ * The map has no dark half: the app's tokens change with `data-theme`, which
+ * config.ts keeps in step with VitePress's own switch. Name semantic tokens
+ * here (--fg-*, --bg-*, --border-*), never a palette colour, and pair text with
+ * a background that test/styles/theme/contrast.test.ts checks.
+ */
+
+@import "../../../node_modules/@sixthshift/design-system/src/theming/mapping.css";
+@import "../../../node_modules/@sixthshift/design-system/src/theme/linen/theme.css";
+@import "../../../src/styles/theme/palette.css";
+@import "../../../src/styles/theme/base.css";
+@import "../../../src/styles/theme/baby-purple.css";
+
+:root {
+  /* Type: the names are the app's (src/styles/theme/index.css). */
+  --vp-font-family-base: "Figtree Variable", ui-sans-serif, system-ui, sans-serif;
+  --vp-font-family-mono: var(--font-mono);
+  --docs-font-display: "Fraunces Variable", Georgia, serif;
+
+  /* Surfaces */
+  --vp-c-bg: var(--expecting-page);
+  --vp-c-bg-alt: var(--bg-subtle);
+  --vp-c-bg-elv: var(--bg-surface);
+  --vp-c-bg-soft: var(--bg-subtle);
+
+  /* The page's own, outlined below: at night a subtle surface is lighter than
+     the page, and a whole column of it glares */
+  --vp-sidebar-bg-color: var(--expecting-page);
+
+  /* Text */
+  --vp-c-text-1: var(--fg-normal);
+  --vp-c-text-2: var(--fg-subtle);
+  --vp-c-text-3: var(--fg-subtle);
+
+  /* Lines */
+  --vp-c-border: var(--border-normal);
+  --vp-c-divider: var(--border-subtle);
+  --vp-c-gutter: var(--border-subtle);
+
+  /* Neutral fills: a hovered menu, the switch, a plain button */
+  --vp-c-default-1: var(--bg-subtle-pressed);
+  --vp-c-default-2: var(--bg-subtle-hovered);
+  --vp-c-default-3: var(--bg-subtle);
+  --vp-c-default-soft: var(--bg-subtle);
+
+  /* The brand: 1 is text, 2 its hover, 3 a fill, soft a tint */
+  --vp-c-brand-1: var(--fg-brand);
+  --vp-c-brand-2: var(--fg-brand-hovered);
+  --vp-c-brand-3: var(--bg-brand);
+  --vp-c-brand-soft: var(--bg-brand-subtle);
+
+  --vp-c-success-1: var(--fg-success);
+  --vp-c-success-2: var(--fg-success-hovered);
+  --vp-c-success-3: var(--bg-success);
+  --vp-c-success-soft: var(--bg-success-subtle);
+
+  --vp-c-warning-1: var(--fg-warning);
+  --vp-c-warning-2: var(--fg-warning-hovered);
+  --vp-c-warning-3: var(--bg-warning);
+  --vp-c-warning-soft: var(--bg-warning-subtle);
+
+  --vp-c-danger-1: var(--fg-danger);
+  --vp-c-danger-2: var(--fg-danger-hovered);
+  --vp-c-danger-3: var(--bg-danger);
+  --vp-c-danger-soft: var(--bg-danger-subtle);
+
+  --vp-c-important-1: var(--vp-c-brand-1);
+  --vp-c-important-2: var(--vp-c-brand-2);
+  --vp-c-important-3: var(--vp-c-brand-3);
+  --vp-c-important-soft: var(--vp-c-brand-soft);
+  --vp-c-caution-1: var(--vp-c-danger-1);
+  --vp-c-caution-2: var(--vp-c-danger-2);
+  --vp-c-caution-3: var(--vp-c-danger-3);
+  --vp-c-caution-soft: var(--vp-c-danger-soft);
+
+  /* Buttons: the text that goes on a brand fill differs by day and by night */
+  --vp-button-brand-text: var(--fg-on-brand);
+  --vp-button-brand-bg: var(--bg-brand);
+  --vp-button-brand-hover-text: var(--fg-on-brand-hovered);
+  --vp-button-brand-hover-bg: var(--bg-brand-hovered);
+  --vp-button-brand-active-text: var(--fg-on-brand-pressed);
+  --vp-button-brand-active-bg: var(--bg-brand-pressed);
+
+  /* Names in code are plain: coloured, they'd read as links */
+  --vp-code-color: var(--fg-strong);
+  /* A block is outlined on the page, as the app's cards are. On a tint, the
+     highlighter's own colours fall under 4.5:1 */
+  --vp-code-block-bg: var(--expecting-page);
+
+  --vp-local-search-highlight-bg: var(--bg-brand-subtle);
+  --vp-local-search-highlight-text: var(--fg-on-brand-subtle);
+
+  --vp-shadow-1: var(--box-shadow-xs);
+  --vp-shadow-2: var(--box-shadow-sm);
+  --vp-shadow-3: var(--box-shadow-md);
+  --vp-shadow-4: var(--box-shadow-lg);
+  --vp-shadow-5: var(--box-shadow-lg);
+}
+
+/* Titles in the app's serif, softened as it is there. Smaller headings stay in
+   Figtree, which is easier to scan. */
+.vp-doc h1,
+.vp-doc h2,
+.VPNavBarTitle .title {
+  font-family: var(--docs-font-display);
+  font-variation-settings: "SOFT" 100;
+  color: var(--fg-strong);
+}
+
+.VPSidebar {
+  border-right: 1px solid var(--border-subtle);
+}
+
+.vp-doc div[class*="language-"] {
+  border: 1px solid var(--border-subtle);
+}
+
+/* Screenshots, framed as cards: most are a white page on a white page */
+.vp-doc img {
+  margin-block: 1.5rem;
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--border-radius-xl);
+}
+
+/* A phone's screenshot says its width: beside the words about it where there's
+   room, and never past the end of its section. */
+@media (min-width: 960px) {
+  .vp-doc img[width] {
+    float: right;
+    clear: right;
+    margin: 0.25rem 0 1.5rem 2rem;
+  }
+
+  .vp-doc h2,
+  .vp-doc table {
+    clear: both;
+  }
+}
+
+.vp-doc div[class*="language-"],
+.vp-doc .custom-block {
+  border-radius: var(--border-radius-lg);
+}
+
+:focus-visible {
+  outline: var(--focus-ring-width) solid var(--focus-ring);
+  outline-offset: var(--focus-ring-offset);
+}

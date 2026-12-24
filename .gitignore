@@ -53,6 +53,8 @@ data/
 .nitro
 .tanstack
 .vite
+docs/.vitepress/cache
+docs/.vitepress/dist
 
 # playwright (bun run e2e)
 test-results

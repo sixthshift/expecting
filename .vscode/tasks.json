@@ -17,6 +17,23 @@
           "endsPattern": "Local:\\s+http"
         }
       }
+    },
+    {
+      "label": "docs",
+      "detail": "The handbook, at http://localhost:9964",
+      "type": "shell",
+      "command": "bun run docs",
+      "isBackground": true,
+      "presentation": { "reveal": "always", "panel": "dedicated" },
+      "problemMatcher": {
+        "owner": "docs",
+        "pattern": { "regexp": "^$" },
+        "background": {
+          "activeOnStart": true,
+          "beginsPattern": "vitepress v",
+          "endsPattern": "Local:\\s+http"
+        }
+      }
     }
   ]
 }

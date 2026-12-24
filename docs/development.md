@@ -1,6 +1,6 @@
 # Development
 
-How to work on Expecting from a checkout. Running it is the [README](../README.md).
+How to run Expecting from a checkout, change it and check it. To run it at home instead, see [Install Expecting](getting-started/install.md). To find where a change belongs, start with [Architecture](architecture.md#where-does-my-change-go).
 
 ## Prerequisites
 
@@ -23,6 +23,17 @@ The first start creates `./data/` and migrates `expecting.db`.
 The first visit to a new `./data` asks you to set it up as one of you (which, your name and your password), as the image does; the other joins by an invite from Settings. Deleting `./data` starts again. `bun scripts/seed-dev.ts` fills it with a pregnancy's worth of everything, adding whichever of you isn't there yet (Cindy and Jason, each with the password `expecting-dev`). Locked out, `bun run reset-link <name>` prints a link to choose a new password.
 
 In VS Code, the `dev` task (`Cmd/Ctrl+Shift+B`) runs the same command in a dedicated panel.
+
+## The handbook
+
+```bash
+bun run docs         # http://localhost:9964, updating as you write
+bun run docs:build   # fails on a link to a page that isn't there
+```
+
+In VS Code, run the `docs` task. The site is these Markdown files, drawn by VitePress. A new page needs a line in the sidebar, in `docs/.vitepress/config.ts`. A link to a file outside `docs/` goes to GitHub, so it won't work until that file is pushed.
+
+The site wears the app's theme. `docs/.vitepress/theme/style.css` imports the token files in `src/styles/theme/` and maps VitePress's variables onto them, so a palette change reaches both. It always wears Baby Purple, the default.
 
 ## The gate
 
@@ -58,11 +69,13 @@ Tables are declared with Drizzle in `src/db/models/<domain>/schema.ts`. To chang
 bun run db:generate   # drizzle-kit writes SQL into .drizzle/ (gitignored)
 ```
 
-Review it, then copy the statements into `src/db/migrations/NNN_name.sql`. The server applies pending migrations on every start; `bun run migrate` applies them without starting it.
+Review it, then copy the statements into the next `src/db/migrations/NNN_name.sql`. Never edit a migration that has shipped: databases that already ran it won't run it again. The server applies pending migrations on every start, each in its own transaction. `bun run migrate` applies them without starting it.
+
+There are no down migrations. An older build refuses to open a database that a newer one has migrated, so going back means [restoring a backup](guides/maintenance.md#expecting-wont-open-after-a-version-change). Copy `./data` before trying a migration on data you care about.
 
 ## Connecting Claude
 
-Settings' Claude section gives the address to add as a custom connector: `<origin>/api/mcp`. Claude Code can connect to the dev server directly: `claude mcp add --transport http expecting http://localhost:9966/api/mcp`, then `/mcp` to authorise in the browser. The Claude app and claude.ai connect from Anthropic's servers, so they need Expecting at a public HTTPS address (`tailscale funnel 9966`, or the reverse proxy). Expecting works out its address from the request (the proxy's `X-Forwarded-Proto` and `-Host`), so nothing needs setting; `EXPECTING_URL` overrides it only for a proxy that doesn't forward the host. Set `TZ` to where you are, so "today" is yours (the image is Sydney's; with compose, `EXPECTING_TZ=Australia/Perth` in `docker/.env`). Logins must be on. The [MCP Inspector](https://github.com/modelcontextprotocol/inspector) (`bunx @modelcontextprotocol/inspector`) is the quickest way to call a tool by hand.
+Connecting an installed Expecting is [Connect Claude](guides/connect-claude.md). In development, Claude Code can connect to the dev server directly: `claude mcp add --transport http expecting http://localhost:9966/api/mcp`, then `/mcp` to authorise in the browser. Set `TZ` to where you are, so "today" is yours. The [MCP Inspector](https://github.com/modelcontextprotocol/inspector) (`bunx @modelcontextprotocol/inspector`) is the quickest way to call a tool by hand.
 
 ## Run from a build
 

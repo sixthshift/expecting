@@ -27,7 +27,7 @@
     "noUnusedParameters": false,
     "noPropertyAccessFromIndexSignature": false
   },
-  "include": ["src", "test", "e2e", "scripts", "vite.config.ts", "vitest.setup.ts"],
+  "include": ["src", "test", "e2e", "scripts", "docs/.vitepress/config.ts", "docs/.vitepress/theme", "vite.config.ts", "vitest.setup.ts"],
   // The baby's model maker has its own package.json, installed only to run it.
   "exclude": ["scripts/baby"]
 }
