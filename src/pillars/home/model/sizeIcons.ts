@@ -3,7 +3,7 @@
 // week whose `like` has no drawing fails the content test. Each is a few
 // shapes in a 48 × 48 box, as SVG elements and their attributes. Their colours
 // are the fruit's own, the same in every theme and in the dark: a drawing,
-// not the app's colours. Sketched first in docs/mockups/size-icons.html.
+// not the app's colours.
 
 type Shape = readonly ["path" | "circle" | "ellipse", Readonly<Record<string, string | number>>];
 

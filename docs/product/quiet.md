@@ -1,61 +1,49 @@
 # Something has happened
 
-Some pregnancies end in miscarriage or stillbirth, and screening sometimes
-brings bad news. An app that keeps cheerfully showing "the size of a
-lemon" after a loss is cruel. So Expecting has a quiet path, designed in
-from the start: it pauses the weeks for both of you and offers support in
-their place. Every pillar says what it does while it's quiet.
+If you're reading this because something has: we're so sorry. Go to **Settings**, then **Something has happened**. Choose what fits, then **Make Expecting quiet**. That's all you need to do. If you'd rather, search the Library for "we lost the baby", and you'll find the same switch.
 
-How it's built is [`architecture.md`](../architecture.md), Outside the
-pillars.
+The rest of this page can wait.
 
-## What it holds to
+---
 
-- **Two kinds, one switch.** A loss (a miscarriage, a stillbirth, a baby
-  who has died), or hard news (a worrying result, a baby in intensive care:
-  the pregnancy goes on, but not as it was). Nothing else is asked: the
-  week is known, and a name is yours to give or not.
-- **The way in is where you'd look,** not where you'd see it every day:
-  the guide's own page in the Library (where "we lost the baby" lands in a
-  search) and Settings. Not on Home or in the nav. Choosing a kind and
-  confirming it is all.
-- **For both of you at once.** One of you says so; neither phone shows the
-  weeks after that.
-- **Nothing is deleted.** What's put away comes back as it was.
-- **Nothing pregnancy-forward.** No week counted, no size, no countdown,
-  nothing about the baby, nothing to come, no nudges, no recaps, no
-  suggestions of what to keep.
-- **What's admin or yours stays:** papers (there are more after a loss,
-  not fewer), notes, feelings, questions for the appointment, Emergency
-  info, the call button, what you've already set in motion.
-- **The way back waits; it never asks whether you're ready.** Hard news can
-  become a loss, never the other way. Hard news comes back with "Bring the
-  weeks back"; a loss has no pregnancy to resume, so only "This was set by
-  mistake". Either is confirmed once and brings everything back for both of
-  you.
+An app that goes on announcing your baby is the size of a lemon, after your baby has died, is cruel. Expecting was built from the start to be able to stop.
 
-## Pillar by pillar
+<img src="../screenshots/quiet.png" width="300" alt="Home when Expecting is quiet. It says Take the time you need, then lists people to talk to, with their phone numbers.">
 
-- **Home** is support: someone to talk to, and the next steps that
-  fit the week it happened ([home.md](home.md#while-something-has-happened)).
-  No question of the week.
-- **The timeline** is paused at the week it happened.
-- **The Library** opens with its quiet door first, and nothing open now.
-- **The Planner** puts To do aside and lists what was already set in
-  motion: claims that may still apply, bookings you might cancel. The
-  questions stay.
-- **The Journal** keeps the notes, letters, feelings, papers and what was
-  done, and folds the rest behind one quiet line
-  ([journal.md](journal.md#while-something-has-happened)).
-- **The "+"** offers a note, a paper, a feeling and a question.
-- **The Drawer** is put away: the names game, Who does what, Your people
-  and bingo.
-- **Emergency info** stays, and stops counting weeks after a loss.
-- **It's time** isn't shown.
-- **Settings** stops nudging you to answer the next question.
+This is Home once it's quiet. There's no week, no size and no countdown. There are people to call, and further down some next steps, for whenever you want them. They fit what happened and when, so someone who miscarried at 8 weeks isn't shown what follows a stillbirth.
 
-## Not yet
+## It asks as little as it can
 
-- **Moving on to a new pregnancy.**
-- **The due date and anniversaries,** marked gently.
-- **A red-flags list** for after a loss.
+There's one question: have you lost the baby, or had hard news? *Hard news* is for when the pregnancy continues but everything has changed, such as a worrying result or a baby in intensive care. You won't be asked for a date, a reason or a name.
+
+It goes quiet on both your phones, whichever of you does it. A phone with no signal will change the next time it's online.
+
+## What stays, and what goes
+
+Everything that looks forward goes, and nothing is deleted.
+
+The Planner puts your list aside. In its place it shows only what you'd already ticked, because some claims still apply and some bookings need cancelling, and it's awful to have to search for those. Your appointments and questions stay. After a loss there are often more of them, not fewer. So do your papers, and Emergency info.
+
+In the Journal, your notes, letters and feelings stay where they are. The photos, the movements and the firsts are folded behind a single line, "What you kept before". You decide whether to open it. You can also add a photo from there, because some parents want to keep a scan or a picture of their baby, and there should be somewhere to put it.
+
+The names, the shopping and the bag are put away. The "+" stops offering to record movements, or anything else that would hurt to see.
+
+## Coming back
+
+Expecting won't ask whether you're ready. It waits.
+
+After hard news, **Bring the weeks back** in Settings returns everything as it was. If the news becomes a loss, you can say so in the same place.
+
+After a loss there's only one way back, and it's labelled **This was set by mistake**. That may look stark. But there's no pregnancy to go back to, and a button that said "resume" would be a cruel thing to find.
+
+## If you're changing Expecting
+
+This page matters to every feature, not just this one. Before you build something, decide what it does here.
+
+Three questions settle most cases. Does it look forward to the baby? Then it goes. Is it paperwork, or the parents' own words? Then it probably stays. Does it prompt them to do something? Then remove the prompt, even if the thing itself stays.
+
+Don't handle it with an `if` in the middle of a page. The quiet version of a page is a separate page, chosen by its address before anything is drawn. That way, a cheerful line someone adds to the everyday Home next year can't turn up here because they forgot to check. `e2e/quiet.spec.ts` walks through every pillar while it's on. The code is described in [Outside the pillars](../architecture/pillars.md#outside-the-pillars).
+
+### Not built yet
+
+There's no way to move on to a new pregnancy. The due date and anniversaries pass without being marked, and there's no separate list of warning signs for after a loss. The guide in the Library covers when to get help with bleeding after a miscarriage.

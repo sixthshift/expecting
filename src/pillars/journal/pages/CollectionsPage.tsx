@@ -8,7 +8,7 @@ import { JournalRail } from "../desktop/components/JournalRail";
  * with its answer at the top (the midwife's "since when?", the paper asked
  * for at triage, the bump so far) and opened in full (`CollectionPage`).
  * The story is everything by time (`JournalTabs`' other way in). See
- * docs/product/journal.md, The collections.
+ * docs/product/journal.md.
  */
 export function CollectionsPage() {
   return (

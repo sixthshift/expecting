@@ -4,7 +4,7 @@
 // what's kept and nothing else: counts, days and weeks, never "normal",
 // never a score, never what's missing (a collection with nothing kept has
 // no summary). A file per collection beside this one, which holds what they
-// share. See docs/product/journal.md, The collections.
+// share. See docs/product/journal.md.
 
 import { addDays, type ISODate } from "../../dates";
 

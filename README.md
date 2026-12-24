@@ -10,7 +10,7 @@ It was built for one couple and is public so others can run it too. There's
 no hosted version, no account to sign up for, and no support line: you run
 your own ([licence](#licence)).
 
-![Home on a desktop: week 26, the week's note for Sam, and what to do now](docs/screenshots/desktop.png)
+![Home on a desktop at week 30: the baby's size and drawing on the left, today's appointment and what to do now on the right](docs/screenshots/desktop.png)
 
 **Why you might be here:**
 
@@ -36,7 +36,7 @@ place:
 |---|---|
 | Where are we? | **Home:** the baby, your body, a part for the partner, and a short read each day after it |
 | What do we need to do? | **To do:** every booking, claim and purchase your answers make yours, with when it opens, when it's best done by, any hard deadline, and whose job it is |
-| Can I eat brie? Is this normal? | **The Library:** some 900 entries from Australian sources, each from its source, by the question you came with |
+| Can I eat brie? Is this normal? | **The Library:** about a thousand entries from Australian sources, each from its source, by the question you came with |
 | What do we need to get? | **Lists:** what to have ready before the birth (sleep, feeding, out and about, …), each line on its week, and the hospital bag |
 | What do I ask at the appointment? | **Appointments**, with the questions you've saved for each |
 | A kick, a scan photo, a bad day | **The Journal:** notes, movements, feelings, photos, papers, the firsts, and a book of it at the end |
@@ -52,8 +52,8 @@ It installs to the home screen and keeps working with no signal, for the
 hospital's Wi-Fi. You can also connect Claude to it, so you can ask "what's
 on this week?" or "add a question for the midwife" from a chat.
 
-More: [what each part does, and why](docs/product/README.md), and
-[the thinking behind it](docs/intent.md).
+More: [the handbook](docs/README.md), which has [what each part
+does](docs/product/README.md) and [the thinking behind it](docs/intent.md).
 
 ## Is it for you?
 
@@ -61,8 +61,10 @@ More: [what each part does, and why](docs/product/README.md), and
   private care, Services Australia, the national immunisation schedule,
   state birth registration. Elsewhere, the dates and the entitlements will
   be wrong.
-- **You're pregnant.** It covers weeks 1 to 42. Getting ready before a
-  pregnancy and the months after the birth aren't built yet.
+- **You're pregnant.** It covers weeks 1 to 42 and the hospital stay. Life
+  with the baby is left to a separate app
+  ([why](docs/intent.md#the-birth-is-the-border)). Getting ready before a
+  pregnancy isn't built.
 - **There are two of you, or one.** Each parent has an account and sees
   everything the other adds. A single parent, or a partner running the
   admin alone, is a whole setup.
@@ -86,62 +88,39 @@ What it won't do:
 
 ## Run it
 
-You need a machine on your network with [Docker](https://docs.docker.com/get-docker/) and Compose. From `docker/`:
+You need a computer at home that stays on, with [Docker](https://docs.docker.com/get-docker/) and Compose.
 
 ```bash
+git clone https://github.com/sixthshift/expecting.git
+cd expecting/docker
 docker compose up -d
 ```
 
-Open `http://<that machine>:9966` and **set it up straight away**: the
-first visit asks which of you you are (carrying or partner), your name and
-your password, and until then whoever reaches the page first gets to. Then
-invite the other of you from Settings.
+Open `http://<that computer>:9966` and **set it up straight away**. Until
+you do, anyone on your network who opens the page can create the first
+account.
 
-The image is `ghcr.io/sixthshift/expecting:latest`, published on every
-push to `main`. To build your own instead, see
-[development](docs/development.md#building-the-image).
-
-### Reaching it from your phone
-
-- **At home,** the address above works, but your phone will only install
-  it to the home screen and keep it working offline over **HTTPS**. Put it
-  behind a reverse proxy with a certificate, or use
-  [Tailscale](https://tailscale.com/kb/1153/enabling-https) with HTTPS on.
-- **Away from home,** keep it off the public internet: it holds health
-  papers. A VPN such as Tailscale is the intended way in.
-- **Connecting the Claude app** is the exception: Anthropic's servers have
-  to reach it, so it needs a public HTTPS address. See
-  [Claude](docs/product/mcp.md).
-
-### Settings in `docker/.env`
-
-| Variable | Default | What it does |
-|---|---|---|
-| `EXPECTING_DATA_DIR` | `./data` | The folder on the host that holds everything |
-| `EXPECTING_IMAGE` | the published image | Run another image, such as one you built |
+[Install Expecting](docs/getting-started/install.md) goes through setup,
+inviting the other parent, and the settings. To put it on your phones and
+have it work with no signal, you need HTTPS: see
+[Expecting on your phones](docs/getting-started/phone.md).
 
 ## Looking after it
 
-- **Updating:** `docker compose pull && docker compose up -d`. The database
-  updates itself on start, and each phone shows what's new once.
-- **Backing up:** everything is in `docker/data/` (the database and your
-  photos and papers), and nothing else is. Back that folder up with the
-  rest of the machine, and try a restore once before you rely on it.
-  `docker compose down` leaves it alone.
-- **A forgotten password:** the other of you can make you a reset link in
-  Settings.
-- **Alone and locked out:** run
-  `docker compose exec expecting bun .output/reset-link.js <your name>`. It
-  prints a link to choose a new password, which works once, for a day.
-- **Someone else set it up first, or you want a fresh start:** stop the
-  container and delete `docker/data/`. That deletes everything.
+- **[Back up and restore](docs/guides/backup.md).** Stop the container before
+  you copy `docker/data/`. A copy taken while it runs can miss recent changes.
+- **[Update it](docs/guides/maintenance.md#update-expecting).** Back up first:
+  you can't go back to an older version without a backup.
+- **[Locked out](docs/guides/maintenance.md#someone-is-locked-out),** a lost
+  phone, or starting again.
+- **[Connect Claude](docs/guides/connect-claude.md),** if you want to.
 
 ## The content
 
 The writing is the larger half of Expecting, and it's all in the repo as
 Markdown:
 
-- `content/items/`: about 900 Library entries, each one of eight types
+- `content/items/`: about a thousand Library entries, each one of eight types
   (a moment, a payment, a decision, a "can I?", a symptom, a guide, a card,
   a term), with its sources.
 - `content/weeks/`: a note for each week, in three parts: the baby, your

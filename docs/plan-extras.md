@@ -79,8 +79,7 @@ Not games: what Expecting is best at, telling you what to do and by when.
 
 ## Picked: Before the baby, What we'll keep, Predictions
 
-Picked by Jason on 2026-11-01, after a look at more fun things (it
-reverses settled 9's "Predictions waits"). Two give an extra that's only
+Picked on 2026-11-01, not yet built. Two give an extra that's only
 reading a tool of its own; one is a new extra. In the order to build: the
 simplest first, then the two that reuse "both answer, then reveal".
 
@@ -200,8 +199,7 @@ the Drawer row, a `predictions` line in the Journal.
 
 All of "Across all of it", and: every save through the outbox, idempotent
 (a guess is a set, done/undone a set); every new write path in
-`test/server/private.test.ts`; the decks are content, reviewed by Claude
-(`content-is-claudes`); each settings switch says it adds a tool.
+`test/server/private.test.ts`; the decks are content, reviewed by Claude; each settings switch says it adds a tool.
 
 ### Questions
 
@@ -228,8 +226,8 @@ All of "Across all of it", and: every save through the outbox, idempotent
 3. **Predictions**: the extra, deck, tables, sealed view, page (guess,
    then open), the Journal line. e2e: guess as each, the other's sealed,
    open, see both.
-4. Fold into `docs/product/drawer.md` and `extras.md`; take Part 5 out of
-   this plan.
+4. Fold into `docs/product/drawer.md` and `extras.md`; take this section
+   out of this plan.
 
 ## What every new one holds to
 

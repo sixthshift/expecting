@@ -1,65 +1,35 @@
-# The capture "+"
+# The "+"
 
-One way in to keep anything, from any pillar, without leaving where you
-are: sickness, a craving, a note, a photo or scan, a result or paper, how
-you're feeling, a first, an appointment, a question for the appointment,
-something to do, or a movement (last, at the bottom, once movements are
-offered). Each is filed into its pillar, the
-Journal or the Planner.
+Things worth keeping turn up at bad moments. You're on the bathroom floor, or in the car park after a scan, or half asleep when you think of a question for the midwife. The "+" is on every main page so you never have to work out where something goes.
 
-How it's built is [`architecture.md`](../architecture.md), Outside the
-pillars and PWA (sharing in). What each thing becomes once kept is its
-pillar's: [journal.md](journal.md), [planner.md](planner.md).
+<img src="../screenshots/capture.png" width="300" alt="The plus opened on a phone, with a list: sick or queasy, a craving, a note, a photo or scan, a result or paper, how I'm feeling, a first, an appointment, a question to ask, something to do, the baby moved.">
 
-## What it holds to
+Tap it, choose what it is, and it goes to the right place: the [Journal](journal.md) for things that happened, the [Planner](planner.md) for things to do. You stay on the page you were on, and a short message says where it went.
 
-- **Within thumb reach.** On a phone a round "+" floating bottom-right,
-  just above the tab bar, which already holds five pillars and doesn't take
-  a sixth slot. On a desktop, Add in the top bar, and `n`. It
-  steps aside while the page scrolls down, so it never covers a row.
-- **Kept where you are.** It opens a sheet over the page; once kept, the
-  sheet closes and a toast says what was kept and where ("Note kept", In
-  the Journal), with a way there. You stay on the page you were on.
-- **A fixed order.** No "most used first" and no remembering the last pick:
-  rows that move are harder to hit with a thumb.
-- **Each form is written once.** The "+" draws each pillar's own form, so
-  keeping a note from the "+" and from the Journal is the same thing.
-- **The careful ones keep the sheet open.** A movement felt as slower,
-  weaker or stopped, or can't keep fluids down, shows the call in the sheet,
-  which doesn't close on its own while it shows. A craving for something
-  that isn't food keeps it open on its quiet word.
-- **On the pillars only,** not on settings, Emergency info, It's time,
-  onboarding or the login page.
+On a phone the button floats above your thumb. On a desktop it's **Add** in the top bar, or just press `n`.
 
-## What's offered when
+## With no signal
 
-- **How I'm feeling** as whoever is logged in: a feeling is someone's.
-- **The baby moved** from week 16, or earlier once one's been kept.
-- **Sickness, cravings, photos, firsts and something to do** at any week.
-- **While something has happened:** a note, a result or paper (papers are
-  admin, and there are more after a loss, not fewer), a feeling and a
-  question. No movement, ever, no sickness or craving, no first, and
-  nothing to do, as To do is put aside. A photo can still be kept from
-  inside the Journal's fold.
+It works the same, and nothing on screen looks different. The phone holds on to what you kept and sends it when it can. A photo of the scan taken in a basement car park is safe. The only thing you'd notice is that the other parent can't see it yet.
 
-## Sharing in
+## When the list looks different
 
-On Android, Expecting is in the phone's share sheet once installed:
-pictures, PDFs, words and links. A share opens the "+" offering only what
-it can become (pictures a photo or a paper, a letter photographed being a
-paper; a PDF a paper; words a note, a question or a task), straight to the
-form if there's only one. It waits through logging in or the first-run
-questions. An iPhone has no share target, so there it's the "+".
+*The baby moved* isn't offered until week 16, since you're unlikely to feel anything before then. If you do feel something earlier, and have kept one, it stays on the list.
 
-## Not yet
+After a loss or hard news the list gets much shorter: a note, a paper, how you're feeling, an appointment or a question. [Something has happened](quiet.md) explains why.
 
-- **Other symptoms,** and weight and blood pressure behind a switch.
-- **A "+" that guesses from the page you're on.** It always offers the
-  same list.
-- **A name for the names game:** that stays in the Drawer.
+The order never changes to suit what you use most. That sounds helpful, but it would mean the thing you wanted was somewhere new each time, at 3 am, with one thumb.
 
-## First guesses, to judge on a phone
+## When it doesn't close
 
-- The wording of the choices, and of "Slower, weaker or stopped?".
-- Whether the "+" should sit lower over a Library entry, where it may
-  cover reading.
+Usually the sheet closes as soon as something is kept. If you say that the movements are slower, weaker or stopped, or that you can't keep fluids down, it stays open and shows who to call. That's on purpose. Please ring.
+
+## Sending things in from other apps
+
+On an Android phone with Expecting [installed](../getting-started/phone.md), you can share straight to it. Share a PDF from an email and it offers to keep it as a paper. Share a photo and it asks whether it's a photo or a letter you photographed. iPhones don't let web apps do this, so open Expecting and use the "+".
+
+## If you're changing it
+
+Each choice opens the same form its pillar uses, so a note is the same note however you started it. If you add a new kind of thing, the code won't compile until it has a form, which is a useful reminder. It's in `src/app/features/capture/`, and the wider picture is [Outside the pillars](../architecture/pillars.md#outside-the-pillars).
+
+It doesn't yet keep other symptoms, weight or blood pressure.

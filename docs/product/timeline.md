@@ -1,81 +1,31 @@
 # The whole pregnancy
 
-The timeline: the whole pregnancy at once, weeks 1–42, a line a week. It's
-opened from Home (a strip of the pregnancy under the week's heading,
-and "The whole pregnancy" beside it), at `/timeline`. What's to do across
-the weeks is the Planner's chart, [Across the weeks](planner.md#across-the-weeks).
+Some days you want to see the whole thing at once. Tap the strip under the week on [Home](home.md), and you get all forty-two weeks as one long list.
 
-How it's built is [`architecture.md`](../architecture.md), The whole
-pregnancy; the week itself is `src/lib/timeline.ts`.
+<img src="../screenshots/timeline.png" width="300" alt="The whole pregnancy. A strip shows week 30 in the third trimester, and below it each week has a title and what happened, such as two notes and sick five days in week 9.">
 
-## Why it isn't a pillar
+Behind you, each week says a little about what happened. In week 9, Sam and Alex wrote two notes and she was sick on five days. The dots are how they felt. Ahead of you, each week says what's coming. Tap any of them to see that week on Home.
 
-A pillar is where things live, and nothing lives only on the weeks. Each
-job a timeline might do belongs to a pillar that already has the thing:
+## How the weeks are counted
 
-- **"Where are we in all of it?"** Home, which already said where you
-  are. The strip under its heading puts the week in the whole pregnancy,
-  and opens the timeline.
-- **"When do we have to…?"** The Planner, which holds what's asked of you,
-  with its chart, Across the weeks.
-- **"What happened in week 22?"** The Journal, which is already by week.
+Midwives count completed weeks from the first day of your last period, and so does Expecting. "30 weeks" means the seven days from 30 weeks and 0 days to 30 weeks and 6 days. Sam's phone says 30+2, which is the third of those days.
 
-So the week is the thread through everything, as data (every dated thing
-has a week), and the bird's-eye view is a page without a tab. Five tabs fit
-a phone better than six, and each answers a different question.
+It's an odd system when you first meet it. In week 2 you aren't pregnant yet. Most people find out in week 4 or 5, and are surprised to be a month along already.
 
-## Why you open it
+## When the due date moves
 
-- **"Where are we in all of it?"** How far along, and what's ahead, at a
-  glance.
-- **"What was week 22?"** Behind today, each week's line says what
-  happened in a few words.
+It often does, after the dating scan. Change it in Settings, and every week shifts at once.
 
-## What it holds to
+Your memories don't move. The note you wrote on the 3rd of August is still on the 3rd of August. It may now say week 9 instead of week 10. The same goes for appointments.
 
-- **The week is the spine.** Pregnancy weeks are completed weeks of
-  gestation, the way midwives count: "28 weeks" runs from 28+0 to 28+6.
-  Before week 1 the app reads as week 1; past 42 it stays at 42. The
-  current week is worked out from the due date as it's read, never stored,
-  so a new due date moves everything at once.
-- **Everything is always there.** You can read week 34 in week 8. The due
-  date changes where you land, never what you can see.
-- **Everything with a date has a week.** Ahead of today, the timeline is the
-  plan; behind today, the diary; by the birth, the story of the pregnancy,
-  without anyone having sat down to write it.
-- **A thread, not a shelf.** A week's detail is Home's: every week's
-  line opens Home at that week.
-- **Expecting knows what to do; you don't fill it in.** The weeks carry no
-  add box. An own task for the odd thing Expecting couldn't know is added
-  in the Planner, and shows on its week like any other.
-- **Quietly.** A week's line says what happened in a few words ("felt
-  moving", "sick 3 days", "scan", "result") and a faint dot a feeling,
-  never names, pictures or counts that read as a grade.
+This works because Expecting never writes down which week you're in. It works it out from the due date each time it needs to know, so there's nothing left over to correct.
 
-## What's on it
+## Why it isn't one of the five main places
 
-- **The strip,** as on Home, with the landmarks named: a bar a week,
-  the weeks behind tinted, this one solid, a dot under each week ahead
-  with something best done by then. A week goes to Home at it.
-- **The weeks:** each its note's title or a landmark (Halfway, Full term,
-  Due date), with what opens, what's to do or has slipped, what's done, the
-  questions asked there, and the Journal's marks. Today is marked, with a
-  Today button on a phone. Grouped by trimester (three columns on a
-  desktop). `?at=28` opens at a week: Home's peek and a Library
-  entry's "See week 28 in the whole pregnancy" link this way.
+Because nothing lives here. Your tasks are in the [Planner](planner.md), and what happened is in the [Journal](journal.md). This page is a view of both. If you want a picture of what's due and when, the Planner has [a chart](planner.md#across-the-weeks) that does it better.
 
-## While something has happened
+If something goes wrong with the pregnancy, it [pauses at that week](quiet.md).
 
-Paused at the week it happened: the weeks are put away, with their marks,
-and come back as they were.
+### Not built yet
 
-## Not yet
-
-- **The phases around the pregnancy:** getting ready (private cover's
-  12-month wait, folate) and the birth. The weeks after it are Raising's
-  (intent, The birth is the border).
-- **The named chapters** people think in (the early weeks, the middle, the
-  home stretch, any day now), in place of the trimesters.
-- **A way from a week to the Journal at it.** The week's line already opens
-  Home, and a second link inside it isn't possible, so it wants its
-  own design.
+The time before a pregnancy isn't covered. The weeks are grouped into trimesters rather than the stretches people talk about, like "the home stretch". And there's no direct way from a week here to that week in the Journal.

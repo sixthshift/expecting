@@ -2,28 +2,32 @@
 
 A pregnancy companion for two parents, Australian, on phone and desktop: one shared space that runs the admin, telling you what to do and when (directive about bookings, claims and purchases; never about her body), with a week-by-week "what to expect", the surprising things nobody tells you, and a place to keep what happens. It covers the pregnancy (weeks 1–42) up to the birth and the hospital stay; getting ready before it comes later, and from the birth on is Raising's, a separate sibling app with its own Library (docs/intent.md, The birth is the border). The concept is `docs/intent.md`; what each part does is `docs/product/`.
 
-- **Five pillars:** Home (`/`; the strip opens the whole pregnancy at `/timeline`, which is not a pillar), the Library, the Planner (the overview, `/planner/todo`, `/planner/lists`, `/planner/appointments`, `/planner/questions`, `/planner/weeks`), the Journal (the story; `/journal/collections`; `/journal/book`) and the Drawer (the names game, Who does what, Your people, bingo).
+- **Five pillars:** Home (`/`; the strip opens the whole pregnancy at `/timeline`, which is not a pillar), the Library, the Planner (the overview, `/planner/todo`, `/planner/shopping`, `/planner/appointments`, `/planner/questions`, `/planner/weeks`), the Journal (the story; `/journal/collections`; `/journal/book`) and the Drawer (the names game, Who does what, Your people, bingo).
 - **Outside them:** the capture "+" on every pillar (`src/app/features/capture/`), Emergency info (`/emergency`), It's time (`/its-time`, from week 36, 32 for twins), Settings, onboarding (`/onboarding`, a step to a URL).
 - **Underneath:** built-in content tailored by the answers (`src/app/features/settings/model/facts.data.ts`) and the extras (`extras.data.ts` beside it), two accounts joined by invite, uploads, the PWA (offline reads and writes), and Claude over MCP (`/api/mcp`, OAuth at `/connect`; `src/api/mcp/`).
 - **Not built:** our own entries and hiding built-in ones, contacts as a store, other symptoms, and getting ready before the pregnancy.
 
 ## Docs
 
-- [`docs/intent.md`](docs/intent.md) — what it is and why: who it is for, the principles every part keeps, what comes later
-- [`docs/architecture.md`](docs/architecture.md) — how it's built, and where the code is
-- [`docs/development.md`](docs/development.md) — dev server, the gate, ports, building the image, releases
-- [`docs/product/`](docs/product/README.md) — what each part does and why, as it is now; a built plan is folded in here and deleted
+Read the page for the task; `docs/README.md` is the way in for people.
+
+- Before proposing or judging a feature: `docs/intent.md`
+- Before changing what a part does: its page in `docs/product/` (each ends with what would rule a change out). Update that page in the same commit; a built plan is folded in there and deleted
+- Before changing how something is built: `docs/architecture.md`, whose table leads to the page and the test for each kind of change (`docs/architecture/`: access, code, layout, pillars, content, storage, offline, claude, look)
+- To run, check, migrate or release: `docs/development.md`
+- When a change affects installing, updating, backups, lockouts or connecting Claude: `docs/getting-started/` and `docs/guides/`
+- Not the handbook: `docs/library-critique/` (dated evidence), `docs/plan-extras.md` (ideas), `docs/design-system/` (requests to that repo)
 
 Keep the argument in `docs/`; keep operating constraints here.
 
 ## Constraints
 
-The rules a change must keep. The why, and how each part fits, is `docs/architecture.md`; each pillar's `README.md` maps its code.
+The rules a change must keep. The why, and how each part fits, is `docs/architecture/`; each pillar's `README.md` maps its code.
 
-- **Store:** SQLite via `bun:sqlite` is the only store, at `DATA_DIR/expecting.db`; uploads' bytes are files beside it (`DATA_DIR/uploads/<id>/`), each with its `upload` row, typed by their first bytes, never SVG or HTML (architecture, Uploads). Expecting keeps papers and finds them; it never reads them (no values, no "normal").
+- **Store:** SQLite via `bun:sqlite` is the only store, at `DATA_DIR/expecting.db`; uploads' bytes are files beside it (`DATA_DIR/uploads/<id>/`), each with its `upload` row, typed by their first bytes, never SVG or HTML (`docs/architecture/storage.md`). Expecting keeps papers and finds them; it never reads them (no values, no "normal").
 - **Queries:** Drizzle (`drizzle-orm/bun-sqlite`) over that handle: a domain's tables in `src/db/models/<domain>/schema.ts`, its repository in `repo.ts` beside it, a class extending `Repo` (`src/db/connection/client.ts`).
 - **Migrations:** `src/db/migrations/NNN_name.sql`, applied by `migrate.ts` (and by the dev server as soon as the file exists). Never edit one already written: add the next. drizzle-kit only *generates* SQL to review (`bun run db:generate`), never applies it.
-- **Auth:** two accounts, one each, joined by invite (architecture, Access). The session cookie is the only way the server knows who you are (`personId()`, which throws without one). `src/server/auth/gate.ts` holds the rule: by path for pages and `/api/*`, by defining file for server functions. Only `src/api/rpc/session.ts` is open, and nothing else goes in it. Every account has a password, asked at every login.
+- **Auth:** two accounts, one each, joined by invite (`docs/architecture/access.md`). The session cookie is the only way the server knows who you are (`personId()`, which throws without one). `src/server/auth/gate.ts` holds the rule: by path for pages and `/api/*`, by defining file for server functions. Only `src/api/rpc/session.ts` is open, and nothing else goes in it. Every account has a password, asked at every login.
 - **Timeline:** `src/lib/timeline.ts` is the spine. A `Week` is 1–42 and is its own URL key (`/timeline?at=28`). The current week is derived from the due date on read, never stored.
 - **Content:** built-in entries are `content/items/<id>.md`, validated by `src/content/schema.ts`; a bad file fails `bun run test`. Ids are stable: never rename one (ticks and lines point at them). How to write one is `content/README.md`; the bar and calls, `content/REVIEW.md`. A `deadline` only from the entry's source; a `decide_by` from it where it gives a week, else ours, and the entry's `## When to decide` says so. Never add a draft marker: an entry ships only once written and reviewed; `checked:` only when its facts were confirmed against its source. `private: true` leaves no trace in the shared space (no tasks, `decide_by`, `when`, extra or `{% ask %}`; never offered unasked); every link to an entry is `ItemLink`, which masks a private one; `src/server/privacy/` refuses any input naming one, and `test/server/private.test.ts` lists every write path. Week notes (`content/weeks/<week>.md`) and day reads (`content/days/<week>/<day>.md`) are checked by `src/content/weeks.ts` and `days.ts`. The questions and the extras drive behaviour, so they are typed lists in `src/app/features/settings/model/` (`facts.data.ts`, `extras.data.ts`), not in `content/`, which is only the writing.
 - **Framework:** TanStack Start (React 19), built with Vite run via `bun --bun vite` (this overrides the generic Bun guidance below). Routing is code: each pillar and feature with addresses has a `routes/` folder of definitions only, a file per route and an `index.ts` for its subtree; `src/routes/` keeps only `root.tsx`, `app.tsx`, `notFound.ts` and `tree.ts`. Nothing imports a `routes/` folder but other routes and `tree.ts`; pages read their route with `getRouteApi`. No `createFileRoute`. A search schema lives on the leaf that owns it; a loader on a path-only route only when every child reads it. A page that differs while something has happened is chosen in its route by `worlds(normal, quiet)` or `putAway({…})` (`src/app/features/quiet/`).
@@ -38,7 +42,7 @@ The rules a change must keep. The why, and how each part fits, is `docs/architec
 - **Locale:** metric, en-AU spelling; anything that formats or compares text takes `LOCALE` (`src/lib/locale.ts`), never a literal. UUID ids, zod validation.
 - **Tests:** vitest via `bun run test`, never `bun test`; `*.dom.test.tsx` get happy-dom. `bun run e2e` is Playwright over the production build; specs import `e2e/fixtures.ts`, not `@playwright/test`. The gate is `check`, `test`, `lint` and `e2e`.
 - **Port:** 9966 everywhere (dev, `bun run start`, the image); e2e serves on 9967.
-- **PWA:** the service worker is hand-written (`src/pwa/worker.js`, no Workbox), emitted in a build only; queries are `networkMode: "offlineFirst"`. A save with an upload keeps its parts on the phone first and sends them later (architecture, PWA).
+- **PWA:** the service worker is hand-written (`src/pwa/worker.js`, no Workbox), emitted in a build only; queries are `networkMode: "offlineFirst"`. A save with an upload keeps its parts on the phone first and sends them later (`docs/architecture/offline.md`).
 - **Parallel sessions:** a stream of work in a worktree is `.claude/worktrees/<name>` on `feat/<name>`; `bun install` there first, and pass `--port` to the dev server (9966 is strictPort). e2e takes its own port and waits its turn, so run it in the background. `main`'s tree may hold another session's uncommitted work: commit only your own files, and run the gate on a clean tree when it's dirty.
 - **Deploy:** one Docker container, SQLite file on a volume.
 

@@ -1,421 +1,91 @@
 # The Journal
 
-What happens, kept and given back. Notes and letters, movements, sickness
-and cravings, how you're feeling, photos and scans, results and papers, the
-firsts, and what you got done in the Planner, as one story under its weeks.
-It's built for the reasons you open it, not shaped like the store: you keep
-things with the "+" ([capture](capture.md)), and the Journal gives them
-back.
+In a year, neither of you will remember which week the first kick was, or what you were both so worried about in October. The Journal is where that goes. Later in the pregnancy it also turns out to be the quickest way to answer a midwife who asks, "And how long has that been going on?"
 
-How it's built is [`architecture.md`](../architecture.md), Journal and
-Uploads.
+<img src="../screenshots/journal.png" width="300" alt="The Journal's story at week 30. Alex wrote a note about rubbing Sam's feet during the cricket, the baby moved after dinner, and there's a letter to the baby from week 29.">
 
-## Why you open it
+This is Sam and Alex's, newest first. Alex wrote about rubbing her feet while they watched the cricket. The baby had hiccups after dinner. The week before, there's a letter to him, because he kicks hardest when they read aloud.
 
-1. **"Did it go in?"** Straight after keeping something.
-2. **"What's happened so far?"** Looking back, often together.
-3. **"How has it been?"** A pattern, before an appointment: the midwife's
-   "since when?", "how often?", "is it getting better?".
-4. **"Where's that paper?"** The blood group at the 28-week visit, the birth
-   plan at triage.
-5. **"What did they add?"** What the other one kept since you last looked.
+None of it was a chore. A note takes a few seconds with the ["+"](capture.md). They've each kept something most days, and it has turned into a story by itself.
 
-None of them is "choose a kind, then fill in its form". Two ways in, at the
-top of the Journal: the **Story** (`/journal`), everything by time, for
-reading back; and the **Collections** (`/journal/collections`), everything
-by what it is, each with its answer at the top, for looking something up
-(the third and fourth, often under pressure) and for a look back at one
-sort of thing (the letters, the bump). The fifth has no answer yet
-([Not yet](#not-yet)).
+## What if we don't keep anything?
 
-The names: **Journal** is the whole of it, the book you keep. Not "Diary":
-a diary in a journal is the same word twice. Not "Timeline": that's the
-whole pregnancy's map, past and ahead.
+Then it's a quieter Journal, but it isn't empty and it won't nag. Each week already has its title, and tasks you tick off appear on their day. A couple who never once open the "+" still end up with a record of when they booked the scan.
 
-## What it holds to
+You also won't find empty boxes asking to be filled. A week where you kept nothing is a faint line. There are no streaks, no reminders and no "you haven't added a bump photo". People have hard weeks, and this is the last place that should make one feel like a failure.
 
-- **Not a paper journal.** A paper journal has a prompt on page 20 because
-  it's page 20, and an empty frame for every week. Expecting knows the
-  week, what's kept, who's holding the phone and what just happened, so the
-  page is made for the moment.
-- **What's kept, never what's missing.** Some keep nothing, some one kind,
-  some everything, and each gets a Journal that's theirs:
-  - No empty slots. A collection, a summary or a part of a recap appears only once
-    its kind has something. Never "no movements yet".
-  - A pattern needs enough to be one: movements on three days of the
-    fortnight, sickness in two weeks, a craving kept twice, three check-ins,
-    bump photos in two weeks. Below that they're lines in the story.
-  - A series is yours to start. The empty bump frame shows only once there
-    are bump photos in two weeks.
-  - A week with nothing kept is a faint line, never marked as missing.
-  - The story has a backbone: what was ticked in the Planner, on its day,
-    and the firsts. Someone who never opens the "+" still has a Journal.
-- **Full on day one.** Before anything is kept, it's written from what
-  Expecting already knows: each week's title, the baby that week, the
-  chapters to come. What you keep is written into it.
-- **The tone: doing, not asking.** Expecting has already begun the book and
-  shows what it's making; it never tells you to start a habit. Said once,
-  prominently while the Journal is young, then one quiet line. Confident
-  and understated: "Kept for you", "Ready when you are". Never "Don't
-  forget!", "Unlock", a count of what's missing, a streak, a reminder or an
-  exclamation mark.
-- **No made-up words.** The potential is shown with your own facts (names,
-  dates, each week's title) and the shape of the book, never with sample
-  entries that aren't yours.
-- **Never about her body beyond what she keeps.** No scores, no "you've
-  grown", no "normal", no advice on what to eat. It's directive only where
-  its sources are (the call) and about admin (a question for the
-  appointment, a paper kept handy).
-- **Shared, mostly.** Both phones see everything, and either of you changes
-  any note, movement, sickness, craving, photo or paper. A feeling is the
-  exception (below), and the one private corner: there are no private
-  notes and no private papers: the space is shared on purpose, and a
-  medical record is one you both may need. Two voices show only when there
-  are two.
-- **Who kept it isn't whose it is.** Sickness and cravings are her body's
-  and movements the baby's, whoever held the phone (often the partner, at
-  3 am), so their lines never carry a name: "Alex · 3:12 am · Threw up"
-  reads as Alex being sick. Inside the entry it says "Kept by Alex". A
-  photo says the same. A name sits on the line only where the person is
-  the point: a note, a letter, a feeling, a first's words.
+It does offer things at the right moment. Around the dating scan it mentions that there's a place ready for the picture. Use it, or let the moment pass, and the offer goes away.
 
-## The page
+## What Alex can see, and what he can't
 
-One story, newest first, made for the moment: it opens on now. On a phone
-the Journal's three ways in, the story, the collections and the book, are
-tabs under its name at the top, as the Planner's are, and the story's tools
-are one row above it: Days, Weeks or the whole pregnancy, and a search that
-opens when asked. What's to keep now is folded to a line ("To keep · The
-cot is up"), so the story starts near the top.
+Nearly everything here is shared. If Sam writes a note, Alex can read it and even edit it, and there's no setting to make a note private.
 
-- **This week is the story's first week,** headed like any other ("Week
-  38 · Any time now · This week"), under what's to keep now: "Has it
-  happened yet?", the firsts that usually come now (each with its question,
-  to write or put off for the week), the places made ready, what's already
-  happened. "Did it go in?" and "what's now?" are why most visits happen.
-  No card for the week, the baby or its size: that's Home's, and
-  saying it twice adds nothing. Zoomed or searched, the story is what's
-  shown, this week included: one story has no seam to keep in step.
-- **The book, already begun.** From the first visit there's a cover (Our
-  pregnancy, your names, the due month and year) and contents: the
-  pregnancy's chapters, each with the firsts that usually come in it.
-  Every pregnancy journal starts early, because a moment not kept then is
-  missed for good, and the chapters show what it could become without
-  listing what's missing: a chapter is begun, now, still to come (faint),
-  or passed with nothing kept (faint, its moments still keepable). The
-  book on the page, the recaps and the print at `/journal/book` are one
-  book seen at different times, not three things. It's large while the
-  Journal is young (fewer than five things kept, ticks aside), then one
-  line ("Our pregnancy · 4 chapters begun"): said once. With no due date
-  the cover asks for one, since the due date is what writes the weeks in.
+Feelings are different. Once a day Expecting asks each of them, "How are you today?" Suppose Sam taps **Low** and adds, "scared about the scan and don't want to worry Alex".
 
-  | Chapter | Weeks | Its moments |
-  |---|---|---|
-  | Finding out | 1–6 | Found out |
-  | The first scan | 7–13 | The first scan, heard the heartbeat, the first craving |
-  | Telling people | 14–17 | Told the family, the first outfit |
-  | Halfway | 18–22 | Started showing, found out boy or girl |
-  | Feeling them move | 23–27 | The first kick, felt from the outside |
-  | Getting ready | 28–36 | The cot is up |
-  | The last weeks | 37–42 | The bag is packed, it started |
-  | The birth | | Drawn, never filled: the birth is out of the first version |
+Alex sees that Sam felt low. He never sees the sentence. It isn't sent to his phone at all, so there's nothing for him to stumble across.
 
-- **Places ready,** at the moments that matter: the dating and morphology
-  scans' pictures, the glucose test's result, a bump series from week 12.
-  One sentence each ("Your dating scan is usually around now. There's a
-  place ready for the picture."), the place itself the way in, gone once
-  used or its weeks pass. It shows what Expecting can do at the moment it
-  matters, instead of asking for a habit.
-- **Catching up, as a courtesy:** "Some of this has already happened. You
-  can still keep it, on the day it was." So opening the Journal for the
-  first time at week 14 misses nothing for good.
-- **No row of keep buttons.** The "+" is on every page for keeping, and a
-  row of choices beside the ways to look at the story reads as filtering.
-  Kept from the "+" on the Journal, the toast has no way there: it's in
-  front of you.
-- **A call to make, always first,** outside the count: a movement felt as
-  slower, weaker or stopped in the last two days, or can't keep fluids
-  down today.
-- **One column, no highlights beside it.** Cards of what's just been kept
-  or the latest patterns would show again what the week and the story
-  already show. The patterns are in the collections; the recaps are on the
-  whole pregnancy's line.
-- **The story, like a diary, not rows.** A list of records reads like a
-  database, so the day sits in the margin, the words run as writing,
-  photos are large, a day's movements are one line of times, a day's same
-  craving is one chip ("Pickles, twice"), and a line has no buttons: tap
-  it to change or delete it. Every week back to the first is on the spine
-  with its note's title. One row of ways to look at it, all by time:
-  Days (all of it), Weeks (a tile a week), Whole pregnancy (weeks 1–42 as
-  one line, the firsts as landmarks), at one address, `?view=`. One sort
-  of thing (the notes, the photos, the firsts) is a collection, not a view
-  of the story. On a desktop the days in Days have a margin on the right
-  for their marks: movements (with their few words), feelings, what was
-  done, sickness and cravings, bingo, beside the day's words, which keep
-  the middle (notes and letters, photos, firsts, papers, answers, the night
-  it started). Nothing is beside the story but its own days' marks, so the
-  rule above holds. Weeks, Whole pregnancy and a search stay one column. The search under it covers everything, in days: typing
-  leaves a zoom.
-- **Recaps,** a part only when it has something: the firsts, the bump as a
-  flipbook, the scans, the most craved, both voices, the letters, what got
-  done. Stepped through card by card, or printed as the book.
+Both halves of that matter. If Alex saw nothing, he couldn't look out for her. If he saw the words, Sam would soon stop writing honest ones.
 
-## The collections
+Alex is asked as well. Partners get depression and anxiety around a birth too, and it's rare that anyone asks them.
 
-Everything kept, by what it is: movements, sickness & cravings, feelings,
-papers, notes & letters, photos, firsts. The story is the same things by
-time. A collection leads with a short answer, large enough to read across
-a room, and the lines behind it, quietly (`src/lib/journal/summaries/`): the
-answer to the midwife's "since when?", "how often?", "is it easing?", the
-paper asked for at triage, the bump so far. Counts, days and weeks from
-what's kept: never "normal", never a score, never advice; a collection with
-nothing in it isn't there.
+## Will it tell me if something's wrong?
 
-- **Now first.** Lately (anything in the last fortnight), then Earlier. At
-  week 38, sickness from weeks 6 to 13 is history: it goes under Earlier.
-- **The papers to hand at the top,** the handy ones, to open at triage.
-- **Copy as text:** what an appointment asks about (movements, sickness,
-  cravings, feelings) and the papers by name, as plain lines to paste into
-  a message or the hospital's form. Not the letters or the photos.
-- **Each opens in full** at `/journal/collections/<name>`: what it shows
-  best first (the fortnight's pattern, sickness as weeks of days, the bump
-  week by week), then every one; All collections to go back.
+This is the most important thing to understand about the Journal. **It can't, and it doesn't try to.** It never says anything is normal, and it never gives you a score.
 
-What each says:
+Take movements. Sam taps to say the baby moved, and over a fortnight the taps draw a pattern:
 
-- **Movements:** how many of the last fortnight's days; any felt as
-  slower, weaker or stopped lately, first; the parts of the day they're
-  kept in; the last; since when.
-- **Sickness:** how many of the last fortnight's days, or none since when;
-  each spell (a gap of more than a fortnight starts another), the week or
-  weeks with the most, the days it threw up or couldn't keep fluids down.
-- **Cravings:** the most craved (all of them, when they tie); then
-  everything craved and gone off, most often first.
-- **Feelings:** over four weeks, mostly what (yours, if you checked in);
-  each of you who did, how many days and mostly what; your own words most
-  used, which only your phone has.
-- **Papers:** how many, and the latest.
-- **Notes & letters:** how many of each, the last, and since when.
-- **Photos:** how many; the bump, from which week to which; the scans.
-- **Firsts:** how many of them are kept, the latest, and what's still to
-  come once it's only a few.
+<img src="../screenshots/collections.png" width="300" alt="The collections. The pregnancy health record is to hand at the top. Below, movements were kept on 7 of the last 14 days, usually in the morning and the evening, with a dot for each.">
 
-While something has happened, the collections keep to what stays, as the
-story does: notes and letters, feelings, papers. Movements, sickness and
-cravings, photos and firsts are folded away, even asked for by address.
+Seven of the last fourteen days have a dot. That does *not* mean the baby was still on the other seven. It means nobody wrote it down. So a full chart isn't reassurance, and a gap isn't a warning. There's no target number either, because Australian advice is to know your own baby's pattern rather than to count.
 
-## What's kept, kind by kind
+What the Journal will do is take you at your word. If you record that the movements feel slower, weaker or stopped, it shows your birth suite's number and tells you to call now. If you record that you can't keep fluids down, it tells you to call your doctor, midwife or hospital. In both cases the call stays at the top of Home as well.
 
-### Notes and letters
+You don't have to record anything first. If you're worried, ring.
 
-A note is anything, on its day and time, by whoever is holding the phone.
-A note can be a letter to the baby, from the note form; letters are in the
-story, the Notes & letters collection and the recaps.
+## Finding something quickly
 
-- **A letter is signed.** It's read one day as from one of you, or, once
-  there are two of you, "From both of us": a letter written together
-  isn't one person's.
-- **No sealing, yet.** A letter neither reads until the birth needs the
-  birth to open it, which is out of the first version.
+The story is for reading back. When someone asks you a question, go to **Collections**, where the same things are sorted by kind and each starts with a short answer.
 
-### Movements
+"When did the sickness start?" The sickness collection says when, how many days, and which weeks were worst. "Do you have your record with you?" It's at the top, under **To hand**. If you're filling in a hospital form, **Copy as text** gives you plain lines to paste.
 
-Australian advice is to know your baby's usual pattern, not to count kicks.
-So:
+## Papers
 
-- **One tap is enough:** the baby moved, now (changeable), a few words if
-  you want. Either of you: partners feel kicks too.
-- **A change is the careful part.** "Slower, weaker or stopped?" keeps the
-  entry and shows the call: contact the midwife or birth unit straight
-  away, not tomorrow, with the birth suite's number. The sheet doesn't
-  close on its own while it shows.
-- **It never reassures.** No counts, no tally, no target, no "a good day",
-  no line marking what's usual. A day without one is a day nobody wrote one
-  down.
-- **The pattern:** the last two weeks as a row per day, each movement a dot
-  at its time of day, so the baby's own rhythm shows (the evenings, after
-  meals). One marked as a change gets a ring, never red.
-- **One rhythm, the baby's.** Who felt it isn't on the line, and two kept
-  within five minutes (both of you, for the same kick) are one dot and one
-  time, ringed if either was a change. Each stays its own entry.
-- **From week 16,** where the advice's weeks start, or earlier once one has
-  been kept.
+Photograph a referral, or save the PDF of a scan report, and it's here when someone asks for it. Mark it **Keep handy** and it also shows on [Emergency info](emergency.md) and is stored on both your phones, so it opens with no signal. Do that with the birth plan before you need it at 2 am.
 
-### Sickness and cravings
+Expecting files a paper without reading it. That can seem like a missing feature. Surely it could pick out your blood group? But a number lifted out of a report and shown in a box starts to look like an opinion about it, and Expecting has no business having one. What a result means is for whoever ordered it.
 
-For 3 am on the bathroom floor, one hand, half asleep, often the partner
-holding the phone; and for the midwife's "since when?" weeks later.
+Filing a result doesn't tick the task that goes with it, either. Tick that yourself.
 
-- **Sick or queasy, in one tap:** Queasy, Threw up, Can't keep fluids down,
-  worst last. Each time is its own tap, so the days count themselves. No
-  "how many times", no hours of nausea, no score (the clinic's PUQE score
-  is the clinic's).
-- **Can't keep fluids down shows the call:** your doctor, midwife or
-  hospital now; the emergency department can give fluids through a drip.
-- **A craving, or gone off something:** what, then Keep. What you've craved
-  before sits under the box as chips, so the second pickle is one tap.
-- **Craving something that isn't food** (ice, chalk, soil, soap, paper…) is
-  kept like any other, with one quiet line: it's been linked to low iron,
-  worth mentioning to your midwife or doctor, and "Add to your questions".
-  Not an alert.
-- **Sick often** (threw up on four of the last seven days): one quiet line,
-  "there is treatment", and a question for the appointment written for you
-  ("I've been sick on 5 of the last 7 days, since 8 Sep. What can help?").
-  Never red.
-- **Shown back:** since when and the last one; the weeks as rows of days,
-  each day's worst as the accent at rising strength, which answers "how
-  often?" and "getting better?" by looking, without the app saying
-  "easing"; and the fun list, "Pickles · 14 times · from week 14", then
-  what you've gone off.
+## Photos, firsts and letters
 
-### How you're feeling
+Take a bump photo every few weeks and they line up, so you can drag from the first to the latest. Add one late, and it goes to the day it was taken. The full-size original is kept. Deleting a photo asks you first, because it's the one thing here you can't type in again.
 
-- **It asks you; you don't go looking.** Once a day Home asks
-  whoever is holding the phone "How are you today?"; one tap keeps it. It's
-  also always in the Journal.
-- **Five steps, as words with a face:** Rough, Low, Okay, Good, Great. No
-  numbers anywhere (a "3/5" is a score), no red or green: a low day is
-  quieter, not an alarm. The dots are a row a day, never a line chart (a
-  line going down reads as a grade).
-- **Words after the tap, only if you want them:** fourteen to pick from
-  (tired, anxious, worried, overwhelmed, teary, irritable, flat, lonely,
-  scared, calm, happy, excited, connected, grateful) and a box to say more.
-  Anxiety is the common struggle in pregnancy and isn't low mood, so it's a
-  word ("anxious, 8 days"), not a second scale.
-- **Both of you.** Partners get perinatal depression too.
-- **The step is shared, the words are yours.** The other sees your step
-  (that's how you look out for each other); your words go only to your
-  phones, so you can be honest: each of you logs in as yourself, so they
-  stay yours. Only the person a feeling is about changes or deletes it.
-- **Rough is never met with alarm:** one quiet line, someone to talk to
-  (PANDA, and Lifeline if it's a crisis).
-- **A hard fortnight** (at least four days checked in over fourteen, most
-  Low or Rough, or "anxious" on most): Home shows the person it's
-  about, and only them, a card suggesting their GP or midwife. Put away, it
-  stays away for a fortnight. It never names a condition and never asks a
-  screening questionnaire's questions.
+Firsts are the moments with a date: the first scan, the first kick, telling your parents. You each answer the same question about it in your own words. Reading both answers side by side a few months later is one of the better parts of the whole app.
 
-### Photos and scans
+A letter is a note addressed to the baby, signed by one of you or both.
 
-- **The weekly bump photo:** same wall, same pose, usually the partner
-  holding the phone, and the payoff is weeks later. In the camera roll they
-  get lost; here they sit a week each, the first and the latest side by
-  side, with a scrubber to drag (or play) through the weeks.
-- **The scan printout,** photographed walking back to the car, because
-  thermal paper fades and the printout creases. Hospital car parks have
-  poor signal, so a photo is kept on the phone and goes up when it can:
-  one taken through the app's camera isn't in the camera roll, so losing
-  it offline would lose it for good.
-- **A 3D or 4D scan** emailed by a private clinic: chosen from the phone's
-  photos or dropped on the desktop page, several at once.
-- **What is it?** Bump, Scan or Something else, one tap, nothing chosen
-  until you choose (a scan filed as a bump spoils the row). On the day the
-  camera says it was taken, so one chosen a week late lands right.
-- **The original is kept untouched,** full size: it's the keepsake and the
-  backup.
-- **Deleting asks first,** with no undo: a photo is the one thing here that
-  can't be typed again.
+All of it comes together in the **Book**, with a chapter for each stretch of the pregnancy. You can read it on a screen or print it. If you start using Expecting at 14 weeks, you can still fill in the earlier chapters, on the days things happened.
 
-### Results and papers
+## If something goes wrong with the pregnancy
 
-Expecting keeps the papers and finds them. **It never reads them:** no
-"normal", no ranges, no green ticks, no field for a value, nothing drawn
-from what a result says. A field for a blood group or a GTT number would
-be read as a verdict, and Expecting isn't the one to give it.
+Your notes, letters, feelings and papers stay where they are. Photos, movements and firsts are folded behind a single quiet line, "What you kept before". Nothing is deleted. You can open it when you want to, or not. You can still add a photo from there, because some parents want to keep a scan, or a picture of their baby.
 
-- **Who reaches for one:** the midwife asking for a blood group from week
-  8; triage at 2 am wanting the birth plan; the first hospital visit with
-  the GP's letter left at home; the discharge summary the GP wants at six
-  weeks. Often it's the partner who carries the folder.
-- **A paper is pages:** a photo a page (a letter is one thing, not four) or
-  a PDF. What it is (a result, a letter or referral, a plan, a record or
-  summary, something else), what it's about (linked to its Library entry,
-  where it shows under "Your papers"), its name, and the date on it, which
-  is rarely today.
-- **Both of you see every paper,** said as you keep one: the private
-  choice is not to keep it here.
-- **Keep handy:** on top, on Emergency info ("Papers to hand"), and kept on
-  each phone for when there's no signal. On by default for a plan, the
-  blood group, the hospital referral and the discharge summary.
-- **Found fast:** handy first, then by date; by kind; by search.
-- **A PDF opens in the phone's own viewer,** which pinches and scrolls
-  better than anything drawn in the page.
-- **Having the paper isn't the admin done:** a GTT result doesn't tick
-  "Book the glucose tolerance test".
+[Something has happened](quiet.md) describes the rest.
 
-### Firsts
+## If you're changing the Journal
 
-Found out, the first craving, the first scan, heard the heartbeat, told the
-family, started showing, the first kick, found out boy or girl (only if you
-know), felt from the outside, the first outfit, the cot is up, the bag is
-packed, it started. Each has the weeks it usually comes in and a question
-("Where were you?"), answered by each of you in your own words. A first
-has one day, the shared moment's, even when it came to each of you apart
-("She told me that Sunday" is in the words); the ones that truly differ are
-already two firsts (the first kick, felt from the outside). A task that
-keeps a first (the cot, the bag) has a way to mark it beside its tick;
-nothing is marked on its own.
+Most ideas for the Journal fail in one of three ways, and all three look helpful at first.
 
-## While something has happened
+They *interpret*: a trend line for mood, or a note that movements look normal. That's the reassurance described above, and someone could rely on it.
 
-Nothing about what the pregnancy would have become, and nothing lost.
+They *chase*: a reminder, a streak, a gap to fill. Show what's there and leave the rest alone.
 
-It's drawn as its own page, not the Journal with parts taken away: from the
-same data, written as what it is, so a change to how one looks can't reach
-into the other. They share only the story's parts.
+Or they *share outwards*, with a link for the grandparents. That would be a way past the login for anyone who had it.
 
-- **Kept, as it was:** notes, letters, feelings, papers and what was done.
-  Papers are admin, and after a loss there are more, not fewer: the section
-  stays open and the "+" still offers one, but nothing is suggested as what
-  it's about and nothing is handy by default.
-- **Folded behind one quiet line,** "What you kept before", opened only
-  when asked: movements, sickness and cravings, photos and firsts. Never
-  deleted. Inside, one plain "Add a photo", offering Scan and Something
-  else, never Bump: some parents want to keep a scan or a photo of their
-  baby afterwards.
-- **Gone:** no week counted, nothing about the baby, no book cover or
-  contents, no places, no catching up, no recaps, no "weeks ago", no suggested firsts, no bump frame, no
-  scrubber.
-- **A Rough check-in** points to the loss support entries rather than PANDA
-  alone. Home asks nothing.
-- **With hard news,** whose pregnancy goes on, photos and papers are as
-  usual.
+A few numbers here are our own first guesses and not from a health source. For example, a card suggesting a GP appears after a hard fortnight, which means at least four check-ins, most of them low or anxious. If real use shows a guess is wrong, change it.
 
-## Not doing
+[The Journal's README](../../src/pillars/journal/README.md) explains how to add a new kind of entry. Decide what it does after a loss before you build it.
 
-- **Reading a paper:** no OCR, no values, no flags. Ever.
-- **Reminders or streaks:** no reminder to check in, keep a bump photo or
-  write. The empty frame is the only nudge, and only once there's a series.
-- **Advice about her body:** no "try ginger", no what helped, no weight
-  unless it's someday switched on.
-- **Sharing out:** no public link for grandparents or the GP. Friends and
-  doctors can't log in, and a public link is a hole in the gate.
-- **Editing pictures:** crop and rotate happen in the phone's editor first.
+### Not built yet
 
-## Not yet
-
-- **What the other kept since you last looked:** likely a quiet mark on
-  their lines.
-- **A summary to show at an appointment** ("sickness on 5 days, easing"),
-  read from what's kept ([planner.md](planner.md#not-yet)).
-- **Video** (4D scan clips), on the same store.
-- **Adding a page to a kept paper,** or reordering pages: delete and keep
-  it again, until it's missed.
-- **What's behind a feeling** (sleep, work, money, us): a second row of
-  words, if the first proves light enough.
-- **A stronger lock for medical papers** than your logins: still
-  the hosting question in [`intent.md`](../intent.md).
-
-## First guesses, to judge on a phone
-
-Not from a source; change them if they feel wrong in use.
-
-- The hard fortnight: four check-ins, most Low or Rough.
-- Sick often: threw up on four days of seven.
-- The fourteen feeling words (shorter is better than complete).
-- Movements from week 16 (a second baby may be felt earlier; keeping one is
-  harmless).
-- "Threw up" or "Vomited" at 3 am; "Something else" for a photo; "Record or
-  summary" for a discharge summary; "Keep handy" or "Bring along".
-- Display copies at 2048 px and thumbnails at 480 px, on a real scan
-  printout.
+You can't see everything the other parent added since you last looked; Home mentions only the last day or so. There's no summary to hand to a midwife, no video, and no way to add a page to a paper you've already saved.

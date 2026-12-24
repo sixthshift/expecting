@@ -83,8 +83,7 @@ How days and weeks are said ("Thu 29", "Week 28", "27 Oct – 2 Nov") is
 
 The quiet Journal is a world of its own, mirroring the Journal: a loss or
 hard news (`src/lib/quiet.ts`) turns it over, and nothing in the Journal's own
-world checks for it. See [`docs/product/journal.md`](../../../docs/product/journal.md),
-While something has happened.
+world checks for it. See [`docs/product/quiet.md`](../../../docs/product/quiet.md).
 
 ```
 quiet/pages/        QuietJournalPage (the story as kept, and what's folded), QuietBookPage (only a line)

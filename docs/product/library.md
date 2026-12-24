@@ -1,200 +1,92 @@
 # The Library
 
-Everything Expecting knows: some 900 entries, a note for each of the 42
-weeks and a read for each day, written from Australian sources and checked
-against them. It's
-opened by the question you came with, not by a table of contents.
+Pregnancy is nine months of small, urgent questions. Can I eat this? Is that normal? What did the midwife just say? The Library is where you ask them. It holds about a thousand entries, and most answer their question in the first line or two.
 
-How it's built is [`architecture.md`](../architecture.md), Library and
-Content. How an entry is written is
-[`content/README.md`](../../content/README.md); the review's standing
-calls are [`content/REVIEW.md`](../../content/REVIEW.md).
+## In the deli queue
 
-## Why you open it
+Sam is at the deli with a wedge of brie in her hand. She types "brie".
 
-- **"Can I…?"** In the deli queue: soft cheese, a hot bath, the hair dye
-  appointment.
-- **"Is this normal?"** At 2 am, with a symptom: whether to wait, mention
-  it, or call.
-- **"What does that mean?"** A word the midwife used: effaced, CTG, anti-D.
-- **"What happens at…?" and "What can we claim?"** Before an appointment,
-  or when the money comes up.
-- **"What do we decide?"** Public or private, screening, where to give
-  birth.
-- **Because the app sent you:** a task's why, a week's heads-up, a list
-  line's standard, a feeling's someone to talk to.
+<img src="../screenshots/library.png" width="300" alt="The Library's entry on soft cheese. It says Avoid, unless cooked to at least 75 degrees and eaten straight away, then explains why and what to do.">
 
-## What it holds to
+No entry is called "Brie". She gets **Soft cheese**, because entries also know the other names people use. The answer comes first, in one word: *Avoid*. The next line has the part she'd want to know, that it's fine cooked and still hot. Baked brie is back on the menu.
 
-- **It explains; it never tells her what to do about her body.** Medical
-  content says what usually happens and when, and anything clinical ends
-  with asking the midwife or doctor. Admin is the exception: bookings,
-  claims, forms and purchases are told plainly, with a when and a why.
-  Booking an appointment is admin; what happens at it is medical.
-- **Every claim from a source, in its own urgency.** Never softer, never
-  stronger, never two sources merged into one. Australian sources first
-  (healthdirect's Pregnancy, Birth and Baby, Services Australia, RANZCOG,
-  the states). Exact weeks and entitlements are checked, never from
-  memory, and money is re-checked each 1 July and indexation.
-- **Nothing reassures where it should send you to a phone.** A symptom's
-  page shows when to get help before what's usual: someone wondering
-  whether to worry needs that first. Each level has its action: 000, the
-  birth suite's number (or a way to add it), the midwife's and GP's, or a
-  question for the next visit. Every phone number is tappable.
-- **Reviewed, then shipped.** An entry goes in once it's written and
-  reviewed ([`content/REVIEW.md`](../../content/REVIEW.md)); there are no
-  drafts in the app.
-- **Tailored by your answers and extras.** An entry for some readers only
-  (private cover, a planned caesarean, the baby shower) shows to them
-  alone. An unanswered question hides nothing.
+The rest is there if she wants it: why, how to do it safely, and where the information came from. In a deli queue she doesn't, and that's fine.
 
-## The home
+If a search finds nothing, try a plainer word. Search looks at titles, the question an entry answers, its summary and those other names. It doesn't look through the full text, which is what keeps it small and quick enough to work with no signal.
 
-It lists no entries, because nobody comes to browse 893:
+## At two in the morning
 
-- **Search** first, over titles, the questions as people ask them, aliases
-  and summaries, with title and alias matches first. The box is at the top
-  of every page in the Library (the home, a door, an entry), and stays as
-  you go between them: typed on an entry's page, it goes on to the results
-  without losing a letter, and Back returns to the entry. On a phone it is
-  the Library's top bar. Bodies aren't
-  searched, so the index stays small enough to search offline at once.
-- **A door per type, named by its question:** Can I…?, Is this normal?,
-  Nobody tells you, What does that mean?, What happens at…?, What do we
-  decide?, What can we claim?, How do we…? Each is laid out for its
-  question: rows by topic or trimester, symptoms with "Know these first"
-  under a call-now box, cards, an A–Z glossary.
-- **When it's hard,** a quiet ninth door at the foot: loss, mental health,
-  special circumstances. There for whoever looks, never put in front of
-  anyone.
-- **The topics,** with their counts, for whoever does want to browse.
+A different kind of question needs a different kind of page. Sam's palms have been itching for two nights. She looks it up.
 
-On a desktop an entry doesn't leave the page it was opened from, two ways
-for two reasons:
+<img src="../screenshots/symptom.png" width="300" alt="The entry on itchy palms and soles. The first section is When to get help, with an orange box saying to contact your hospital now and a button to call the birth suite.">
 
-- **In the Library** (a door, search, Right now) you came to read, so it
-  opens beside the list, on the same page
-  (`/library?door=can-i&entry=sprouts`): the list stays as it was (its
-  chips, its groups, the search), narrower, on the left, the one open
-  marked, and the entry reads on the right, scrolling on its own. Browse
-  and read in one place: the next is a click in the list, taking the last
-  one's place in the history, so Back is to the list alone. Its close and
-  Esc put it away. "Open full page" goes to the entry's own page, the
-  article alone. From Right now, the list beside it is the one it came
-  from. The page keeps its shape with nothing open: beside a door's shelf
-  (or a topic's), its overview, what the door is for, what a "Can I…?"
-  answer's words mean, and what from it is around now, each opening in its
-  place; a search opens what it found first, so it has no close.
-- **Anywhere else** it's the reason for something on that page, so it opens
-  in the side panel beside it: a task's Why beside To do, a day's read beside
-  the week. The page stays where it was and live. "Open in full" goes to its
-  page.
+This page doesn't begin by saying that itching is common. It begins with when to get help, and how fast, with a button that calls their own birth suite. Someone awake at 2 am has already wondered whether it's nothing. What they need to know is whether to ring.
 
-Never a private entry, which opens on its own page with its quick exit, as
-on a phone. On a phone an entry is always its page; an address for one
-beside a list opened there goes on to it.
+Entries never soften that part. If the source says to call immediately, so does the entry, even where a gentler sentence would be nicer to read.
 
-An entry's page leads back to the door it came from. Opened from a list
-(a door's whole shelf, search results, Right now, Related, Home's worth
-knowing), it goes on through that list: swipe left for the next, right for
-the one before, ← and → on a keyboard, or the Previous and Next links at
-its foot. Each takes the
-page's place in the history, so Back is still to the list. One an answer
-hides is passed over.
+## Just looking around
 
-Back out of an entry, by its link at the top or the phone's Back, and the
-list is as you left it, scrolled to where you were, so a long shelf isn't
-started again from the top.
+<img src="../screenshots/library-home.png" width="300" alt="The Library's home at week 30, opening with Right now: entries whose window closes this week, such as childcare waiting lists.">
 
-## Read
+The Library opens with what's relevant now. At week 30 that includes a few things whose window closes this week.
 
-Opening an entry marks it read, for whoever opened it: each of you has your
-own, so a tick on your phone means you've read it, not that one of you has.
-Wherever entries are listed (the doors' shelves, search, Right now, Related,
-Home's worth knowing) a read one wears a quiet tick, so you can see
-what's new to you. The first time you opened it is kept; there's nothing to
-undo, as opening it is all it takes. A private entry is never marked: it
-leaves no trace.
+Below that are doors, one for each kind of question: *Can I…?*, *Is this normal?*, *What does that mean?*, *What can we claim?* and so on. They're named after what you'd say out loud, because few people arrive thinking "I'd like the topic Tests".
 
-## The types
+The last door is called **When it's hard**. It holds loss, mental health and special circumstances. It sits quietly at the bottom, and nothing in it is ever pushed at you.
 
-One item with a type, so there's one search, one page and one list for
-the timeline, Planner and Home to work from.
+On a phone you can swipe from one entry to the next in whatever list you came from. On a desktop the entry opens beside the list. A small tick marks what you've read. That tick is only yours, so Alex's phone shows what *he* hasn't read.
 
-| Type | What it is | Its page |
-|---|---|---|
-| **Moment** | Something that happens in a window, with tasks | The RSV vaccine, 28–36 weeks |
-| **Payment** | What you can claim, when and how | Parental Leave Pay |
-| **Decision** | Options and what to weigh | Public, private or midwifery group practice |
-| **Can I…?** | A verdict (yes, limit, avoid, ask first) and why | Soft cheese: avoid |
-| **Symptom** | When to get help, most urgent first, then what's usual | Itchy palms late in pregnancy |
-| **Guide** | The long reads | Labour, feeding, recovery |
-| **Card** | Nobody tells you: a headline and a paragraph | "You bleed for up to six weeks after the birth." |
-| **Term** | A word you'll hear, in a sentence or two | Effaced |
+## Should I believe it?
 
-- **Weeks are optional.** An entry with weeks appears on them across the
-  app; without, it's in the Library only.
-- **A decision becomes a task with a decide-by week:** its source's,
-  or ours where no source gives one, and the entry says so. Without
-  one it stays reading, on its weeks.
-- **A task belongs to the entry that explains it:** "Book the RSV
-  vaccine" lives on the RSV vaccine. Its window (opens, best by, a deadline
-  only from a source) and whose it is are the entry's to say.
+You should know how it was written. Claude wrote it, working from published sources, and it was then checked against those sources. No midwife has reviewed it.
 
-## The week's note
+What makes that workable is that every entry lists where its claims came from, and you can open them. Australian ones come first: Pregnancy, Birth and Baby, Services Australia, RANZCOG (the obstetricians' college), and the state health departments. Where sources disagree, entries are meant to say so. A few, such as ideas for a baby shower, have no source and don't make any medical or money claims.
 
-One per week, in three parts: The baby, Your body, For the partner. It's
-Home's page, and its title is the week's line on the timeline. A week
-without its own note shows the latest before it.
+Be most careful with money. Payment rates and income limits change, often on 1 July, and an entry is only as fresh as its last check. Follow its link before you count on a figure.
 
-## Private entries
+And for anything about your own body or your own results, the Library explains and then sends you to your midwife or doctor. It will tell you plainly to lodge a claim by week 30. It won't tell you what to do about your iron.
 
-Family violence and reproductive coercion. Both phones share one space,
-and the other parent may be the one causing harm, so a private entry can be
-read and searched like any other but leaves no trace where the other phone
-would see it:
+## Different couples see different things
 
-- **Nothing to save from it:** no tasks, no list lines, no tailoring, no
-  extra, no questions for the appointment, and the server refuses any save
-  that names one. Words someone types themselves are theirs: blocking
-  "family violence" in your own question would be the app deciding what you
-  may ask.
-- **Never offered unasked:** not on Home, Right now or the timeline,
-  and not in what an answer changes. It waits to be looked for.
-- **Not in the address bar or the history,** and search words that find
-  one aren't kept in the address.
-- **A quick exit,** at the top of its page and on Esc, to Home,
-  replacing the page in the history. Home rather than another site:
-  instant, offline, works in the installed app, and looks like nothing.
-- **Not a trace, so unchanged:** every entry's page is fetched for offline
-  as the app installs, so a private one being there says nothing, and the
-  document's title is always "Expecting".
+An entry can depend on your answers. The one on home birth gains a paragraph once you've said you're planning one. The baby shower's entries only appear if you've turned on that [extra](extras.md).
 
-## Discreet entries
+If you expected something and can't find it, that's usually why. Settings shows what each of your answers decides.
 
-Mental health, drugs, smoking. Shared like any other, but a question asked
-from one isn't named "from *title*" on the shared list, since the title
-would tell the other parent what the question's words don't. Its
-suggestions ask about the need, not the disclosure.
+## A few entries that leave no trace
 
-## While something has happened
+Some entries are about family violence, and about being pressured or controlled over a pregnancy. Think about who might need one. Expecting is a space two people share, and one of them might be the reason the other is looking.
 
-The quiet door comes first, nothing is open right now, and no entry draws
-today against its weeks. Everything is still there to be looked for.
+So those entries behave differently. You can find and read them. But they're never suggested. They aren't marked as read. They don't appear in the address bar or the browser history. You can't save a question or a task from one, because Alex would see it, and the server refuses even if something tries. There's a quick exit at the top of the page that goes straight to Home. Claude can't see them either.
 
-## Not doing
+That protects against what the *app* might reveal. It can't protect against someone looking over your shoulder. And if you type about it in a note, that note is shared like any other. If you're at risk, a phone the other person doesn't handle is safer than any setting here.
 
-- **Telling her what to do about her body,** or "normal" for anything she
-  keeps.
-- **Renaming an id:** ticks, marks and questions point at them.
+There's a gentler version of the same idea for entries on mental health, drugs and smoking. They're shared normally, but if you save a question from one, its title isn't shown beside it.
 
-## Not yet
+## If something goes wrong with the pregnancy
 
-- **Our own entries,** and hiding a built-in one
-  ([intent](../intent.md#the-rest-of-the-store)).
-- **The cards as a deck** that remembers what you've seen and saves, and
-  as fillers while you wait (loading, an empty view, the appointment
-  waiting room).
-- **What you chose in a decision, and why,** and who decides.
-- **A term linked to its glossary entry** wherever it's used.
-- **Videos and animations** in an entry.
+The quiet door moves to the top and nothing is measured against the week you'd be in. Everything can still be looked up.
+
+## If you're changing the Library
+
+Every entry is a file in `content/items/`, and [Writing an entry](../../content/README.md) explains the format. There are eight types, each with its own shape:
+
+| Type | For example |
+|---|---|
+| Moment: something that happens in a window | The RSV vaccine |
+| Payment: what you can claim | Parental Leave Pay |
+| Decision: options, and what to weigh | Public or private care |
+| Can I…?: yes, limit, avoid or ask first | Soft cheese |
+| Symptom: when to get help, then what's usual | Itchy palms |
+| Guide: a longer read | Early labour |
+| Card: a surprise in a paragraph | Bleeding after the birth |
+| Term: a word, explained | Effaced |
+
+Never rename an entry's id. Ticks, questions and shopping marks all point at it, and would silently lose their place.
+
+Always link to an entry with `ItemLink`. A plain link works just as well right up to the day it points at a private entry and leaves it in someone's history. For the same reason, every new way of saving something has to be listed in `test/server/private.test.ts`, which checks that each one refuses a private entry.
+
+How a file becomes a page is in [Content and tailoring](../architecture/content.md).
+
+### Not built yet
+
+You can't add entries of your own, hide one you don't want, or record what you chose in a decision.

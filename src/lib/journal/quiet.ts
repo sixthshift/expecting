@@ -1,8 +1,7 @@
 // The Journal while something has happened (`src/lib/quiet.ts`): what folds
 // away, what a photo can be, who to talk to, and what the papers suggest.
 // The quiet Journal's small rules, in one place; the Journal's own pages and
-// parts never check for quiet themselves. See docs/product/journal.md, While
-// something has happened.
+// parts never check for quiet themselves. See docs/product/journal.md.
 
 import type { QuietKind } from "../quiet";
 import { PHOTO_KINDS, type PhotoKind } from "./photos";

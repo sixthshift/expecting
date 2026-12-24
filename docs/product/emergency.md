@@ -1,62 +1,37 @@
-# Emergency info, and who to call
+# Emergency info
 
-The page for when something's wrong: the calls, then a handover for
-whoever is treating her, on one screen. It sits beside settings, not
-among the pillars, one tap from every pillar. The most important button
-in the app is personal: **your** birth suite's number, one tap away
-everywhere.
+A paramedic is asking Alex about Sam's allergies, her blood group and what she's taking. He knows all this. He's known it for years. He can't think of any of it.
 
-How it's built is [`architecture.md`](../architecture.md), The frame (the
-call button) and Outside the pillars.
+That's who this page is for.
 
-## Why you open it
+<img src="../screenshots/emergency.png" width="300" alt="Emergency info for Sam. Buttons to call 000, the birth suite and the midwives are at the top. Then her name, age and weeks, her penicillin allergy in red, blood group, this pregnancy and her medicines.">
 
-- **To call.** The birth suite, the midwife or OB, 000.
-- **To hand over.** A paramedic or a new doctor asks who she is, how far
-  along, allergies, blood group, medicines. The partner, holding the
-  phone, shouldn't have to remember.
-- **"When should we call?"** The warning signs, said plainly.
-- **"Show me your birth plan."** Triage, 2 am, poor signal.
+The calls are at the top. Under them is what someone treating her will ask, roughly in the order they'll ask it. He can read it out, or hand over the phone. The allergy is the loudest thing on the page.
 
-## What it holds to
+## Fill it in on a quiet evening
 
-- **The call button is on every pillar,** beside settings on a phone and
-  in the top bar on a desktop, once the birth suite's number is filled in.
-  Until then the way to Emergency info is where the number goes. "Is this
-  normal?" ends at the same number whenever the answer is "call".
-- **The calls first, in one row:** 000, the birth suite, the midwife or
-  OB.
-- **The handover in the order a paramedic or doctor asks:** who she is and
-  her age, how far along and the due date, allergies (loudest), blood
-  group, this pregnancy, past pregnancies, medicines, history, where she's
-  booked and her record number. All on a phone's first screen.
-- **A blank never reads as none.** "No known allergies" is a tick, not an
-  empty field. Blanks are left out of the handover and listed once as
-  still blank: that list tells whoever's treating her what isn't known,
-  and a count would hide it.
-- **The answers fill in what they can,** so nothing is typed twice.
-- **Hers.** It's about the carrying parent. The baby's doctor and numbers
-  are Raising's, after the birth.
-- **Shared and editable by both,** and readable offline.
+It takes ten minutes, and either of you can do it. Start with the birth suite's number. As soon as that's there, a call button for it appears on every main page in Expecting. Until then there's no button, because it would have nobody to ring.
 
-## What else is on it
+You can also put the papers you'd want at 2 am here, by marking them **Keep handy** in the [Journal](journal.md#papers). The birth plan and the hospital referral are the usual ones.
 
-- **Papers to hand:** the papers kept handy (the birth plan, the blood
-  group, the referral, the discharge summary), opened in place, there with
-  no signal too ([journal.md](journal.md#results-and-papers)).
-- **When to call:** the warning signs' "straight away" list, from
-  healthdirect (a change in the baby's movements, bleeding, a severe
-  headache or vision changes, fluid leaking, fever, itching), each with its
-  own page in the Library.
-- **Everyone else to call,** and the front desk's numbers.
-- **It's time,** linked at any week ([its-time.md](its-time.md)).
+Open the page once on each phone after you've filled it in. If Expecting is [installed over HTTPS](../getting-started/phone.md), it will then open there without a signal.
 
-## While something has happened
+## Leaving something blank
 
-It stays: it's admin, and there may be more calls, not fewer. After a loss
-it stops counting weeks: the pregnancy ended at its weeks.
+If you leave allergies empty, the page doesn't say "none". It lists allergies among the things not filled in.
 
-## Not yet
+The difference matters to the person treating her. "None" means someone checked. A blank means nobody wrote it down, and they should ask. If there truly are none, tick **No known allergies** and it will say so.
 
-- **Contacts** as a store of their own (the GP, the maternal and child
-  health nurse), which the numbers would come from.
+## What else is here
+
+Further down are the warning signs that mean call straight away, taken from healthdirect, and everyone else's numbers. There's also a way to [It's time](its-time.md) at any week, in case labour starts early.
+
+The page stays exactly where it is if [something goes wrong](quiet.md) with the pregnancy, because that's when you may need the numbers most. After a loss it stops counting the weeks.
+
+## If you're changing it
+
+Keep the calls and the most urgent answers on a phone's first screen. Everything you add above them pushes something down that someone may need in a hurry.
+
+Watch for anything where missing information could pass for good news. A blank has to look like a blank.
+
+It's about the person who's pregnant. The baby's own doctor and details belong to [Raising](../intent.md#the-birth-is-the-border). The code is described in [Outside the pillars](../architecture/pillars.md#outside-the-pillars).

@@ -1,352 +1,141 @@
-# Intent
+# Why Expecting exists
 
-Why Expecting exists, who it's for, and the principles every part of it
-keeps. What each part does now is [`product/`](product/README.md); how it's
-built is [architecture.md](architecture.md). Where this file and the code
-disagree, the code is right and this file is stale.
+A couple in Australia find out they're having a baby. Within a few weeks they're expected to know whether to go public or private, that some screening has to happen before 14 weeks, that childcare can book out months ahead, and that one of them should probably stop eating brie. Nobody hands them a list. They piece it together from friends, a government website, a pamphlet from the GP and three apps.
 
-## What it is
+The apps don't help as much as they should. The good ones are written for the United States, or make their money from your data, or both. And they talk to one person. The other parent gets an article called "How to support her".
 
-A pregnancy companion for one couple, expecting in Australia. Self-hosted.
-Not a product.
+Expecting was built for one couple in that position. It's public so that others can run their own. It isn't a business, and there's no hosted version.
 
-It covers the pregnancy, weeks 1 to 42, up to the birth and the hospital
-stay. Getting ready before a pregnancy comes later ([Later](#later)).
-From the birth on is [Raising](#the-birth-is-the-border)'s, a separate app.
+## Two halves
 
-### The birth is the border
+**One half runs the admin.** It says "claim Parental Leave Pay this week", not "here's an article about Parental Leave Pay". The article is one tap behind, for anyone who wants it.
 
-Raising is Expecting's sibling: a baby tracker and companion from the
-birth on, with its own database and its own Library. At the birth the
-couple move across to it, and Expecting can be switched off. So each topic
-has one owner, decided 19 December 2026:
+That sets a high bar. If a reading app is missing an article, you've lost an article. If you've handed your deadlines to something and it misses one, you've lost money or a place, and you had stopped checking for yourself. So a date only goes in when a source gives it, and the list has to be complete enough to lean on.
 
-- **Expecting** holds everything up to the birth and the hospital stay,
-  including the choices made in pregnancy about what comes after: the
-  feeding plan, the car seat, where the baby sleeps, whether to circumcise,
-  the leave and the claims made before the birth.
-- **Raising** holds living with the baby: feeds, sleep, settling, crying,
-  nappies, care, jaundice at home, her recovery from the first weeks on,
-  and the admin after the birth. Its Library's map is its own
-  `docs/library.md`.
-- **Expecting's "After the birth" shelf doesn't grow** past the first days
-  and the hospital stay. A topic after it goes on Raising's map instead.
-- **Reading ahead** comes from Raising, never copied here: Expecting links
-  to Raising's entries written for before the birth, and Raising back
-  (the links are being designed).
+**The other half is company.** A tool answers when you ask. Something that keeps you company knows it's week 30, remembers that last week was rough, mentions the thing nobody told you just before you need it, and knows when to be quiet.
 
-**It runs the admin.** Having a baby in Australia comes with a long tail of
-bookings, claims, forms and purchases, each with its own window and lead
-time, split between two people and spread over a year. Expecting holds that
-list so you don't have to. From what it knows about you, it says what to do
-this week, what to start preparing for, and why, and it keeps track of
-what's done. You shouldn't need to know how the system works to get
-through it.
+Neither half works well alone. Admin without the company is a to-do list with a baby at the end. Company without the admin is one more app telling you your baby is a pumpkin.
 
-- **It tells, it doesn't just inform.** "Claim Parental Leave Pay this
-  week", not an article about Parental Leave Pay. The reading is one tap
-  behind the instruction.
-- **Only about the admin.** It is directive about bookings, paperwork,
-  purchases and plans; about her body it explains and points to the
-  midwife ([Not medical advice](#not-medical-advice)).
-- **It has to be complete to be trusted.** A reading app missing an article
-  is a gap; a driver missing a deadline is a failure. Every task that has a
-  date has a source.
-- **It asks what it needs to know,** when it needs to know it, and the
-  answer changes the plan ([Tailoring](#tailoring)).
-- **It knows whose job it is:** hers, the partner's, or both of yours.
+## Both of you
 
-**And a companion, not a tool.** The admin is half of it; the other half is
-the pregnancy itself. A tool answers when asked. A companion:
+Everything is shared, by default and on purpose. If Sam books the scan, Alex sees it. Nobody has to be the one who carries it all in their head and hands out jobs.
 
-- **knows you:** your answers tailor what you see;
-- **remembers:** what happened becomes part of the story;
-- **speaks at the right moment:** a heads-up just before something
-  matters, not a pile of articles;
-- **is there for both of you;**
-- **is gentle,** including when things go wrong.
+They still log in as themselves, because a few things need to belong to somebody. Expecting can say whose task something is. It can ask *each* of them how they are. And it can keep Sam's private words about a bad day away from Alex's phone, which would mean nothing if they shared a login.
 
-**One place for all of it,** without bloat: a small core is always on, and
-everything else is an [extra](product/extras.md) you turn on.
+One person alone is a complete setup. Nothing nags about a missing partner.
 
-## Why build one
+## Two different moments
 
-Pregnancy apps exist. The ones worth using are written for the US, sell
-your data, or both. None of them is a shared space for both parents, and
-none treats the partner as a reader.
+People open a pregnancy app in very different states. Sometimes it's a quick question in a deli queue, or a symptom at 2 am. Sometimes it's both of them at the kitchen table, sorting out leave.
 
-The research on what pregnant women look for agrees with the pregnancy
-books (Up the Duff, Birth with Confidence, What to Expect, Expecting
-Better). They want:
+So the phone is for reacting: big targets, one thing at a time, and it works with no signal. The desktop is for planning together, with things side by side. They're [designed separately](architecture/layout.md), because one page stretched to do both would do neither well.
 
-- **the baby's development;**
-- **their own body and health:** symptoms, medication, the mental side;
-- **food and safety;**
-- **how the pregnancy is going;**
-- **then:** the birth, feeding and the newborn.
+## Why it isn't just a list of weeks
 
-Partners say the appointments, the classes and the reading all leave them
-out, and they're unsure of their role.
+Most pregnancy apps are a timeline. You get week 12, then week 13. It suits "what's happening now", and hardly anything else.
 
-## Who uses it
+"Can I fly?" isn't about a week. Neither is "is this normal?", or "where's that scan report?", or "what are we calling him?" Force those into weeks and you end up scrolling through October to find out about cheese.
 
-- **Both parents, one space.** Shared by default. Everything either of you
-  adds, the other sees and can edit. Two accounts, one each.
-- **But each with a name.** Each of you logs in as yourself ("I'm Jason",
-  then your password), so Expecting can say who kept something and whose
-  a task is, ask each of you how you are, run the names game, and tell one
-  of you what the other added since you last looked. The few things that
-  are one person's own (the words of how you're feeling, your votes before
-  the other has voted) stay so. Either of you can set it up; the other
-  joins by invite, or never: one of you is a whole setup.
-- **In the baby's colours.** One question (boy, girl, or don't know /
-  keeping it a surprise) sets the theme: blue, pink, or purple. Light or
-  dark is each phone's own.
-- **On a phone and on a computer, for different moments.**
-  - **The phone** is for reacting: a lookup at 2 am, at the appointment,
-    the night it starts. It installs to the home screen and opens like an
-    app, and works with no signal.
-  - **The desktop** is for the two of you planning together: decisions,
-    reading, paperwork. It uses the room: the same app laid out for a big
-    screen, not a phone column in the middle of one.
+So Expecting is divided by what you came to do. Think of what you'd keep on paper. There's a book you look things up in, a planner for what's ahead, a journal for what's behind, and a drawer of useful things you share. Home brings today's part of each to the front. The weeks run through all of them, so a task turns up in the week it's due and a note stays on its day. But nothing lives only on the weeks. [What each part does](product/README.md) goes through them.
 
-## The ways people come to it
+## What it won't do
 
-People open a pregnancy app in different modes, and each mode has its own
-shape. The weeks answer *when*. Pregnancy also keeps asking *what*
-("is this normal?", "can I?") and *which* (decisions), and forcing those
-into weeks loses them.
+These rules hold everywhere. If you're thinking about a new feature, start here.
 
-| Mode | The moment | Its shape |
-|---|---|---|
-| **Where are we?** | The weekly ritual: the baby, my body, this week | Time: [Home](product/home.md), [the whole pregnancy](product/timeline.md) |
-| **What do we need to do?** | Book the scan, claim the leave pay | Time with deadlines: [To do](#to-do) |
-| **Is this normal?** | 2 am, a cramp, spotting, itchy palms | Triage: fine, mention it, call today, call now |
-| **Can I…?** | Brie, coffee, hair dye, flying, paracetamol | Lookup: a verdict and why |
-| **We have to choose** | Public or private, which screening, pain relief, feeding, names | [Decisions](#decisions) |
-| **The appointment** | Before it, at it, after it | An event: questions, answers, results |
-| **Learning** | Labour, breastfeeding, recovery, the newborn | A library: longer reading, at leisure, often together |
-| **Something happened** | A kick, a craving, a bad day, a scan photo | Kept: [the Journal](product/journal.md) |
-| **It's time** | Contractions, the bag, who to call | A page: big buttons and nothing else ([It's time](product/its-time.md)) |
-| **Feelings** | Anxiety, a hard fortnight, after a scare | A voice: gentle, with support one tap away |
+### It won't tell her what to do about her body
 
-### The pillars
+It's blunt about paperwork. "Do this by week 30." About her body it explains what usually happens, and sends her to her midwife or doctor.
 
-The modes sort into five pillars, by whose a thing is and what you do with
-it:
+The line can look odd. Booking a glucose test is admin, so it tells you to. What the result means is medical, so it doesn't say. It won't read a result, or score a mood, or call anything "normal".
 
-| Pillar | Whose | You… | What's in it |
-|---|---|---|---|
-| [**Home**](product/home.md) | both, now | open it | Where you are, what to do now, the week's note, what's worth knowing |
-| [**Library**](product/library.md) | Expecting's | read it | Everything it knows, by the question you came with |
-| [**Planner**](product/planner.md) | yours, ahead | do it | To do (and across the weeks), what to get, appointments and the questions for them; later decisions, contacts |
-| [**Journal**](product/journal.md) | yours, behind | keep it | Movements, sickness and cravings, feelings, notes and letters, photos and scans, papers, the firsts |
-| [**Drawer**](product/drawer.md) | both, when it's time | reach for it | The handy things you do together: the names game, Your people |
+### It won't reassure where it should send you to a phone
 
-- **They are the things a pregnant person already keeps:** a book, a
-  planner, a journal and a drawer of handy things.
-- **Home is this week, with the whole pregnancy a tap away.** Opening the
-  app asks "where are we now, and what matters"; "where are we in all of
-  it" is a strip under the week's heading and the map it opens.
-- **The week is the thread through the pillars, not a pillar of its own.**
-  A Library entry appears on the week it matters, a task on the week it's
-  due, a Journal entry on its day. Nothing lives only on the weeks
-  ([why](product/timeline.md#why-it-isnt-a-pillar)).
-- **Records live in the Journal:** a scan is something that happened,
-  dated, on its week.
-- **Outside every pillar:** the [capture "+"](product/capture.md), which
-  files anything into its pillar, and the call button. Beside settings:
-  [Emergency info](product/emergency.md) and, from 36 weeks,
-  [It's time](product/its-time.md).
+People often ask for a kick counter. It seems obviously useful. But Australian guidance is to know your own baby's pattern rather than to count, and a counter has a hidden danger. On the one day something is wrong, a tally that looks fine could persuade someone not to ring.
 
-### The app changes shape
+So there isn't one. A change in movements is always a phone call and never a chart. That's the test for anything medical: not "is this helpful on an ordinary day?" but "what does it do on the worst one?"
 
-| Stretch | Mode |
-|---|---|
-| The first weeks | Discreet: before you've told anyone (not built) |
-| Pregnancy | The pillars |
-| From 36 weeks | It's time, beside Emergency info |
-| After the birth | Raising, a separate app |
+### It won't keep cheering after a loss
 
-These are different layouts for different moments, over the same data.
+Some pregnancies end. An app that goes on comparing your baby to fruit after that is cruel. Expecting can [go quiet](product/quiet.md) for both of you, and it was designed to from the beginning. Every part has to say what it does then, before it's built.
 
-### Who to call
+### It won't make you feel behind
 
-The most important button in the app is personal: **your** birth suite's
-number, one tap away everywhere. "Is this normal?" ends at it whenever the
-answer is "call", and the red flags, said plainly, lead to it
-([Emergency info](product/emergency.md)).
+The Journal shows what you've kept and never what you haven't. There are no streaks, no scores and no "don't forget!". The names game doesn't say how many are left.
 
-### When things go wrong
+The admin is the exception, because there being honest is kinder. If a deadline is close, it says so. Even then, what slipped long ago is [moved out of the way](product/planner.md#next-week-that-task-will-be-gone-from-here).
 
-Some pregnancies end in miscarriage, and screening sometimes brings bad
-news. An app that keeps cheerfully showing "the size of a lemon" after a
-loss is cruel. Expecting has a quiet "something has happened" path: it
-pauses the weeks and offers support in their place, for both of you. It is
-designed in from the start, not bolted on later, and every part says what
-it does while it's quiet ([Something has happened](product/quiet.md)).
+### It won't send your pregnancy anywhere
 
-## Not medical advice
+Nothing goes out: no analytics, no messages to your friends, no link for the grandparents. Friends can't log in, so when something needs to reach them, you send it yourself from your phone.
 
-- **Medical content explains** what usually happens and when. It never
-  tells her what to do about her body.
-- **The admin is the exception that proves it.** Bookings, claims, forms
-  and purchases are told plainly, with a when and a why. Booking an
-  appointment is admin; what happens at it is medical.
-- **Anything clinical** ends with asking the midwife or OB.
-- **Nothing reassures** where it should send you to a phone. A change in
-  movements is always a call, never a chart.
-- **It never reads her results,** and never scores her mood: no "normal",
-  no grades.
+The one door is [Claude](product/mcp.md), and each of you decides whether to open it.
 
-## Australian
+## Why it asks so many questions
 
-The content assumes Australian care: Medicare, the public and private
-pathways, the national immunisation schedule, Paid Parental Leave through
-Services Australia, and state birth registration. Every claim comes from a
-source, Australian first (healthdirect's Pregnancy, Birth and Baby,
-Services Australia, RANZCOG, the state health departments). Exact weeks
-and entitlements are checked against the sources when each entry is
-written, never taken from memory, and re-checked when they change
-(entitlements every financial year). Metric, en-AU spelling.
+Every couple's list is different. A caesarean has different deadlines from a birth centre. A self-employed parent has no employer to give notice to.
 
-## Tailoring
+So Expecting asks, but each question has to earn its place by changing something you'll see. Some come during setup. Others wait until the answer exists, since there's no point asking your blood type in week 5.
 
-- **The answers build the plan.** What you answer decides which tasks are
-  yours and when: do you have a hospital, an OB, is a caesarean planned,
-  each parent's work and leave. Each question earns its place by changing
-  something.
-- **Asked up front, and asked again.** Onboarding asks what you might
-  already know (are you pregnant yet, when are you due, private cover,
-  public or private care, is this your first), each with "not sure yet". A
-  question still unanswered comes back on Home in the week it starts
-  to matter, as close as possible to the task it changes.
-- **Some questions only make sense later,** when the answer exists ("your
-  first bloods are usually back: are you RhD negative?"), and are asked
-  only then.
-- **An unanswered question hides nothing,** and "not sure" is an answer
-  that hides nothing. Hiding happens only on a definite answer, and
-  clearing it puts everything back.
-- **Each answer is a fact,** shared by both of you (or asked of each), with
-  who gave it and when, and changeable in settings, which says what each
-  answer changes.
-- **Extras are the opposite:** off until turned on
-  ([extras](product/extras.md)).
+Not answering never hides anything. It would rather show you a task you don't need than quietly drop one you did. [Content and tailoring](architecture/content.md) follows one entry through this.
 
 ## To do
 
-To do is how Expecting runs the admin. Home opens with it: the few
-things to do now, in the order they matter, each with why
-([Planner](product/planner.md)).
+A few ideas about tasks are used all through the app.
 
-- **What's on it:** the tasks of the entries you track, ordered by when it
-  matters, plus any of your own. The answers decide what could be yours;
-  tracking decides what is. The core admin (claims, hard dates, the care
-  everyone books, vaccines) starts tracked so nothing costly is missed; an
-  extra tracks its part when it's turned on; anything else you track when
-  it's for you. Take anything off, or say one task is "not for us". To do is
-  looked at by when, by topic, or by what you're tracking, for either of you.
-- **Nothing separate to manage.** Tick a task and it's ticked everywhere
-  it appears.
-- **A task has a window, not just a week:**
-  - **opens:** the earliest it can or should be done ("you can't lodge the
-    claim before…");
-  - **best by:** when it's comfortably done, allowing for its **lead time**
-    (classes and childcare book out weeks or months ahead);
-  - **deadline:** a hard date, where there is one, when missing it costs
-    something (a payment, a place, a vaccine window). Only from a source.
-- **Ordered by urgency, not by week.** A hard deadline coming up beats a
-  soft one; a task with a long lead time surfaces early. What has slipped
-  says what it costs now.
-- **Whose job it is:** hers, the partner's, or together.
-- **A task belongs to the entry that explains it.** "Book the RSV vaccine"
-  lives on the RSV vaccine.
-- **Not decisions.** "Book the morphology scan" is a task. "Decide on
-  public or private care" is a decision, and a decision can produce tasks.
+A task has a *window*, not just a date. It opens at some point, since you can't lodge a claim before it opens. It's best done by some week, which allows for how long things take to book. And it may have a deadline, where missing it really costs you. Keeping those three apart is how it can tell you calmly about one thing and firmly about another.
+
+A task also belongs to the entry that explains it. "Book the RSV vaccine" lives on the RSV vaccine, so the reason is never more than a tap away.
+
+And it's somebody's: hers, the partner's, or both. [The Planner](product/planner.md) shows how these work in practice.
 
 ## Decisions
 
-Much of the stress of a pregnancy is in choices, not tasks, and some have
-deadlines that sneak up: the 12-month wait on private cover, screening
-before 14 weeks, midwifery group practice places that fill in the first
-trimester, childcare waitlists.
+Much of the stress of a pregnancy isn't tasks at all. It's choices, some with deadlines that creep up on you. Private cover can have a 12-month wait. Midwifery group practices fill up in the first trimester.
 
-A decision has options, each with its trade-offs; a decide-by week; who
-decides; and what you chose and why. It's where the two of you most act
-together, and the record of "what we chose and why" outlasts the choice.
-Today a decision is a Library entry whose decide-by, from a source, becomes
-a task; who decides and what you chose are not built.
+Today a decision is a Library entry with a week to decide by, and that week becomes a task. What's missing is the other half: what you chose, who decided, and why. That would be worth having, because "why did we pick this hospital?" outlives the choice.
 
-## Content
+## The birth is the border
 
-- **Written and reviewed before it ships,** by Claude, from sources.
-  Reviewed like code: diffs, history, and a build that refuses a bad file.
-  How an entry is written is [`content/README.md`](../content/README.md).
-- **Several shapes, one item:** the week's note, moments, payments,
-  decisions, can-i, symptoms, guides, cards and terms
-  ([Library](product/library.md#the-types)).
-- **"Nobody tells you" is a voice, not a place:** one-liners with a
-  paragraph behind them, as a door in the Library and a heads-up on This
-  week just before it matters.
-- **Content decides where; code decides how.** An entry places a tag (a
-  question to ask, its window against today, a passage for some readers);
-  a component draws it.
+Expecting stops at the birth and the hospital stay. After that comes **Raising**, a separate app with its own database and its own library. You move across when the baby comes, and Expecting can be switched off.
+
+Two apps about one baby could easily end up saying the same things twice, and then disagreeing. So each topic has one owner, decided on 19 December 2026:
+
+| Expecting | Raising |
+|---|---|
+| Everything up to the birth and the hospital stay | Living with the baby: feeds, sleep, crying, nappies |
+| Choices made in pregnancy about afterwards, such as the feeding plan, the car seat, where the baby sleeps, and leave | Her recovery from the first weeks on, and jaundice at home |
+| Claims made before the birth | The admin after the birth |
+
+Expecting's "After the birth" shelf covers the first days and no further. If you're about to write an entry on settling a six-week-old, it belongs in Raising. To read ahead, the plan is for the two to link to each other instead of keeping copies. Those links are still being designed.
+
+## Australian, all the way down
+
+This isn't an app with a country setting. Medicare, Paid Parental Leave, the vaccination schedule and registering a birth with the state shape what's in it. Claims come from Australian sources first. Exact weeks and amounts are checked against the source when written, never remembered, and looked at again when they change.
+
+If you're somewhere else, the dates will be wrong. It's better to know that before you install it.
 
 ## Later
 
-### Phases and chapters
+Three larger pieces have been thought through but not built.
 
-Later the timeline grows segments, and the content learns which one an
-item belongs to:
+**Getting ready.** Some things are best done before a pregnancy, such as health cover with a 12-month wait. That needs a stretch of time with no weeks in it, which the app has no idea of today. There's a rule [against adding it halfway](architecture/code.md#one-app-the-pregnancy).
 
-| Phase | Span | Counted from |
-|---|---|---|
-| **Preconception** | one band, no weeks | Things best done before a pregnancy or very early in one: private cover's 12-month wait, folate |
-| **Pregnancy** | weeks 1–42 | Completed weeks of gestation |
-| **Birth** | one band, an event | Labour, the birth and the hospital stay |
+**Named stretches.** People say "the home stretch", not "the third trimester". The names would be worked out from the week, so they'd be easy to change.
 
-Gestation is counted from the last period, so weeks 1–3 come before anyone
-knows, and most people find out around week 4 or 5.
+**Your own entries.** A friend's tip or something the midwife said could sit beside the built-in entries with a small mark. Yours would be kept separately, so an update could never overwrite it. Along with that would come contacts, a waiting-room view, and other symptoms.
 
-The chapters are the names people actually think in, derived from the
-week, never written into content, so they can be renamed freely: getting
-ready, the early weeks (1–13), the middle (14–27), the home stretch
-(28–36), any day now (37–42), the birth. That needs a birth slot after
-week 42, and phases and chapters as content, not code. After the birth is
-Raising's ([The birth is the border](#the-birth-is-the-border)).
-
-### The rest of the store
-
-All shared, all editable by both. Each part's own "Not yet" says what's
-next for it; the larger pieces:
-
-- **More to appointments:** a question aimed at one, the Journal's summary
-  since the last one (the answer to the midwife's "since when?"), and a
-  waiting-room mode on the day.
-- **Contacts:** midwife, OB, hospital, GP, maternal and child health nurse.
-  Begun as Emergency info.
-- **Other symptoms,** and weight and blood pressure only if switched on.
-- **Our own entries** (a friend's tip, something the midwife said), the
-  same shape as built-in ones with a small marker, and hiding a built-in
-  one. The app never edits a built-in entry, so an update can't clobber
-  ours.
-
-Left out on purpose: a kick counter (Australian guidance is to know your
-baby's pattern, not to count kicks) and a baby pool (friends can't log in,
-and the app has no birth to score against).
+One thing was considered and dropped. A pool where friends guess the birth date needs friends to log in, and Expecting doesn't record a birth to score it by.
 
 ## Open questions
 
-- **The partner's lens.** How much of each week is written twice, once for
-  each of you, rather than once with a "for the partner" part.
-- **Reaching out.** Whether the app ever notifies (a weekly push, a
-  heads-up). Today it only shows things when opened. A driver you have to
-  remember to open is half a driver; push on a self-hosted server needs
-  HTTPS and the installed app first.
-- **The admin inventory.** What the complete list is, for an Australian
-  household with two working parents, and who keeps it current as
-  entitlements change each financial year.
-- **Hosting and access.** Where it runs (and so which backup covers it),
-  how it gets HTTPS (which the PWA needs), whether it's reachable outside
-  home (a VPN such as Tailscale, or public behind a reverse proxy), and
-  whether health papers want a stronger lock than your logins.
+**Should it ever remind you?** Today you see what's due when you open it. Something that runs your admin but waits to be opened is only doing half the job. But a notification has to reach a phone from a computer in your hallway, and it has to be worth the interruption.
+
+**How much should be written twice?** The partner has a part in each week's note. It isn't clear whether that's enough, or whether some weeks need two versions.
+
+**Is the list of admin complete, and who keeps it that way?** Entitlements change every financial year.
+
+**Do health papers need a stronger lock than a login?**
+
+---
+
+This page is about what Expecting *should* do. For what it *does* do, believe the code. If the two disagree about the first, that's a conversation to have, not a bug to fix quietly.

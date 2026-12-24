@@ -12,7 +12,7 @@ import { QuietJournalPageProvider } from "../contexts/QuietJournalPageContext";
  * nothing about the baby: no call to make, no week's page, no places made
  * ready, no firsts and no book. The story of what stays (the notes, letters,
  * feelings, papers and what was done); and what's folded away, behind one
- * quiet line. See docs/product/journal.md, While something has happened.
+ * quiet line. See docs/product/journal.md.
  */
 export function QuietJournalPage() {
   return (
