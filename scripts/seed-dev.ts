@@ -113,7 +113,7 @@ db.transaction(() => {
     "circle_gift",
     "circle_person",
     "own_line",
-    "own_list",
+    "own_section",
     "own_task",
   ])
     db.exec(`DELETE FROM ${t} WHERE id LIKE '5eed%'`);
@@ -515,7 +515,7 @@ type Front = {
   private?: boolean;
   decide_by?: number;
   tasks?: { id: string; due?: number; opens?: number }[];
-  lines?: { id: string; list: string; section?: string; when?: number; task?: string }[];
+  lines?: { id: string; list: string; section?: string; when?: number; task?: string; skip?: boolean; maybe?: boolean }[];
 };
 const fronts: Front[] = [];
 for await (const file of new Bun.Glob("content/items/*.md").scan(".")) {
@@ -606,19 +606,19 @@ const deckBoys = DECK.filter((d) => d.sex === "m" && widespread(d));
 const deckNames = Array.from(new Set([...Array.from({ length: 40 }, () => pick(deckBoys.slice(0, 300)).name)]));
 
 const circle: [string, string | null, "hospital" | "first-weeks" | "not-yet" | null, "first" | "next" | "everyone" | null, string | null, number | null][] = [
-  ["Mum (Linda)", "Cindy's mum, 20 minutes away", "hospital", "first", "Washing and the first few dinners", 1],
+  ["Mum (Linda)", `${A.name}'s mum, 20 minutes away`, "hospital", "first", "Washing and the first few dinners", 1],
   ["Dad (Peter)", null, "hospital", "first", "Mowing and the bins", null],
-  ["Margaret", "Jason's mum, in Newcastle", "first-weeks", "first", "Staying the second week", 8],
+  ["Margaret", `${B.name}'s mum, in Newcastle`, "first-weeks", "first", "Staying the second week", 8],
   ["Nan", null, "first-weeks", "first", null, null],
-  ["Sophie", "Cindy's sister", "hospital", "first", "Walking the dog", 3],
+  ["Sophie", `${A.name}'s sister`, "hospital", "first", "Walking the dog", 3],
   ["Tom and Priya", "Next door", "first-weeks", "next", "Meals", 5],
-  ["Ben", "Jason's brother", "first-weeks", "next", "Picking up groceries", 10],
+  ["Ben", `${B.name}'s brother`, "first-weeks", "next", "Picking up groceries", 10],
   ["Aunty Jo", null, "not-yet", "next", null, null],
   ["Hannah", "Uni friend, three kids, all the advice", "first-weeks", "next", "Lasagne, apparently famous", 12],
   ["Mike and Sarah", "Antenatal class friends", "not-yet", "everyone", null, null],
-  ["Raj", "Jason's work", null, "everyone", null, null],
+  ["Raj", `${B.name}'s work`, null, "everyone", null, null],
   ["The book club", null, "not-yet", "everyone", "A meal roster of their own", 15],
-  ["Grace", "Cindy's oldest friend", "first-weeks", "next", "A night off: babysitting when we're ready", null],
+  ["Grace", `${A.name}'s oldest friend`, "first-weeks", "next", "A night off: babysitting when we're ready", null],
   ["Uncle Dave", null, "not-yet", "everyone", null, null],
 ];
 const gifts: [string, string, boolean][] = [
@@ -727,7 +727,12 @@ db.transaction(() => {
 
   for (const [title, w, done] of ownTasks) {
     const taskId = id();
-    db.query("INSERT INTO own_task (id, title, week, created_at) VALUES (?, ?, ?, ?)").run(taskId, title, w, at(on(Math.min(w, nowWeek) - 2), "19:00"));
+    db.query("INSERT INTO own_task (id, title, due_on, created_at) VALUES (?, ?, ?, ?)").run(
+      taskId,
+      title,
+      on(w, 4),
+      at(on(Math.min(w, nowWeek) - 2), "19:00")
+    );
     if (done && w <= nowWeek) db.query("INSERT INTO task_tick (task_id, ticked_at) VALUES (?, ?)").run(taskId, at(on(w, 3), "18:00"));
     more.ownTasks++;
   }
@@ -819,10 +824,11 @@ db.transaction(() => {
     at(on(nowWeek - 1), "21:00")
   );
 
-  // The lists: most of the baby list sorted by now, some of the freezer meals, the bag begun.
+  // The lists: most of the shopping sorted by now, some of the freezer meals, the bag begun.
   const hows = ["bought", "bought", "bought", "borrowed", "second-hand", "given"] as const;
   for (const line of lines) {
-    const p = line.list === "baby" ? 0.65 : line.list === "freezer-meals" ? 0.35 : line.list === "bag" ? 0.3 : 0;
+    // Nobody marks what the shopping says to skip.
+    const p = line.skip ? 0 : line.list === "bag" ? 0.3 : line.section === "freezer" ? 0.35 : line.maybe ? 0.25 : 0.65;
     if (!chance(p)) continue;
     const r = rand();
     const state = r < 0.7 ? "got" : r < 0.9 ? "arranged" : "not-needed";
@@ -833,22 +839,22 @@ db.transaction(() => {
     ).run(line.id, state, how, note, pick([A, B]).id, at(on(Math.max(14, nowWeek - Math.floor(rand() * 12))), "17:00"));
     more.listMarks++;
   }
-  const ownList = id();
-  db.query("INSERT INTO own_list (id, title, by, created_at) VALUES (?, ?, ?, ?)").run(ownList, "The nursery", B.id, at(on(22), "20:00"));
+  const ownSection = id();
+  db.query("INSERT INTO own_section (id, title, by, created_at) VALUES (?, ?, ?, ?)").run(ownSection, "The nursery", B.id, at(on(22), "20:00"));
   const ownLineRows: [string, string, string | null, string | null][] = [
-    [ownList, "Blackout blind", null, "got"],
-    [ownList, "Rug for the floor", null, "got"],
-    [ownList, "Night light, warm and dim", null, null],
-    [ownList, "Hooks for the back of the door", null, "arranged"],
-    [ownList, "A comfy chair for feeds", null, "got"],
-    [ownList, "Frames for the scan pictures", null, null],
-    ["baby", "A second set of sheets for the bassinet", "sleep", "got"],
-    ["baby", "Muslin wraps, lots", "clothes", null],
+    ["shopping", "Blackout blind", ownSection, "got"],
+    ["shopping", "Rug for the floor", ownSection, "got"],
+    ["shopping", "Night light, warm and dim", ownSection, null],
+    ["shopping", "Hooks for the back of the door", ownSection, "arranged"],
+    ["shopping", "A comfy chair for feeds", ownSection, "got"],
+    ["shopping", "Frames for the scan pictures", ownSection, null],
+    ["shopping", "A second set of sheets for the bassinet", "sleep", "got"],
+    ["shopping", "Muslin wraps, lots", "clothes", null],
     ["bag", "The good lip balm", "for-her", "got"],
     ["bag", "Snacks for the partner", "for-partner", null],
-    ["freezer-meals", "Lasagne, two trays", null, "got"],
-    ["freezer-meals", "Dal and rice", null, null],
-    ["freezer-meals", "Bolognese", null, "got"],
+    ["shopping", "Lasagne, two trays", "freezer", "got"],
+    ["shopping", "Dal and rice", "freezer", null],
+    ["shopping", "Bolognese", "freezer", "got"],
   ];
   for (const [listId, title, section, state] of ownLineRows) {
     const lineId = id();
