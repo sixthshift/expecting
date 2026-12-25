@@ -4,7 +4,9 @@
 import { expect, test } from "./fixtures";
 
 // Offline, what isn't kept fails, and the browser says so in the console.
-test.use({ allowedErrors: [/ERR_INTERNET_DISCONNECTED|Failed to fetch/] });
+test.use({ serviceWorkers: "allow", allowedErrors: [/ERR_INTERNET_DISCONNECTED|Failed to fetch/] });
+
+test.use({ contextOptions: { reducedMotion: "no-preference" } });
 
 // CI has no graphics chip, so the processor draws every frame and each step waits its turn: all of it works, but not in the usual 30 seconds.
 test.setTimeout(120_000);

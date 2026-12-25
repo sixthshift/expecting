@@ -2,7 +2,6 @@
 // what it is and what it's about (which names it), kept handy, so it's on
 // Emergency info, under its Library entry, and marked on the timeline; a PDF
 // letter from the Journal, opened behind the gate; and deleting asks first.
-// Runs after the journey (at week 28), as specs run by name.
 import type { Page } from "@playwright/test";
 import { expect, test } from "./fixtures";
 

@@ -2,10 +2,10 @@
 // on this week's page without leaving the Journal; the story by time and the
 // collections by what it is; a first marked and answered in your own words; a letter to the baby;
 // zoomed out and back to a week; the
-// search; and the book. Runs last, as specs run by name: after the others
-// have kept notes, movements, sickness and cravings, a bump, papers and a
-// feeling, at week 28.
+// search; and the book. Starts with something of each kind kept (./kept.ts).
 import { expect, test, unfold } from "./fixtures";
+
+test.use({ start: "kept" });
 
 test("kept from the \"+\" on the Journal, it's on this week's page, and the page stays the Journal", async ({ page, open }) => {
   await open("/journal");

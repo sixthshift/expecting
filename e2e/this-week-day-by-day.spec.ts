@@ -1,5 +1,5 @@
 // The week, day by day: the week's note is its first day, then a read a day.
-// The journey's due date makes today 28+0, the note's day, the note alone;
+// The household's due date makes today 28+0, the note's day, the note alone;
 // four days on it's 28+4, the note and four reads, today's showing, the days
 // before a step back, each read opening onto its entries in the Library.
 import { expect, test, unfold } from "./fixtures";

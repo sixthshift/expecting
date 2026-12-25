@@ -63,7 +63,7 @@ export default defineConfig({
     ["link", { rel: "icon", href: `${BASE}icon.svg` }],
     ["script", {}, THEME_SCRIPT],
   ],
-  // 9964 is the docs' port; the app's is 9966, and e2e has 9965 and 9967 up.
+  // 9964 is the docs' port; the app's is 9966, and the screenshots' 9965.
   vite: { server: { port: 9964, strictPort: true, host: true } },
   markdown: {
     anchor: { slugify },

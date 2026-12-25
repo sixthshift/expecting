@@ -1,4 +1,4 @@
-// The two accounts' upkeep, after journey.spec.ts has Sam join: a new
+// The two accounts' upkeep, once Sam has joined: a new
 // password for the other by a link (here typed as its code), which logs out
 // every phone of theirs; and changing your own. Each puts the passwords back
 // as the fixture knows them.
@@ -51,7 +51,7 @@ test("changing your own password asks the one you have now", async ({ page, open
   await account.getByRole("button", { name: "Cancel" }).click();
   await change(PASSWORDS.Jason, "a brand new one");
   await expect(account.getByText("Changed. Your other phones and computers will ask for it.")).toBeVisible();
-  // This phone stayed in. And back, for the specs after.
+  // This phone stayed in. And back, for the tests after.
   await change("a brand new one", PASSWORDS.Jason);
   await expect(account.getByText("Changed.", { exact: false })).toBeVisible();
 });

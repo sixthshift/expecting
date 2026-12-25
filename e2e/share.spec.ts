@@ -6,6 +6,9 @@
 import type { Page } from "@playwright/test";
 import { bookAhead, expect, test } from "./fixtures";
 
+// It's the worker that takes a share.
+test.use({ serviceWorkers: "allow" });
+
 /** Once the worker has the page: before then a share would reach the server, which has no /share. */
 async function workerReady(page: Page) {
   await page.waitForFunction(async () => Boolean((await navigator.serviceWorker.ready).active && navigator.serviceWorker.controller), undefined, {

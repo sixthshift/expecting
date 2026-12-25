@@ -1,10 +1,12 @@
 // Something has happened: from the guide's own page, Expecting goes quiet
 // for both of you. Home becomes support, the timeline pauses, the
 // Planner puts its list aside. Hard news can become a loss, and a loss
-// set by mistake brings everything back, as this spec leaves it for the next.
+// set by mistake brings everything back.
 import { expect, test } from "./fixtures";
 
 test.describe.configure({ mode: "serial" });
+// A movement, a craving and a bump photo among what's kept, to be put away.
+test.use({ start: "kept" });
 
 test("hard news quiets every pillar, and becomes a loss", async ({ page, open }) => {
   await open("/library/something-has-happened");
@@ -48,8 +50,7 @@ test("hard news quiets every pillar, and becomes a loss", async ({ page, open })
   await sheet.getByRole("button", { name: "Close" }).click();
   await expect(sheet).toBeHidden();
 
-  // The movements, sickness and cravings and photos kept (plus.spec.ts, plus-sickness.spec.ts and
-  // photos.spec.ts kept some) are folded behind one quiet line, not shown on every visit, with no view
+  // The movements, sickness and cravings and photos kept are folded behind one quiet line, not shown on every visit, with no view
   // of their own, nothing new offered, and nothing shown first.
   await open("/journal");
   await expect(page.getByText("Felt moving")).toHaveCount(0);

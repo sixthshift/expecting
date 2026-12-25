@@ -48,12 +48,21 @@ bun run e2e     # Playwright over the production build
 
 `bun test` is a different runner and will not work.
 
-`bun run e2e` builds the app and serves it on port 9967 over an empty database, so the dev server can stay up.
+`bun run e2e` builds the app once, then runs the spec files side by side. Each file has its own server, on a free port, and its own database, so the dev server can stay up and no file can lean on what another left behind.
 
-- A git worktree gets its own port (9968–9998, from its path) and its own database; `E2E_PORT` overrides the port.
-- Runs take turns: where `flock` exists, a run waits on `/tmp/expecting-e2e.lock` until no other checkout's run is going, since two at once (each a build, a server and Chromium) is more than the dev container has.
+The first evening runs before the rest (`e2e/first-evening.spec.ts`): Jason sets Expecting up on an empty database, answers onboarding, and Sam joins by his invite. Every other file starts from a copy of that household, at 28 weeks. When you add a spec:
+
+- Set up anything else it needs in the file itself. A question needs an appointment, for example, so `bookAhead` books one.
+- If it's about what's already in the Journal, put `test.use({ start: "kept" })` at the top. It starts with one of each thing (`e2e/kept.ts`).
+- The tests in one file share its database and run in order.
+- Animations are off, because drawing the baby on Home without a graphics chip slows everything else down. `this-week-baby.spec.ts` turns them back on.
+- The service worker is off too, because every test is a new phone and would fetch the whole app again. A spec about working offline, or sharing in, needs `test.use({ serviceWorkers: "allow" })`.
+
+If a test fails, its database and its server's log are still in the system's temp folder, under `expecting-e2e/<project>-<file>/`, until the next run.
+
+- Runs take turns: where `flock` exists, a run waits on `/tmp/expecting-e2e.lock` until no other checkout's run is going, since two at once (each a build, and several servers and Chromiums) is more than the dev container has.
 - It needs Playwright's Chromium once per machine: `bunx playwright install chromium` (and on a bare Debian container, `bunx playwright install-deps chromium`).
-- `e2e/global-setup.ts` sets the database up as Jason with a test-only password (`PASSWORDS` in `e2e/playwright.config.ts`), `journey.spec.ts` has Sam join by invite, and `e2e/fixtures.ts` logs each page in as its `person` (`logIn`). Specs import `e2e/fixtures.ts`, not `@playwright/test`.
+- `e2e/fixtures.ts` logs each page in as its `person`, with a test-only password (`PASSWORDS` in `e2e/playwright.config.ts`). Specs import `e2e/fixtures.ts`, not `@playwright/test`.
 
 Tests live in `test/`, mirroring `src/`. A test that needs a database starts from a copy of one already migrated, rather than running every migration again:
 

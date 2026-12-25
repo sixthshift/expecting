@@ -6,7 +6,7 @@
 import { bookAhead, expect, test, waitingSaves } from "./fixtures";
 
 // Offline, a save's request fails, and the browser says so in the console; the save waits.
-test.use({ allowedErrors: [/ERR_INTERNET_DISCONNECTED|Failed to fetch/] });
+test.use({ serviceWorkers: "allow", allowedErrors: [/ERR_INTERNET_DISCONNECTED|Failed to fetch/] });
 
 test("the app opens, reads and saves with no connection", async ({ page, context, open }) => {
   await bookAhead(page);
@@ -53,7 +53,8 @@ test("the app opens, reads and saves with no connection", async ({ page, context
   await open("/planner/todo");
   await page.getByRole("button", { name: /^Done/ }).click();
   await expect(tick).toBeChecked();
-  expect(await waitingSaves(page)).toBe(2);
+  // The tick, the question, and the entry marked read.
+  expect(await waitingSaves(page)).toBe(3);
   await expect(page.getByText("That didn't save")).toHaveCount(0);
 
   // Back online, they go: once nothing waits on this phone, another page has them from the server.

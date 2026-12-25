@@ -1,5 +1,5 @@
 // It's time: the page for the night it starts (docs/product/its-time.md). At 28
-// weeks (the journey's due date) the way in isn't drawn yet, but Emergency info
+// weeks the way in isn't drawn yet, but Emergency info
 // leads there for a labour that starts early. A start, from the contractions
 // to the waters to "We're there", partly with no connection; the night is then
 // in the Journal. A false alarm after it, so this spec leaves nothing under way.
@@ -8,19 +8,22 @@ import { expect, test, waitingSaves } from "./fixtures";
 test.describe.configure({ mode: "serial" });
 
 // Offline, a save's request fails, and the browser says so in the console; the save waits.
-test.use({ allowedErrors: [/ERR_INTERNET_DISCONNECTED|Failed to fetch/] });
+test.use({ serviceWorkers: "allow", allowedErrors: [/ERR_INTERNET_DISCONNECTED|Failed to fetch/] });
 
 test("before 36 weeks it isn't in the corner, but Emergency info leads to it", async ({ page, open }) => {
   await open("/");
   await expect(page.getByRole("link", { name: "It's time", exact: true })).toHaveCount(0);
 
   await open("/emergency");
+  await page.getByRole("button", { name: "Edit" }).click();
+  await page.getByRole("textbox", { name: "Birth suite" }).fill("(02) 9999 0000");
+  await page.getByRole("button", { name: "Save" }).click();
   await page.getByRole("link", { name: "Labour started early? It's time" }).click();
   await expect(page.getByRole("heading", { level: 1, name: "It's time" })).toBeVisible();
   // Getting ready: the two ways in, what the night still needs, and the rest as the night will show it.
   await expect(page.getByText("Nothing's started. When it does, tap one of these.")).toBeVisible();
   await expect(page.getByRole("heading", { name: "Ready for the night" })).toBeVisible();
-  // The journey filled in the birth suite's number: it's the first call.
+  // With the birth suite's number filled in, it's the first call.
   await expect(page.getByRole("navigation", { name: "The calls" }).getByRole("link", { name: "Call the birth suite" })).toBeVisible();
   await expect(page.getByText(/Before 37 weeks, contractions or the waters breaking/)).toBeVisible();
   await expect(page.getByRole("button", { name: "Call now, don't wait, if" })).toBeVisible();

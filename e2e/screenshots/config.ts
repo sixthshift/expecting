@@ -6,7 +6,7 @@ import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { defineConfig } from "@playwright/test";
 
-// Not 9966 (the dev server) nor 9967–9998 (e2e), so it runs beside either.
+// Not 9966, the dev server's, so it runs beside it; e2e takes free ports.
 const PORT = 9965;
 export const DATA_DIR = join(tmpdir(), "expecting-screenshots");
 

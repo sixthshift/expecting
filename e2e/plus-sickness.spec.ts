@@ -3,8 +3,7 @@
 // call on screen; a craving kept again is one tap; one for something that
 // isn't food says so quietly, with a question for the appointment. The
 // Journal answers "since when?" and tallies the cravings, and the timeline
-// marks the week. Runs after the journey (at week 28) and before quiet.spec.ts,
-// which checks they're folded away after a loss, as specs run by name.
+// marks the week.
 import type { Page } from "@playwright/test";
 import { bookAhead, expect, test } from "./fixtures";
 

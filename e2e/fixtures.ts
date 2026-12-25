@@ -7,26 +7,38 @@
 // the same form a phone uses. A test about logging in opts out with
 // `loggedIn: false`.
 //
-// The form is filled once per person per worker, not once per test: the
+// Each spec file has a server and a database of its own (./server.ts), from
+// where its `start` says.
+//
+// The form is filled once per person per file, not once per test: the
 // session cookie it sets is kept and handed to each new browser after. Every
 // test is still a new phone, with nothing else carried over. A test that ends
 // its session (logging out, clearing cookies) leaves no session to keep, so
 // the next test logs in through the form again.
+import { basename } from "node:path";
 import { type BrowserContext, test as base, type Cookie, expect, type Page } from "@playwright/test";
 import { PASSWORDS } from "./playwright.config";
+import { Server, type Start } from "./server";
 
 type Fixtures = {
+  /** What this file's database holds as it starts: a file's to say once, at its top. Default the household. */
+  start: Start;
   /** Patterns of page errors this test expects; any other fails it. */
   allowedErrors: RegExp[];
   /** Whether the page starts with a session. Default true. */
   loggedIn: boolean;
-  /** Who this phone is logged in as: Jason, set up by global-setup.ts, or Sam, once she has joined (journey.spec.ts). */
+  /** Who this phone is logged in as: Jason, who set Expecting up, or Sam, who joined (first-evening.spec.ts). */
   person: keyof typeof PASSWORDS;
   /** Go to `path` and resolve once the page has drawn its heading. */
   open: (path: string) => Promise<void>;
 };
 
-/** The session cookie the form last set for each person, while it is still live. */
+type WorkerFixtures = {
+  /** This worker's server. */
+  server: Server;
+};
+
+/** The session cookie the form last set for each person, while it is still live, by whose database they're in. */
 const sessions = new Map<string, Cookie[]>();
 
 /** The cookies `context` holds now that it didn't hold in `before`. */
@@ -50,7 +62,23 @@ export async function logIn(page: Page, person: keyof typeof PASSWORDS): Promise
   await page.waitForURL((url) => url.pathname !== "/login");
 }
 
-export const test = base.extend<Fixtures>({
+export const test = base.extend<Fixtures, WorkerFixtures>({
+  server: [
+    // biome-ignore lint/correctness/noEmptyPattern: Playwright reads the pattern for what a fixture needs.
+    async ({}, use) => {
+      const server = new Server();
+      await use(server);
+      await server.stop();
+    },
+    { scope: "worker" },
+  ],
+  start: ["household", { option: true }],
+  baseURL: async ({ server, start }, use, testInfo) => {
+    const file = `${testInfo.project.name}-${basename(testInfo.file, ".spec.ts")}`;
+    if (server.file !== file) sessions.clear();
+    await server.serve(file, start);
+    await use(server.url);
+  },
   allowedErrors: [[], { option: true }],
   loggedIn: [true, { option: true }],
   person: ["Jason", { option: true }],
@@ -97,12 +125,12 @@ export function waitingSaves(page: Page): Promise<number> {
 
 export { expect };
 
-/** What `bookAhead` books: a question is for an appointment, so the specs that add one need one ahead. */
+/** What `bookAhead` books: a question is for an appointment, so the tests that add one need one ahead. */
 export const AHEAD = "Antenatal check";
 
 /**
- * An appointment some weeks ahead, booked once in a run (the database is
- * shared by every spec): far enough off that one a spec books nearer is the
+ * An appointment some weeks ahead, booked once in a file (its tests share
+ * a database): far enough off that one a spec books nearer is the
  * next. Leaves the page on the Planner's appointments.
  */
 export async function bookAhead(page: Page): Promise<void> {

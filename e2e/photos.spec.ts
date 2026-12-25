@@ -2,9 +2,7 @@
 // "+" on the Journal, each kept by whoever is holding the
 // phone, sent up with its save and drawn back from the server behind the
 // gate. The Journal shows them by week and the bump week by week, the
-// timeline marks the week, and deleting asks first. Runs after the journey
-// (at week 28) and before quiet.spec.ts, which checks they're folded away
-// after a loss, as specs run by name.
+// timeline marks the week, and deleting asks first.
 import type { Locator, Page } from "@playwright/test";
 import { expect, test } from "./fixtures";
 

@@ -1,9 +1,9 @@
 // The capture "+": one way in from every pillar, filing each thing into its
 // own. Kept in the sheet, it says where it went and leaves you where you
 // were. A movement felt as slower, weaker or stopped keeps the call on
-// screen. Runs after the journey, as specs run by name: at week 28.
+// screen.
 import type { Page } from "@playwright/test";
-import { expect, test, unfold } from "./fixtures";
+import { bookAhead, expect, test, unfold } from "./fixtures";
 
 /** Open the sheet and pick `choice`. */
 async function add(page: Page, choice: string) {
@@ -51,6 +51,7 @@ test("a movement felt as slower, weaker or stopped keeps the call on screen unti
 });
 
 test("a note, a feeling, a question and a task each go to their pillar", async ({ page, open }) => {
+  await bookAhead(page);
   await open("/library");
   await add(page, "A note");
   await page.getByRole("textbox", { name: "New note" }).fill("Bought the cot");
