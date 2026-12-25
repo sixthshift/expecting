@@ -12,8 +12,9 @@
 //              queue (restoreOutbox, before the app's first queries), shown
 //              again, and sent
 //   sent       taken off this phone; once nothing waits, every query refetches
-//   landed     remembered a while: an answer the service worker kept from
-//              before it (./kept.ts) has it applied over it again
+//   landed     remembered a while: an answer from before it, kept by the
+//              service worker (./kept.ts) or slow to come from the server, has
+//              it applied over it again
 //   refused    taken off this phone, and put back on screen by a refetch, with
 //              a toast; a 401 keeps it, to go once logged in again
 //
@@ -55,12 +56,12 @@ function waiting(client: QueryClient, except?: object): { save: AnySave; waiting
 
 /**
  * `data`, as fetched for `queryKey`, with every save still waiting for it
- * applied over it; and, if the service worker answered from its copy, every
- * one that landed after that copy was asked for, before them.
+ * applied over it; and before them, every one that landed after the answer was
+ * asked for: `asked`, or when the service worker's copy was, if that's what it is.
  */
-function replay(client: QueryClient, queryKey: QueryKey, data: unknown): unknown {
+function replay(client: QueryClient, queryKey: QueryKey, data: unknown, asked: number | undefined): unknown {
   const hash = hashKey(queryKey);
-  const since = keptSince(data);
+  const since = keptSince(data) ?? asked;
   let next = data;
   if (since !== undefined)
     for (const e of landedEntries()) {
@@ -78,13 +79,19 @@ function show(client: QueryClient, save: AnySave, w: Waiting) {
 
 /** The query client's two caches, with the outbox in them: `client` is the client they belong to. */
 export function outboxCaches(client: () => QueryClient) {
+  /** When each query last began to fetch. */
+  const asked = new WeakMap<object, number>();
+  const queryCache = new QueryCache({
+    onSuccess: (data, query) => {
+      const next = replay(client(), query.queryKey, data, asked.get(query));
+      if (next !== data) client().setQueryData(query.queryKey, next);
+    },
+  });
+  queryCache.subscribe((event) => {
+    if (event.type === "updated" && event.action.type === "fetch") asked.set(event.query, Date.now());
+  });
   return {
-    queryCache: new QueryCache({
-      onSuccess: (data, query) => {
-        const next = replay(client(), query.queryKey, data);
-        if (next !== data) client().setQueryData(query.queryKey, next);
-      },
-    }),
+    queryCache,
     mutationCache: new MutationCache({
       // Run as the save is made, within the tap: kept before anything else can happen.
       onMutate: (variables, mutation) => {

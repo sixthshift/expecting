@@ -130,3 +130,89 @@ test("a save that landed stays shown over an answer the worker kept from before 
   await fetchQuestions();
   expect(shown()).toEqual([]);
 });
+
+test("while one save is slow, the next waits behind it, and both show", async () => {
+  await fetchQuestions();
+  let arrive = () => {};
+  const through = send.getMockImplementation()!;
+  send.mockImplementationOnce(async (w) => {
+    await new Promise<void>((resolve) => (arrive = resolve));
+    return through(w);
+  });
+  add("11111111-1111-4111-8111-111111111111", "First");
+  add("22222222-2222-4222-8222-222222222222", "Second");
+  await vi.waitFor(() => expect(send).toHaveBeenCalledTimes(1));
+  await new Promise((resolve) => setTimeout(resolve, 20));
+  expect(send).toHaveBeenCalledTimes(1);
+  expect(shown()).toEqual(["First", "Second"]);
+  const stale = () => client.getQueryState(questionsQuery.queryKey)!.isInvalidated;
+  expect(stale()).toBe(false);
+
+  arrive();
+  await settled();
+  // Nothing waits now, so the page looks again at what the server has.
+  expect(stale()).toBe(true);
+  expect(server.map((q) => q.text)).toEqual(["First", "Second"]);
+});
+
+test("one the server turns away doesn't hold up, or take with it, the ones behind it", async () => {
+  await fetchQuestions();
+  onlineManager.setOnline(false);
+  send.mockRejectedValueOnce(Response.json({ error: "No" }, { status: 400 }));
+  add("11111111-1111-4111-8111-111111111111", "Refused");
+  add("22222222-2222-4222-8222-222222222222", "Kept");
+  onlineManager.setOnline(true);
+  await settled();
+  expect(server.map((q) => q.text)).toEqual(["Kept"]);
+  await fetchQuestions();
+  expect(shown()).toEqual(["Kept"]);
+  expect(toast).toHaveBeenCalledTimes(1);
+});
+
+test("a server that keeps failing is given up on, said once, and the next save goes", async () => {
+  await fetchQuestions();
+  send.mockImplementation(async (w) => {
+    if (w.input.text === "Never") throw new Error("Internal Server Error");
+    server.push({ id: w.input.id, text: w.input.text, answer: null, askedAt: null, itemId: null, by: null, createdAt: w.made.at, appointmentId: null });
+  });
+  add("11111111-1111-4111-8111-111111111111", "Never");
+  add("22222222-2222-4222-8222-222222222222", "Kept");
+  await settled();
+  expect(send).toHaveBeenCalledTimes(8);
+  expect(server.map((q) => q.text)).toEqual(["Kept"]);
+  expect(toast).toHaveBeenCalledTimes(1);
+});
+
+test("an answer asked for before a save landed, and here after it, doesn't take the save off the page", async () => {
+  await fetchQuestions();
+  // The app opens with two saves waiting: the page asks for the questions as they start to go.
+  let answer = () => {};
+  const asked = client.fetchQuery({
+    queryKey: questionsQuery.queryKey,
+    queryFn: async () => {
+      const then = structuredClone(server);
+      await new Promise<void>((resolve) => (answer = resolve));
+      return then;
+    },
+    staleTime: 0,
+  });
+  // Landing takes a moment, as any connection does.
+  await new Promise((resolve) => setTimeout(resolve, 5));
+  let arrive = () => {};
+  const through = send.getMockImplementation()!;
+  send.mockImplementationOnce(through).mockImplementationOnce(async (w) => {
+    await new Promise<void>((resolve) => (arrive = resolve));
+    return through(w);
+  });
+  add("11111111-1111-4111-8111-111111111111", "First");
+  add("22222222-2222-4222-8222-222222222222", "Second");
+  await vi.waitFor(() => expect(server.map((q) => q.text)).toEqual(["First"]));
+  await vi.waitFor(() => expect(send).toHaveBeenCalledTimes(2));
+
+  // The answer is from before First landed, and Second is still on its way.
+  answer();
+  await asked;
+  expect(shown()).toEqual(["First", "Second"]);
+  arrive();
+  await settled();
+});
