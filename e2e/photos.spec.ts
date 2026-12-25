@@ -103,6 +103,6 @@ test("deleting asks first, and then it's gone from the Journal", async ({ page, 
 
   await open("/journal/collections/photos");
   await expect(page.getByRole("region", { name: "Photos and scans" }).getByRole("img", { name: /^Scan, week 28/ })).toBeHidden();
-  // The bump stays, for quiet.spec.ts to find folded away.
+  // The bump stays.
   await expect(page.getByRole("region", { name: "Your bump, week by week" }).getByRole("img", { name: "Your bump at week 28" })).toBeVisible();
 });

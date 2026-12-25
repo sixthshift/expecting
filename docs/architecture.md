@@ -33,7 +33,7 @@ The same save may arrive twice after a dropped connection. That's why every `app
 | What an entry can say or do | `src/content/schema.ts` | [Content and tailoring](architecture/content.md) | `bun run test` reads every content file |
 | The database | a new file in `src/db/migrations/` | [Storage](architecture/storage.md), [Development](development.md#database) | `test/db/` |
 | Who can get in | `src/server/auth/gate.ts` | [Access](architecture/access.md) | `test/server/gate.test.ts`, `auth.test.ts` |
-| Offline behaviour | `src/pwa/worker.js`, the outbox | [Offline](architecture/offline.md) | `e2e/offline.spec.ts`, `test/app/outbox.test.ts` |
+| Offline behaviour | `src/pwa/worker.js`, the outbox | [Offline](architecture/offline.md) | `test/pwa/worker.test.ts`, `test/app/outbox.test.ts`, `test/server/uploads.test.ts`, `e2e/offline.spec.ts` |
 | What Claude can do | `src/api/mcp/tools/` | [Claude](architecture/claude.md) | `test/server/mcp.test.ts`, `e2e/mcp.spec.ts` |
 | Colours or motion | `src/styles/` | [Look and motion](architecture/look.md) | `test/styles/theme/contrast.test.ts` |
 

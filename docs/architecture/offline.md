@@ -24,7 +24,7 @@ Three awkward things can happen, and each explains a rule you'll meet in the cod
 
 **It's sent, but the reply is lost.** The phone can't tell whether the server got it, so it sends it again. Now the server may see the same note twice. So every note is given its id on the phone, and saving the same id twice keeps one note. The rule in `CLAUDE.md` that `apply` "must give the same answer run twice" comes from here.
 
-**The worker answers with an old copy.** Sam ticks a task, it reaches the server, then the signal drops and the page reloads from a copy made *before* the tick. The task would come back unticked. To prevent that, the phone remembers its recent saves and applies them again over any copy older than they are.
+**The worker answers with an old copy.** Sam ticks a task, it reaches the server, then the signal drops and the page reloads from a copy made *before* the tick. The task would come back unticked. To prevent that, the phone remembers its recent saves and applies them again over any copy older than they are. A slow answer from the server is treated the same way, if it was asked for before the tick arrived.
 
 If the server refuses a save, the phone drops it, puts the screen back and says **That didn't save**. The one exception is a login that has expired. That save is kept until she logs in again.
 
@@ -41,6 +41,8 @@ It keeps four kinds of thing, and treats each differently.
 **Answers from the server** go to the network first and fall back to the copy. A new version of the app throws the copies away, because their shape may have changed. So does logging out, or any 401.
 
 **Pictures** come from the copy first, since an uploaded photo never changes. They survive an update. Only small versions are kept. The full original is kept just for papers marked **Keep handy**, which is how the birth plan opens in a basement.
+
+If the phone runs out of room, the worker passes on the server's answer without keeping it. Everything still works with a connection, but that page won't be there without one.
 
 **Something shared from another app** is held until the app has opened, logged in and offered it to the "+". It's kept for an hour at most.
 
@@ -64,4 +66,4 @@ The icons and the manifest are ordinary public files. `bun run icons` writes the
 
 On Android, the manifest offers Expecting in the share sheet. A share is posted to `/share`, an address the server knows nothing about. Only the worker answers it, which is why sharing needs the app installed.
 
-To test any of this, use a build: `bun run build`, then `bun run start`. `e2e/offline.spec.ts` covers the main paths.
+To test any of this, use a build: `bun run build`, then `bun run start`. `e2e/offline.spec.ts` covers the main paths. What's hard to arrange in a browser, such as a connection that goes nowhere or a new version arriving, is in `test/pwa/worker.test.ts`.
