@@ -3,7 +3,7 @@ import { Link } from "@tanstack/react-router";
 import { Search, Settings, Siren } from "lucide-react";
 import { usePosition } from "../../../api/rpc/settings";
 import { StorkMark } from "../../../components/StorkMark";
-import { gestationLabel } from "../../../lib/timeline";
+import { gestationLabel, trimester } from "../../../lib/timeline";
 import { CallBirthSuite } from "../../components/layout/CallBirthSuite";
 import { PillarNav } from "../../components/layout/PillarNav";
 import { CaptureButton } from "../../features/capture/components/CaptureButton";
@@ -12,7 +12,7 @@ import { useQuietKind } from "../../features/quiet/hooks/useQuietKind";
 import { useSearchLibrary } from "../../hooks/useShortcuts";
 import { You } from "./You";
 
-const quiet = "text-fg-subtle hover:bg-bg-subtle-hovered hover:text-fg-normal";
+const quiet = "text-fg-subtle hover:bg-bg-normal/50 hover:text-fg-normal";
 
 /**
  * The desktop's top bar, the same on every page, the app's level of the
@@ -20,7 +20,8 @@ const quiet = "text-fg-subtle hover:bg-bg-subtle-hovered hover:text-fg-normal";
  * Expecting and where you are in the pregnancy, in the middle the pillars, on
  * the right the search, the "+" (on the pillars only), then what the phone
  * keeps in its corner (It's time, the call, Emergency info, settings), and
- * last whose session it is. It stays put while the page scrolls under it, so
+ * last whose session it is. In the theme's colour, as the phone's bar is, with
+ * what's current on cream. It stays put while the page scrolls under it, so
  * the one of you not driving never watches it come and go. The desktop's own
  * widths stretch it, as `sm:` does a phone's: the logo's name and the day
  * from 1280px (`xl`); the search box and Emergency info's words from 1536px
@@ -28,10 +29,10 @@ const quiet = "text-fg-subtle hover:bg-bg-subtle-hovered hover:text-fg-normal";
  */
 export function TopBar({ onPillar }: { onPillar: boolean }) {
   return (
-    <header className="frame-top-bar sticky top-0 z-app-bar flex h-(--top-bar) items-center gap-3 border-b border-border-subtle bg-bg-normal/95 px-4 backdrop-blur print:hidden">
+    <header className="frame-top-bar sticky top-0 z-app-bar flex h-(--top-bar) items-center gap-3 bg-(--expecting-header) px-4 print:hidden">
       <div className="flex flex-1 basis-0 items-center gap-2">
         <Link to="/" aria-label="Expecting, this week" className="flex min-h-10 shrink-0 items-center gap-2 rounded-md px-1.5 font-semibold text-fg-strong">
-          <StorkMark height={22} />
+          <StorkMark height={22} surface="var(--expecting-header)" />
           <span className="hidden font-display text-lg font-medium xl:inline">Expecting</span>
         </Link>
         <WeekChip />
@@ -51,7 +52,7 @@ export function TopBar({ onPillar }: { onPillar: boolean }) {
         <Link
           to="/emergency"
           aria-label="Emergency info"
-          activeProps={{ "aria-current": "page", className: "bg-bg-brand-subtle text-fg-on-brand-subtle" }}
+          activeProps={{ "aria-current": "page", className: "bg-bg-normal text-fg-brand" }}
           inactiveProps={{ className: quiet }}
           title="Emergency info"
           className="flex min-h-10 min-w-10 shrink-0 items-center justify-center gap-2 rounded-md text-sm 2xl:px-3"
@@ -65,7 +66,7 @@ export function TopBar({ onPillar }: { onPillar: boolean }) {
           to="/settings"
           aria-label="Settings"
           title="Settings"
-          activeProps={{ "aria-current": "page", className: "bg-bg-brand-subtle text-fg-on-brand-subtle" }}
+          activeProps={{ "aria-current": "page", className: "bg-bg-normal text-fg-brand" }}
           inactiveProps={{ className: quiet }}
           className="flex size-10 shrink-0 items-center justify-center rounded-md"
         >
@@ -90,7 +91,8 @@ function WeekChip() {
       to="/timeline"
       aria-label={`Week ${position.week}, ${gestationLabel(position.gestationDays)}: the whole pregnancy`}
       activeProps={{ "aria-current": "page" }}
-      className="flex min-h-8 shrink-0 items-center gap-1.5 rounded-full bg-bg-brand-subtle px-3 text-sm whitespace-nowrap text-fg-on-brand-subtle hover:bg-bg-brand-subtle-hovered"
+      data-brand={trimester(position.week).key}
+      className="flex min-h-8 shrink-0 items-center gap-1.5 rounded-full bg-bg-normal px-3 text-sm whitespace-nowrap text-fg-brand hover:bg-bg-normal-hovered"
     >
       <span className="font-semibold">Week {position.week}</span>
       <span aria-hidden className="hidden opacity-75 xl:inline">
@@ -111,7 +113,7 @@ function SearchButton() {
       aria-keyshortcuts="/"
       className={cn(
         "flex min-h-10 min-w-10 shrink-0 items-center justify-center gap-2 rounded-md text-sm",
-        "2xl:mr-1 2xl:w-52 2xl:justify-start 2xl:border 2xl:border-border-subtle 2xl:bg-bg-subtle 2xl:px-3",
+        "2xl:mr-1 2xl:w-52 2xl:justify-start 2xl:border 2xl:border-transparent 2xl:bg-bg-normal 2xl:px-3",
         quiet
       )}
     >

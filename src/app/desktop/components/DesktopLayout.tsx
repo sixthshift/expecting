@@ -20,7 +20,8 @@ export function DesktopLayout({ onPillar }: { onPillar: boolean }) {
       <div className="[--tab-bar:0px] [--top-bar:3.5rem] print:[--top-bar:0px]">
         <TopBar onPillar={onPillar} />
         <div className="flex items-start">
-          <div className="min-w-0 flex-1">
+          {/* Clipped across, for a page with colour out past its edges (Home). */}
+          <div className="min-w-0 flex-1 overflow-x-clip">
             <Outlet />
           </div>
           <Slot />

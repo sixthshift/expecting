@@ -22,7 +22,7 @@ export function You() {
     <Popover placement="bottom-end" onOpenChange={(open) => !open && setLeaving(false)}>
       <Popover.Trigger
         aria-label={`You're ${me.name}`}
-        className="ml-1 flex size-9 shrink-0 items-center justify-center rounded-full bg-bg-brand-subtle text-sm font-semibold text-fg-on-brand-subtle hover:bg-bg-brand-subtle-hovered"
+        className="ml-1 flex size-9 shrink-0 items-center justify-center rounded-full bg-bg-normal text-sm font-semibold text-fg-brand hover:bg-bg-normal-hovered"
       >
         {me.name.slice(0, 1).toUpperCase()}
       </Popover.Trigger>

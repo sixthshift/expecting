@@ -1,11 +1,10 @@
 import { Caption } from "@sixthshift/design-system/caption";
-import { Muted } from "@sixthshift/design-system/muted";
 import { useChecklistQuery } from "../../../../../../api/rpc/checklist";
 import { usePeopleQuery } from "../../../../../../api/rpc/people";
 import { useNow } from "../../../../../../api/rpc/settings";
 import { whose } from "../../../../../../lib/people";
 import { comingUp } from "../../../../../../lib/planner/todo";
-import { weekLabel } from "../../../../../../lib/timeline";
+import { trimester, weekLabel } from "../../../../../../lib/timeline";
 import { ItemLink } from "../../../../../library/components/itemLink/ItemLink";
 import { useTasks } from "../../hooks/useTasks";
 
@@ -34,7 +33,12 @@ export function ComingUp() {
         {list.map(({ task, week, deadline }) => {
           const row = (
             <>
-              <Muted className="w-16 shrink-0 tabular-nums">{weekLabel(week)}</Muted>
+              <span
+                data-brand={trimester(week).key}
+                className="shrink-0 rounded-full bg-bg-brand-subtle-hovered px-2.5 py-0.5 text-xs font-semibold text-fg-brand tabular-nums"
+              >
+                {weekLabel(week)}
+              </span>
               <span className="flex flex-1 flex-col">
                 <span className="text-fg-normal">{task.title}</span>
                 <Caption>

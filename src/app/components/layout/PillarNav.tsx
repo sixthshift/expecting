@@ -23,9 +23,9 @@ export function PillarNav({ layout }: { layout: "tabs" | "bar" }) {
               activeOptions={{ exact: to === "/", includeSearch: false }}
               activeProps={{
                 "aria-current": "page",
-                className: tabs ? "text-fg-brand" : "bg-bg-brand-subtle font-semibold text-fg-on-brand-subtle",
+                className: tabs ? "text-fg-brand" : "bg-bg-normal font-semibold text-fg-brand",
               }}
-              inactiveProps={{ className: tabs ? "text-fg-subtle" : "text-fg-subtle hover:bg-bg-subtle-hovered hover:text-fg-normal" }}
+              inactiveProps={{ className: tabs ? "text-fg-subtle" : "text-fg-subtle hover:bg-bg-normal/50 hover:text-fg-normal" }}
               className={cn(
                 tabs
                   ? "group flex h-full flex-col items-center justify-center gap-0.5 text-2xs font-medium"

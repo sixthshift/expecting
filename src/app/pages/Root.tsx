@@ -22,7 +22,7 @@ export function Root() {
     };
     paint();
     const watch = new MutationObserver(paint);
-    watch.observe(document.documentElement, { attributes: true, attributeFilter: ["data-theme", "data-expecting-theme", "data-layout"] });
+    watch.observe(document.documentElement, { attributes: true, attributeFilter: ["data-theme", "data-expecting-theme"] });
     return () => watch.disconnect();
   }, []);
   return <Outlet />;

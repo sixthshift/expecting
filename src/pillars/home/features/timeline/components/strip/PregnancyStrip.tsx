@@ -12,8 +12,6 @@ const weeksOf = (t: Trimester): Week[] => Array.from({ length: t.to - t.from + 1
 const COLUMNS = { gridTemplateColumns: TRIMESTERS.map((t) => `${t.to - t.from + 1}fr`).join(" ") };
 /** The middle of a week across its trimester, as a percentage. */
 const mid = (t: Trimester, week: number) => `${((week - t.from + 0.5) / (t.to - t.from + 1)) * 100}%`;
-/** Each trimester's own colour (src/styles/theme/tones.css). */
-const TONE = { 1: "first", 2: "second", 3: "third" } as const;
 const SHORT = { 1: "First", 2: "Second", 3: "Third" } as const;
 
 /**
@@ -36,7 +34,7 @@ export function PregnancyStrip({ now, at, named = false }: { now: Week; at: Week
     <div aria-hidden className="flex w-full flex-col gap-1.5">
       <div className="grid h-4 gap-1 text-2xs font-medium" style={COLUMNS}>
         {TRIMESTERS.map((t) => (
-          <div key={t.n} data-brand={TONE[t.n]} className="relative text-fg-brand">
+          <div key={t.n} data-brand={t.key} className="relative text-fg-brand">
             {Object.entries(LANDMARKS)
               .filter(([w]) => Number(w) >= t.from && Number(w) <= t.to)
               .map(([w, label]) => {
@@ -59,7 +57,7 @@ export function PregnancyStrip({ now, at, named = false }: { now: Week; at: Week
       </div>
       <div className="grid h-6 gap-2" style={COLUMNS}>
         {TRIMESTERS.map((t) => (
-          <div key={t.n} data-brand={TONE[t.n]} className="grid gap-px" style={{ gridTemplateColumns: `repeat(${t.to - t.from + 1}, minmax(0, 1fr))` }}>
+          <div key={t.n} data-brand={t.key} className="grid gap-px" style={{ gridTemplateColumns: `repeat(${t.to - t.from + 1}, minmax(0, 1fr))` }}>
             {weeksOf(t).map((w) => (
               <Link
                 key={w}
@@ -86,7 +84,7 @@ export function PregnancyStrip({ now, at, named = false }: { now: Week; at: Week
       </div>
       <div className="mt-1 grid gap-2 text-2xs font-semibold tracking-widest uppercase" style={COLUMNS}>
         {TRIMESTERS.map((t) => (
-          <span key={t.n} data-brand={TONE[t.n]} className="text-fg-brand">
+          <span key={t.n} data-brand={t.key} className="text-fg-brand">
             {SHORT[t.n]}
           </span>
         ))}

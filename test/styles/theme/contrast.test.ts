@@ -92,6 +92,7 @@ const BODY: [fg: string, bg: string][] = [
 const IN_A_TONE: [fg: string, bg: string][] = [
   ...["--expecting-page", "--bg-normal", "--bg-brand-subtle"].flatMap((bg) => ["--fg-brand", "--fg-subtle"].map((fg) => [fg, bg] as [string, string])),
   ["--fg-on-brand-subtle", "--bg-brand-subtle"],
+  ...["--fg-brand", "--fg-strong", "--fg-subtle", "--fg-on-brand-subtle"].map((fg) => [fg, "--bg-brand-subtle-hovered"] as [string, string]),
   ["--fg-on-brand", "--bg-brand"],
   ["--expecting-on-chip", "--expecting-chip"],
 ];

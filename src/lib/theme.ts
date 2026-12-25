@@ -43,12 +43,11 @@ export const THEME_BOOT_SCRIPT = `try{var d=document.documentElement,t=localStor
 
 /**
  * Point the phone's bar (`<meta name="theme-color">`) at what's under it now,
- * so the status bar matches it in either mode and any theme: the coloured
- * header on a phone, the page on a desktop.
+ * the coloured header, so the status bar carries it on in either mode and any
+ * theme.
  */
 export function paintThemeColour(): void {
-  const top = document.documentElement.dataset.layout === "mobile" ? "--expecting-header" : "--expecting-page";
-  const colour = getComputedStyle(document.documentElement).getPropertyValue(top).trim();
+  const colour = getComputedStyle(document.documentElement).getPropertyValue("--expecting-header").trim();
   if (!colour) return;
   let meta = document.querySelector<HTMLMetaElement>('meta[name="theme-color"]');
   if (!meta) {

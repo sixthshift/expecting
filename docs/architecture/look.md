@@ -26,7 +26,7 @@ The first try at more colour used clean, bright pastels, all as strong as each o
 
 - **Dusty.** Each colour has little chroma, and most lean warm. The recipe in `scripts/palette.ts` says where the limit is.
 - **Warm underneath.** Pages are oat, cards are cream and text is cocoa. There's no pure white and no blue-grey.
-- **One large field.** The header is the only big area of colour. After that it's an icon, a bar, or a single tinted card. A grid of tiles stays cream, with the colour in the icons.
+- **One large field.** The bar at the top is the only big area of strong colour, and on Home it runs on behind the baby. After that it's an icon, a progress bar, the pale band at the head of a card, or a single tinted card. A grid of tiles stays cream, with the colour in the icons.
 
 ### From a colour to a button
 
@@ -49,7 +49,7 @@ All six combinations are checked by `test/styles/theme/contrast.test.ts`: 4.5 to
 ### Small conventions
 
 - **Tint one thing at a time.** The next task, the next appointment or a letter can be on a tint. Two tinted cards together compete. Don't put a coloured stripe down one side of a box. A box has an outline all the way round, or none.
-- **Use the pieces that exist:** `Card` for a box, `IconChip` for an icon on a round of colour, `Muted` for quiet text, `Caption` for small print, `SectionTitle` for a label above a group.
+- **Use the pieces that exist:** `Card` for a box, `HeadedCard` for a box with a coloured head, `IconChip` for an icon on a round of colour, `Muted` for quiet text, `Caption` for small print, `SectionTitle` for a label above a group.
 - **Text comes in set sizes.** There's one below the smallest, `text-2xs`, only for labels that must fit a tight space.
 - **A form's buttons are `FormActions`.** In a window the main one is at the bottom right, and on a page it's under the fields at the left. It works out which.
 - **Headings are in the serif, Fraunces.** Everything else is Figtree.

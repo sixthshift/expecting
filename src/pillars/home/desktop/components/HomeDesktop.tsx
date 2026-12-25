@@ -8,7 +8,8 @@ import { PillarLayout } from "../../../../app/components/layout/PillarLayout";
 import { LookThrough } from "../../../../app/features/itsTime/components/wayIn/LookThrough";
 import { AskNow } from "../../../../app/features/settings/components/askNow/AskNow";
 import { OfferExtra } from "../../../../app/features/settings/components/offerExtra/OfferExtra";
-import { IconChip, type Tone } from "../../../../components/IconChip";
+import { HeadedCard } from "../../../../components/HeadedCard";
+import type { Tone } from "../../../../components/IconChip";
 import { formatDate } from "../../../../lib/dates";
 import { Calls } from "../../../journal/components/thisWeek/Calls";
 import { KeepNow } from "../../../journal/components/thisWeek/KeepNow";
@@ -56,13 +57,14 @@ export function HomeDesktop() {
   const { peeking, week, today } = useHomePage();
   return (
     <PillarLayout width="full">
-      <div className="flex flex-col gap-6">
+      <div className="relative isolate flex flex-col gap-6">
+        {/* The top bar's colour, on down behind the headings to a curve behind the baby, as on a phone. Wider than the screen, so it's shallow. */}
+        <div aria-hidden className="absolute top-0 left-1/2 -z-10 h-112 w-[130vw] -translate-x-1/2 rounded-b-[50%_7rem] bg-(--expecting-header)" />
         <div className="pt-8 empty:hidden">
           <Calls />
         </div>
         <div className="grid grid-cols-[minmax(0,2fr)_minmax(0,3fr)] items-start gap-8">
-          {/* The week's column is in the theme's colour, out to the screen's edge and down to the page's end. */}
-          <div className="relative isolate -mb-16 flex min-h-[calc(100dvh-var(--top-bar))] flex-col gap-6 self-stretch pr-8 pb-16 before:absolute before:inset-y-0 before:right-0 before:-z-10 before:w-screen before:bg-(--expecting-header)">
+          <div className="flex flex-col gap-6">
             <WeekHeader />
             <Group icon={BookOpen} tone="read" label="To read" from="from the Library" to="/library">
               <Part>
@@ -88,7 +90,9 @@ export function HomeDesktop() {
 
           <div className="@container flex flex-col gap-6 pt-10">
             {peeking ? (
-              <BestDoneThatWeek />
+              <Card className="empty:hidden">
+                <BestDoneThatWeek />
+              </Card>
             ) : (
               <>
                 <p className="flex flex-col">
@@ -147,9 +151,9 @@ export function HomeDesktop() {
   );
 }
 
-/** One pillar's share of the board, a card of its own: what it's for, where it comes from, and the way to the pillar; then its parts. */
+/** One pillar's share of the board, a card of its own: its head in its colour (what it's for, where it comes from, and the way to the pillar); then its parts. */
 function Group({
-  icon: Icon,
+  icon,
   tone,
   label,
   from,
@@ -165,22 +169,24 @@ function Group({
 }) {
   return (
     <section aria-label={`${label}, ${from}`}>
-      <Card size="md" className="flex flex-col gap-4">
-        <div className="flex items-center justify-between gap-4">
+      <HeadedCard
+        icon={icon}
+        tone={tone}
+        title={
           <p className="flex items-center gap-2.5">
-            <IconChip tone={tone}>
-              <Icon size={18} />
-            </IconChip>
             <span className="font-display text-lg font-semibold text-fg-strong">{label}</span>
             <Muted>{from}</Muted>
           </p>
-          <Link to={to} className="flex items-center gap-0.5 text-sm text-fg-subtle hover:text-fg-normal">
+        }
+        aside={
+          <Link to={to} className="flex items-center gap-0.5 text-sm font-medium text-fg-brand hover:text-fg-brand-hovered">
             {to === "/planner" ? "Planner" : to === "/journal" ? "Journal" : "Library"}
             <ChevronRight aria-hidden size={16} />
           </Link>
-        </div>
+        }
+      >
         {children}
-      </Card>
+      </HeadedCard>
     </section>
   );
 }
