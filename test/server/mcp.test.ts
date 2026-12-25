@@ -1,13 +1,11 @@
-import { mkdtempSync, rmSync } from "node:fs";
-import { tmpdir } from "node:os";
-import { join } from "node:path";
-import { afterAll, beforeAll, describe, expect, test, vi } from "vitest";
+import { beforeAll, describe, expect, test, vi } from "vitest";
 import { builtInItems } from "../../src/content";
 import { todayISO } from "../../src/lib/dates";
+import { useServer } from "./helpers";
 
 // /api/mcp as Claude calls it: JSON-RPC over HTTP with a bearer token got by
 // connecting, against a real database in a temp DATA_DIR.
-let dir: string;
+useServer();
 let mcp: typeof import("../../src/api/rest/mcp");
 let db: typeof import("../../src/server/core/db");
 let token: string;
@@ -16,9 +14,6 @@ let personId: string;
 const PRIVATE = builtInItems.find((i) => i.private)!;
 
 beforeAll(async () => {
-  dir = mkdtempSync(join(tmpdir(), "expecting-mcp-"));
-  vi.stubEnv("DATA_DIR", dir);
-  vi.resetModules();
   mcp = await import("../../src/api/rest/mcp");
   db = await import("../../src/server/core/db");
   const { ConnectionsRepo } = await import("../../src/db/models/connections/repo");
@@ -31,12 +26,6 @@ beforeAll(async () => {
   const client = repo.register("Claude", ["https://claude.ai/cb"]);
   const code = repo.allow(client.id, personId, "c", "https://claude.ai/cb");
   token = repo.redeem(code, client.id, "https://claude.ai/cb", () => true)!.accessToken;
-});
-
-afterAll(() => {
-  db.closeDb();
-  rmSync(dir, { recursive: true, force: true });
-  vi.unstubAllEnvs();
 });
 
 let next = 1;

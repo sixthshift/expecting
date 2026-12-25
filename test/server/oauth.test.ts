@@ -1,11 +1,9 @@
-import { mkdtempSync, rmSync } from "node:fs";
-import { tmpdir } from "node:os";
-import { join } from "node:path";
-import { afterAll, beforeAll, describe, expect, test, vi } from "vitest";
+import { beforeAll, describe, expect, test, vi } from "vitest";
+import { useServer } from "./helpers";
 
 // The OAuth endpoints against a real database in a temp DATA_DIR, through a
 // whole connection: register, approve (as /connect does), swap, refresh.
-let dir: string;
+useServer();
 let oauth: typeof import("../../src/server/oauth/endpoints");
 let db: typeof import("../../src/server/core/db");
 let gate: typeof import("../../src/server/auth/gate");
@@ -15,9 +13,6 @@ let ConnectionsRepo: typeof import("../../src/db/models/connections/repo").Conne
 let PeopleRepo: typeof import("../../src/db/models/people/repo").PeopleRepo;
 
 beforeAll(async () => {
-  dir = mkdtempSync(join(tmpdir(), "expecting-oauth-"));
-  vi.stubEnv("DATA_DIR", dir);
-  vi.resetModules();
   oauth = await import("../../src/server/oauth/endpoints");
   db = await import("../../src/server/core/db");
   gate = await import("../../src/server/auth/gate");
@@ -25,12 +20,6 @@ beforeAll(async () => {
   consent = await import("../../src/server/oauth/consent");
   ({ ConnectionsRepo } = await import("../../src/db/models/connections/repo"));
   ({ PeopleRepo } = await import("../../src/db/models/people/repo"));
-});
-
-afterAll(() => {
-  db.closeDb();
-  rmSync(dir, { recursive: true, force: true });
-  vi.unstubAllEnvs();
 });
 
 const ORIGIN = "https://expecting.example.ts.net";

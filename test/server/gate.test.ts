@@ -1,30 +1,19 @@
-import { mkdtempSync, rmSync } from "node:fs";
-import { tmpdir } from "node:os";
-import { join } from "node:path";
-import { afterAll, beforeAll, describe, expect, test, vi } from "vitest";
+import { beforeAll, describe, expect, test } from "vitest";
+import { useServer } from "./helpers";
 
 // The gate against a real database in a temp DATA_DIR. The database is
 // opened once, so the module is loaded fresh after the env is set.
-let dir: string;
+useServer();
 let gateModule: typeof import("../../src/server/auth/gate");
 let db: typeof import("../../src/server/core/db");
 let SessionRepo: typeof import("../../src/db/models/auth/repo").SessionRepo;
 let PeopleRepo: typeof import("../../src/db/models/people/repo").PeopleRepo;
 
 beforeAll(async () => {
-  dir = mkdtempSync(join(tmpdir(), "expecting-gate-"));
-  vi.stubEnv("DATA_DIR", dir);
-  vi.resetModules();
   gateModule = await import("../../src/server/auth/gate");
   db = await import("../../src/server/core/db");
   ({ SessionRepo } = await import("../../src/db/models/auth/repo"));
   ({ PeopleRepo } = await import("../../src/db/models/people/repo"));
-});
-
-afterAll(() => {
-  db.closeDb();
-  rmSync(dir, { recursive: true, force: true });
-  vi.unstubAllEnvs();
 });
 
 const PEOPLE = "src/api/rpc/people.ts";

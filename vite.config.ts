@@ -94,6 +94,10 @@ export default defineConfig({
           include: ["test/**/*.test.{ts,tsx}"],
           exclude: ["test/**/*.dom.test.tsx"],
           environment: "node",
+          // One migrated database for the run, which tests copy rather than migrate their own.
+          globalSetup: ["./test/db/template.ts"],
+          // Start goes through Vite here too, so its server functions are found and run (test/server/helpers.ts).
+          server: { deps: { inline: [/@tanstack\/(react-)?start/] } },
         },
       },
       {

@@ -1,32 +1,21 @@
-import { mkdtempSync, readdirSync, readFileSync, rmSync } from "node:fs";
-import { tmpdir } from "node:os";
+import { readdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
-import { afterAll, beforeAll, describe, expect, test, vi } from "vitest";
+import { beforeAll, describe, expect, test } from "vitest";
 import { builtInItems } from "../../src/content";
 import { SQUARES } from "../../src/lib/drawer/bingo";
+import { useServer } from "./helpers";
 
 // A private entry leaves no trace in the space both phones share: no write
 // path accepts its id, or the words the app would save for it. The rule is
 // function middleware every server function runs through, so this runs each
 // write path's input, as its page would send it, through that middleware.
-let dir: string;
+useServer();
 let middleware: typeof import("../../src/server/privacy/middleware");
 let start: typeof import("../../src/start");
-let db: typeof import("../../src/server/core/db");
 
 beforeAll(async () => {
-  dir = mkdtempSync(join(tmpdir(), "expecting-private-"));
-  vi.stubEnv("DATA_DIR", dir);
-  vi.resetModules();
   middleware = await import("../../src/server/privacy/middleware");
   start = await import("../../src/start");
-  db = await import("../../src/server/core/db");
-});
-
-afterAll(() => {
-  db.closeDb();
-  rmSync(dir, { recursive: true, force: true });
-  vi.unstubAllEnvs();
 });
 
 const UUID = "00000000-0000-4000-8000-000000000000";
