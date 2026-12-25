@@ -144,6 +144,15 @@ function stamped(response, asked) {
   return new Response(response.body, { status: response.status, statusText: response.statusText, headers });
 }
 
+/** Keep `response`, if there's room: a phone that's full still gets its answer, it just isn't there offline. */
+async function keepIn(cache, key, response) {
+  try {
+    await cache.put(key, response);
+  } catch {
+    // No room left.
+  }
+}
+
 /** A server function's answer: the network's, kept; else the last one kept. An ended session forgets them all, and the pictures. */
 async function data(event) {
   return networkFirst(event, DATA_CACHE, event.request, (response) => {
@@ -161,7 +170,7 @@ async function picture(event) {
   const kept = await cache.match(event.request);
   if (kept) return kept;
   const response = await fetch(event.request);
-  if (response.ok) event.waitUntil(cache.put(event.request, response.clone()));
+  if (response.ok) event.waitUntil(keepIn(cache, event.request, response.clone()));
   return response;
 }
 
@@ -185,7 +194,7 @@ async function file(request) {
   const kept = await cache.match(request);
   if (kept) return kept;
   const response = await fetch(request);
-  if (response.ok && new URL(request.url).pathname.startsWith("/assets/")) await cache.put(request, response.clone());
+  if (response.ok && new URL(request.url).pathname.startsWith("/assets/")) await keepIn(cache, request, response.clone());
   return response;
 }
 
@@ -198,7 +207,7 @@ async function networkFirst(event, cacheName, key, keep) {
   const cache = await caches.open(cacheName);
   const asked = Date.now();
   const network = fetch(event.request).then(async (response) => {
-    if (keep(response)) await cache.put(key, stamped(response.clone(), asked));
+    if (keep(response)) await keepIn(cache, key, stamped(response.clone(), asked));
     return response;
   });
   // Let a slow answer finish and refresh the cache after the kept one has been shown.
