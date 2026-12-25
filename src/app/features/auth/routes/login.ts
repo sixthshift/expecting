@@ -18,6 +18,7 @@ export const login = createRoute({
     const access = await queryClient.fetchQuery(accessQuery);
     if (access.me) throw redirect({ href: safeNext(deps.next) });
   },
+  ssr: false,
   pendingComponent: LoadingPage,
   component: lazyRouteComponent(() => import("../pages/LoginPage"), "LoginPage"),
 });

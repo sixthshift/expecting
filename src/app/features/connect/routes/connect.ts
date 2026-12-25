@@ -31,6 +31,7 @@ export const connect = createRoute({
   loaderDeps: ({ search }) => ({ clientId: search.client_id ?? "", redirectUri: search.redirect_uri ?? "", resource: search.resource }),
   loader: ({ context: { queryClient }, deps }) =>
     Promise.all([queryClient.ensureQueryData(peopleQuery), queryClient.ensureQueryData(consentQuery(deps.clientId, deps.redirectUri, deps.resource))]),
+  ssr: false,
   pendingComponent: LoadingPage,
   component: lazyRouteComponent(() => import("../pages/ConnectPage"), "ConnectPage"),
 });

@@ -54,6 +54,7 @@ export const app = createRoute({
     if (onboardingLeft({ onboardedAt: settings.onboardedAt, answers }).length > 0) throw redirect({ to: "/onboarding" });
   },
   // The first start: no frame yet to draw a page's shape in, so the stork.
+  ssr: false,
   pendingComponent: LoadingPage,
   component: App,
 });

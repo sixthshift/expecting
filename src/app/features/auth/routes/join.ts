@@ -15,6 +15,7 @@ export const join = createRoute({
   loaderDeps: ({ search }) => ({ code: search.code }),
   loader: ({ context: { queryClient }, deps }) =>
     Promise.all([queryClient.ensureQueryData(accessQuery), deps.code ? queryClient.ensureQueryData(codeQuery("join", deps.code)) : null]),
+  ssr: false,
   pendingComponent: LoadingPage,
   component: lazyRouteComponent(() => import("../pages/JoinPage"), "JoinPage"),
 });

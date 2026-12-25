@@ -23,6 +23,7 @@ export const onboarding = createRoute({
     ]);
     if (onboardingLeft({ onboardedAt: settings.onboardedAt, answers }).length === 0) throw redirect({ to: "/" });
   },
+  ssr: false,
   pendingComponent: LoadingPage,
   component: lazyRouteComponent(() => import("../pages/OnboardingLayout"), "OnboardingLayout"),
 });
