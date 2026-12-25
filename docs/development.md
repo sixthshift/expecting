@@ -55,7 +55,13 @@ bun run e2e     # Playwright over the production build
 - It needs Playwright's Chromium once per machine: `bunx playwright install chromium` (and on a bare Debian container, `bunx playwright install-deps chromium`).
 - `e2e/global-setup.ts` sets the database up as Jason with a test-only password (`PASSWORDS` in `e2e/playwright.config.ts`), `journey.spec.ts` has Sam join by invite, and `e2e/fixtures.ts` logs each page in as its `person` (`logIn`). Specs import `e2e/fixtures.ts`, not `@playwright/test`.
 
-Tests live in `test/`, mirroring `src/`. A file named `*.dom.test.tsx` runs under happy-dom with Testing Library; everything else runs in plain `node`. Name a file `.dom.test.tsx` only when it presses something.
+Tests live in `test/`, mirroring `src/`. A test that needs a database starts from a copy of one already migrated, rather than running every migration again:
+
+- `useTestDb()` (`test/db/helpers.ts`) gives each test its own.
+- `useServer()` (`test/server/helpers.ts`) puts one behind the server's own code, for a whole file. `twoPhones()` then logs both of you in, and calls server functions through the real login check, validation and database.
+- `databaseBefore(44)` (`test/db/helpers.ts`) is a household's database as migration 44 finds it. Use it to test a migration that moves or reshapes what people already have.
+
+A file named `*.dom.test.tsx` runs under happy-dom with Testing Library; everything else runs in plain `node`. Name a file `.dom.test.tsx` only when it presses something.
 
 ## Content
 
