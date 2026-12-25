@@ -10,18 +10,21 @@
 //              query: the service worker's kept answer is from before it
 //   reopened   saves left waiting when the app closed are put back in the
 //              queue (restoreOutbox, before the app's first queries), shown
-//              again, and sent
+//              again, and sent; but not one the other of you made on this
+//              phone: that waits, unseen, until they're logged in here again
 //   sent       taken off this phone; once nothing waits, every query refetches
 //   landed     remembered a while: an answer from before it, kept by the
 //              service worker (./kept.ts) or slow to come from the server, has
 //              it applied over it again
 //   refused    taken off this phone, and put back on screen by a refetch, with
-//              a toast; a 401 keeps it, to go once logged in again
+//              a toast; a 401 keeps it, to go once whoever made it is
+//              logged in again
 //
 // There is no "offline" on screen: a save shows as made, and gets there.
 
 import { toast } from "@sixthshift/design-system/overlay";
 import { hashKey, hydrate, MutationCache, onlineManager, QueryCache, type QueryClient, type QueryKey } from "@tanstack/react-query";
+import { peopleQuery } from "../../api/rpc/people";
 import { isLoggedOut, sendAgain, sendAgainIn } from "../../lib/errors";
 import type { Made } from "../../lib/outbox";
 import { keptSince } from "./kept";
@@ -141,15 +144,24 @@ let restoring: Promise<void> | undefined;
 
 /** Saves left waiting when the app last closed: back in the queue, on screen, and on their way. Once a page; awaited before the app's queries. */
 export function restoreOutbox(client: QueryClient): Promise<void> {
-  restoring ??= Promise.resolve().then(() => restore(client));
+  restoring ??= restore(client).catch((error: unknown) => {
+    // Nobody to ask who's logged in: the next page asks again.
+    restoring = undefined;
+    throw error;
+  });
   return restoring;
 }
 
-function restore(client: QueryClient) {
+async function restore(client: QueryClient) {
+  if (waitingEntries().length === 0) return;
+  // The server keeps a save as whoever is logged in, so only theirs go: a note the other of you
+  // left waiting here, their session ended, would be kept as yours, private words and all.
+  const me = (await client.ensureQueryData(peopleQuery)).me?.id;
   const known = new Set(waiting(client).map((w) => w.waiting.id));
   const left: Entry[] = [];
   for (const entry of waitingEntries()) {
     if (known.has(entry.id)) continue;
+    if (entry.made.by !== null && entry.made.by !== me) continue;
     // A save this build no longer has: nothing can send it.
     if (!byKey.has(entry.key)) forget(entry.id);
     else left.push(entry);

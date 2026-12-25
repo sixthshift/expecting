@@ -43,22 +43,24 @@ const arrives: Send = async (w) => void server.push(w.input.text);
 const waiting = () => (JSON.parse(storage.get("expecting-outbox") ?? "[]") as { input: Sent }[]).map((e) => e.input.text);
 
 /** The app opened on this phone, sending with `send`: what was left waiting is back in its queue. */
-async function opened(send: Send = arrives) {
+async function opened(send: Send = arrives, me = "sam") {
   vi.resetModules();
   const { outboxCaches, queueSaves, restoreOutbox } = await import("../../src/app/model/outbox");
   const { questionsQuery } = await import("../../src/api/rpc/questions");
+  const { peopleQuery } = await import("../../src/api/rpc/people");
   const { sendAgain } = await import("../../src/lib/errors");
   const client: QueryClient = new QueryClient({ ...outboxCaches(() => client), defaultOptions: { queries: { retry: false, networkMode: "offlineFirst" } } });
   queueSaves(client);
   client.setMutationDefaults(["addQuestion"], { mutationFn: send as never, scope: { id: "outbox" }, networkMode: "online", retry: sendAgain, retryDelay: 1 });
   client.mount();
   open.push(client);
+  client.setQueryData(peopleQuery.queryKey, { me: { id: me, name: me, role: "carrying" }, people: [], openRole: null } as never);
   await restoreOutbox(client);
   return {
     client,
     add: (n: number, text: string) =>
       void new MutationObserver<unknown, Error, Waiting<Sent>>(client, { mutationKey: ["addQuestion"] })
-        .mutate({ id: `save-${n}`, made: { at: `2026-10-30T07:3${n}:00.000Z`, by: "sam" }, input: { id: `q${n}`, text, appointmentId: "a1" } })
+        .mutate({ id: `save-${n}`, made: { at: `2026-10-30T07:3${n}:00.000Z`, by: me }, input: { id: `q${n}`, text, appointmentId: "a1" } })
         .catch(() => {}),
     shown: async () => {
       await client.fetchQuery({ queryKey: questionsQuery.queryKey, queryFn: () => [], staleTime: 0 });
@@ -128,6 +130,27 @@ test("the session ended: the save is kept, to go once you're back in, and you're
   const after = await opened();
   await after.settled();
   expect(server).toEqual(["First"]);
+});
+
+test("left waiting by one of you, a save isn't sent or shown as the other's: it waits until its own is back", async () => {
+  onlineManager.setOnline(false);
+  const jasons = await opened(arrives, "jason");
+  jasons.add(1, "Jason's");
+  jasons.close();
+
+  const sams = await opened(arrives, "sam");
+  expect(await sams.shown()).toEqual([]);
+  sams.add(2, "Sam's");
+  onlineManager.setOnline(true);
+  await sams.settled();
+  expect(server).toEqual(["Sam's"]);
+  expect(waiting()).toEqual(["Jason's"]);
+  sams.close();
+
+  const back = await opened(arrives, "jason");
+  await back.settled();
+  expect(server).toEqual(["Sam's", "Jason's"]);
+  expect(waiting()).toEqual([]);
 });
 
 test("a save this version no longer has is let go, and the rest still go", async () => {

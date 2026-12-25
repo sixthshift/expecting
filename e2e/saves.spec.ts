@@ -76,6 +76,43 @@ test.describe("a save with a connection that goes nowhere", () => {
 test.describe("a save after the session ends", () => {
   test.use({ allowedErrors: [/401/] });
 
+  test("waits for whoever made it, if the other of you logs in there first", async ({ page, open, context }) => {
+    const note = "From Jason, before his login ran out";
+    const logBackIn = async (person: keyof typeof PASSWORDS) => {
+      await page.getByRole("button", { name: `I'm ${person}` }).click();
+      await page.getByLabel("Password").fill(PASSWORDS[person]);
+      await page.getByRole("button", { name: "Log in" }).click();
+      await page.waitForURL((url) => url.pathname !== "/login");
+    };
+    await open("/journal");
+    await context.clearCookies();
+    await page.getByRole("button", { name: "Add", exact: true }).click();
+    const sheet = page.getByRole("dialog");
+    await sheet.getByRole("button", { name: "A note" }).click();
+    await sheet.getByRole("textbox", { name: "New note" }).fill(note);
+    await sheet.getByRole("button", { name: "Keep it" }).click();
+    await page.waitForURL((url) => url.pathname === "/login");
+
+    // Sam's Journal hasn't got it, and it's still on the phone.
+    await logBackIn("Sam");
+    await open("/journal");
+    await page.waitForLoadState("networkidle");
+    await expect(page.getByText(note)).toHaveCount(0);
+    expect(await waitingSaves(page)).toBe(1);
+
+    // Jason back, it goes, and Sam sees it as his.
+    await context.clearCookies();
+    await page.goto("/journal");
+    await logBackIn("Jason");
+    await open("/journal");
+    await expect.poll(() => waitingSaves(page)).toBe(0);
+    await context.clearCookies();
+    await page.goto("/journal");
+    await logBackIn("Sam");
+    await open("/journal");
+    await expect(page.getByRole("region", { name: "This week" }).getByRole("listitem").filter({ hasText: note }).first()).toContainText("Jason");
+  });
+
   test("goes to log in", async ({ page, open, context }) => {
     await open("/settings/extras");
     await context.clearCookies();

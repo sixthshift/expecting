@@ -26,7 +26,7 @@ Three awkward things can happen, and each explains a rule you'll meet in the cod
 
 **The worker answers with an old copy.** Sam ticks a task, it reaches the server, then the signal drops and the page reloads from a copy made *before* the tick. The task would come back unticked. To prevent that, the phone remembers its recent saves and applies them again over any copy older than they are. A slow answer from the server is treated the same way, if it was asked for before the tick arrived.
 
-If the server refuses a save, the phone drops it, puts the screen back and says **That didn't save**. The one exception is a login that has expired. That save is kept until she logs in again.
+If the server refuses a save, the phone drops it, puts the screen back and says **That didn't save**. The one exception is a login that has expired. That save is kept until she logs in again. If Alex logs in on her phone first, it stays there, out of sight, because the server would keep it as his.
 
 Nothing on screen says "offline". That's a choice, and it has a cost: Sam can't see that Alex hasn't got the photo yet.
 
