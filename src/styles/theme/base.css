@@ -79,21 +79,23 @@
 
 /* By day: cards are cream on an oat page, never white; quiet text is two steps
    darker than the mapping's, so it holds on the coloured header too; and
-   lines a step stronger, to show on oat. Selectors as the mapping's, so these
+   lines a step stronger, to show on oat. The quiet surfaces and lines are oat
+   itself, darker: the neutral ramp's pale steps have so little colour that
+   beside it they look a cold grey. Selectors as the mapping's, so these
    win by source order. */
 :root:not([data-theme]),
 :root[data-theme="light"] {
   --bg-normal: #fefbf6;
   --bg-surface: #fefbf6;
-  --bg-subtle: var(--color-neutral-100);
-  --bg-subtle-hovered: var(--color-neutral-200);
-  --bg-subtle-pressed: var(--color-neutral-300);
+  --bg-subtle: #f1e8dc;
+  --bg-subtle-hovered: #e9decf;
+  --bg-subtle-pressed: #ddd1c0;
   --fg-subtle: var(--color-neutral-700);
   --fg-subtle-hovered: var(--color-neutral-800);
   --fg-subtle-pressed: var(--color-neutral-900);
   --fg-on-success: white;
-  --border-subtle: var(--color-neutral-200);
-  --border-subtle-hovered: var(--color-neutral-300);
+  --border-subtle: #e4dbce;
+  --border-subtle-hovered: #d8ccbc;
   --border-subtle-pressed: var(--color-neutral-400);
   --focus-ring: var(--color-brand-600);
 }
