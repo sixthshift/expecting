@@ -106,7 +106,8 @@ test("set up: Sam at 30 weeks, Alex by invite, a pregnancy kept", async ({ brows
   await context.close();
 
   // The questions skipped above are answered by the seed, which leaves a database with any answer in it alone.
-  const env = { ...process.env, DATA_DIR };
+  // The server's time zone, so they agree on which day is today.
+  const env = { ...process.env, DATA_DIR, TZ: "Australia/Sydney" };
   execFileSync("bun", ["-e", `new (require("bun:sqlite").Database)(process.env.DATA_DIR + "/expecting.db").run("DELETE FROM answer")`], { env });
   execFileSync("bun", ["scripts/seed-dev.ts"], { env });
 });

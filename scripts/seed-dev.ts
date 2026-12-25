@@ -26,6 +26,7 @@ import { mkdir, rm } from "node:fs/promises";
 import { join } from "node:path";
 import { chromium } from "playwright";
 import { parse } from "yaml";
+import { todayISO } from "../src/lib/dates";
 import { deal } from "../src/lib/drawer/bingo";
 import { JOBS } from "../src/lib/drawer/jobs";
 import { DECK, widespread } from "../src/lib/drawer/nameDeck";
@@ -85,12 +86,12 @@ const B = people.find((p) => p !== A)!;
 
 const DAY = 86_400_000;
 const lmp = new Date(`${due}T00:00:00Z`).getTime() - 280 * DAY;
-const today = new Date().toISOString().slice(0, 10);
+const today = todayISO();
 /** Week `w`, day `d` (0–6): an ISO day. */
 const on = (w: number, d = 0) => new Date(lmp + (w * 7 + d) * DAY).toISOString().slice(0, 10);
 const nowWeek = Math.floor((Date.now() - lmp) / DAY / 7);
-/** Only what's happened: nothing after today. */
-const past = (day: string) => day <= today;
+/** Only what's happened, up to last night: today is still to come, whatever the time, so a seed is the same all day. */
+const past = (day: string) => day < today;
 /** When it was kept: the day and time, in Sydney's summer time near enough. */
 const at = (day: string, time: string) => new Date(`${day}T${time}:00+11:00`).toISOString();
 
