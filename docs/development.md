@@ -88,7 +88,7 @@ bun run start
 
 ## Screenshots
 
-The README's pictures are taken by `bun run screenshots`: the production build on port 9965 over an empty database of its own, set up through the UI as Sam at 26 weeks with Jason joined, then photographed on a phone and a desktop (`e2e/screenshots/`). It isn't part of the gate. Run it when the look changes, and commit what it writes to `docs/screenshots/`.
+The README's and the handbook's pictures are taken by `bun run screenshots`: the production build on port 9965 over an empty database of its own, set up through the UI as Sam at 30 weeks and 2 days with Alex joined, and filled with sample data, then photographed on a phone and a desktop (`e2e/screenshots/`). It isn't part of the gate. Run it when the look changes, and commit what it writes to `docs/screenshots/`.
 
 ## Building the image
 
