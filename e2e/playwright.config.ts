@@ -41,7 +41,8 @@ export default defineConfig({
   timeout: 60_000,
   expect: { timeout: 10_000 },
   globalSetup: "./global-setup.ts",
-  reporter: process.env.CI ? [["list"], ["html", { open: "never", outputFolder: "../playwright-report" }]] : "list",
+  // "github" says each failure on the run's own page, where it's read without opening the log.
+  reporter: process.env.CI ? [["list"], ["github"], ["html", { open: "never", outputFolder: "../playwright-report" }]] : "list",
   outputDir: "../test-results",
   use: {
     // Home's baby is drawn every frame, and with no graphics chip that took
