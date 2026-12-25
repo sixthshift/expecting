@@ -48,7 +48,7 @@ Every address under `/api/` that isn't one of these goes straight to the network
 
 ## The outbox, more exactly
 
-It's in `src/app/model/outbox.ts`, on top of TanStack Query's mutations. Each save is defined next to its server function and listed in `saves.ts`. If you add one and forget to list it, `test/app/saves.test.ts` tells you.
+It's in `src/app/model/outbox.ts`, on top of TanStack Query's mutations. Each save is defined next to its server function and listed in `saves.ts`. If you add one and forget to list it, or don't say how it's used, `test/server/saves.test.ts` tells you.
 
 A save is written to `localStorage`, which finishes before the tap does. Anything slower, and closing the app at the wrong moment could lose it. Photos are too big for that, so their bytes go to IndexedDB first, and the photo is drawn from there until it's uploaded.
 

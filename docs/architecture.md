@@ -27,7 +27,7 @@ The same save may arrive twice after a dropped connection. That's why every `app
 
 | You're changing | Start in | Read | What would catch a mistake |
 |---|---|---|---|
-| Something the two of you save | `src/api/rpc/` and `src/server/ops/` | [Code and data flow](architecture/code.md) | `test/app/saves.test.ts` runs each save twice. `test/server/private.test.ts` fails if a new write isn't listed. |
+| Something the two of you save | `src/api/rpc/` and `src/server/ops/` | [Code and data flow](architecture/code.md) | `test/server/saves.test.ts` checks that what the phone shows is what the server keeps, and that sending a save twice keeps it once. `test/server/private.test.ts` fails if a new write isn't listed. |
 | A page, or part of one | `src/pillars/<pillar>/` | [The pillars, in code](architecture/pillars.md) | `e2e/smoke.spec.ts` opens pages in a real browser |
 | How a phone and a desktop differ | `mobile/` or `desktop/` beside the part | [Layout](architecture/layout.md) | `test/app/layout.test.ts` refuses `lg:`. Biome keeps the two apart. |
 | What an entry can say or do | `src/content/schema.ts` | [Content and tailoring](architecture/content.md) | `bun run test` reads every content file |

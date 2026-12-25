@@ -68,4 +68,4 @@ Picture someone reading your change at arm's length, crying, in a moving car. If
 
 It may repeat a plain "call now" from a source. It must never reach a conclusion of its own from the timings.
 
-And saves here really do arrive late and out of order, from two phones. `test/app/saves.test.ts` checks that they still add up to the same night. How it's built is in [Outside the pillars](../architecture/pillars.md#outside-the-pillars).
+And saves here really do arrive late and out of order, from two phones. `test/server/saves.test.ts` checks that they still add up to the same night. How it's built is in [Outside the pillars](../architecture/pillars.md#outside-the-pillars).
