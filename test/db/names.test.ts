@@ -64,6 +64,20 @@ test("a name keeps the id its phone gave it; sent twice, it is the one name", ()
   expect(repo.view(jason.id).names).toEqual([{ id, name: "Ada", mine: null, deck: false }]);
 });
 
+test("a swipe or a superlike sent twice, by the id its phone gave it, is the one vote", () => {
+  const jason = new PeopleRepo(db()).add("Jason", "partner", "$argon2id$test");
+  const repo = new NamesRepo(db());
+  const [hazel, iris] = ["11111111-1111-4111-8111-111111111111", "22222222-2222-4222-8222-222222222222"];
+  for (let sent = 0; sent < 2; sent++) {
+    expect(repo.swipe("Hazel", jason.id, true, at(1), hazel)).toBe(hazel);
+    expect(repo.superlike("Iris", jason.id, "2026-11-01", at(1), iris)).toBe(iris);
+  }
+  expect(repo.view(jason.id).names.map((n) => [n.id, n.mine])).toEqual([
+    [hazel, true],
+    [iris, true],
+  ]);
+});
+
 test("a deck name joins the game when first swiped, and the other only sees it if it was liked", () => {
   const people = new PeopleRepo(db());
   const jason = people.add("Jason", "partner", "$argon2id$test");

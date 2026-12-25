@@ -70,11 +70,12 @@ export class NamesRepo extends Repo {
 
   /**
    * Like or pass a name from the deck. Its row is made the first time anyone votes on it, by the id the
-   * phone gave it; after that (or when the other's phone made it first) the name's own row takes the vote.
+   * phone gave it; after that (the same swipe sent twice, or the other's phone first) the name's own row takes the vote.
    */
   swipe(name: string, personId: string, liked: boolean, now: Date = new Date(), id: string = crypto.randomUUID()): string {
-    const nameId = this.find(name) ?? id;
-    if (nameId === id) this.db.insert(babyName).values({ id, name, addedBy: null, addedAt: now.toISOString(), fromDeck: true }).run();
+    const existing = this.find(name);
+    const nameId = existing ?? id;
+    if (!existing) this.db.insert(babyName).values({ id, name, addedBy: null, addedAt: now.toISOString(), fromDeck: true }).run();
     this.vote(nameId, personId, liked, now);
     return nameId;
   }
@@ -102,9 +103,10 @@ export class NamesRepo extends Repo {
       .from(nameVote)
       .where(and(eq(nameVote.personId, personId), eq(nameVote.superOn, day)))
       .get();
-    const nameId = this.find(name) ?? id;
+    const existing = this.find(name);
+    const nameId = existing ?? id;
     if (used && used.id !== nameId) return null;
-    if (nameId === id) this.db.insert(babyName).values({ id, name, addedBy: null, addedAt: now.toISOString(), fromDeck: true }).run();
+    if (!existing) this.db.insert(babyName).values({ id, name, addedBy: null, addedAt: now.toISOString(), fromDeck: true }).run();
     this.db
       .insert(nameVote)
       .values({ nameId, personId, liked: true, superOn: day, votedAt: now.toISOString() })
