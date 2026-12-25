@@ -1,5 +1,6 @@
 import { Muted } from "@sixthshift/design-system/muted";
 import { Link } from "@tanstack/react-router";
+import { Milestone } from "lucide-react";
 import { inWeeks } from "../../../../lib/labels";
 import { weekLabel } from "../../../../lib/timeline";
 import { usePlannerPage } from "../../contexts/PlannerPageContext";
@@ -15,7 +16,7 @@ export function RunUp() {
   const { stages, now } = usePlannerPage();
   if (stages.length === 0) return null;
   return (
-    <Part id="overview-run-up" title="The run-up" to="/planner/weeks" more="Across the weeks">
+    <Part id="overview-run-up" title="The run-up" icon={Milestone} tone="read" to="/planner/weeks" more="Across the weeks">
       <div className="flex flex-col divide-y divide-border-subtle">
         {stages.map((stage) => {
           const total = stage.ahead.length + stage.done.length;

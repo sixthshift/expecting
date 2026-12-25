@@ -19,7 +19,10 @@ export function OtherNews() {
   if (!other || news.length === 0) return null;
   return (
     <Link to="/journal" className="flex min-h-11 items-center gap-3 rounded-xl border border-border-subtle bg-bg-normal px-4 py-3 hover:bg-bg-normal-hovered">
-      <span aria-hidden className="flex size-8 shrink-0 items-center justify-center rounded-full bg-bg-brand-subtle text-sm font-semibold text-fg-brand">
+      <span
+        aria-hidden
+        className="flex size-8 shrink-0 items-center justify-center rounded-full bg-(--expecting-chip) text-sm font-semibold text-(--expecting-on-chip)"
+      >
         {other.name.slice(0, 1)}
       </span>
       <span className="min-w-0 flex-1 text-sm text-fg-normal">

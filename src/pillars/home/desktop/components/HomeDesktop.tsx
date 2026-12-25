@@ -2,12 +2,13 @@ import { Caption } from "@sixthshift/design-system/caption";
 import { Card } from "@sixthshift/design-system/card";
 import { Muted } from "@sixthshift/design-system/muted";
 import { Link } from "@tanstack/react-router";
-import { ChevronRight } from "lucide-react";
+import { BookOpen, ChevronRight, Heart, ListChecks, type LucideIcon } from "lucide-react";
 import type { ReactNode } from "react";
 import { PillarLayout } from "../../../../app/components/layout/PillarLayout";
 import { LookThrough } from "../../../../app/features/itsTime/components/wayIn/LookThrough";
 import { AskNow } from "../../../../app/features/settings/components/askNow/AskNow";
 import { OfferExtra } from "../../../../app/features/settings/components/offerExtra/OfferExtra";
+import { IconChip, type Tone } from "../../../../components/IconChip";
 import { formatDate } from "../../../../lib/dates";
 import { Calls } from "../../../journal/components/thisWeek/Calls";
 import { KeepNow } from "../../../journal/components/thisWeek/KeepNow";
@@ -59,10 +60,11 @@ export function HomeDesktop() {
         <div className="pt-8 empty:hidden">
           <Calls />
         </div>
-        <div className="grid grid-cols-[minmax(0,2fr)_minmax(0,3fr)] items-start gap-6">
-          <div className="flex flex-col gap-6">
+        <div className="grid grid-cols-[minmax(0,2fr)_minmax(0,3fr)] items-start gap-8">
+          {/* The week's column is in the theme's colour, out to the screen's edge and down to the page's end. */}
+          <div className="relative isolate -mb-16 flex min-h-[calc(100dvh-var(--top-bar))] flex-col gap-6 self-stretch pr-8 pb-16 before:absolute before:inset-y-0 before:right-0 before:-z-10 before:w-screen before:bg-(--expecting-header)">
             <WeekHeader />
-            <Group label="To read" from="from the Library" to="/library">
+            <Group icon={BookOpen} tone="read" label="To read" from="from the Library" to="/library">
               <Part>
                 <DayTabs key={week} />
               </Part>
@@ -97,7 +99,7 @@ export function HomeDesktop() {
                 </p>
                 <div className="grid items-start gap-6 [grid-template-areas:'do'_'keep'_'ahead'] @min-[56rem]:grid-cols-2 @min-[56rem]:[grid-template-areas:'do_keep'_'ahead_keep']">
                   <div className="[grid-area:do]">
-                    <Group label="To do" from="from the Planner" to="/planner">
+                    <Group icon={ListChecks} label="To do" from="from the Planner" to="/planner">
                       <Part>
                         <LookThrough />
                       </Part>
@@ -116,7 +118,7 @@ export function HomeDesktop() {
                     </Group>
                   </div>
                   <div className="[grid-area:keep]">
-                    <Group label="To keep" from="for the Journal" to="/journal">
+                    <Group icon={Heart} tone="keep" label="To keep" from="for the Journal" to="/journal">
                       <Part>
                         <CheckIn />
                       </Part>
@@ -146,12 +148,29 @@ export function HomeDesktop() {
 }
 
 /** One pillar's share of the board, a card of its own: what it's for, where it comes from, and the way to the pillar; then its parts. */
-function Group({ label, from, to, children }: { label: string; from: string; to: "/planner" | "/journal" | "/library"; children: ReactNode }) {
+function Group({
+  icon: Icon,
+  tone,
+  label,
+  from,
+  to,
+  children,
+}: {
+  icon: LucideIcon;
+  tone?: Tone;
+  label: string;
+  from: string;
+  to: "/planner" | "/journal" | "/library";
+  children: ReactNode;
+}) {
   return (
     <section aria-label={`${label}, ${from}`}>
       <Card size="md" className="flex flex-col gap-4">
-        <div className="-mt-1 flex items-baseline justify-between gap-4">
-          <p className="flex items-baseline gap-2">
+        <div className="flex items-center justify-between gap-4">
+          <p className="flex items-center gap-2.5">
+            <IconChip tone={tone}>
+              <Icon size={18} />
+            </IconChip>
             <span className="font-display text-lg font-semibold text-fg-strong">{label}</span>
             <Muted>{from}</Muted>
           </p>

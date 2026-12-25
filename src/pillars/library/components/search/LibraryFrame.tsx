@@ -32,7 +32,7 @@ export function LibraryFrame() {
         </Railed>
       ) : (
         <>
-          <header className="sticky top-0 z-app-bar flex min-h-14 items-center gap-2 border-b border-border-subtle bg-bg-normal/95 pt-[env(safe-area-inset-top)] pr-2 pl-4 backdrop-blur print:hidden">
+          <header className="sticky top-0 z-app-bar flex min-h-14 items-center gap-2 bg-(--expecting-header) pt-[env(safe-area-inset-top)] pr-2 pl-4 print:hidden">
             <Box />
             <MobileCorner />
           </header>

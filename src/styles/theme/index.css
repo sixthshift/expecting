@@ -1,14 +1,14 @@
 /*
- * Expecting's own theme, on the design system's Linen: a palette from
- * the reference (#9DC3E2 #9DD2D8 #FADCE4 #FFB5CC #E2B9DB) and three themes on
- * it — Baby Blue for a boy, Baby Pink for a girl, Baby Purple when you don't know or are
- * keeping it a surprise (the default). One is active at a time, chosen by
- * `data-expecting-theme` on <html>.
+ * Expecting's own theme, on the design system's Linen: a palette of dusty,
+ * warm colours and three themes on it — Baby Blue for a boy, Baby Pink for a
+ * girl, Baby Purple when you don't know or are keeping it a surprise (the
+ * default). One is active at a time, chosen by `data-expecting-theme` on <html>.
  *
  * Built on the design system's Linen, which derives every semantic token from
  * five role-named ramps: Expecting declares its own after it and they replace
  * Linen's (base.css the four the themes share, and where Expecting departs
- * from the mapping; each baby-*.css its brand ramp).
+ * from the mapping; each baby-*.css its brand ramp; tones.css the other
+ * colours beside the brand, by what they're for).
  */
 
 @import "@sixthshift/design-system/themes/linen.css";
@@ -17,6 +17,7 @@
 @import "./baby-purple.css";
 @import "./baby-blue.css";
 @import "./baby-pink.css";
+@import "./tones.css";
 @import "@fontsource-variable/figtree";
 @import "@fontsource-variable/fraunces/soft.css";
 
@@ -68,6 +69,20 @@
     box-shadow: none;
     padding: 1rem;
     border-radius: var(--border-radius-xl);
+  }
+
+  /* The one chosen is in the theme's colour, not the library's near-black. */
+  .toggle-group-item[data-state="on"] {
+    --toggle-group-item-bg: var(--bg-brand);
+    --toggle-group-item-bg-hovered: var(--bg-brand);
+    --toggle-group-item-bg-pressed: var(--bg-brand-pressed);
+    --toggle-group-item-fg: var(--fg-on-brand);
+    --toggle-group-item-border: var(--bg-brand);
+  }
+
+  /* How far along: the pastel, not the brand's text colour. */
+  .progress-bar {
+    --progress-bar-fill-bg: var(--expecting-mark);
   }
 
   .data-list {

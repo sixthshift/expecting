@@ -1,6 +1,7 @@
 import { Muted } from "@sixthshift/design-system/muted";
 import { Star } from "lucide-react";
 import { useState } from "react";
+import { IconChip } from "../../../../components/IconChip";
 import { firstOf } from "../../../../lib/journal/firsts";
 import type { StoryItem } from "../../../../lib/journal/story/items";
 import { FirstSheet } from "../../features/firsts/components/FirstSheet";
@@ -15,7 +16,9 @@ export function FirstLine({ item }: { item: Extract<StoryItem, { kind: "first" }
     <>
       <Opens label={`Open: ${title}`} onOpen={() => setOpen(true)}>
         <span className="flex items-center gap-2 font-display text-lg font-semibold text-fg-strong">
-          <Star aria-hidden size={18} className="fill-current text-fg-brand" />
+          <IconChip tone="keep" size="small">
+            <Star size={15} className="fill-current" />
+          </IconChip>
           {title}
         </span>
         {item.mark.words.length > 0 ? (

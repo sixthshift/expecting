@@ -3,6 +3,7 @@
 import { Hourglass } from "lucide-react";
 import { useState } from "react";
 import { NightDetail } from "../../../../app/features/itsTime/components/night/NightDetail";
+import { IconChip } from "../../../../components/IconChip";
 import { nightLine } from "../../../../lib/itsTime";
 import type { StoryItem } from "../../../../lib/journal/story/items";
 
@@ -14,7 +15,9 @@ export function NightLine({ item }: { item: Extract<StoryItem, { kind: "night" }
     <>
       <Opens label="Open: it started" onOpen={() => setOpen(true)}>
         <span className="flex items-start gap-2 text-fg-normal">
-          <Hourglass aria-hidden size={16} className="mt-1 shrink-0 text-fg-brand" />
+          <IconChip tone="keep" size="small">
+            <Hourglass size={16} />
+          </IconChip>
           <span>{nightLine(item.night)}</span>
         </span>
       </Opens>

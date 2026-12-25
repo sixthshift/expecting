@@ -3,6 +3,7 @@ import { Muted } from "@sixthshift/design-system/muted";
 
 import { IceCreamCone, Waves } from "lucide-react";
 import { useState } from "react";
+import { IconChip } from "../../../../components/IconChip";
 import { type AppetiteEntry, HOW_LABEL } from "../../../../lib/journal/appetite";
 import { AppetiteItem } from "../../features/appetite/components/AppetiteItem";
 
@@ -22,7 +23,9 @@ export function AppetiteLine({ entries }: { entries: AppetiteEntry[] }) {
       <Opens label={sick ? "Open: sickness" : `Open: ${first.what}`} onOpen={() => setOpen(true)}>
         {sick ? (
           <span className="flex flex-wrap items-center gap-2 text-fg-normal">
-            <Waves aria-hidden size={16} className="text-fg-brand" />
+            <IconChip tone="appointments" size="small">
+              <Waves size={16} />
+            </IconChip>
             {entries.map((e) => HOW_LABEL[e.how ?? "queasy"]).join(", ")}
           </span>
         ) : (

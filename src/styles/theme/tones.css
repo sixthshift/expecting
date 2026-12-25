@@ -1,0 +1,151 @@
+/*
+ * What each colour is for. Beside a theme's brand (to do, buttons, headers)
+ * are three more, each one kind of thing wherever it's met:
+ *
+ *   data-brand="appointments"   an appointment
+ *   data-brand="keep"           what's kept: the firsts, letters, shopping
+ *   data-brand="read"           what's read or asked
+ *
+ * and three for the trimesters on the strip (`first`, `second`, `third`).
+ *
+ * A tone is only a ramp. The design system re-derives every brand token inside
+ * an element with `data-brand`, so a component in one keeps naming the same
+ * tokens (`bg-bg-brand-subtle`, `text-fg-brand`) and comes out in that tone.
+ * Which ramp, by theme:
+ *
+ *                  appointments  keep  read   first  second   third
+ *   Baby Purple    dusk          clay  honey  dusk   heather  clay
+ *   Baby Blue      sage          clay  honey  sage   dusk     iris
+ *   Baby Pink      mauve         sage  honey  honey  rose     mauve
+ *
+ * One rule a ramp, below, with every theme's tones that use it. A page whose
+ * <html> says no theme yet is Baby Purple.
+ */
+
+:root:not([data-expecting-theme]) [data-brand="second"],
+:root[data-expecting-theme="baby-purple"] [data-brand="second"] {
+  --color-brand-50: var(--color-heather-50);
+  --color-brand-100: var(--color-heather-100);
+  --color-brand-200: var(--color-heather-200);
+  --color-brand-300: var(--color-heather-300);
+  --color-brand-400: var(--color-heather-400);
+  --color-brand-500: var(--color-heather-500);
+  --color-brand-600: var(--color-heather-600);
+  --color-brand-700: var(--color-heather-700);
+  --color-brand-800: var(--color-heather-800);
+  --color-brand-900: var(--color-heather-900);
+  --color-brand-950: var(--color-heather-950);
+}
+
+:root:not([data-expecting-theme]) [data-brand="appointments"],
+:root[data-expecting-theme="baby-purple"] [data-brand="appointments"],
+:root:not([data-expecting-theme]) [data-brand="first"],
+:root[data-expecting-theme="baby-purple"] [data-brand="first"],
+:root[data-expecting-theme="baby-blue"] [data-brand="second"] {
+  --color-brand-50: var(--color-dusk-50);
+  --color-brand-100: var(--color-dusk-100);
+  --color-brand-200: var(--color-dusk-200);
+  --color-brand-300: var(--color-dusk-300);
+  --color-brand-400: var(--color-dusk-400);
+  --color-brand-500: var(--color-dusk-500);
+  --color-brand-600: var(--color-dusk-600);
+  --color-brand-700: var(--color-dusk-700);
+  --color-brand-800: var(--color-dusk-800);
+  --color-brand-900: var(--color-dusk-900);
+  --color-brand-950: var(--color-dusk-950);
+}
+
+:root[data-expecting-theme="baby-pink"] [data-brand="second"] {
+  --color-brand-50: var(--color-rose-50);
+  --color-brand-100: var(--color-rose-100);
+  --color-brand-200: var(--color-rose-200);
+  --color-brand-300: var(--color-rose-300);
+  --color-brand-400: var(--color-rose-400);
+  --color-brand-500: var(--color-rose-500);
+  --color-brand-600: var(--color-rose-600);
+  --color-brand-700: var(--color-rose-700);
+  --color-brand-800: var(--color-rose-800);
+  --color-brand-900: var(--color-rose-900);
+  --color-brand-950: var(--color-rose-950);
+}
+
+:root[data-expecting-theme="baby-pink"] [data-brand="appointments"],
+:root[data-expecting-theme="baby-pink"] [data-brand="third"] {
+  --color-brand-50: var(--color-mauve-50);
+  --color-brand-100: var(--color-mauve-100);
+  --color-brand-200: var(--color-mauve-200);
+  --color-brand-300: var(--color-mauve-300);
+  --color-brand-400: var(--color-mauve-400);
+  --color-brand-500: var(--color-mauve-500);
+  --color-brand-600: var(--color-mauve-600);
+  --color-brand-700: var(--color-mauve-700);
+  --color-brand-800: var(--color-mauve-800);
+  --color-brand-900: var(--color-mauve-900);
+  --color-brand-950: var(--color-mauve-950);
+}
+
+:root[data-expecting-theme="baby-blue"] [data-brand="appointments"],
+:root[data-expecting-theme="baby-pink"] [data-brand="keep"],
+:root[data-expecting-theme="baby-blue"] [data-brand="first"] {
+  --color-brand-50: var(--color-sage-50);
+  --color-brand-100: var(--color-sage-100);
+  --color-brand-200: var(--color-sage-200);
+  --color-brand-300: var(--color-sage-300);
+  --color-brand-400: var(--color-sage-400);
+  --color-brand-500: var(--color-sage-500);
+  --color-brand-600: var(--color-sage-600);
+  --color-brand-700: var(--color-sage-700);
+  --color-brand-800: var(--color-sage-800);
+  --color-brand-900: var(--color-sage-900);
+  --color-brand-950: var(--color-sage-950);
+}
+
+:root:not([data-expecting-theme]) [data-brand="keep"],
+:root[data-expecting-theme="baby-purple"] [data-brand="keep"],
+:root[data-expecting-theme="baby-blue"] [data-brand="keep"],
+:root:not([data-expecting-theme]) [data-brand="third"],
+:root[data-expecting-theme="baby-purple"] [data-brand="third"] {
+  --color-brand-50: var(--color-clay-50);
+  --color-brand-100: var(--color-clay-100);
+  --color-brand-200: var(--color-clay-200);
+  --color-brand-300: var(--color-clay-300);
+  --color-brand-400: var(--color-clay-400);
+  --color-brand-500: var(--color-clay-500);
+  --color-brand-600: var(--color-clay-600);
+  --color-brand-700: var(--color-clay-700);
+  --color-brand-800: var(--color-clay-800);
+  --color-brand-900: var(--color-clay-900);
+  --color-brand-950: var(--color-clay-950);
+}
+
+:root:not([data-expecting-theme]) [data-brand="read"],
+:root[data-expecting-theme="baby-purple"] [data-brand="read"],
+:root[data-expecting-theme="baby-blue"] [data-brand="read"],
+:root[data-expecting-theme="baby-pink"] [data-brand="read"],
+:root[data-expecting-theme="baby-pink"] [data-brand="first"] {
+  --color-brand-50: var(--color-honey-50);
+  --color-brand-100: var(--color-honey-100);
+  --color-brand-200: var(--color-honey-200);
+  --color-brand-300: var(--color-honey-300);
+  --color-brand-400: var(--color-honey-400);
+  --color-brand-500: var(--color-honey-500);
+  --color-brand-600: var(--color-honey-600);
+  --color-brand-700: var(--color-honey-700);
+  --color-brand-800: var(--color-honey-800);
+  --color-brand-900: var(--color-honey-900);
+  --color-brand-950: var(--color-honey-950);
+}
+
+:root[data-expecting-theme="baby-blue"] [data-brand="third"] {
+  --color-brand-50: var(--color-iris-50);
+  --color-brand-100: var(--color-iris-100);
+  --color-brand-200: var(--color-iris-200);
+  --color-brand-300: var(--color-iris-300);
+  --color-brand-400: var(--color-iris-400);
+  --color-brand-500: var(--color-iris-500);
+  --color-brand-600: var(--color-iris-600);
+  --color-brand-700: var(--color-iris-700);
+  --color-brand-800: var(--color-iris-800);
+  --color-brand-900: var(--color-iris-900);
+  --color-brand-950: var(--color-iris-950);
+}

@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="1 -11 108 108">
   <!-- The browser tab's icon while Baby Purple is chosen: the stork as one solid shape, white on Baby Purple's
-       fg-brand by day, lilac-700 in src/styles/theme/palette.css.
+       fg-brand by day, heather-700 in src/styles/theme/palette.css.
        Written by scripts/icons.ts (bun run icons) from src/components/loading/storkPaths.ts. -->
-  <rect x="1" y="-11" width="108" height="108" rx="24.75" fill="#76436f"/>
+  <rect x="1" y="-11" width="108" height="108" rx="24.75" fill="#654b7d"/>
   <g transform="translate(55 43) scale(1.1) translate(-55 -43)" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
     <path d="M27 55 L 12 58.5 M30 56.2 L 15.5 62"/>
     <path fill="#fff" d="M15.5 48.5 C 24 43.5, 40 41, 52 41.5 C 57 41.8, 61.5 38.5, 65 33.5 A 6.3 6.3 0 1 1 72.5 38.4 C 68 41, 64.5 45.5, 60.5 50.2 C 52.5 58, 34 59.5, 24 55 C 20.5 53.3, 17.5 50.8, 15.5 48.5 Z"/>

@@ -46,13 +46,19 @@ export function WeekTop() {
           {peeking ? null : <Muted> · {gestationLabel(position.gestationDays)}</Muted>}
         </div>
       </MobileBar>
-      <div className="flex items-center gap-3">
-        <Body className="min-w-0 flex-1 truncate" title={size ? sizeLabel(size) : undefined}>
-          {line}
-        </Body>
-        <div className="size-8 shrink-0">{size?.like ? <SizeIcon like={size.like} className="size-full" /> : null}</div>
+      <div className="relative isolate flex flex-col gap-2">
+        {/* The bar's colour, on down behind the baby to a curve, wider than the screen so it's shallow. */}
+        <div aria-hidden className="absolute -inset-x-4 -top-6 bottom-12 -z-10 overflow-hidden">
+          <div className="absolute inset-y-0 -inset-x-16 rounded-b-[50%_5.5rem] bg-(--expecting-header)" />
+        </div>
+        <div className="flex items-center gap-3">
+          <Body className="min-w-0 flex-1 truncate" title={size ? sizeLabel(size) : undefined}>
+            {line}
+          </Body>
+          <div className="size-8 shrink-0">{size?.like ? <SizeIcon like={size.like} className="size-full" /> : null}</div>
+        </div>
+        <Baby />
       </div>
-      <Baby />
       <PregnancyStrip now={position.week} at={week} />
       <div className="flex flex-wrap items-center justify-between gap-x-4">
         <WeekStepper />

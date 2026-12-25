@@ -28,11 +28,20 @@ export function PillarNav({ layout }: { layout: "tabs" | "bar" }) {
               inactiveProps={{ className: tabs ? "text-fg-subtle" : "text-fg-subtle hover:bg-bg-subtle-hovered hover:text-fg-normal" }}
               className={cn(
                 tabs
-                  ? "flex h-full flex-col items-center justify-center gap-0.5 text-2xs font-medium"
+                  ? "group flex h-full flex-col items-center justify-center gap-0.5 text-2xs font-medium"
                   : "flex min-h-10 items-center gap-2 rounded-full px-3.5 text-sm font-medium whitespace-nowrap"
               )}
             >
-              <Icon aria-hidden size={tabs ? 22 : 17} />
+              {tabs ? (
+                <span
+                  aria-hidden
+                  className="flex h-7 w-12 items-center justify-center rounded-full transition-colors group-aria-[current=page]:bg-bg-brand-subtle-hovered"
+                >
+                  <Icon size={20} />
+                </span>
+              ) : (
+                <Icon aria-hidden size={17} />
+              )}
               {label}
             </Link>
           </li>

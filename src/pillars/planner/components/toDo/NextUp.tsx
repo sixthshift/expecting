@@ -22,7 +22,7 @@ export function NextUp({ entry, size = "lg" }: { entry: ToDo; size?: "md" | "lg"
       <h3 id="next-up" className="text-sm font-semibold text-fg-normal">
         Next up
       </h3>
-      <Card size={size}>
+      <Card size={size} className="border-border-brand-subtle bg-bg-brand-subtle">
         {/* The tick's and the link's rows are tap-high: in by half of that, so the text sits at the card's padding as any card's does. */}
         <div className="-my-2 flex flex-col gap-2">
           <TaskRow task={task} ticked={ticked} action={task.origin === "own" ? <DeleteOwnTask task={task} /> : <SkipButton task={task} />} />
@@ -36,7 +36,7 @@ export function NextUp({ entry, size = "lg" }: { entry: ToDo; size?: "md" | "lg"
               <ItemLink
                 itemId={item.id}
                 aria-label={`Why: ${task.title}`}
-                className="flex min-h-11 w-fit items-center gap-1 text-sm text-fg-subtle hover:text-fg-normal"
+                className="flex min-h-11 w-fit items-center gap-1 text-sm font-medium text-fg-brand hover:text-fg-brand-hovered"
               >
                 Why it matters, and how
                 <ChevronRight aria-hidden size={16} />

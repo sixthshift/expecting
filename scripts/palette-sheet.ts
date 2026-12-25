@@ -27,8 +27,6 @@ for (const line of paletteCss.split("\n")) {
 const hexOf: Record<string, string> = {};
 for (const f of families) for (const s of f.steps) hexOf[`${f.name}-${s.step}`] = s.hex;
 
-const REFERENCE = ["#9dc3e2", "#9dd2d8", "#fadce4", "#ffb5cc", "#e2b9db"];
-
 function lum(hex: string) {
   const [r, g, b] = [1, 3, 5].map((i) => parseInt(hex.slice(i, i + 2), 16) / 255).map((c) => (c <= 0.04045 ? c / 12.92 : ((c + 0.055) / 1.055) ** 2.4));
   return 0.2126 * r! + 0.7152 * g! + 0.0722 * b!;
@@ -59,7 +57,7 @@ for (const [id, name, who] of [
 ] as const) {
   // By day, as the app gets it: the design system's mapping, then base.css's
   // ramps and departures, then the theme's own block, with each role-named
-  // ramp step (`--color-brand-600`) read back to the palette's (`lilac-600`).
+  // ramp step (`--color-brand-600`) read back to the palette's (`heather-600`).
   const own = firstBlock(await Bun.file(new URL(`${id}.css`, THEME_DIR)).text());
   const merged = { ...mapping, ...baseRamps, ...baseLight, ...own };
   const tokens: Record<string, string> = {};
@@ -98,7 +96,7 @@ for (const t of themes)
     used.set(fam, list);
   }
 const SHARED_ROLE: Record<string, string> = {
-  mist: "Neutral, every theme",
+  oat: "Neutral, every theme",
   sea: "Success, every theme",
   peach: "Warning, every theme",
   cherry: "Danger, every theme",
@@ -115,10 +113,9 @@ const familyRows = families
     const cells = f.steps
       .map(({ step, hex }) => {
         const onWhite = contrast(hex, "#ffffff");
-        const ink = onWhite >= contrast(hex, "#1b1a1e") ? "#ffffff" : "#1b1a1e";
-        const isRef = REFERENCE.includes(hex);
+        const ink = onWhite >= contrast(hex, "#1e1916") ? "#ffffff" : "#1e1916";
         const aa = onWhite >= 4.5 ? "AA" : onWhite >= 3 ? "AA large" : "";
-        return `<li class="sw${isRef ? " ref" : ""}"><div class="chip" style="background:${hex};color:${ink}"><span class="step">${step}</span>${isRef ? '<span class="refmark" title="A reference colour">ref</span>' : ""}</div><div class="meta"><code>${hex}</code><span class="cr">${onWhite.toFixed(1)}:1${aa ? ` <b>${aa}</b>` : ""}</span></div></li>`;
+        return `<li class="sw"><div class="chip" style="background:${hex};color:${ink}"><span class="step">${step}</span></div><div class="meta"><code>${hex}</code><span class="cr">${onWhite.toFixed(1)}:1${aa ? ` <b>${aa}</b>` : ""}</span></div></li>`;
       })
       .join("");
     return `<section class="fam" id="fam-${f.name}"><header class="famhead"><h3>${f.name}</h3><p class="kind">${esc(kind ?? "")}</p><p class="note">${esc(note)}</p><ul class="roles">${roles.map((r) => `<li>${esc(r)}</li>`).join("")}</ul></header><div class="scroll"><ol class="steps">${cells}</ol></div></section>`;
@@ -196,20 +193,20 @@ const html = `<!doctype html>
 <style>
 /* Layout: a reference sheet. The families as long strips, 50 to 950; then the three themes side by side, drawn in their own tokens. */
 :root {
-  --ink: #2f2c34;           /* mist-900 */
-  --ink-soft: #706c79;      /* mist-600 */
+  --ink: #352c25;           /* oat-900 */
+  --ink-soft: #7b6b60;      /* oat-600 */
   --ground: #ffffff;
-  --panel: #f7f6fa;         /* mist-50 */
-  --rule: #dddbe2;          /* mist-200 */
-  --accent: #e2b9db;        /* lilac, the reference */
+  --panel: #f9f6f4;         /* oat-50 */
+  --rule: #e2dbd6;          /* oat-200 */
+  --accent: #d0bce5;        /* heather-300 */
   --display: "Bricolage Grotesque", "Avenir Next", system-ui, sans-serif;
   --body: "Nunito Sans", "Segoe UI", system-ui, sans-serif;
   --mono: "JetBrains Mono", ui-monospace, "SF Mono", Menlo, monospace;
 }
 @media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) { color-scheme: dark; --ink: #edecf1; --ink-soft: #aaa7b1; --ground: #1b1a1e; --panel: #2f2c34; --rule: #43414a; }
+  :root:not([data-theme="light"]) { color-scheme: dark; --ink: #f0ece8; --ink-soft: #b3a79e; --ground: #1e1916; --panel: #352c25; --rule: #4b4038; }
 }
-:root[data-theme="dark"] { color-scheme: dark; --ink: #edecf1; --ink-soft: #aaa7b1; --ground: #1b1a1e; --panel: #2f2c34; --rule: #43414a; }
+:root[data-theme="dark"] { color-scheme: dark; --ink: #f0ece8; --ink-soft: #b3a79e; --ground: #1e1916; --panel: #352c25; --rule: #4b4038; }
 
 * { box-sizing: border-box; }
 body { margin: 0;  background: var(--ground); color: var(--ink); font: 400 15px/1.55 var(--body); padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
@@ -222,9 +219,6 @@ p { margin: 0; }
 code { font-family: var(--mono); font-size: 12px; }
 .intro { display: flex; flex-direction: column; gap: 12px; max-width: 68ch; }
 .intro p { color: var(--ink-soft); }
-.refs { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 8px; padding: 0; list-style: none; }
-.refs li { display: flex; align-items: center; gap: 8px; padding: 6px 12px 6px 6px; border: 1px solid var(--rule); border-radius: 999px; }
-.refs .dot { width: 22px; height: 22px; }
 .section { display: flex; flex-direction: column; gap: 20px; }
 .section > header { display: flex; flex-direction: column; gap: 6px; max-width: 68ch; }
 .section > header p { color: var(--ink-soft); }
@@ -241,8 +235,6 @@ code { font-family: var(--mono); font-size: 12px; }
 .sw { display: flex; flex-direction: column; gap: 6px; }
 .chip { position: relative; height: 64px; border-radius: 8px; padding: 6px 8px; display: flex; align-items: flex-start; justify-content: space-between; box-shadow: inset 0 0 0 1px rgb(0 0 0 / 0.06); }
 .step { font: 500 12px var(--mono); }
-.sw.ref .chip { outline: 2px solid var(--ink); outline-offset: 2px; }
-.refmark { font: 600 10px var(--body); letter-spacing: 0.06em; text-transform: uppercase; }
 .meta { display: flex; flex-direction: column; gap: 1px; font-variant-numeric: tabular-nums; }
 .cr { font-size: 11px; color: var(--ink-soft); }
 .cr b { font-weight: 600; color: var(--ink); }
@@ -281,8 +273,7 @@ footer { color: var(--ink-soft); font-size: 13px; }
 <div class="wrap">
   <header class="intro">
     <h1>Expecting palette</h1>
-    <p>Every colour the three themes paint with: eight families, each a scale from 50 to 950. The five reference colours sit on the step their lightness puts them on, outlined below. Steps 600 and darker carry text; the ratio under each swatch is its contrast on white.</p>
-    <ul class="refs">${REFERENCE.map((h) => `<li><span class="dot" style="background:${h}"></span><code>${h.toUpperCase()}</code></li>`).join("")}</ul>
+    <p>Every colour the three themes paint with: twelve families, each a scale from 50 to 950. Steps 600 and darker carry text; the ratio under each swatch is its contrast on white.</p>
   </header>
 
   <section class="section" aria-labelledby="families">

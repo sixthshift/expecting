@@ -6,90 +6,142 @@
  */
 
 :root {
-  /* mist: neutral: a grey with a breath of lilac, so it sits with every theme */
-  --color-mist-50: #f7f6fa;
-  --color-mist-100: #edecf1;
-  --color-mist-200: #dddbe2;
-  --color-mist-300: #c7c4cd;
-  --color-mist-400: #aaa7b1;
-  --color-mist-500: #8c8895;
-  --color-mist-600: #706c79;
-  --color-mist-700: #595661;
-  --color-mist-800: #43414a;
-  --color-mist-900: #2f2c34;
-  --color-mist-950: #1b1a1e;
+  /* oat: neutral: oat by day, cocoa by night, so it's warm under every theme */
+  --color-oat-50: #f9f6f4;
+  --color-oat-100: #f0ece9;
+  --color-oat-200: #e1dbd7;
+  --color-oat-300: #cfc3bb;
+  --color-oat-400: #b3a79e;
+  --color-oat-500: #96877d;
+  --color-oat-600: #7b6b60;
+  --color-oat-700: #62554b;
+  --color-oat-800: #4b4038;
+  --color-oat-900: #352c25;
+  --color-oat-950: #1e1916;
 
-  /* sky: blue, from #9DC3E2: Baby Blue's brand, Baby Purple's first colour */
-  --color-sky-50: #f0f8ff;
-  --color-sky-100: #ddf0ff;
-  --color-sky-200: #c6e0f6;
-  --color-sky-300: #9dc3e2;
-  --color-sky-400: #84afd1;
-  --color-sky-500: #5b91ba;
-  --color-sky-600: #3974a0;
-  --color-sky-700: #285d83;
-  --color-sky-800: #1c4665;
-  --color-sky-900: #0d3149;
-  --color-sky-950: #0a1c2a;
+  /* heather: a greyed purple: Baby Purple's brand */
+  --color-heather-50: #f9f4fe;
+  --color-heather-100: #f0e9f8;
+  --color-heather-200: #e2d7ee;
+  --color-heather-300: #d0bce5;
+  --color-heather-400: #b59ecc;
+  --color-heather-500: #987db4;
+  --color-heather-600: #7d6099;
+  --color-heather-700: #654b7d;
+  --color-heather-800: #4c3760;
+  --color-heather-900: #362446;
+  --color-heather-950: #1f1629;
 
-  /* lagoon: aqua, from #9DD2D8: Baby Blue's second colour */
-  --color-lagoon-50: #e6fcfe;
-  --color-lagoon-100: #d7f3f6;
-  --color-lagoon-200: #bfe5e9;
-  --color-lagoon-300: #9dd2d8;
-  --color-lagoon-400: #77b6bd;
-  --color-lagoon-500: #4699a2;
-  --color-lagoon-600: #127d87;
-  --color-lagoon-700: #00646d;
-  --color-lagoon-800: #004c53;
-  --color-lagoon-900: #00353a;
-  --color-lagoon-950: #031f22;
+  /* dusk: a dusty blue: Baby Blue's brand, Baby Purple's appointments */
+  --color-dusk-50: #eff8fe;
+  --color-dusk-100: #e2eff8;
+  --color-dusk-200: #cbe0ee;
+  --color-dusk-300: #a4cce5;
+  --color-dusk-400: #83b0cc;
+  --color-dusk-500: #5b92b3;
+  --color-dusk-600: #397698;
+  --color-dusk-700: #275e7d;
+  --color-dusk-800: #1a4760;
+  --color-dusk-900: #0a3246;
+  --color-dusk-950: #091d28;
 
-  /* blossom: pink, from #FFB5CC, with #FADCE4 as its 100: Baby Pink's brand, Baby Purple's second colour */
-  --color-blossom-50: #fff3f6;
-  --color-blossom-100: #fadce4;
-  --color-blossom-200: #ffcddb;
-  --color-blossom-300: #ffb5cc;
-  --color-blossom-400: #e08ca8;
-  --color-blossom-500: #ca6489;
-  --color-blossom-600: #af436d;
-  --color-blossom-700: #8f3056;
-  --color-blossom-800: #6e2241;
-  --color-blossom-900: #51132d;
-  --color-blossom-950: #2f0d1a;
+  /* rose: a dusty pink: Baby Pink's brand */
+  --color-rose-50: #fff4f4;
+  --color-rose-100: #fde7e8;
+  --color-rose-200: #f5d3d5;
+  --color-rose-300: #f1b3b8;
+  --color-rose-400: #d8949a;
+  --color-rose-500: #c07078;
+  --color-rose-600: #a4525b;
+  --color-rose-700: #863e47;
+  --color-rose-800: #682d34;
+  --color-rose-900: #4c1b22;
+  --color-rose-950: #2c1114;
 
-  /* lilac: lilac, from #E2B9DB: Baby Pink's second colour, Baby Purple's brand (it sits between blue and pink) */
-  --color-lilac-50: #fff2fd;
-  --color-lilac-100: #fce5f7;
-  --color-lilac-200: #f0d2ea;
-  --color-lilac-300: #e2b9db;
-  --color-lilac-400: #c698bf;
-  --color-lilac-500: #ad75a4;
-  --color-lilac-600: #915789;
-  --color-lilac-700: #76436f;
-  --color-lilac-800: #5a3155;
-  --color-lilac-900: #41203d;
-  --color-lilac-950: #261323;
+  /* mauve: between rose and heather: Baby Pink's appointments */
+  --color-mauve-50: #fbf4f9;
+  --color-mauve-100: #f4e9f1;
+  --color-mauve-200: #e7d7e3;
+  --color-mauve-300: #d9bbd1;
+  --color-mauve-400: #be9eb6;
+  --color-mauve-500: #a37d9a;
+  --color-mauve-600: #87607e;
+  --color-mauve-700: #6e4b66;
+  --color-mauve-800: #54384d;
+  --color-mauve-900: #3c2537;
+  --color-mauve-950: #231620;
 
-  /* sea: success: a sea green, lagoon leaning green */
-  --color-sea-50: #e1fff2;
-  --color-sea-100: #cff8e7;
-  --color-sea-200: #b3ebd4;
-  --color-sea-300: #89d9ba;
-  --color-sea-400: #5dbf9c;
-  --color-sea-500: #00a37b;
+  /* sage: a grey green: Baby Blue's appointments, Baby Pink's keepsakes */
+  --color-sage-50: #f4f9f1;
+  --color-sage-100: #e8efe5;
+  --color-sage-200: #d5e0d0;
+  --color-sage-300: #b9cdae;
+  --color-sage-400: #9bb18f;
+  --color-sage-500: #79946b;
+  --color-sage-600: #5c784d;
+  --color-sage-700: #48603a;
+  --color-sage-800: #35492a;
+  --color-sage-900: #23331a;
+  --color-sage-950: #151e0f;
+
+  /* clay: terracotta, paled: keepsakes in Baby Purple and Baby Blue */
+  --color-clay-50: #fff4ef;
+  --color-clay-100: #fde8df;
+  --color-clay-200: #f5d5c6;
+  --color-clay-300: #f0b79c;
+  --color-clay-400: #d8987b;
+  --color-clay-500: #bf7551;
+  --color-clay-600: #a4562f;
+  --color-clay-700: #87421e;
+  --color-clay-800: #683013;
+  --color-clay-900: #4c1e04;
+  --color-clay-950: #2c1206;
+
+  /* honey: a soft gold: reading, in every theme */
+  --color-honey-50: #fdf6e9;
+  --color-honey-100: #f6ebd8;
+  --color-honey-200: #f7e6c7;
+  --color-honey-300: #eccc93;
+  --color-honey-400: #d2af6c;
+  --color-honey-500: #ad8329;
+  --color-honey-600: #8f6700;
+  --color-honey-700: #725200;
+  --color-honey-800: #573d00;
+  --color-honey-900: #3d2a00;
+  --color-honey-950: #261800;
+
+  /* iris: a blue going purple: Baby Blue's third trimester */
+  --color-iris-50: #f6f6fe;
+  --color-iris-100: #ecebf7;
+  --color-iris-200: #dbdaed;
+  --color-iris-300: #c3c1e4;
+  --color-iris-400: #a7a4ca;
+  --color-iris-500: #8885b1;
+  --color-iris-600: #6c6896;
+  --color-iris-700: #56527b;
+  --color-iris-800: #413d5f;
+  --color-iris-900: #2d2a45;
+  --color-iris-950: #1a1828;
+
+  /* sea: success: a sea green */
+  --color-sea-50: #edfbf5;
+  --color-sea-100: #def3ea;
+  --color-sea-200: #c4e5d7;
+  --color-sea-300: #96d6bd;
+  --color-sea-400: #71bb9f;
+  --color-sea-500: #3e9f7f;
   --color-sea-600: #008262;
   --color-sea-700: #00684e;
   --color-sea-800: #004f3a;
   --color-sea-900: #003728;
   --color-sea-950: #002116;
 
-  /* peach: warning: a soft apricot, the one warm hue the pastels needed */
+  /* peach: warning: an apricot, stronger than clay or honey */
   --color-peach-50: #fff5ec;
   --color-peach-100: #ffe8d5;
-  --color-peach-200: #ffd3ad;
-  --color-peach-300: #f8b67c;
-  --color-peach-400: #e19650;
+  --color-peach-200: #f9d5b7;
+  --color-peach-300: #f7b67d;
+  --color-peach-400: #df9753;
   --color-peach-500: #c87200;
   --color-peach-600: #a15b00;
   --color-peach-700: #814800;
@@ -97,13 +149,13 @@
   --color-peach-900: #462400;
   --color-peach-950: #2c1400;
 
-  /* cherry: danger: a deep rose-red, clearly apart from blossom */
+  /* cherry: danger: a deep rose-red, clearly apart from rose */
   --color-cherry-50: #fff4f3;
   --color-cherry-100: #ffe6e5;
   --color-cherry-200: #ffcfcd;
   --color-cherry-300: #ffacab;
   --color-cherry-400: #ff7a7e;
-  --color-cherry-500: #f82b4b;
+  --color-cherry-500: #f4374f;
   --color-cherry-600: #cf0035;
   --color-cherry-700: #a70029;
   --color-cherry-800: #81001d;

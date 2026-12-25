@@ -3,7 +3,7 @@
 // changing the stork or the palette; the files in public/ are its output, not edited by hand.
 //
 //   icon.svg, icon-192.png, icon-512.png  the installed app's icon: the stork, white, on a
-//                                         tile from sky 400 to blossom 400, the same for
+//                                         tile from dusk 400 to rose 400, the same for
 //                                         everyone whatever the theme
 //   icon-maskable-512.png                 the same, full-bleed, the bird smaller to keep within
 //                                         the middle 80% a launcher's mask always shows
@@ -25,8 +25,8 @@ function colour(name: string): string {
   return found[1];
 }
 
-const FROM = colour("sky-400");
-const TO = colour("blossom-400");
+const FROM = colour("dusk-400");
+const TO = colour("rose-400");
 
 /** The square the bird sits in: its own box, about 100 units, centred on the bird. */
 const BOX = { x: 1, y: -11, size: 108 };
@@ -94,7 +94,7 @@ const ROUNDED = 24.75; // the tile's corners, as the old icon's 5.5 in 24
 const icon: Tile = { fill: "gradient", radius: ROUNDED, scale: 1, stroke: 3.8, look: "line", note: "" };
 const app = svg({
   ...icon,
-  note: "The installed app's icon, the same for everyone whatever the theme: the stork,\n       white on a tile from sky 400 to blossom 400 (src/styles/theme/palette.css).",
+  note: "The installed app's icon, the same for everyone whatever the theme: the stork,\n       white on a tile from dusk 400 to rose 400 (src/styles/theme/palette.css).",
 });
 const fullBleed = (scale: number, note: string) => svg({ ...icon, radius: 0, scale, note });
 const favicon = (brand: string, theme: string) =>
@@ -109,9 +109,9 @@ const favicon = (brand: string, theme: string) =>
 
 const pub = (file: string) => new URL(`../public/${file}`, import.meta.url);
 await Bun.write(pub("icon.svg"), app);
-await Bun.write(pub("favicon.svg"), favicon("lilac-700", "Baby Purple"));
-await Bun.write(pub("favicon-baby-blue.svg"), favicon("sky-700", "Baby Blue"));
-await Bun.write(pub("favicon-baby-pink.svg"), favicon("blossom-700", "Baby Pink"));
+await Bun.write(pub("favicon.svg"), favicon("heather-700", "Baby Purple"));
+await Bun.write(pub("favicon-baby-blue.svg"), favicon("dusk-700", "Baby Blue"));
+await Bun.write(pub("favicon-baby-pink.svg"), favicon("rose-700", "Baby Pink"));
 
 const pngs: [file: string, size: number, art: string][] = [
   ["icon-192.png", 192, app],

@@ -9,7 +9,7 @@ const LAYERS = [
 ] as const;
 
 /**
- * Where the baby is: a soft round in the theme's colour, the placenta on its
+ * Where the baby is: a soft round, lit warm in the middle and the theme's colour at its wall, the placenta on its
  * wall where the cord lands (`placenta`, how grown, 0 to 1; which wall is
  * different for everyone). What's drawn in it goes inside, in its 500 × 500.
  */
@@ -17,9 +17,9 @@ export function Womb({ placenta, children }: { placenta: number; children?: Reac
   return (
     <svg viewBox="0 0 500 500" aria-hidden className="absolute inset-0 size-full">
       <defs>
-        <radialGradient id="womb" cx="42%" cy="36%" r="70%">
-          <stop offset="0" stopColor="var(--expecting-page)" />
-          <stop offset="1" stopColor="var(--bg-brand-subtle)" />
+        <radialGradient id="womb" cx="44%" cy="40%" r="64%">
+          <stop offset="0.1" stopColor="var(--expecting-glow)" />
+          <stop offset="1" stopColor="var(--expecting-glow-edge)" />
         </radialGradient>
         <clipPath id="womb-wall">
           <path d={WALL} />

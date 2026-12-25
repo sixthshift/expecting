@@ -3,7 +3,7 @@ import { Card } from "@sixthshift/design-system/card";
 import { Muted } from "@sixthshift/design-system/muted";
 import { ProgressBar } from "@sixthshift/design-system/progress-bar";
 import { Link } from "@tanstack/react-router";
-import { ChevronRight } from "lucide-react";
+import { ChevronRight, ListChecks } from "lucide-react";
 import { useChecklistQuery } from "../../../../api/rpc/checklist";
 import { standing } from "../../../../lib/planner/views";
 import { usePlannerPage } from "../../contexts/PlannerPageContext";
@@ -31,7 +31,7 @@ export function OverviewToDo() {
   const also = now === null ? [] : plan.now.slice(0, ALSO);
   const coming = now === null ? 0 : plan.now.length - also.length + plan.ahead.filter((a) => a.week <= now + SOON_WEEKS).length;
   return (
-    <Part id="overview-todo" title="To do" to="/planner/todo" more="All of To do">
+    <Part id="overview-todo" title="To do" icon={ListChecks} to="/planner/todo" more="All of To do">
       {left + done > 0 ? (
         <div className="flex max-w-md flex-col gap-1">
           <ProgressBar completed={done} total={left + done} showFraction={false} label="Done so far" />

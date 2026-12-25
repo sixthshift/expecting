@@ -1,5 +1,6 @@
 import { Muted } from "@sixthshift/design-system/muted";
 import { Link } from "@tanstack/react-router";
+import { ShoppingBag } from "lucide-react";
 import { SHOPPING } from "../../../../lib/planner/lists/builtIn";
 import { leftSaying } from "../../../../lib/planner/lists/summaries";
 import { useListSummary } from "../../features/lists/hooks/useLines";
@@ -14,7 +15,7 @@ export function OverviewShopping() {
   const list = useListSummary(SHOPPING);
 
   return (
-    <Part id="shopping" title="Shopping" to="/planner/shopping" more="The whole list">
+    <Part id="shopping" title="Shopping" icon={ShoppingBag} tone="keep" to="/planner/shopping" more="The whole list">
       {list ? (
         <Link to="/planner/shopping" className="group flex flex-col gap-2">
           <span className="flex items-center justify-between gap-3">
@@ -42,10 +43,10 @@ function Bar({ got, arranged, total }: { got: number; arranged: number; total: n
     <span
       role="img"
       aria-label={`${got} of ${total} got${arranged ? `, ${arranged} arranged` : ""}`}
-      className="flex h-1.5 overflow-hidden rounded-full bg-bg-subtle"
+      className="flex h-2 overflow-hidden rounded-full bg-bg-brand-subtle-hovered"
     >
-      <span className="bg-bg-brand-strong" style={{ width: `${(got / total) * 100}%` }} />
-      <span className="bg-bg-brand" style={{ width: `${(arranged / total) * 100}%` }} />
+      <span className="bg-(--expecting-mark)" style={{ width: `${(got / total) * 100}%` }} />
+      <span className="bg-(--expecting-mark) opacity-50" style={{ width: `${(arranged / total) * 100}%` }} />
     </span>
   );
 }

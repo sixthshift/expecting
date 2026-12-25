@@ -1,5 +1,5 @@
 import { Caption } from "@sixthshift/design-system/caption";
-import { cn } from "@sixthshift/design-system/utils";
+import { BookOpen, CalendarClock, Heart, ListChecks, MessageCircleQuestion, Sun } from "lucide-react";
 import { useRef, useState } from "react";
 import { useAppointmentsQuery } from "../../../../api/rpc/appointments";
 import { useChecklistQuery } from "../../../../api/rpc/checklist";
@@ -11,6 +11,7 @@ import { usePhotosQuery } from "../../../../api/rpc/photos";
 import { useQuestionsQuery } from "../../../../api/rpc/questions";
 import { useSettingsQuery } from "../../../../api/rpc/settings";
 import { CollapsibleCard } from "../../../../components/CollapsibleCard";
+import type { Tone } from "../../../../components/IconChip";
 import type { OneThing } from "../../../../lib/home/oneThing";
 import { askedWeeks } from "../../../../lib/home/timelineWeeks";
 import { isOwn, latestOn } from "../../../../lib/journal/feelings";
@@ -97,17 +98,25 @@ export function AtAGlance({ shown }: { shown: OneThing["kind"] }) {
   return (
     <div className="flex flex-col gap-4">
       <div className="grid grid-cols-3 gap-2">
-        <Hub label="To do" count={toDo.length} sub={late > 0 ? `${late} late` : "now"} tone="brand" onClick={() => go("do")} />
-        <Hub label="To keep" count={toKeep} sub="for the Journal" tone="warm" onClick={() => go("keep")} />
-        <Hub label="To read" count={toRead.length} sub="this week" onClick={() => go("read")} />
+        <Hub label="To do" count={toDo.length} sub={late > 0 ? `${late} late` : "now"} onClick={() => go("do")} />
+        <Hub label="To keep" count={toKeep} sub="for the Journal" tone="keep" onClick={() => go("keep")} />
+        <Hub label="To read" count={toRead.length} sub="this week" tone="read" onClick={() => go("read")} />
       </div>
 
       <div className="flex flex-col gap-2">
-        <CollapsibleCard {...fold("do")} title="To do" summary={andMore(toDo.map((t) => t.task.title)) || "Nothing right now"} quietHeading>
+        <CollapsibleCard
+          {...fold("do")}
+          icon={<ListChecks size={16} />}
+          title="To do"
+          summary={andMore(toDo.map((t) => t.task.title)) || "Nothing right now"}
+          quietHeading
+        >
           <ToDoNow />
         </CollapsibleCard>
         <CollapsibleCard
           {...fold("keep")}
+          icon={<Heart size={16} />}
+          tone="keep"
           title="To keep"
           summary={
             [checkIn ? "How are you today?" : null, ...firstsNow.map((f) => f.title), ...places.map(() => "a place ready")]
@@ -120,18 +129,33 @@ export function AtAGlance({ shown }: { shown: OneThing["kind"] }) {
           <KeepNow />
           <WeeklyCard />
         </CollapsibleCard>
-        <CollapsibleCard {...fold("read")} title="To read" summary={andMore(toRead.map((i) => i.title)) || "The week's heads-up"} quietHeading>
+        <CollapsibleCard
+          {...fold("read")}
+          icon={<BookOpen size={16} />}
+          tone="read"
+          title="To read"
+          summary={andMore(toRead.map((i) => i.title)) || "The week's heads-up"}
+          quietHeading
+        >
           <WorthKnowing brief />
           <HeadsUp />
         </CollapsibleCard>
         {shown === "read" || days.length === 0 ? null : (
-          <CollapsibleCard {...fold("today")} title="Today's read" summary={days[opening]?.read?.title ?? days[opening]?.note?.title ?? ""}>
+          <CollapsibleCard
+            {...fold("today")}
+            icon={<Sun size={16} />}
+            tone="read"
+            title="Today's read"
+            summary={days[opening]?.read?.title ?? days[opening]?.note?.title ?? ""}
+          >
             <DayByDay />
           </CollapsibleCard>
         )}
         {coming.length > 0 || appointment ? (
           <CollapsibleCard
             {...fold("coming")}
+            icon={<CalendarClock size={16} />}
+            tone="appointments"
             title="Coming up"
             summary={[
               appointment ? `${appointment.title}, ${appointmentSoon(appointment, today)?.toLowerCase()}` : null,
@@ -148,7 +172,14 @@ export function AtAGlance({ shown }: { shown: OneThing["kind"] }) {
           </CollapsibleCard>
         ) : null}
         {asked.length > 0 ? (
-          <CollapsibleCard {...fold("asked")} title="Asked this week" summary={andMore(asked.map((q) => q.text))} quietHeading>
+          <CollapsibleCard
+            {...fold("asked")}
+            icon={<MessageCircleQuestion size={16} />}
+            tone="read"
+            title="Asked this week"
+            summary={andMore(asked.map((q) => q.text))}
+            quietHeading
+          >
             <AskedThatWeek />
           </CollapsibleCard>
         ) : null}
@@ -163,19 +194,13 @@ function andMore(titles: readonly string[]): string {
 }
 
 /** One kind of what's now as a number, opening its fold. */
-function Hub({ label, count, sub, tone, onClick }: { label: string; count: number; sub: string; tone?: "brand" | "warm"; onClick: () => void }) {
+function Hub({ label, count, sub, tone, onClick }: { label: string; count: number; sub: string; tone?: Tone; onClick: () => void }) {
   return (
     <button
       type="button"
       onClick={onClick}
-      className={cn(
-        "flex min-h-11 flex-col items-start rounded-xl border px-3 py-2.5 text-left",
-        tone === "brand"
-          ? "border-border-brand bg-bg-brand-subtle"
-          : tone === "warm"
-            ? "border-border-warning bg-bg-warning-subtle"
-            : "border-border-subtle bg-bg-normal"
-      )}
+      data-brand={tone}
+      className="flex min-h-11 flex-col items-start rounded-xl border border-border-brand-subtle bg-bg-brand-subtle px-3 py-2.5 text-left"
     >
       <span className="text-2xs font-semibold tracking-widest text-fg-subtle uppercase">{label}</span>
       <span className="font-display text-2xl leading-tight font-semibold text-fg-strong">{count}</span>

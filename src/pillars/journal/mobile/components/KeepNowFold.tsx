@@ -1,3 +1,4 @@
+import { Heart } from "lucide-react";
 import { useState } from "react";
 import { useFirstsQuery } from "../../../../api/rpc/firsts";
 import { usePapersQuery } from "../../../../api/rpc/papers";
@@ -27,8 +28,17 @@ export function KeepNowFold() {
     " · "
   );
   return (
-    <CollapsibleCard title="To keep" summary={summary} open={open} onToggle={() => setOpen((o) => !o)} className="bg-bg-warning-subtle">
-      <KeepNow />
-    </CollapsibleCard>
+    <div data-brand="keep">
+      <CollapsibleCard
+        icon={<Heart size={16} />}
+        title="To keep"
+        summary={summary}
+        open={open}
+        onToggle={() => setOpen((o) => !o)}
+        className="border-border-brand-subtle bg-bg-brand-subtle"
+      >
+        <KeepNow />
+      </CollapsibleCard>
+    </div>
   );
 }

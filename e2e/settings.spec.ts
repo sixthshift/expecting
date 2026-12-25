@@ -38,8 +38,9 @@ test("a phone in dark mode opens dark, and the switch on this phone keeps its ch
   await page.goto("/settings/appearance", { waitUntil: "domcontentloaded" });
   expect(await mode()).toBe("dark");
   await page.waitForLoadState("networkidle");
-  expect(await page_()).toBe("rgb(21, 19, 24)");
-  await expect(page.locator('meta[name="theme-color"]')).toHaveAttribute("content", "#151318");
+  expect(await page_()).toBe("rgb(27, 21, 22)");
+  // The phone's own bar carries on the coloured header under it.
+  await expect(page.locator('meta[name="theme-color"]')).toHaveAttribute("content", "#3b3046");
 
   // Chosen by hand, it holds against the phone, and over a reload.
   await page.getByRole("radio", { name: "Light" }).click();
@@ -53,9 +54,9 @@ test("a phone in dark mode opens dark, and the switch on this phone keeps its ch
   await expect.poll(mode).toBe("dark");
   await page.goto("/settings/pregnancy", { waitUntil: "networkidle" });
   await page.getByRole("radio", { name: "Boy" }).click();
-  await expect.poll(page_).toBe("rgb(15, 20, 25)");
+  await expect.poll(page_).toBe("rgb(23, 23, 22)");
   await page.getByRole("radio", { name: "Don't know / surprise" }).click();
-  await expect.poll(page_).toBe("rgb(21, 19, 24)");
+  await expect.poll(page_).toBe("rgb(27, 21, 22)");
 
   await page.goto("/settings/appearance", { waitUntil: "networkidle" });
   await page.getByRole("radio", { name: "System" }).click();

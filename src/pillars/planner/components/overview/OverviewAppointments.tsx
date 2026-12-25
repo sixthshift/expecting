@@ -1,7 +1,7 @@
 import { Button } from "@sixthshift/design-system/button";
 import { Muted } from "@sixthshift/design-system/muted";
 import { Link } from "@tanstack/react-router";
-import { ChevronRight } from "lucide-react";
+import { CalendarClock, ChevronRight } from "lucide-react";
 import { useQuestionsQuery } from "../../../../api/rpc/questions";
 import { todayISO } from "../../../../lib/dates";
 import { when } from "../../../../lib/labels";
@@ -25,7 +25,7 @@ export function OverviewAppointments() {
   const { adding, button, form } = useAdding();
   const today = todayISO();
   return (
-    <Part id="overview-appointments" title="Appointments" to="/planner/appointments" more="All" action={button}>
+    <Part id="overview-appointments" title="Appointments" icon={CalendarClock} tone="appointments" to="/planner/appointments" more="All" action={button}>
       {form}
       {next ? (
         <>

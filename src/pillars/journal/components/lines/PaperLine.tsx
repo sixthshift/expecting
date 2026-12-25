@@ -1,6 +1,7 @@
 import { Muted } from "@sixthshift/design-system/muted";
 import { FileText } from "lucide-react";
 import { useState } from "react";
+import { IconChip } from "../../../../components/IconChip";
 import { PAPER_KIND_LABEL } from "../../../../lib/journal/papers";
 import type { StoryItem } from "../../../../lib/journal/story/items";
 import { PaperViewer } from "../../features/papers/components/PaperViewer";
@@ -13,7 +14,9 @@ export function PaperLine({ item }: { item: Extract<StoryItem, { kind: "paper" }
     <>
       <Opens label={`Open: ${item.paper.title}`} onOpen={() => setOpen(true)}>
         <span className="flex items-center gap-2 text-fg-normal">
-          <FileText aria-hidden size={16} className="text-fg-brand" />
+          <IconChip tone="appointments" size="small">
+            <FileText size={16} />
+          </IconChip>
           <span className="text-fg-strong">{item.paper.title}</span>
           <Muted>{PAPER_KIND_LABEL[item.paper.kind]}</Muted>
         </span>

@@ -1,5 +1,6 @@
 // A check-in: how, and your own words only on your phone.
 
+import { IconChip } from "../../../../components/IconChip";
 import { isOwn, STEP_LABEL } from "../../../../lib/journal/feelings";
 import type { StoryItem } from "../../../../lib/journal/story/items";
 import { Face } from "../../features/feelings/components/Face";
@@ -12,9 +13,9 @@ export function FeelingLine({ item }: { item: Extract<StoryItem, { kind: "feelin
   const words = isOwn(feeling) ? [...feeling.words, feeling.note].filter(Boolean).join(", ") : null;
   return (
     <p className="flex items-center gap-2 py-1 text-fg-normal">
-      <span className="text-fg-brand">
+      <IconChip tone="read" size="small">
         <Face step={feeling.step} size={16} />
-      </span>
+      </IconChip>
       <span>
         Felt {STEP_LABEL[feeling.step].toLowerCase()}
         {words ? <span>: {words}</span> : null}

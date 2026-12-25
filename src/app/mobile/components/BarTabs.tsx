@@ -23,7 +23,7 @@ export function BarTabs({ label, tabs }: { label: string; tabs: readonly BarTab[
     if (nav.current && tab) nav.current.scrollLeft = tab.offsetLeft - nav.current.offsetLeft - 16;
   }, [open]);
   return (
-    <nav ref={nav} aria-label={label} className="scrollbar-none -mb-px flex gap-5 overflow-x-auto pr-2 print:hidden">
+    <nav ref={nav} aria-label={label} className="scrollbar-none flex gap-5 overflow-x-auto pr-2 print:hidden">
       {tabs.map((tab) => (
         <Link
           key={tab.label}

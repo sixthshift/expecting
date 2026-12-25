@@ -71,7 +71,7 @@ export function AppointmentCard({ appointment, size = "sm" }: { appointment: App
   }
 
   return (
-    <Card size={size}>
+    <Card size={size} data-brand="appointments" className={size === "md" ? "border-border-brand-subtle bg-bg-brand-subtle" : undefined}>
       <div className="flex items-start gap-2">
         <div className="flex flex-1 flex-col gap-0.5">
           <p className={size === "md" ? "font-display text-lg font-semibold text-fg-strong" : "font-medium text-fg-strong"}>{appointment.title}</p>

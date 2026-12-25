@@ -5,6 +5,7 @@ import { Link } from "@tanstack/react-router";
 import { CalendarClock, ChevronRight, MapPin } from "lucide-react";
 import { useAppointmentsQuery } from "../../../../../api/rpc/appointments";
 import { useQuestionsQuery } from "../../../../../api/rpc/questions";
+import { IconChip } from "../../../../../components/IconChip";
 import { todayISO } from "../../../../../lib/dates";
 import { when } from "../../../../../lib/labels";
 import { APPOINTMENT_WHEN, appointmentSoon, nextAppointment } from "../../../../../lib/planner/appointments";
@@ -24,29 +25,31 @@ export function NextAppointment() {
   const soon = next ? appointmentSoon(next, today) : null;
   if (!next || !soon) return null;
   return (
-    <section aria-labelledby="next-appointment" className="flex flex-col gap-2">
+    <section aria-labelledby="next-appointment" data-brand="appointments" className="flex flex-col gap-2">
       <h2 id="next-appointment" className="text-sm font-semibold text-fg-normal">
         {soon === "Today" ? "Appointment today" : "Next appointment"}
       </h2>
-      <Card size="sm" className="flex flex-col gap-1">
-        <p className="flex items-center gap-2 font-display text-lg font-semibold text-fg-strong">
-          <CalendarClock aria-hidden size={18} className="shrink-0 text-fg-brand" />
-          {next.title}
-        </p>
-        <Body className="pl-6.5">
-          {soon === "Today" || soon === "Tomorrow" ? `${soon} · ` : null}
-          {when(next.day, next.time, today, APPOINTMENT_WHEN)}
-        </Body>
-        {next.place ? (
-          <Muted as="p" className="flex items-center gap-1 pl-6.5">
-            <MapPin aria-hidden size={14} className="shrink-0" />
-            {next.place}
-          </Muted>
-        ) : null}
-        <Link to="/planner/questions" className="-mb-2 flex min-h-11 items-center gap-1 pl-6.5 text-sm text-fg-subtle hover:text-fg-normal">
-          {waiting === 0 ? "No questions for it yet" : waiting === 1 ? "1 question to ask" : `${waiting} questions to ask`}
-          <ChevronRight aria-hidden size={16} />
-        </Link>
+      <Card size="sm" className="flex gap-3 border-border-brand-subtle bg-bg-brand-subtle">
+        <IconChip>
+          <CalendarClock size={18} />
+        </IconChip>
+        <div className="flex min-w-0 flex-1 flex-col gap-1">
+          <p className="pt-1 font-display text-lg font-semibold text-fg-strong">{next.title}</p>
+          <Body>
+            {soon === "Today" || soon === "Tomorrow" ? `${soon} · ` : null}
+            {when(next.day, next.time, today, APPOINTMENT_WHEN)}
+          </Body>
+          {next.place ? (
+            <Muted as="p" className="flex items-center gap-1">
+              <MapPin aria-hidden size={14} className="shrink-0" />
+              {next.place}
+            </Muted>
+          ) : null}
+          <Link to="/planner/questions" className="-mb-2 flex min-h-11 items-center gap-1 text-sm font-medium text-fg-brand hover:text-fg-brand-hovered">
+            {waiting === 0 ? "No questions for it yet" : waiting === 1 ? "1 question to ask" : `${waiting} questions to ask`}
+            <ChevronRight aria-hidden size={16} />
+          </Link>
+        </div>
       </Card>
     </section>
   );

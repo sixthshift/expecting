@@ -1,35 +1,55 @@
 # Look and motion
 
-Much of Expecting is read at night, by tired people, about something that matters to them. So it's pale and quiet. Colour is used for the thing you can act on, and hardly anywhere else. Nothing bounces, nothing celebrates, and red is kept for things that really are urgent.
+Much of Expecting is read at night, by tired people, about something that matters to them. So it should feel like a warm room: oat and cream, dusty colours, a lamp on. Colour says what kind of thing you're looking at. Nothing bounces, nothing celebrates, and red is kept for things that really are urgent.
 
 The buttons, cards and fields come from a separate library, `@sixthshift/design-system`. This page covers what Expecting adds: its colours, its stork and how things move.
 
 ## Theme
 
-One question decides the colours: a boy, a girl, or don't know. The answers give Baby Blue, Baby Pink and Baby Purple. Purple also covers keeping it a surprise, since a pink screen on the bus would give the game away.
+One question decides the colours: a boy, a girl, or don't know. The answers give Baby Blue, Baby Pink and Baby Purple. Purple also covers keeping it a surprise, since a pink screen on the bus would give the game away. That's why its purple is a greyed heather: a lilac, filling the top of a screen, reads as pink.
+
+### What each colour is for
+
+Each theme has a main colour, for headers, buttons and things to do. Beside it are three more, and each means one kind of thing wherever you meet it.
+
+| | Main | Appointments | What's kept | Reading and questions |
+|---|---|---|---|---|
+| Baby Purple | heather | dusk | clay | honey |
+| Baby Blue | dusk | sage | clay | honey |
+| Baby Pink | rose | mauve | sage | honey |
+
+The strip has a colour for each trimester too. `tones.css` holds all of this. To put something in one of these colours, set `data-brand="keep"` on it, or give `IconChip` a `tone`. Everything inside then takes that colour, from the same names it always used.
+
+### Cosy, not crayon
+
+The first try at more colour used clean, bright pastels, all as strong as each other. It looked like a box of crayons. Three things fixed it, and undoing any of them brings the crayons back:
+
+- **Dusty.** Each colour has little chroma, and most lean warm. The recipe in `scripts/palette.ts` says where the limit is.
+- **Warm underneath.** Pages are oat, cards are cream and text is cocoa. There's no pure white and no blue-grey.
+- **One large field.** The header is the only big area of colour. After that it's an icon, a bar, or a single tinted card. A grid of tiles stays cream, with the colour in the icons.
 
 ### From a colour to a button
 
 A colour goes through three steps before you see it, and knowing them tells you where to make a change.
 
 1. **The palette** (`palette.css`) is the raw colours, each in eleven steps from pale to dark. `bun run palette` generates it, so never edit it by hand. It also writes `docs/palette.html`, which shows everything at once.
-2. **The theme** (`base.css` and the three `baby-*.css`) says which palette colour plays which part. In Baby Blue, sky is the *brand*. Mist is the *neutral* in all three.
+2. **The theme** (`base.css` and the three `baby-*.css`) says which palette colour plays which part. In Baby Blue, dusk is the *brand*. Oat is the *neutral* in all three.
 3. **The design system** turns those parts into names for uses, such as `--fg-subtle` for quiet text.
 
-Components use only the third kind. If a component named `sky` directly, it would stay blue in a purple theme, and might vanish in the dark.
+Components use only the third kind. If a component named `dusk` directly, it would stay blue in a purple theme, and might vanish in the dark.
 
 To try a different blue, change the palette's recipe. To make quiet text darker everywhere, change `base.css`. To change one button, ask whether it should really be different from every other.
 
 ### Light and dark
 
-The colour belongs to the household, and light or dark to each phone. Dark matters more here than in most apps, because so much happens at night beside somebody asleep. In the dark, the pastels become the fills, with dark text on them, and surfaces get lighter as they come forward.
+The colour belongs to the household, and light or dark to each phone. Dark matters more here than in most apps, because so much happens at night beside somebody asleep. In the dark, the pastels become the fills, with dark text on them, and surfaces get lighter as they come forward. A tinted panel is always the theme's own deep shade, whatever it's for, because a dark honey or clay panel looks like mud. Its icon keeps the colour.
 
 All six combinations are checked by `test/styles/theme/contrast.test.ts`: 4.5 to 1 for text, 3 to 1 for marks that mean something. If you change a colour and it fails, somebody couldn't have read it.
 
 ### Small conventions
 
-- **Colour is an accent.** Don't fill a panel with it, and don't put a coloured stripe down one side of a box. A box has an outline all the way round, or none.
-- **Use the pieces that exist:** `Card` for a box, `Muted` for quiet text, `Caption` for small print, `SectionTitle` for a label above a group.
+- **Tint one thing at a time.** The next task, the next appointment or a letter can be on a tint. Two tinted cards together compete. Don't put a coloured stripe down one side of a box. A box has an outline all the way round, or none.
+- **Use the pieces that exist:** `Card` for a box, `IconChip` for an icon on a round of colour, `Muted` for quiet text, `Caption` for small print, `SectionTitle` for a label above a group.
 - **Text comes in set sizes.** There's one below the smallest, `text-2xs`, only for labels that must fit a tight space.
 - **A form's buttons are `FormActions`.** In a window the main one is at the bottom right, and on a page it's under the fields at the left. It works out which.
 - **Headings are in the serif, Fraunces.** Everything else is Figtree.

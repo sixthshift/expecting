@@ -24,7 +24,7 @@ export function MobileCorner() {
       </Link>
       <Link to="/settings" aria-label="Settings" className="flex size-11 shrink-0 items-center justify-center rounded-md text-fg-subtle">
         {me ? (
-          <span aria-hidden className="flex size-8 items-center justify-center rounded-full bg-bg-brand-subtle text-sm font-semibold text-fg-brand">
+          <span aria-hidden className="flex size-8 items-center justify-center rounded-full bg-bg-normal text-sm font-semibold text-fg-brand">
             {me.name.slice(0, 1)}
           </span>
         ) : (

@@ -42,19 +42,21 @@ const MODE_STORAGE_KEY = "theme";
 export const THEME_BOOT_SCRIPT = `try{var d=document.documentElement,t=localStorage.getItem(${JSON.stringify(THEME_STORAGE_KEY)});if(t==="baby-blue"||t==="baby-pink"||t==="baby-purple")d.dataset.expectingTheme=t}catch(e){}try{var m=JSON.parse(localStorage.getItem(${JSON.stringify(MODE_STORAGE_KEY)})||'"system"');if(m!=="light"&&m!=="dark")m=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";d.dataset.theme=m}catch(e){}`;
 
 /**
- * Point the phone's bar (`<meta name="theme-color">`) at the page as it is
- * drawn now, so the status bar matches it in either mode and any theme.
+ * Point the phone's bar (`<meta name="theme-color">`) at what's under it now,
+ * so the status bar matches it in either mode and any theme: the coloured
+ * header on a phone, the page on a desktop.
  */
 export function paintThemeColour(): void {
-  const page = getComputedStyle(document.documentElement).getPropertyValue("--expecting-page").trim();
-  if (!page) return;
+  const top = document.documentElement.dataset.layout === "mobile" ? "--expecting-header" : "--expecting-page";
+  const colour = getComputedStyle(document.documentElement).getPropertyValue(top).trim();
+  if (!colour) return;
   let meta = document.querySelector<HTMLMetaElement>('meta[name="theme-color"]');
   if (!meta) {
     meta = document.createElement("meta");
     meta.name = "theme-color";
     document.head.append(meta);
   }
-  meta.content = page;
+  meta.content = colour;
 }
 
 /**

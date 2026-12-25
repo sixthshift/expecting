@@ -1,14 +1,13 @@
 // Generates src/styles/theme/palette.css: a 50–950 scale for every colour family the
-// three Expecting themes paint with, from a handful of anchors.
+// three Expecting themes paint with, from a hue and a chroma each.
 //
 //   bun run palette
 //
-// The anchors are the five colours of the reference palette (#9DC3E2, #9DD2D8,
-// #FADCE4, #FFB5CC, #E2B9DB). Each lands, exactly, on the step whose lightness
-// it already has; the rest of its scale is built around it in OKLCH, so steps
-// are perceptually even and keep the anchor's hue. Families with no anchor (the
-// neutral, success, warning, danger) are given a hue and a chroma chosen to sit
-// with the pastels. To rework the colours, change the spec below and rerun.
+// Each family is a hue and a chroma: how much colour it has. The rest of the
+// scale is built from those in OKLCH, so steps are perceptually even and keep
+// the hue. The colours are dusty on purpose, and lean warm: wool, clay, honey,
+// lamplight. A chroma much past 0.08 starts to read as a crayon. To rework the
+// colours, change the spec below and rerun.
 //
 // It also prints a contrast report: which steps can carry text on white, and
 // which can take white text — the pastels themselves cannot — and, for the dark
@@ -33,17 +32,22 @@ const LIGHTNESS: Record<Step, number> = {
   950: 0.22,
 };
 
-type Spec = { note: string } & ({ anchor: string; pins?: Partial<Record<Step, string>> } | { hue: number; chroma: number });
+/** `glow`: how much lighter its pastels (200 to 400) are than the ladder, for a yellow, which goes to mustard at the lightness that suits a blue. */
+type Spec = { note: string; hue: number; chroma: number; glow?: number };
 
 const FAMILIES: Record<string, Spec> = {
-  mist: { note: "neutral: a grey with a breath of lilac, so it sits with every theme", hue: 300, chroma: 0.012 },
-  sky: { note: "blue, from #9DC3E2: Baby Blue's brand, Baby Purple's first colour", anchor: "#9dc3e2" },
-  lagoon: { note: "aqua, from #9DD2D8: Baby Blue's second colour", anchor: "#9dd2d8" },
-  blossom: { note: "pink, from #FFB5CC, with #FADCE4 as its 100: Baby Pink's brand, Baby Purple's second colour", anchor: "#ffb5cc", pins: { 100: "#fadce4" } },
-  lilac: { note: "lilac, from #E2B9DB: Baby Pink's second colour, Baby Purple's brand (it sits between blue and pink)", anchor: "#e2b9db" },
-  sea: { note: "success: a sea green, lagoon leaning green", hue: 168, chroma: 0.085 },
-  peach: { note: "warning: a soft apricot, the one warm hue the pastels needed", hue: 62, chroma: 0.1 },
-  cherry: { note: "danger: a deep rose-red, clearly apart from blossom", hue: 20, chroma: 0.15 },
+  oat: { note: "neutral: oat by day, cocoa by night, so it's warm under every theme", hue: 58, chroma: 0.016 },
+  heather: { note: "a greyed purple: Baby Purple's brand", hue: 307, chroma: 0.058 },
+  dusk: { note: "a dusty blue: Baby Blue's brand, Baby Purple's appointments", hue: 236, chroma: 0.052 },
+  rose: { note: "a dusty pink: Baby Pink's brand", hue: 14, chroma: 0.068 },
+  mauve: { note: "between rose and heather: Baby Pink's appointments", hue: 335, chroma: 0.042 },
+  sage: { note: "a grey green: Baby Blue's appointments, Baby Pink's keepsakes", hue: 135, chroma: 0.045 },
+  clay: { note: "terracotta, paled: keepsakes in Baby Purple and Baby Blue", hue: 46, chroma: 0.072 },
+  honey: { note: "a soft gold: reading, in every theme", hue: 82, chroma: 0.078, glow: 0.035 },
+  iris: { note: "a blue going purple: Baby Blue's third trimester", hue: 288, chroma: 0.045 },
+  sea: { note: "success: a sea green", hue: 168, chroma: 0.07 },
+  peach: { note: "warning: an apricot, stronger than clay or honey", hue: 62, chroma: 0.1 },
+  cherry: { note: "danger: a deep rose-red, clearly apart from rose", hue: 20, chroma: 0.15 },
 };
 
 // --- OKLCH <-> sRGB (Björn Ottosson's OKLab) ---------------------------------
@@ -64,17 +68,6 @@ function rgbToHex([r, g, b]: [number, number, number]): string {
         .padStart(2, "0")
     )
     .join("")}`;
-}
-
-function rgbToOklch([r, g, b]: [number, number, number]): { l: number; c: number; h: number } {
-  const [lr, lg, lb] = [toLinear(r), toLinear(g), toLinear(b)];
-  const l = Math.cbrt(0.4122214708 * lr + 0.5363325363 * lg + 0.0514459929 * lb);
-  const m = Math.cbrt(0.2119034982 * lr + 0.6806995451 * lg + 0.1073969566 * lb);
-  const s = Math.cbrt(0.0883024619 * lr + 0.2817188376 * lg + 0.6299787005 * lb);
-  const L = 0.2104542553 * l + 0.793617785 * m - 0.0040720468 * s;
-  const a = 1.9779984951 * l - 2.428592205 * m + 0.4505937099 * s;
-  const bb = 0.0259040371 * l + 0.7827717662 * m - 0.808675766 * s;
-  return { l: L, c: Math.hypot(a, bb), h: ((Math.atan2(bb, a) * 180) / Math.PI + 360) % 360 };
 }
 
 /** OKLCH to linear-free sRGB, or null when the colour is outside sRGB. */
@@ -107,32 +100,19 @@ function inGamut(L: number, c: number, h: number): string {
 }
 
 /**
- * Chroma along the scale: the family's own at its anchor, fuller through the
+ * Chroma along the scale: the family's own around 300, fuller through the
  * middle and darker steps (a pastel's deep shade should still read as its
  * colour, not as grey), and tapering at the pale and dark ends.
  */
 function chromaAt(L: number, base: number): number {
-  const lift = 1 + 0.7 * Math.exp(-(((L - 0.55) / 0.18) ** 2));
-  const taper = L > 0.85 ? 0.45 + (0.975 - L) * 3.75 : L < 0.3 ? 0.65 + (L - 0.22) * 4 : 1;
+  const lift = 1 + 0.6 * Math.exp(-(((L - 0.55) / 0.18) ** 2));
+  const taper = L > 0.85 ? 0.24 + (0.975 - L) * 4 : L < 0.3 ? 0.65 + (L - 0.22) * 4 : 1;
   return base * lift * Math.min(1, taper);
 }
 
-function scale(spec: Spec): Record<Step, string> {
-  let hue: number;
-  let base: number;
-  const pinned: Partial<Record<Step, string>> = {};
-  if ("anchor" in spec) {
-    const lch = rgbToOklch(hexToRgb(spec.anchor));
-    hue = lch.h;
-    base = lch.c / (chromaAt(lch.l, 1) || 1);
-    const nearest = STEPS.reduce((best, s) => (Math.abs(LIGHTNESS[s] - lch.l) < Math.abs(LIGHTNESS[best] - lch.l) ? s : best), STEPS[0]);
-    pinned[nearest] = spec.anchor.toLowerCase();
-    Object.assign(pinned, spec.pins);
-  } else {
-    hue = spec.hue;
-    base = spec.chroma;
-  }
-  return Object.fromEntries(STEPS.map((s) => [s, pinned[s] ?? inGamut(LIGHTNESS[s], chromaAt(LIGHTNESS[s], base), hue)])) as Record<Step, string>;
+function scale({ hue, chroma, glow = 0 }: Spec): Record<Step, string> {
+  const at = (s: Step) => LIGHTNESS[s] + (s >= 200 && s <= 400 ? glow : 0);
+  return Object.fromEntries(STEPS.map((s) => [s, inGamut(at(s), chromaAt(LIGHTNESS[s], chroma), hue)])) as Record<Step, string>;
 }
 
 // --- contrast -----------------------------------------------------------------
@@ -177,15 +157,15 @@ if (import.meta.main) {
     );
   }
 
-  // The dark mode's ground: mist-950 is as dark as the page gets in the
-  // palette (each theme's page is a touch darker), mist-900 the surface on it.
-  const mist = families.find((f) => f.name === "mist")!.steps;
+  // The dark mode's ground: oat-950 is as dark as the page gets in the
+  // palette (each theme's page is a touch darker), oat-900 the surface on it.
+  const oat = families.find((f) => f.name === "oat")!.steps;
   const upTo = (steps: Record<Step, string>, on: string) => STEPS.filter((s) => contrast(steps[s], on) >= 4.5).at(-1) ?? "—";
-  console.log("\nin the dark (page mist-950, surface mist-900):");
+  console.log("\nin the dark (page oat-950, surface oat-900):");
   for (const { name, steps } of families) {
-    const darkText = STEPS.filter((s) => contrast(steps[s], mist[950]) >= 4.5);
+    const darkText = STEPS.filter((s) => contrast(steps[s], oat[950]) >= 4.5);
     console.log(
-      `  ${name.padEnd(8)} text on the page up to ${upTo(steps, mist[950])}, on a surface up to ${upTo(steps, mist[900])}; dark text on ${darkText.at(-1) ?? "—"} and lighter · 400 vs mist-950 ${contrast(steps[400], mist[950]).toFixed(2)}`
+      `  ${name.padEnd(8)} text on the page up to ${upTo(steps, oat[950])}, on a surface up to ${upTo(steps, oat[900])}; dark text on ${darkText.at(-1) ?? "—"} and lighter · 400 vs oat-950 ${contrast(steps[400], oat[950]).toFixed(2)}`
     );
   }
 }

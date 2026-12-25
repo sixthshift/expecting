@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="1 -11 108 108">
   <!-- The installed app's icon, the same for everyone whatever the theme: the stork,
-       white on a tile from sky 400 to blossom 400 (src/styles/theme/palette.css).
+       white on a tile from dusk 400 to rose 400 (src/styles/theme/palette.css).
        Written by scripts/icons.ts (bun run icons) from src/components/loading/storkPaths.ts. -->
   <defs>
     <linearGradient id="g" gradientUnits="userSpaceOnUse" x1="1" y1="-11" x2="109" y2="97">
-      <stop offset="0" stop-color="#84afd1"/>
-      <stop offset="1" stop-color="#e08ca8"/>
+      <stop offset="0" stop-color="#83b0cc"/>
+      <stop offset="1" stop-color="#d8949a"/>
     </linearGradient>
   </defs>
   <rect x="1" y="-11" width="108" height="108" rx="24.75" fill="url(#g)"/>

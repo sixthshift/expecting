@@ -3,6 +3,7 @@
 import { cn } from "@sixthshift/design-system/utils";
 import { Footprints } from "lucide-react";
 import { useState } from "react";
+import { IconChip } from "../../../../components/IconChip";
 import { formatTime } from "../../../../lib/dates";
 import { asOne, type JournalEntry } from "../../../../lib/journal/journal";
 import type { StoryItem } from "../../../../lib/journal/story/items";
@@ -23,7 +24,9 @@ export function MovedLine({ item }: { item: Extract<StoryItem, { kind: "movement
     <>
       <Opens label="Open: felt moving" onOpen={() => setOpen(true)}>
         <span className="flex flex-wrap items-center gap-x-2 gap-y-1 text-fg-normal">
-          <Footprints aria-hidden size={16} className="text-fg-brand" />
+          <IconChip size="small">
+            <Footprints size={16} />
+          </IconChip>
           <span className="text-fg-strong">Felt moving</span>
           {movedTimes(item.entries).map((e) => (
             <span key={e.id} className={cn("text-sm", e.different ? "rounded-full px-1.5 ring-2 ring-fg-brand" : "text-fg-subtle")}>

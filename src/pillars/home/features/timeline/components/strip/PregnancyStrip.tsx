@@ -12,10 +12,12 @@ const weeksOf = (t: Trimester): Week[] => Array.from({ length: t.to - t.from + 1
 const COLUMNS = { gridTemplateColumns: TRIMESTERS.map((t) => `${t.to - t.from + 1}fr`).join(" ") };
 /** The middle of a week across its trimester, as a percentage. */
 const mid = (t: Trimester, week: number) => `${((week - t.from + 0.5) / (t.to - t.from + 1)) * 100}%`;
+/** Each trimester's own colour (src/styles/theme/tones.css). */
+const TONE = { 1: "first", 2: "second", 3: "third" } as const;
 const SHORT = { 1: "First", 2: "Second", 3: "Third" } as const;
 
 /**
- * The whole pregnancy in a line: a bar a week, the weeks behind tinted and
+ * The whole pregnancy in a line: a bar a week, in its trimester's colour, the weeks behind filled and
  * the weeks ahead a track of near the same weight, so it reads as the whole
  * 42 with you on it rather than a bar filling up; this one solid, the one looked at ringed, a dot under each week ahead with
  * something best done by then; the landmarks above and the trimesters below.
@@ -32,9 +34,9 @@ export function PregnancyStrip({ now, at, named = false }: { now: Week; at: Week
   const due = useMemo(() => new Set(tasks.filter((t) => !checklist.ticks[t.id]).map((t) => t.due)), [tasks, checklist.ticks]);
   return (
     <div aria-hidden className="flex w-full flex-col gap-1.5">
-      <div className="grid h-4 gap-1 text-2xs font-medium text-fg-brand" style={COLUMNS}>
+      <div className="grid h-4 gap-1 text-2xs font-medium" style={COLUMNS}>
         {TRIMESTERS.map((t) => (
-          <div key={t.n} className="relative">
+          <div key={t.n} data-brand={TONE[t.n]} className="relative text-fg-brand">
             {Object.entries(LANDMARKS)
               .filter(([w]) => Number(w) >= t.from && Number(w) <= t.to)
               .map(([w, label]) => {
@@ -57,7 +59,7 @@ export function PregnancyStrip({ now, at, named = false }: { now: Week; at: Week
       </div>
       <div className="grid h-6 gap-2" style={COLUMNS}>
         {TRIMESTERS.map((t) => (
-          <div key={t.n} className="grid gap-px" style={{ gridTemplateColumns: `repeat(${t.to - t.from + 1}, minmax(0, 1fr))` }}>
+          <div key={t.n} data-brand={TONE[t.n]} className="grid gap-px" style={{ gridTemplateColumns: `repeat(${t.to - t.from + 1}, minmax(0, 1fr))` }}>
             {weeksOf(t).map((w) => (
               <Link
                 key={w}
@@ -66,12 +68,12 @@ export function PregnancyStrip({ now, at, named = false }: { now: Week; at: Week
                 tabIndex={-1}
                 title={weekLabel(w)}
                 className={cn(
-                  "relative rounded-[2px] transition-colors",
+                  "relative rounded-[3px] transition-colors",
                   w === now
                     ? "-my-1 bg-fg-brand"
                     : w < now
-                      ? "bg-bg-brand-subtle-hovered hover:bg-bg-brand-subtle-pressed"
-                      : "bg-border-subtle hover:bg-border-normal",
+                      ? "bg-(--expecting-mark) hover:bg-(--expecting-chip)"
+                      : "bg-bg-brand-subtle-hovered hover:bg-bg-brand-subtle-pressed",
                   // Above its neighbours, which come later and would paint over the ring.
                   w === at && w !== now && "z-10 ring-2 ring-border-brand-strong ring-offset-1 ring-offset-(--expecting-page)"
                 )}
@@ -82,9 +84,11 @@ export function PregnancyStrip({ now, at, named = false }: { now: Week; at: Week
           </div>
         ))}
       </div>
-      <div className="mt-1 grid gap-2 text-2xs font-semibold tracking-widest text-fg-subtle uppercase" style={COLUMNS}>
+      <div className="mt-1 grid gap-2 text-2xs font-semibold tracking-widest uppercase" style={COLUMNS}>
         {TRIMESTERS.map((t) => (
-          <span key={t.n}>{SHORT[t.n]}</span>
+          <span key={t.n} data-brand={TONE[t.n]} className="text-fg-brand">
+            {SHORT[t.n]}
+          </span>
         ))}
       </div>
     </div>

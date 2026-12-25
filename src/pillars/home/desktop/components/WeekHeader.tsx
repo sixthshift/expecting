@@ -50,7 +50,7 @@ export function WeekHeader() {
       <div className="col-span-full py-2">
         <Baby />
       </div>
-      <div className="col-span-full flex flex-col gap-2 pt-1">
+      <div className="col-span-full flex flex-col gap-2 rounded-xl bg-bg-normal p-4">
         <PregnancyStrip now={position.week} at={week} />
         <div className="flex flex-wrap items-center justify-between gap-x-4">
           {peeking ? (

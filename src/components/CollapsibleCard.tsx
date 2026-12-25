@@ -2,6 +2,7 @@ import { Muted } from "@sixthshift/design-system/muted";
 import { cn } from "@sixthshift/design-system/utils";
 import { ChevronDown } from "lucide-react";
 import { type ReactNode, type Ref, useId, useState } from "react";
+import { IconChip, type Tone } from "./IconChip";
 
 /**
  * A card folded to one line, its title and what's in it (`summary`), that
@@ -15,6 +16,8 @@ import { type ReactNode, type Ref, useId, useState } from "react";
  */
 export function CollapsibleCard({
   title,
+  icon,
+  tone,
   summary,
   open,
   onToggle,
@@ -24,6 +27,10 @@ export function CollapsibleCard({
   children,
 }: {
   title: string;
+  /** Beside the title, on a round of its colour. */
+  icon?: ReactNode;
+  /** What kind of thing it holds, for its colour. */
+  tone?: Tone;
   summary?: ReactNode;
   open: boolean;
   onToggle: () => void;
@@ -39,7 +46,17 @@ export function CollapsibleCard({
   return (
     <section ref={ref} aria-labelledby={id} className={cn("scroll-mt-4 rounded-xl border border-border-subtle bg-bg-normal", className)}>
       <h2 id={id}>
-        <button type="button" aria-expanded={open} onClick={onToggle} className="flex min-h-12 w-full items-center gap-2 px-4 py-3 text-left">
+        <button
+          type="button"
+          aria-expanded={open}
+          onClick={onToggle}
+          className={cn("flex min-h-12 w-full items-center gap-3 py-3 pr-4 text-left", icon ? "pl-3" : "pl-4")}
+        >
+          {icon ? (
+            <IconChip tone={tone} size="small">
+              {icon}
+            </IconChip>
+          ) : null}
           <span className="min-w-0 flex-1 truncate">
             <span className="font-semibold text-fg-strong">{title}</span>
             {summary ? <Muted> {summary}</Muted> : null}

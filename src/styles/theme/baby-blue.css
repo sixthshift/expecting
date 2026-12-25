@@ -1,7 +1,7 @@
 /*
  * Expecting — Baby Blue: the theme for a boy.
  *
- * The blue end of the palette: #9DC3E2 as the brand, #9DD2D8 aqua beside it.
+ * A dusty blue as the brand, with sage, clay and honey beside it (tones.css).
  *
  * The brand ramp, and Expecting's own tokens; everything else is the design
  * system's mapping and what the themes share (base.css). Applied by
@@ -9,48 +9,59 @@
  * `data-brand` to preview it there.
  *
  * Expecting's own tokens:
+ *   --expecting-page                  the page: oat by day; by night a near-black,
+ *                                  cocoa with a breath of the theme's colour
+ *   --expecting-header                the top of a page, and what's behind the baby:
+ *                                  the one large field of the theme's colour
+ *   --expecting-glow, -glow-edge      the light the baby is drawn in, and what it
+ *                                  fades to: daylight on cream, a lamp at night
  *   --expecting-accent-from/-to       the accent's two colours, for gradients
- *   --expecting-accent-soft-from/-to  the same, pale. Sparingly: the page stays
- *                                  near-white, and colour comes in accents
- *   --expecting-page                  the page: white, at most a temperature;
- *                                  by night a near-black, the temperature kept
+ *   --expecting-accent-soft-from/-to  the same, pale
  *   --expecting-blush                 a cheek's rosiness, for the stork (the
- *                                  loader): blossom in every theme, as a cheek
- *                                  is pink whatever the colours
+ *                                  loader): rose in every theme, as a cheek is
+ *                                  pink whatever the colours
+ *   --expecting-card, -panel, -panel-hovered   by night only: a card, and a tinted panel on it
  */
 
 :root[data-expecting-theme="baby-blue"],
 /* A preview of the theme inside another, as settings' colour choice draws it
    (with `data-brand`, so the design system re-derives the brand tokens there). */
 [data-expecting-theme="baby-blue"] {
-  --color-brand-50: var(--color-sky-50);
-  --color-brand-100: var(--color-sky-100);
-  --color-brand-200: var(--color-sky-200);
-  --color-brand-300: var(--color-sky-300);
-  --color-brand-400: var(--color-sky-400);
-  --color-brand-500: var(--color-sky-500);
-  --color-brand-600: var(--color-sky-600);
-  --color-brand-700: var(--color-sky-700);
-  --color-brand-800: var(--color-sky-800);
-  --color-brand-900: var(--color-sky-900);
-  --color-brand-950: var(--color-sky-950);
+  --color-brand-50: var(--color-dusk-50);
+  --color-brand-100: var(--color-dusk-100);
+  --color-brand-200: var(--color-dusk-200);
+  --color-brand-300: var(--color-dusk-300);
+  --color-brand-400: var(--color-dusk-400);
+  --color-brand-500: var(--color-dusk-500);
+  --color-brand-600: var(--color-dusk-600);
+  --color-brand-700: var(--color-dusk-700);
+  --color-brand-800: var(--color-dusk-800);
+  --color-brand-900: var(--color-dusk-900);
+  --color-brand-950: var(--color-dusk-950);
 
-  /* The page: a cool white, a whisper of blue. */
-  --expecting-page: #f8fafc;
-  --expecting-accent-from: var(--color-sky-300);
-  --expecting-accent-to: var(--color-lagoon-300);
-  --expecting-accent-soft-from: var(--color-sky-100);
-  --expecting-accent-soft-to: var(--color-lagoon-100);
-  --expecting-blush: var(--color-blossom-300);
+  --expecting-page: #f8f2e8;
+  --expecting-header: #b7d5e7;
+  --expecting-glow: #fff7eb;
+  --expecting-glow-edge: var(--color-dusk-300);
+  --expecting-accent-from: var(--color-dusk-300);
+  --expecting-accent-to: var(--color-iris-300);
+  --expecting-accent-soft-from: var(--color-dusk-100);
+  --expecting-accent-soft-to: var(--color-iris-100);
+  --expecting-blush: var(--color-rose-300);
 }
 
 :root[data-theme="dark"][data-expecting-theme="baby-blue"],
 [data-theme="dark"] [data-expecting-theme="baby-blue"] {
-  /* The page: a cool near-black, a whisper of blue. */
-  --expecting-page: #0f1419;
-  --expecting-accent-from: var(--color-sky-400);
-  --expecting-accent-to: var(--color-lagoon-400);
-  --expecting-accent-soft-from: var(--color-sky-950);
-  --expecting-accent-soft-to: var(--color-lagoon-950);
-  --expecting-blush: var(--color-blossom-400);
+  --expecting-page: #171716;
+  --expecting-card: #222323;
+  --expecting-panel: #292e32;
+  --expecting-panel-hovered: #293d4a;
+  --expecting-header: #203947;
+  --expecting-glow: #8f6c4e;
+  --expecting-glow-edge: #1f3948;
+  --expecting-accent-from: var(--color-dusk-400);
+  --expecting-accent-to: var(--color-iris-400);
+  --expecting-accent-soft-from: var(--expecting-panel-hovered);
+  --expecting-accent-soft-to: var(--expecting-panel);
+  --expecting-blush: var(--color-rose-400);
 }

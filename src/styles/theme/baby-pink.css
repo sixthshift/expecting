@@ -1,7 +1,7 @@
 /*
  * Expecting — Baby Pink: the theme for a girl.
  *
- * The pink end of the palette: #FFB5CC as the brand, #FADCE4 its pale, #E2B9DB lilac beside it.
+ * A dusty rose as the brand, with mauve, sage and honey beside it (tones.css).
  *
  * The brand ramp, and Expecting's own tokens; everything else is the design
  * system's mapping and what the themes share (base.css). Applied by
@@ -9,48 +9,59 @@
  * `data-brand` to preview it there.
  *
  * Expecting's own tokens:
+ *   --expecting-page                  the page: oat by day; by night a near-black,
+ *                                  cocoa with a breath of the theme's colour
+ *   --expecting-header                the top of a page, and what's behind the baby:
+ *                                  the one large field of the theme's colour
+ *   --expecting-glow, -glow-edge      the light the baby is drawn in, and what it
+ *                                  fades to: daylight on cream, a lamp at night
  *   --expecting-accent-from/-to       the accent's two colours, for gradients
- *   --expecting-accent-soft-from/-to  the same, pale. Sparingly: the page stays
- *                                  near-white, and colour comes in accents
- *   --expecting-page                  the page: white, at most a temperature;
- *                                  by night a near-black, the temperature kept
+ *   --expecting-accent-soft-from/-to  the same, pale
  *   --expecting-blush                 a cheek's rosiness, for the stork (the
- *                                  loader): blossom in every theme, as a cheek
- *                                  is pink whatever the colours
+ *                                  loader): rose in every theme, as a cheek is
+ *                                  pink whatever the colours
+ *   --expecting-card, -panel, -panel-hovered   by night only: a card, and a tinted panel on it
  */
 
 :root[data-expecting-theme="baby-pink"],
 /* A preview of the theme inside another, as settings' colour choice draws it
    (with `data-brand`, so the design system re-derives the brand tokens there). */
 [data-expecting-theme="baby-pink"] {
-  --color-brand-50: var(--color-blossom-50);
-  --color-brand-100: var(--color-blossom-100);
-  --color-brand-200: var(--color-blossom-200);
-  --color-brand-300: var(--color-blossom-300);
-  --color-brand-400: var(--color-blossom-400);
-  --color-brand-500: var(--color-blossom-500);
-  --color-brand-600: var(--color-blossom-600);
-  --color-brand-700: var(--color-blossom-700);
-  --color-brand-800: var(--color-blossom-800);
-  --color-brand-900: var(--color-blossom-900);
-  --color-brand-950: var(--color-blossom-950);
+  --color-brand-50: var(--color-rose-50);
+  --color-brand-100: var(--color-rose-100);
+  --color-brand-200: var(--color-rose-200);
+  --color-brand-300: var(--color-rose-300);
+  --color-brand-400: var(--color-rose-400);
+  --color-brand-500: var(--color-rose-500);
+  --color-brand-600: var(--color-rose-600);
+  --color-brand-700: var(--color-rose-700);
+  --color-brand-800: var(--color-rose-800);
+  --color-brand-900: var(--color-rose-900);
+  --color-brand-950: var(--color-rose-950);
 
-  /* The page: a warm white, nearer cream than pink. */
-  --expecting-page: #fcfaf8;
-  --expecting-accent-from: var(--color-blossom-300);
-  --expecting-accent-to: var(--color-lilac-300);
-  --expecting-accent-soft-from: var(--color-blossom-100);
-  --expecting-accent-soft-to: var(--color-lilac-100);
-  --expecting-blush: var(--color-blossom-300);
+  --expecting-page: #f8f2e8;
+  --expecting-header: #f2c6c9;
+  --expecting-glow: #fff7eb;
+  --expecting-glow-edge: var(--color-rose-300);
+  --expecting-accent-from: var(--color-rose-300);
+  --expecting-accent-to: var(--color-clay-300);
+  --expecting-accent-soft-from: var(--color-rose-100);
+  --expecting-accent-soft-to: var(--color-clay-100);
+  --expecting-blush: var(--color-rose-300);
 }
 
 :root[data-theme="dark"][data-expecting-theme="baby-pink"],
 [data-theme="dark"] [data-expecting-theme="baby-pink"] {
-  /* The page: a warm near-black, nearer cocoa than pink. */
-  --expecting-page: #191210;
-  --expecting-accent-from: var(--color-blossom-400);
-  --expecting-accent-to: var(--color-lilac-400);
-  --expecting-accent-soft-from: var(--color-blossom-950);
-  --expecting-accent-soft-to: var(--color-lilac-950);
-  --expecting-blush: var(--color-blossom-400);
+  --expecting-page: #1e1513;
+  --expecting-card: #2b201e;
+  --expecting-panel: #392928;
+  --expecting-panel-hovered: #4b3335;
+  --expecting-header: #482d2f;
+  --expecting-glow: #8f6c4e;
+  --expecting-glow-edge: #4d292d;
+  --expecting-accent-from: var(--color-rose-400);
+  --expecting-accent-to: var(--color-clay-400);
+  --expecting-accent-soft-from: var(--expecting-panel-hovered);
+  --expecting-accent-soft-to: var(--expecting-panel);
+  --expecting-blush: var(--color-rose-400);
 }

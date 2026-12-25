@@ -6,21 +6,21 @@
  * Expecting's own tokens.
  *
  * The ramps are the role-named ones the design system reads, pointed at the
- * palette (palette.css): mist as the neutral, sea, peach and cherry.
+ * palette (palette.css): oat as the neutral, sea, peach and cherry.
  */
 
 :root {
-  --color-neutral-50: var(--color-mist-50);
-  --color-neutral-100: var(--color-mist-100);
-  --color-neutral-200: var(--color-mist-200);
-  --color-neutral-300: var(--color-mist-300);
-  --color-neutral-400: var(--color-mist-400);
-  --color-neutral-500: var(--color-mist-500);
-  --color-neutral-600: var(--color-mist-600);
-  --color-neutral-700: var(--color-mist-700);
-  --color-neutral-800: var(--color-mist-800);
-  --color-neutral-900: var(--color-mist-900);
-  --color-neutral-950: var(--color-mist-950);
+  --color-neutral-50: var(--color-oat-50);
+  --color-neutral-100: var(--color-oat-100);
+  --color-neutral-200: var(--color-oat-200);
+  --color-neutral-300: var(--color-oat-300);
+  --color-neutral-400: var(--color-oat-400);
+  --color-neutral-500: var(--color-oat-500);
+  --color-neutral-600: var(--color-oat-600);
+  --color-neutral-700: var(--color-oat-700);
+  --color-neutral-800: var(--color-oat-800);
+  --color-neutral-900: var(--color-oat-900);
+  --color-neutral-950: var(--color-oat-950);
 
   --color-success-50: var(--color-sea-50);
   --color-success-100: var(--color-sea-100);
@@ -59,23 +59,69 @@
   --color-danger-950: var(--color-cherry-950);
 }
 
-/* By day: the mapping, but secondary text a step darker, so it holds on the
-   near-white pages, and white on a success fill. Selectors as the mapping's,
-   so these win by source order. */
-:root:not([data-theme]),
-:root[data-theme="light"] {
-  --fg-subtle: var(--color-neutral-600);
-  --fg-subtle-hovered: var(--color-neutral-700);
-  --fg-subtle-pressed: var(--color-neutral-800);
-  --fg-on-success: white;
+/* What Expecting adds, in every theme. Those derived from the brand are
+   declared again on any element carrying `data-brand` (tones.css), as the
+   design system does with its own, or they'd keep the page's brand there:
+     --expecting-chip, -on-chip   the round behind an icon, and the icon on it
+     --expecting-mark             a filled bar: progress, a week gone by */
+:root,
+:root [data-brand] {
+  --expecting-chip: var(--color-brand-300);
+  --expecting-on-chip: var(--color-brand-900);
+  --expecting-mark: color-mix(in oklab, var(--color-brand-300), var(--color-brand-400));
 }
 
-/* In the dark: surfaces rise from the page in mist, lighter as they come
-   forward, and hovering goes lighter too. Fills are the pastels themselves
-   (400) with dark text on them, tints the 950s, text in colour the 300s:
-   colour stays in accents, dimmer than by day, so nothing glows. */
+:root[data-theme="dark"],
+:root[data-theme="dark"] [data-brand] {
+  --expecting-chip: var(--color-brand-400);
+  --expecting-on-chip: var(--color-brand-950);
+}
+
+/* By day: cards are cream on an oat page, never white; quiet text is two steps
+   darker than the mapping's, so it holds on the coloured header too; and
+   lines a step stronger, to show on oat. Selectors as the mapping's, so these
+   win by source order. */
+:root:not([data-theme]),
+:root[data-theme="light"] {
+  --bg-normal: #fefbf6;
+  --bg-surface: #fefbf6;
+  --bg-subtle: var(--color-neutral-100);
+  --bg-subtle-hovered: var(--color-neutral-200);
+  --bg-subtle-pressed: var(--color-neutral-300);
+  --fg-subtle: var(--color-neutral-700);
+  --fg-subtle-hovered: var(--color-neutral-800);
+  --fg-subtle-pressed: var(--color-neutral-900);
+  --fg-on-success: white;
+  --border-subtle: var(--color-neutral-200);
+  --border-subtle-hovered: var(--color-neutral-300);
+  --border-subtle-pressed: var(--color-neutral-400);
+  --focus-ring: var(--color-brand-600);
+}
+
+/* A tinted panel's edge, by day: a step from its fill, not three. */
+:root:not([data-theme]),
+:root[data-theme="light"],
+:root:not([data-theme]) [data-brand],
+:root[data-theme="light"] [data-brand] {
+  --border-brand-subtle: var(--color-brand-200);
+  --border-brand-subtle-hovered: var(--color-brand-300);
+  --border-brand-subtle-pressed: var(--color-brand-400);
+}
+
+/* In the dark: surfaces rise from the page in cocoa with a little of the
+   theme's colour (--expecting-card, -panel), lighter as they come forward, and
+   hovering goes lighter too. Fills are the pastels themselves (400) with dark
+   text on them, text in colour the 300s: colour stays in the small things,
+   dimmer than by day, so nothing glows. */
 :root[data-theme="dark"] {
   color-scheme: dark;
+  --bg-normal: var(--expecting-card);
+  --bg-normal-hovered: var(--color-neutral-900);
+  --bg-normal-pressed: var(--color-neutral-800);
+  --bg-surface: var(--expecting-card);
+  --bg-subtle: var(--color-neutral-900);
+  --bg-subtle-hovered: var(--color-neutral-800);
+  --bg-subtle-pressed: var(--color-neutral-700);
   --bg-strong: var(--color-neutral-100);
   --bg-strong-hovered: var(--color-neutral-50);
   --bg-strong-pressed: white;
@@ -124,12 +170,18 @@
   --border-strong-pressed: white;
 }
 
-/* The brand's part of the dark departure, again for any element carrying
+/* The brand's part of the dark departure: a tinted panel is the theme's own
+   deep shade whatever the brand, since a brown or an olive one reads as mud,
+   and the colour is in what's on it. Declared again for any element carrying
    `data-brand` (a theme previewed inside another, as settings' colour choice
    draws it): the design system re-derives the brand tokens there, from the
    mapping, so a departure must be declared there too. */
 :root[data-theme="dark"],
 :root[data-theme="dark"] [data-brand] {
+  --bg-brand-subtle: var(--expecting-panel);
+  --bg-brand-subtle-hovered: var(--expecting-panel-hovered);
+  --bg-brand-subtle-pressed: var(--color-brand-800);
+  --bg-brand-subtle-disabled: var(--expecting-panel);
   --bg-brand: var(--color-brand-400);
   --bg-brand-hovered: var(--color-brand-300);
   --bg-brand-pressed: var(--color-brand-200);
@@ -140,7 +192,7 @@
   --fg-on-brand-hovered: var(--color-neutral-950);
   --fg-on-brand-pressed: black;
   --fg-on-brand-strong: var(--color-neutral-950);
-  --border-brand-subtle: var(--color-brand-800);
+  --border-brand-subtle: var(--expecting-panel-hovered);
   --border-brand-subtle-hovered: var(--color-brand-700);
   --border-brand-subtle-pressed: var(--color-brand-600);
   --border-brand-subtle-disabled: var(--color-brand-900);
@@ -154,7 +206,7 @@
    page's. */
 :root:not([data-theme]) [data-brand],
 :root[data-theme="light"] [data-brand] {
-  --focus-ring: var(--color-brand-500);
+  --focus-ring: var(--color-brand-600);
 }
 
 :root[data-theme="dark"] [data-brand] {
